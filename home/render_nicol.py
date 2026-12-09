@@ -17,14 +17,17 @@ import drama_yt as video
 
 def shared_actors():
     roster = Path(rig.__file__).resolve().parent / "drama_auto" / "roster.json"
-    actors = {}
+    actors, ids, names = {}, {}, {}
     for entry in json.loads(roster.read_text(encoding="utf-8"))["cast"]:
         actor = entry["id"]
         if actor not in rig.CAST:
             raise ValueError(f"Shared cast is missing the rig for {actor!r}.")
         profile = (actor, entry["voice"], entry["voice_style"])
-        for label in (actor, entry["name"]):
-            actors[label.strip().casefold()] = profile
+        ids[actor.strip().casefold()] = profile
+        names.setdefault(entry["name"].strip().casefold(), profile)   # first holder of a display name wins
+    # an exact roster id always wins over a display name (the roster has a backup "niko" also named "Nicol")
+    actors.update(names)
+    actors.update(ids)
     return actors
 
 
@@ -65,12 +68,16 @@ def restore_audio(manifest, archive):
                     target.write_bytes(data)
 
 
+EPISODE = {'id': 'nd02', 'n': 2, 'next': 'BERSAMBUNG'}
+
+
 def render_plan(manifest, preview):
     scenes = []
+    nd02 = EPISODE['id'] == 'nd02'
     for index, section in enumerate(manifest['scenes']):
-        place, title, cast = STAGING[index]
+        place, title, cast = STAGING[index] if nd02 and index < len(STAGING) else ('ruang_tamu', '', ())
         cues = list(dialogue(section))
-        staging = section.get("render_staging")
+        staging = section.get("render_staging") or section.get("staging_render")
         if staging is not None:
             place = staging["set"]
             title = staging["caption"]
@@ -79,7 +86,7 @@ def render_plan(manifest, preview):
             raise ValueError(f"Home scene {index + 1} needs one to three distinct characters.")
         if any(actor not in cast for _, actor, _, _ in cues):
             raise ValueError(f"Home scene {index + 1} has dialogue from a character outside the scene cast.")
-        if preview:
+        if preview and nd02:
             if index != 5:
                 continue
             cues = [x for x in cues if x[0]['text'].startswith('Dulu gue nyari ribut.')]
@@ -90,7 +97,7 @@ def render_plan(manifest, preview):
             scenes.append({'kind':'card','bg':place,'text':title,'dur':2.2})
         beats = [('cam','wide'),('wait',0.35 if preview else 1.1)]
         for ordinal, (cue, actor, _, _) in enumerate(cues):
-            expr = 'worried' if index in (1, 2) and actor == 'nicol' else 'normal'
+            expr = cue.get('expr') or ('worried' if nd02 and index in (1, 2) and actor == 'nicol' else 'normal')
             gesture = 'explain' if (ordinal+index)%3==1 else 'idle'
             beats.append(('say', actor, cue['text'],
                           {'cam':('med',actor),'expr':expr,'gesture':gesture}))
@@ -98,15 +105,16 @@ def render_plan(manifest, preview):
         beats.append(('wait',0.65 if preview else 1.5))
         scenes.append({'bg':place,'actors':actors,'beats':beats})
     if not preview:
-        scenes.insert(0, {'kind':'title','bg':'ruang_tamu','dur':3.2})
-        scenes.append({'kind':'card','bg':'pos_ronda','dur':4.5,
-                       'text':'BERSAMBUNG • PESANAN PERTAMA'})
+        first_bg = scenes[1]['bg'] if len(scenes) > 1 else 'ruang_tamu'
+        scenes.insert(0, {'kind':'title','bg':'ruang_tamu' if nd02 else first_bg,'dur':3.2})
+        scenes.append({'kind':'card','bg':'pos_ronda' if nd02 else scenes[-1]['bg'],'dur':4.5,
+                       'text':'BERSAMBUNG • PESANAN PERTAMA' if nd02 else EPISODE['next']})
     return scenes
 
 
 def verify_visual_review(plan, compiled, output):
     """Review frames from every acted scene before the master can be archived."""
-    frames = output.with_name("nd02-visual-review.jpg")
+    frames = output.with_name(f"{EPISODE['id']}-visual-review.jpg")
     for index, (scene, timing) in enumerate(zip(plan, compiled["scenes"], strict=True)):
         if scene.get("kind") in ("title", "card"):
             continue
@@ -122,7 +130,7 @@ def verify_visual_review(plan, compiled, output):
                  "Dialogue about off-screen or past events is not an instruction to animate them.\n"
                  f"{dialogue_text}")
         try:
-            report = review.review_scene_sheet(frames, brief, f"nd02-{index}", use_cache=False)
+            report = review.review_scene_sheet(frames, brief, f"{EPISODE['id']}-{index}", use_cache=False)
         except RuntimeError:
             raise SystemExit(f"Visual review unavailable for Home scene {index + 1}.") from None
         if report.get("ok") is not True or any(
@@ -143,10 +151,19 @@ def main():
     cli.add_argument('--voices-only', action='store_true', help='Job 2: hanya suara, tanpa render')
     args = cli.parse_args()
     manifest = json.loads(args.manifest.read_text(encoding='utf-8'))
-    if manifest.get('episode_id') != 'nd02' or manifest.get('channel') != '@homestorye':
-        cli.error('Manifest harus untuk Komplek Diamond Eps. 2 di @homestorye.')
-    if len(manifest['scenes']) != len(STAGING):
+    epid = str(manifest.get('episode_id') or '')
+    if epid[:2] not in ('kn', 'nd') or not epid[2:].isdigit():
+        cli.error('Manifest harus punya episode_id knNN (Kisah Nicol; nd02 = arsip lama).')
+    # t869u: every Nicol episode is published on Pararel Story (the old @homestorye label is accepted for nd02)
+    if manifest.get('channel') not in (None, '@homestorye', '@pararelstory', 'Pararel Story', 'pararelstory'):
+        cli.error('Manifest Nicol harus untuk Pararel Story.')
+    staged = all(sc.get('render_staging') or sc.get('staging_render') for sc in manifest['scenes'])
+    if epid == 'nd02' and not staged and len(manifest['scenes']) != len(STAGING):
         cli.error('Jumlah adegan manifest tidak cocok dengan staging.')
+    if epid != 'nd02' and not staged:
+        cli.error('Setiap adegan episode baru butuh render_staging {set, caption, cast}.')
+    EPISODE['id'], EPISODE['n'] = epid, int(epid[2:])
+    EPISODE['next'] = str(manifest.get('next_caption') or 'BERSAMBUNG')
     speech.CACHE = args.audio_dir.resolve()
     speech.CACHE.mkdir(parents=True, exist_ok=True)
     restore_audio(manifest, args.voice_archive)
@@ -184,11 +201,11 @@ def main():
         return 0
 
     video.VOICE_ENGINE = 'gemini'
-    video.CACHE = args.out.resolve().parent / 'nd02-render-cache'
+    video.CACHE = args.out.resolve().parent / f"{EPISODE['id']}-render-cache"
     video._WM = False
     video.FPS = 16 if args.preview else 24
-    video.EPMETA.update(series='Komplek Diamond', logo='KOMPLEK DIAMOND', title=manifest['title'],
-                         part='EPISODE 2', epid='nd02')
+    video.EPMETA.update(series='Kisah Nicol', logo='KISAH NICOL', title=manifest['title'],
+                         part=f"EPISODE {EPISODE['n']}", epid=EPISODE['id'])
     compiled = video.compile_episode(plan)
     if video.MISSING_LINES:
         sys.exit(f'{len(video.MISSING_LINES)} dialog tidak bisa dimuat')

@@ -1,39 +1,47 @@
-name: Kisah Nicol (Komplek Diamond -> Pararel Story)
+name: Kisah Nicol (Pararel Story)
 
-# 4 job: 1 Plan -> 2 Naskah & Suara (progres "Nicol suara k/N") -> 3 Render & Fisika + QA produser -> 4 Publikasi.
-# Salinan Drive review (Loki Review / Komplek Diamond) = job terpisah, continue-on-error, TIDAK pernah memblokir upload.
-# Jadwal hanya hidup bila variabel repo REPO_ACTIVE=1 (cutover dari fb-auto-poster, anti dobel posting).
-# Kunci Gemini utama repo ini: 7, 8 (+10, 11). Kunci lain = cadangan (overflow), dipakai otomatis bila utama habis.
+# Repo nicolas-projek. Seri Kisah Nicol / Komplek Diamond -> YouTube Pararel Story (channel yang sama dengan Bayu).
+# t872u: penomoran mulai lagi dari Eps. 1 (home/episodes/kn01.json, ...). Eps. 1 lama yang dihapus pemilik & draf
+# nd02 lama TIDAK dihitung dan tidak pernah disentuh.
+# t871u jadwal harian Pararel Story: 06:00 Bayu + 06:30 Short Bayu (bayu-projek), 19:00 episode Nicol + 19:30 Short-nya (repo ini).
+# 4 job: 1 Plan -> 2 Naskah & Suara ("Nicol suara k/N") -> 3 Render & Fisika + QA produser -> 4 Publikasi.
+# Produksi jalan duluan (master ditahan di release nicol-queue, maks 3); unggah privat + publishAt, tayang tepat di slot.
+# Salinan Drive review = job terpisah, continue-on-error, tidak pernah memblokir.
+# Jadwal & satpam hidup hanya bila variabel repo REPO_ACTIVE=1.
+# Kunci Gemini utama: 7, 8 (+10, 11); kunci lain = cadangan otomatis (rotasi + cooldown).
 on:
   schedule:
-    - cron: "0 5 * * *"    # 13.00 WITA: unggah privat untuk slot 18.00
-    - cron: "30 5 * * *"   # 13.30 WITA: lanjutkan draf yang sedang diproses
-    - cron: "0 10 * * *"   # 18.00 WITA: pemulihan jika penjadwalan tertunda
-    - cron: "27 8 * * *"   # 16.27 WITA
-    - cron: "27 11 * * *"  # 19.27 WITA
-    - cron: "27 14 * * *"  # 22.27 WITA
-    - cron: "27 21 * * *"  # 05.27 WITA
+    - cron: "0 5 * * *"     # 13:00 WITA  unggah privat + publishAt 19:00 (tahan sampai slot)
+    - cron: "0 11 * * *"    # 19:00 WITA  slot episode Nicol (verifikasi / catch-up s.d. 19:40)
+    - cron: "30 11 * * *"   # 19:30 WITA  slot Short Nicol (verifikasi)
+    - cron: "45 8 * * *"    # 16:45 WITA  produksi (kuota suara reset 16:00 WITA)
+    - cron: "45 14 * * *"   # 22:45 WITA  produksi lanjutan
+  repository_dispatch:
+    types: [chain-produce]
   workflow_dispatch:
     inputs:
-      playlist_only:
-        description: "Siapkan playlist Kisah Nicol tanpa merender episode"
-        type: boolean
-        default: false
       dry:
         description: "true = Plan saja (cek status), tanpa suara/render/unggah"
         type: boolean
         default: false
+      chain:
+        description: "true = setelah render selesai langsung lanjut episode berikutnya"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
-  group: home-komplek-diamond
+  group: kisah-nicol
   cancel-in-progress: false
 
 env:
   DRIVE_REVIEW_FOLDER: 1qvejD4wh1gm0Kwic16IP3kVfqqShzHYi   # riplexyz45 Loki Review / Komplek Diamond (Home)
   NICOL_TTS_KEYS: GEMINI_API_KEY_7,GEMINI_API_KEY_8,GEMINI_API_KEY_10,GEMINI_API_KEY_11
+  DRAMA_KEY_POOL: GEMINI_API_KEY_7,GEMINI_API_KEY_8,GEMINI_API_KEY_10,GEMINI_API_KEY_11
+  NICOL_QUEUE_TAG: nicol-queue
 
 jobs:
   plan:
@@ -42,61 +50,41 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     outputs:
-      yt: ${{ steps.status.outputs.yt }}
-      master: ${{ steps.master.outputs.master }}
+      produce: ${{ steps.p.outputs.produce }}
+      publish: ${{ steps.p.outputs.publish }}
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          # Renderer + cast bersama Pararel (repo publik bayu-projek, commit yang dipin sama seperti dulu).
+          # Renderer + cast bersama (roster, sifat, suara, tempat) dari repo publik bayu-projek.
           repository: kikiehhh/bayu-projek
-          ref: 747eb6eb2b8788270dc7d3d80216a8d63b25e89f
+          ref: ${{ vars.NICOL_RENDERER_REF || 'main' }}
           path: renderer
           persist-credentials: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python -m pip install -q requests cryptography
-      - name: Load Home production inputs
+      - run: python -m pip install -q requests
+      - name: Status episode (YouTube + antrean)
+        id: p
         env:
-          HOME_MANIFEST_JSON: ${{ secrets.HOME_MANIFEST_JSON }}
-          HOME_MANIFEST_FILE_ID: ${{ vars.HOME_MANIFEST_FILE_ID }}
-          HOME_VOICE_FILE_ID: ${{ vars.HOME_VOICE_FILE_ID }}
-          HOME_STATE_FOLDER_ID: ${{ vars.HOME_STATE_FOLDER_ID }}
-        run: python home/fetch_inputs.py
-      - name: Restore encrypted Home checkpoint
-        id: home-checkpoint
-        uses: actions/cache/restore@v4
-        with:
-          path: home-checkpoint.bin
-          key: home-nd02-v2-${{ hashFiles('home-inputs/nd02.json') }}-${{ github.run_id }}-${{ github.run_attempt }}-plan
-          restore-keys: |
-            home-nd02-v2-${{ hashFiles('home-inputs/nd02.json') }}-
-      - name: Open Home checkpoint
-        env:
-          HOME_CHECKPOINT_KEY: ${{ secrets.YT_CLIENT_SECRET }}
-        run: python home/checkpoint.py restore
-      - name: Status Eps. 2 di YouTube
-        id: status
-        env:
+          GH_TOKEN: ${{ github.token }}
           PYTHONPATH: renderer
           PARAREL_YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           PARAREL_YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           PARAREL_YT_REFRESH_TOKEN: ${{ secrets.YT_HORROR_REFRESH_TOKEN }}
-        run: python home/release.py --status
-      - name: Master sudah dirender?
-        id: master
         run: |
-          if [ -s home-state/Komplek-Diamond-Eps-02.mp4 ]; then echo master=yes >> "$GITHUB_OUTPUT"; else echo master=no >> "$GITHUB_OUTPUT"; fi
-          n=$(ls home-state/line_*.wav 2>/dev/null | wc -l); echo "Checkpoint: $n WAV dialog tersimpan"
-          echo "Eps. 2 YouTube=${{ steps.status.outputs.yt }}, master=$(cat "$GITHUB_OUTPUT" | tail -1)" >> "$GITHUB_STEP_SUMMARY"
+          gh release view "$NICOL_QUEUE_TAG" >/dev/null 2>&1 || gh release create "$NICOL_QUEUE_TAG" --prerelease \
+            --title "Kisah Nicol render queue (internal)" --notes "Master Nicol menunggu slot 19:00 WITA. Jangan dihapus."
+          python home/nicol_series.py plan
+          echo "produce=$(grep '^produce=' "$GITHUB_OUTPUT" | tail -1 | cut -d= -f2) publish=$(grep '^publish=' "$GITHUB_OUTPUT" | tail -1 | cut -d= -f2)" >> "$GITHUB_STEP_SUMMARY"
 
   voices:
     name: "2 · Naskah & Suara"
     needs: plan
-    if: needs.plan.outputs.yt == 'none' && needs.plan.outputs.master != 'yes' && !inputs.playlist_only && !inputs.dry
+    if: needs.plan.outputs.produce != '' && !inputs.dry
     runs-on: ubuntu-latest
     timeout-minutes: 150
     outputs:
@@ -115,15 +103,16 @@ jobs:
       GEMINI_API_KEY_11: ${{ secrets.GEMINI_API_KEY_11 }}
       GEMINI_API_KEY_12: ${{ secrets.GEMINI_API_KEY_12 }}
       PYTHONPATH: renderer
+      HOME_EP: ${{ needs.plan.outputs.produce }}
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          # Renderer + cast bersama Pararel (repo publik bayu-projek, commit yang dipin sama seperti dulu).
+          # Renderer + cast bersama (roster, sifat, suara, tempat) dari repo publik bayu-projek.
           repository: kikiehhh/bayu-projek
-          ref: 747eb6eb2b8788270dc7d3d80216a8d63b25e89f
+          ref: ${{ vars.NICOL_RENDERER_REF || 'main' }}
           path: renderer
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -132,71 +121,77 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
           python -m pip install -q -r renderer/drama_auto/requirements.txt requests cryptography
-      - name: Load Home production inputs
-        env:
-          HOME_MANIFEST_JSON: ${{ secrets.HOME_MANIFEST_JSON }}
-          HOME_MANIFEST_FILE_ID: ${{ vars.HOME_MANIFEST_FILE_ID }}
-          HOME_VOICE_FILE_ID: ${{ vars.HOME_VOICE_FILE_ID }}
-          HOME_STATE_FOLDER_ID: ${{ vars.HOME_STATE_FOLDER_ID }}
-        run: python home/fetch_inputs.py
-      - name: Restore encrypted Home checkpoint
-        id: home-checkpoint
+      - name: Restore encrypted checkpoint (suara/master yang sudah jadi tidak diulang)
+        id: ckpt
         uses: actions/cache/restore@v4
         with:
           path: home-checkpoint.bin
-          key: home-nd02-v2-${{ hashFiles('home-inputs/nd02.json') }}-${{ github.run_id }}-${{ github.run_attempt }}-voices
+          key: nicol-${{ needs.plan.outputs.produce }}-v3-${{ hashFiles(format('home/episodes/{0}.json', needs.plan.outputs.produce)) }}-${{ github.run_id }}-${{ github.run_attempt }}-voices
           restore-keys: |
-            home-nd02-v2-${{ hashFiles('home-inputs/nd02.json') }}-
-      - name: Open Home checkpoint
+            nicol-${{ needs.plan.outputs.produce }}-v3-${{ hashFiles(format('home/episodes/{0}.json', needs.plan.outputs.produce)) }}-
+      - name: Open checkpoint
         env:
           HOME_CHECKPOINT_KEY: ${{ secrets.YT_CLIENT_SECRET }}
         run: python home/checkpoint.py restore
-      - name: Suara dialog (lanjut dari checkpoint, tidak mengulang yang sudah ada)
+      - name: Suara dialog (lanjut dari checkpoint)
         id: gen
         run: |
           set -uo pipefail
-          archive=(); [ -f home-inputs/voices.zip ] && archive+=(--voice-archive home-inputs/voices.zip)
+          M="home/episodes/$HOME_EP.json"
+          python home/render_nicol.py "$M" --audio-dir home-state --generate-voices --voices-only \
+            --out home-state/rendering.tmp.mp4 2>&1 | grep -E "suara|dialog|Gemini|Siap|error|Error" || true
           status=0
-          python home/render_home_ep02.py home-inputs/nd02.json --audio-dir home-state "${archive[@]}" \
-            --generate-voices --voices-only --out home-state/rendering.tmp.mp4 2>&1 | grep -E "suara|dialog|Gemini|Siap" || true
-          python home/render_home_ep02.py home-inputs/nd02.json --audio-dir home-state "${archive[@]}" \
-            --voices-only --out home-state/rendering.tmp.mp4 > home-state/check.log 2>&1 || status=$?
+          python home/render_nicol.py "$M" --audio-dir home-state --voices-only --out home-state/rendering.tmp.mp4 \
+            > home-state/check.log 2>&1 || status=$?
           if [ "$status" = 0 ]; then echo complete=true >> "$GITHUB_OUTPUT"; else
-            echo complete=false >> "$GITHUB_OUTPUT"
-            echo "Dialog belum lengkap ($(grep -m1 'dialog belum ada' home-state/check.log || echo '?')). Progres disimpan, jadwal berikutnya melanjutkan."
+            echo complete=false >> "$GITHUB_OUTPUT"; tail -3 home-state/check.log
+            echo "Dialog belum lengkap. Progres disimpan; jadwal/satpam berikutnya melanjutkan."
           fi
-      - name: Encrypt Home checkpoint
-        id: seal-home
-        if: always() && hashFiles('home-state/line_*.wav', 'home-state/Komplek-Diamond-Eps-02.mp4') != ''
+      - name: Encrypt checkpoint
+        id: seal
+        if: always() && hashFiles('home-state/line_*.wav', 'home-state/Kisah-Nicol-*.mp4') != ''
         env:
           HOME_CHECKPOINT_KEY: ${{ secrets.YT_CLIENT_SECRET }}
         run: python home/checkpoint.py save
-      - name: Save encrypted Home checkpoint
-        if: always() && steps.seal-home.outcome == 'success'
+      - name: Save checkpoint
+        if: always() && steps.seal.outcome == 'success'
         uses: actions/cache/save@v4
         with:
           path: home-checkpoint.bin
-          key: ${{ steps.home-checkpoint.outputs.cache-primary-key }}
+          key: ${{ steps.ckpt.outputs.cache-primary-key }}
 
   render:
     name: "3 · Render & Fisika + QA produser"
     needs: [plan, voices]
-    if: always() && !inputs.playlist_only && !inputs.dry && needs.plan.result == 'success' && needs.plan.outputs.yt == 'none' && needs.plan.outputs.master != 'yes' && needs.voices.outputs.complete == 'true'
+    if: always() && needs.voices.outputs.complete == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 150
     env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+      GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+      GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+      GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+      GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+      GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+      GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+      GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+      GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
+      GEMINI_API_KEY_11: ${{ secrets.GEMINI_API_KEY_11 }}
+      GEMINI_API_KEY_12: ${{ secrets.GEMINI_API_KEY_12 }}
       PYTHONPATH: renderer
+      HOME_EP: ${{ needs.plan.outputs.produce }}
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          # Renderer + cast bersama Pararel (repo publik bayu-projek, commit yang dipin sama seperti dulu).
+          # Renderer + cast bersama (roster, sifat, suara, tempat) dari repo publik bayu-projek.
           repository: kikiehhh/bayu-projek
-          ref: 747eb6eb2b8788270dc7d3d80216a8d63b25e89f
+          ref: ${{ vars.NICOL_RENDERER_REF || 'main' }}
           path: renderer
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -205,60 +200,49 @@ jobs:
       - name: Install dependencies
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
           python -m pip install -q -r renderer/drama_auto/requirements.txt requests cryptography
-      - name: Load Home production inputs
-        env:
-          HOME_MANIFEST_JSON: ${{ secrets.HOME_MANIFEST_JSON }}
-          HOME_MANIFEST_FILE_ID: ${{ vars.HOME_MANIFEST_FILE_ID }}
-          HOME_VOICE_FILE_ID: ${{ vars.HOME_VOICE_FILE_ID }}
-          HOME_STATE_FOLDER_ID: ${{ vars.HOME_STATE_FOLDER_ID }}
-        run: python home/fetch_inputs.py
-      - name: Restore encrypted Home checkpoint
-        id: home-checkpoint
+      - name: Restore encrypted checkpoint (suara/master yang sudah jadi tidak diulang)
+        id: ckpt
         uses: actions/cache/restore@v4
         with:
           path: home-checkpoint.bin
-          key: home-nd02-v2-${{ hashFiles('home-inputs/nd02.json') }}-${{ github.run_id }}-${{ github.run_attempt }}-render
+          key: nicol-${{ needs.plan.outputs.produce }}-v3-${{ hashFiles(format('home/episodes/{0}.json', needs.plan.outputs.produce)) }}-${{ github.run_id }}-${{ github.run_attempt }}-render
           restore-keys: |
-            home-nd02-v2-${{ hashFiles('home-inputs/nd02.json') }}-
-      - name: Open Home checkpoint
+            nicol-${{ needs.plan.outputs.produce }}-v3-${{ hashFiles(format('home/episodes/{0}.json', needs.plan.outputs.produce)) }}-
+      - name: Open checkpoint
         env:
           HOME_CHECKPOINT_KEY: ${{ secrets.YT_CLIENT_SECRET }}
         run: python home/checkpoint.py restore
-      - name: Render, fisika, QA geometri & produser
+      - name: Render, fisika, QA geometri & produser (sekali jalan)
         run: |
           set -euo pipefail
-          output=home-state/Komplek-Diamond-Eps-02.mp4
-          if [ -s "$output" ] && ffprobe -v error "$output"; then exit 0; fi
-          archive=(); [ -f home-inputs/voices.zip ] && archive+=(--voice-archive home-inputs/voices.zip)
-          status=0
-          python home/render_home_ep02.py home-inputs/nd02.json --audio-dir home-state "${archive[@]}" \
-            --out home-state/rendering.tmp.mp4 > home-state/render.log 2>&1 || status=$?
-          case "$status" in
-            0) ffprobe -v error home-state/rendering.tmp.mp4
-               mv home-state/rendering.tmp.mp4 "$output" ;;
-            2) echo "Dialog belum lengkap."; exit 0 ;;
-            *) echo "Render atau QA gagal. Log rinci tidak dipublikasikan di repo publik."; exit "$status" ;;
-          esac
-      - name: Encrypt Home checkpoint
-        id: seal-home
-        if: always() && hashFiles('home-state/line_*.wav', 'home-state/Komplek-Diamond-Eps-02.mp4') != ''
+          out="home-state/Kisah-Nicol-$HOME_EP.mp4"
+          if [ -s "$out" ] && ffprobe -v error "$out"; then exit 0; fi
+          python home/render_nicol.py "home/episodes/$HOME_EP.json" --audio-dir home-state \
+            --out home-state/rendering.tmp.mp4 > home-state/render.log 2>&1 || { tail -20 home-state/render.log; exit 1; }
+          ffprobe -v error home-state/rendering.tmp.mp4
+          mv home-state/rendering.tmp.mp4 "$out"
+      - name: Encrypt checkpoint
+        id: seal
+        if: always() && hashFiles('home-state/line_*.wav', 'home-state/Kisah-Nicol-*.mp4') != ''
         env:
           HOME_CHECKPOINT_KEY: ${{ secrets.YT_CLIENT_SECRET }}
         run: python home/checkpoint.py save
-      - name: Save encrypted Home checkpoint
-        if: always() && steps.seal-home.outcome == 'success'
+      - name: Save checkpoint
+        if: always() && steps.seal.outcome == 'success'
         uses: actions/cache/save@v4
         with:
           path: home-checkpoint.bin
-          key: ${{ steps.home-checkpoint.outputs.cache-primary-key }}
-      - name: Simpan master untuk job Drive review
-        if: always() && hashFiles('home-state/Komplek-Diamond-Eps-02.mp4') != ''
-        uses: actions/upload-artifact@v4
+          key: ${{ steps.ckpt.outputs.cache-primary-key }}
+      - name: Masukkan ke antrean nicol-queue (ditahan sampai slot 19:00)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$NICOL_QUEUE_TAG" "home-state/Kisah-Nicol-$HOME_EP.mp4" --clobber
+      - uses: actions/upload-artifact@v4
         with:
           name: nicol-master
-          path: home-state/Komplek-Diamond-Eps-02.mp4
+          path: home-state/Kisah-Nicol-*.mp4
           retention-days: 3
 
   drive:
@@ -289,11 +273,11 @@ jobs:
           python tools/drive_review_copy.py --folder "$DRIVE_REVIEW_FOLDER" review/*.mp4 || true
 
   publish:
-    name: "4 · Publikasi"
+    name: "4 · Publikasi Pararel Story (19:00 episode, 19:30 Short)"
     needs: [plan, render]
-    if: always() && !inputs.playlist_only && !inputs.dry && needs.plan.result == 'success' && (needs.render.result == 'success' || needs.render.result == 'skipped')
+    if: always() && !inputs.dry && needs.plan.result == 'success' && needs.plan.outputs.publish != '' && (needs.render.result == 'success' || needs.render.result == 'skipped')
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
     env:
       PYTHONPATH: renderer
     steps:
@@ -302,9 +286,9 @@ jobs:
           persist-credentials: false
       - uses: actions/checkout@v4
         with:
-          # Renderer + cast bersama Pararel (repo publik bayu-projek, commit yang dipin sama seperti dulu).
+          # Renderer + cast bersama (roster, sifat, suara, tempat) dari repo publik bayu-projek.
           repository: kikiehhh/bayu-projek
-          ref: 747eb6eb2b8788270dc7d3d80216a8d63b25e89f
+          ref: ${{ vars.NICOL_RENDERER_REF || 'main' }}
           path: renderer
           persist-credentials: false
       - uses: actions/setup-python@v5
@@ -312,68 +296,25 @@ jobs:
           python-version: "3.12"
       - run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
-          python -m pip install -q requests cryptography
-      - name: Release Nicol Eps. 1 and its Short on Pararel Story (idempoten)
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          python -m pip install -q requests
+      - name: Unggah privat + publishAt (ditahan sampai slot), Short + thumbnail seri
         env:
           GH_TOKEN: ${{ github.token }}
           PARAREL_YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           PARAREL_YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           PARAREL_YT_REFRESH_TOKEN: ${{ secrets.YT_HORROR_REFRESH_TOKEN }}
-          LOKI_GDRIVE_CLIENT_ID: ${{ secrets.LOKI_GDRIVE_CLIENT_ID }}
-          LOKI_GDRIVE_CLIENT_SECRET: ${{ secrets.LOKI_GDRIVE_CLIENT_SECRET }}
-          LOKI_GDRIVE_REFRESH_TOKEN: ${{ secrets.LOKI_GDRIVE_REFRESH_TOKEN }}
-        run: python home/release.py --episode-one
-      - name: Load Home production inputs
-        env:
-          HOME_MANIFEST_JSON: ${{ secrets.HOME_MANIFEST_JSON }}
-          HOME_MANIFEST_FILE_ID: ${{ vars.HOME_MANIFEST_FILE_ID }}
-          HOME_VOICE_FILE_ID: ${{ vars.HOME_VOICE_FILE_ID }}
-          HOME_STATE_FOLDER_ID: ${{ vars.HOME_STATE_FOLDER_ID }}
-        run: python home/fetch_inputs.py
-      - name: Restore encrypted Home checkpoint
-        id: home-checkpoint
-        uses: actions/cache/restore@v4
-        with:
-          path: home-checkpoint.bin
-          key: home-nd02-v2-${{ hashFiles('home-inputs/nd02.json') }}-${{ github.run_id }}-${{ github.run_attempt }}-publish
-          restore-keys: |
-            home-nd02-v2-${{ hashFiles('home-inputs/nd02.json') }}-
-      - name: Open Home checkpoint
-        env:
-          HOME_CHECKPOINT_KEY: ${{ secrets.YT_CLIENT_SECRET }}
-        run: python home/checkpoint.py restore
-      - name: Publish Nicol Eps. 2 to Pararel Story (unggah privat 13.00, tayang 18.00 WITA)
-        env:
-          GH_TOKEN: ${{ github.token }}
-          PARAREL_YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          PARAREL_YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          PARAREL_YT_REFRESH_TOKEN: ${{ secrets.YT_HORROR_REFRESH_TOKEN }}
-        run: python home/release.py
+        run: python home/nicol_series.py publish
 
-  nicol-playlist:
-    if: github.ref == 'refs/heads/main' && inputs.playlist_only
+  chain:
+    name: "Lanjut otomatis (episode berikutnya)"
+    needs: [plan, render]
+    if: always() && needs.render.result == 'success' && inputs.chain != false
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-      - uses: actions/checkout@v4
-        with:
-          # Renderer + cast bersama Pararel (repo publik bayu-projek, commit yang dipin sama seperti dulu).
-          repository: kikiehhh/bayu-projek
-          ref: 747eb6eb2b8788270dc7d3d80216a8d63b25e89f
-          path: renderer
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: python -m pip install requests
-      - name: Create or verify the Kisah Nicol playlist
-        env:
-          PYTHONPATH: renderer
-          PARAREL_YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-          PARAREL_YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-          PARAREL_YT_REFRESH_TOKEN: ${{ secrets.YT_HORROR_REFRESH_TOKEN }}
-        run: python home/release.py --playlist-only
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in 1 2 3; do gh workflow run Nicol_yt.yml -R "${{ github.repository }}" -f chain=true && break; sleep 15; done
+          echo "Rantai: produksi Nicol berikutnya dipicu (antrean maks 3 master)."

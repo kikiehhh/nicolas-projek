@@ -12,7 +12,8 @@ from cryptography.fernet import Fernet, InvalidToken
 
 STATE = Path("home-state")
 PACKAGE = Path("home-checkpoint.bin")
-MASTER = "Komplek-Diamond-Eps-02.mp4"
+_EP = os.environ.get("HOME_EP", "nd02")
+MASTER = "Komplek-Diamond-Eps-02.mp4" if _EP == "nd02" else f"Kisah-Nicol-{_EP}.mp4"
 TAKE = re.compile(r"line_[0-9a-f]{16}\.wav")
 
 

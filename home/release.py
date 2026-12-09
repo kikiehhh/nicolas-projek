@@ -321,6 +321,9 @@ def main():
         playlist = ensure_playlist(youtube)
         print(f"Playlist Kisah Nicol: https://www.youtube.com/playlist?list={playlist}")
     elif args.episode_one:
+        # t872u: the owner deleted the old Diamond Eps. 1. Never re-upload it; the series restarted at kn01.
+        raise SystemExit("Eps. 1 lama dihapus pemilik (t872u) - tidak diunggah ulang. Seri baru: home/nicol_series.py.")
+    elif False:
         with TemporaryDirectory() as directory:
             master = Path(directory) / "nd01.mp4"
             if publish(youtube, token, master, EPISODE_ONE, prepare=prepare_episode_one):
@@ -340,8 +343,8 @@ def main():
                 publish(youtube, token, Path(directory) / "nd01-short.mp4", EPISODE_ONE_SHORT,
                         prepare=prepare_short, prerequisite=EPISODE_ONE)
     else:
-        publish(youtube, token, Path("home-state/Komplek-Diamond-Eps-02.mp4"),
-                EPISODE_TWO, prerequisite=EPISODE_ONE)
+        # t872u: the old nd02 draft is not part of the restarted series; it stays untouched (private) on YouTube.
+        raise SystemExit("Alur lama nd02 dinonaktifkan (t872u). Pakai home/nicol_series.py publish.")
 
 
 if __name__ == "__main__":
