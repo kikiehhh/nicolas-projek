@@ -1,0 +1,719 @@
+{
+ "id": "ep07",
+ "status": "script",
+ "final": false,
+ "title": "BINTANG LIMA BUAT BANG NICOL",
+ "yt_title": "Ucil Jebak Nicol Pakai Minyak Goreng, Preman Pensiun Ikut Dorong Motor. Bintang Lima Pertama Datang",
+ "thumb_text": "BINTANG LIMA PERTAMA!",
+ "description": "Untuk membersihkan nama Nicol, Mas Joko menyarankan antar belanjaan Bu Darmi dari pasar. Ucil memasang jebakan minyak goreng, rantai motor putus. Bayu, Joko, Jago dan Kardi mendorong motor, sampai bintang lima pertama dari Bu Darmi.",
+ "tags": [
+  "bayu",
+  "nicol",
+  "bu darmi",
+  "ucil",
+  "preman pensiun",
+  "kartun lucu",
+  "animasi indonesia",
+  "pararel story"
+ ],
+ "end_question": "PERNAH DIBANTU ORANG YANG NGGAK KAMU DUGA?",
+ "recap": "SARAH ANGKAT PANCI DI POS RONDA",
+ "summary": "Setelah Sarah mereda, Joko menyarankan Nicol mengantar belanjaan Bu Darmi. Ucil menumpahkan minyak goreng sehingga rantai motor putus; Bayu, Joko, Jago dan Kardi mendorong motor ke kos. Nicol memanggul karung beras sampai dapur dan Bu Darmi memberi bintang lima plus es lilin Pak Karto.",
+ "cliffhanger": null,
+ "facts": [
+  "Bintang lima pertama Nicol dari Bu Darmi.",
+  "Rantai motor Revo putus karena minyak goreng Ucil.",
+  "Jago dan Kardi pamit dengan janji mampir tiap Jumat."
+ ],
+ "memory": [
+  {
+   "who": "darmi",
+   "remembers": "Bintang lima untuk Nicol; es lilin Pak Karto sebagai bonus."
+  },
+  {
+   "who": "ucil",
+   "remembers": "Minyak goreng itu iseng; dimarahi Bu Darmi."
+  }
+ ],
+ "relations": [
+  {
+   "a": "darmi",
+   "b": "nicol",
+   "note": "pelanggan tetap pertama"
+  }
+ ],
+ "events": [
+  "Nicol dapat bintang lima pertama.",
+  "Jago dan Kardi pamit."
+ ],
+ "short": {
+  "scene": 3,
+  "from_line": 0,
+  "to_line": 5,
+  "hook": "MOTOR DIDORONG PREMAN PENSIUN"
+ },
+ "live_viewers": [],
+ "arc": {
+  "id": "arc_nicol2",
+  "title": "Preman Pensiun",
+  "total": 3,
+  "index": 3
+ },
+ "author": "owner arc (t868u, Loki v1 scenario 2026-12-09 00:31 + t2116 Preman Pensiun)",
+ "cold_open": true,
+ "scenes": [
+  {
+   "set": "gang_kos",
+   "time": "day",
+   "card": "PAGI, GANG KOS...",
+   "cast": [
+    "bayu",
+    "nicol",
+    "ucil"
+   ],
+   "lines": [
+    {
+     "who": "bayu",
+     "text": "Kamera masih mati, kan? Eh, udah live?! Ya sudah, selamat pagi, gang! Hasil sidang kemarin: Nicol dimaafkan, panci diturunkan.",
+     "emo": "shock",
+     "gesture": "phone_r",
+     "dir": "salah sapa, kaget lalu pura-pura santai",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "nicol",
+     "text": "Bay, Bu Darmi minta belanjaannya dianter dari pasar. Itu order resmi pertama gue, bro.",
+     "emo": "normal",
+     "gesture": "explain",
+     "dir": "tenang, pelan, suara rendah berat, santai, datar, bersemangat tertahan",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Siap, Bang! Aku ikut rekam. Rating Abang butuh gue.",
+     "emo": "smug",
+     "gesture": "phone_r",
+     "dir": "",
+     "sfx": "",
+     "enter": false,
+     "exit": false,
+     "beat": "joke"
+    },
+    {
+     "who": "nicol",
+     "text": "Jangan rekam yang aneh-aneh, ya.",
+     "emo": "normal",
+     "gesture": "point_r",
+     "dir": "tenang, pelan, suara rendah berat, santai, datar, memperingatkan",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Aku rekam yang baik-baik aja. Eh, Bang, Ucil dari tadi diam. Itu mencurigakan.",
+     "emo": "worried",
+     "gesture": "scratch_r",
+     "dir": "",
+     "sfx": "",
+     "enter": false,
+     "exit": false,
+     "beat": "joke"
+    },
+    {
+     "who": "nicol",
+     "text": "Ucil diem artinya Ucil lagi bikin ulah.",
+     "emo": "worried",
+     "gesture": "scratch_r",
+     "dir": "tenang, pelan, suara rendah berat, santai, pelan",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Dia pegang botol minyak goreng, Bang! Botol minyak goreng!",
+     "emo": "shock",
+     "gesture": "shock",
+     "dir": "panik",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "nicol",
+     "text": "Hah?!",
+     "emo": "shock",
+     "gesture": "shock",
+     "dir": "tenang, pelan, suara rendah berat, santai, kaget",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Bang, tolong cegah! Gue nggak mau jadi korban genangan minyak!",
+     "emo": "scared",
+     "gesture": "clasp",
+     "dir": "panik",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "nicol",
+     "text": "Santai weh. Kalau kepleset, gue pegang motornya, lo pegang kameranya.",
+     "emo": "worried",
+     "gesture": "explain",
+     "dir": "tenang, pelan, suara rendah berat, santai, pelan, datar",
+     "sfx": "",
+     "enter": false,
+     "exit": false,
+     "beat": "joke"
+    }
+   ]
+  },
+  {
+   "kind": "silent",
+   "set": "gang_kos",
+   "time": "day",
+   "mood": "fun",
+   "card": "",
+   "cast": [
+    "ucil",
+    "nicol",
+    "bayu"
+   ],
+   "steps": [
+    {
+     "do": "react",
+     "who": "ucil",
+     "emo": "happy",
+     "dur": 1.4,
+     "gesture": "wave_r"
+    },
+    {
+     "do": "caption",
+     "text": "UCIL TUMPAHKAN MINYAK GORENG",
+     "dur": 2.4,
+     "sfx": "slip"
+    },
+    {
+     "do": "react",
+     "who": "nicol",
+     "emo": "shock",
+     "dur": 1.4,
+     "gesture": "shock",
+     "sfx": "boing"
+    },
+    {
+     "do": "caption",
+     "text": "RANTAI MOTOR: PUTUS",
+     "dur": 2.0,
+     "sfx": "sting"
+    }
+   ]
+  },
+  {
+   "set": "jalan",
+   "time": "day",
+   "card": "JALAN DEKAT PASAR...",
+   "cast": [
+    "bayu",
+    "nicol",
+    "jago"
+   ],
+   "lines": [
+    {
+     "who": "bayu",
+     "text": "Bang, karung berasnya miring! Hati-hati!",
+     "emo": "shock",
+     "gesture": "shock",
+     "dir": "panik",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "nicol",
+     "text": "Motornya mogok. Rantainya putus. Pasti ulah anak itu.",
+     "emo": "worried",
+     "gesture": "facepalm_r",
+     "dir": "tenang, pelan, suara rendah berat, santai, pasrah",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Terus gimana? Bu Darmi nunggu belanjaannya!",
+     "emo": "worried",
+     "gesture": "scratch_r",
+     "dir": "",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "jago",
+     "text": "Tenang, Nic. Dulu kami dorong truk, masa motor nggak bisa.",
+     "emo": "normal",
+     "gesture": "explain",
+     "dir": "berat, pelan, wibawa",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Pak Jago, tolong sekalian rekam, ya... eh, dorong dulu.",
+     "emo": "worried",
+     "gesture": "explain",
+     "dir": "gugup",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "nicol",
+     "text": "Bay, Bang Jago, ayo dorong! Satu, dua, tiga!",
+     "emo": "worried",
+     "gesture": "point_r",
+     "dir": "tenang, pelan, suara rendah berat, santai, tegas",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Gue juga dorong?! Tapi kameraku... ya udah, ayo!",
+     "emo": "worried",
+     "gesture": "shrug",
+     "dir": "ngos-ngosan lucu",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "nicol",
+     "text": "Preman pensiun bantuin dorong. Dulu mah nggak kepikiran.",
+     "emo": "happy",
+     "gesture": "clasp",
+     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, lembut, terharu",
+     "sfx": "",
+     "enter": false,
+     "exit": false,
+     "inner": true
+    },
+    {
+     "who": "bayu",
+     "text": "Bang Jago, kuat banget! Latihan di terminal, ya?",
+     "emo": "worried",
+     "gesture": "explain",
+     "dir": "ngos-ngosan",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "jago",
+     "text": "Latihan dorong gerobak nasi uduk tiap subuh, Mas.",
+     "emo": "normal",
+     "gesture": "idle",
+     "dir": "berat, pelan, datar",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Kok baru ketahuan sekarang? Konten gue ketinggalan!",
+     "emo": "worried",
+     "gesture": "scratch_r",
+     "dir": "",
+     "sfx": "",
+     "enter": false,
+     "exit": false,
+     "beat": "joke"
+    },
+    {
+     "who": "nicol",
+     "text": "Udah, jangan ngomong. Dorong.",
+     "emo": "worried",
+     "gesture": "point_r",
+     "dir": "tenang, pelan, suara rendah berat, santai, tegas pelan",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    }
+   ]
+  },
+  {
+   "kind": "silent",
+   "set": "jalan",
+   "time": "day",
+   "mood": "fun",
+   "card": "",
+   "cast": [
+    "nicol",
+    "bayu",
+    "jago"
+   ],
+   "steps": [
+    {
+     "do": "react",
+     "who": "nicol",
+     "emo": "strain",
+     "dur": 1.4,
+     "gesture": "shrug"
+    },
+    {
+     "do": "react",
+     "who": "bayu",
+     "emo": "strain",
+     "dur": 1.4,
+     "gesture": "shrug"
+    },
+    {
+     "do": "react",
+     "who": "jago",
+     "emo": "normal",
+     "dur": 1.4,
+     "gesture": "cross"
+    },
+    {
+     "do": "caption",
+     "text": "MOTOR DIDORONG TIGA ORANG. KARUNG BERAS TETAP DUDUK.",
+     "dur": 2.8,
+     "sfx": "pop"
+    }
+   ]
+  },
+  {
+   "kind": "silent",
+   "set": "kos_teras",
+   "time": "day",
+   "mood": "fun",
+   "card": "TERAS KOS DARMI...",
+   "cast": [
+    "nicol",
+    "darmi",
+    "bayu"
+   ],
+   "steps": [
+    {
+     "do": "walk",
+     "who": "nicol",
+     "to": "center",
+     "dur": 2.0,
+     "emo": "strain"
+    },
+    {
+     "do": "react",
+     "who": "nicol",
+     "emo": "strain",
+     "dur": 1.6,
+     "gesture": "scratch_r"
+    },
+    {
+     "do": "caption",
+     "text": "DUA KARUNG SEKALIGUS. NICOL TAK MENGELUH.",
+     "dur": 2.6,
+     "sfx": "ding"
+    },
+    {
+     "do": "react",
+     "who": "darmi",
+     "emo": "normal",
+     "dur": 1.4,
+     "gesture": "cross"
+    }
+   ]
+  },
+  {
+   "set": "kos_teras",
+   "time": "day",
+   "card": "",
+   "cast": [
+    "darmi",
+    "nicol",
+    "bayu"
+   ],
+   "lines": [
+    {
+     "who": "darmi",
+     "text": "Mas Nicol. Dua karung sekaligus, tanpa mengeluh. Padahal motornya putus rantai.",
+     "emo": "normal",
+     "gesture": "explain",
+     "dir": "galak tapi luluh, medok",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "nicol",
+     "text": "Namanya juga tanggung jawab, Bu. Santai.",
+     "emo": "worried",
+     "gesture": "idle",
+     "dir": "tenang, pelan, suara rendah berat, santai, tulus, ngos-ngosan",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Bu Darmi, bintangnya mana? Tadi aku rekam semuanya!",
+     "emo": "happy",
+     "gesture": "phone_r",
+     "dir": "heboh",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "darmi",
+     "text": "Lima. Bintang lima. Plus es lilin dari Pak Karto, gratis.",
+     "emo": "happy",
+     "gesture": "explain",
+     "dir": "tersenyum puas",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Bu, Ucil itu yang numpahin minyak! Dia ketawa di gang!",
+     "emo": "angry",
+     "gesture": "point_r",
+     "dir": "protes",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "darmi",
+     "text": "Ucil! Ke sini! Bersihin gang sampai kinclong!",
+     "emo": "angry",
+     "gesture": "point_r",
+     "dir": "galak medok",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Bu, itu rantai motor Bang Nicol putus gara-gara dia juga!",
+     "emo": "angry",
+     "gesture": "point_r",
+     "dir": "protes",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "darmi",
+     "text": "Nanti aku potong uang jajannya. Mas Nicol, motornya kamu servis, aku yang bayar.",
+     "emo": "normal",
+     "gesture": "explain",
+     "dir": "galak tapi luluh, medok",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "nicol",
+     "text": "Makasih, Bu. Es lilinnya... gue makan nanti.",
+     "emo": "happy",
+     "gesture": "both_out",
+     "dir": "tenang, pelan, suara rendah berat, santai, lega, lucu",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "nicol",
+     "text": "Bintang lima pertama. Dulu orang minggir karena takut. Sekarang orang dateng bantuin.",
+     "emo": "worried",
+     "gesture": "clasp",
+     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, pelan, tulus",
+     "sfx": "",
+     "enter": false,
+     "exit": false,
+     "after": [
+      {
+       "do": "caption",
+       "text": "PELAJARAN HARI INI:",
+       "dur": 2.2,
+       "sfx": ""
+      },
+      {
+       "do": "caption",
+       "text": "BANTUAN DATANG SAAT KAMU BERHENTI MENAKUTI",
+       "dur": 2.8,
+       "sfx": "ding"
+      }
+     ],
+     "inner": true
+    }
+   ]
+  },
+  {
+   "set": "kos_teras",
+   "time": "day",
+   "card": "",
+   "cast": [
+    "jago",
+    "nicol",
+    "bayu"
+   ],
+   "lines": [
+    {
+     "who": "jago",
+     "text": "Nic, kami pamit. Kardi udah nunggu di motor, jamunya masih banyak.",
+     "emo": "normal",
+     "gesture": "wave_r",
+     "dir": "berat, pelan, hangat",
+     "sfx": "",
+     "enter": true,
+     "exit": false
+    },
+    {
+     "who": "nicol",
+     "text": "Makasih udah dorong motor gue, Bang Jago.",
+     "emo": "happy",
+     "gesture": "clasp",
+     "dir": "tenang, pelan, suara rendah berat, santai, tulus",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "jago",
+     "text": "Lo yang dulu menolong gue, Nic. Sekarang gantian.",
+     "emo": "normal",
+     "gesture": "explain",
+     "dir": "berat, pelan, tulus",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Bang Jago, boleh nggak videonya gue upload? Judulnya: Preman Pensiun Dorong Motor.",
+     "emo": "happy",
+     "gesture": "phone_r",
+     "dir": "heboh",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "jago",
+     "text": "Boleh. Asal tulis di bawahnya: nasi uduk Bang Jago, seribu lima ratus.",
+     "emo": "normal",
+     "gesture": "explain",
+     "dir": "berat, datar, lucu",
+     "sfx": "",
+     "enter": false,
+     "exit": false,
+     "beat": "joke"
+    },
+    {
+     "who": "nicol",
+     "text": "Tiap Jumat? Kabarin dulu, Bang. Biar Sarah siapin kopi.",
+     "emo": "normal",
+     "gesture": "explain",
+     "dir": "tenang, pelan, suara rendah berat, santai, pelan, hangat",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "jago",
+     "text": "Jumat. Bawa rempeyek. Jangan lupa istri lo, biar Sarah punya teman.",
+     "emo": "normal",
+     "gesture": "idle",
+     "dir": "berat, pelan, datar",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "nicol",
+     "text": "Kebaikan kecil mah nggak ilang, bro. Dia cuma lagi jalan pulang.",
+     "emo": "happy",
+     "gesture": "clasp",
+     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, haru, hangat, pelan, penuh syukur",
+     "sfx": "",
+     "enter": false,
+     "exit": false,
+     "inner": true
+    },
+    {
+     "who": "bayu",
+     "text": "Siap, Bang Jago! Aku jadi juru kamera resmi Preman Pensiun!",
+     "emo": "happy",
+     "gesture": "fist_up",
+     "dir": "heboh",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    }
+   ]
+  },
+  {
+   "kind": "silent",
+   "set": "kos_teras",
+   "time": "day",
+   "mood": "fun",
+   "card": "",
+   "cast": [
+    "jago",
+    "bayu",
+    "nicol"
+   ],
+   "steps": [
+    {
+     "do": "react",
+     "who": "jago",
+     "emo": "normal",
+     "dur": 1.4,
+     "gesture": "wave_r"
+    },
+    {
+     "do": "react",
+     "who": "bayu",
+     "emo": "happy",
+     "dur": 1.4,
+     "gesture": "phone_r"
+    },
+    {
+     "do": "react",
+     "who": "nicol",
+     "emo": "happy",
+     "dur": 1.6,
+     "gesture": "both_out"
+    },
+    {
+     "do": "caption",
+     "text": "SAMPAI JUMAT, PREMAN PENSIUN!",
+     "dur": 2.4,
+     "sfx": "ding"
+    },
+    {
+     "do": "caption",
+     "text": "TAMAT",
+     "dur": 2.0,
+     "sfx": "ding"
+    }
+   ]
+  }
+ ],
+ "subs_after": 0,
+ "written_wita": "2026-12-09 22:30",
+ "source_id": "nc07"
+}
