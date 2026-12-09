@@ -1,0 +1,38 @@
+name: Satpam Nicol (tiap 10 menit)
+
+# Jalan sendiri di GitHub: run Nicol macet > 200 menit -> dibatalkan & diulang; run gagal -> dicoba lagi
+# (maks 3x per 3 jam). Mode retry-only: tidak memicu produksi saat diam (jadwal cron yang memicu).
+# Satpam tidak pernah memicu upload di luar logika slot release.py, jadi tidak mungkin dobel posting.
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "true = hanya lapor"
+        default: "false"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: satpam
+  cancel-in-progress: true
+
+jobs:
+  guard:
+    name: "Satpam: cek run Nicol"
+    if: vars.REPO_ACTIVE == '1' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - name: Cek run produksi
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DRY=""; [ "${{ inputs.dry }}" = "true" ] && DRY="--dry"
+          python3 tools/satpam_guard.py --workflow Nicol_yt.yml --stuck-min 200 --retry-only $DRY
