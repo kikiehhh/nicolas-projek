@@ -1,43 +1,49 @@
-# nicolas-projek — Kisah Nicol (Komplek Diamond) → YouTube Pararel Story
+# nicolas-projek — Kisah Nicol (YouTube Pararel Story)
 
-Dipindah dari `kikiehhh/fb-auto-poster` (9 Des 2026, t859u). Tayang di **Pararel Story** (channel yang sama dengan
-Bayu, playlist "Kisah Nicol"). **t872u/t873u:** penomoran mulai lagi dari **Eps. 1** memakai naskah arc 1-2 baru
-(`home/episodes/knNN.json`, format di `home/episodes/README.md`). Eps. 1 lama yang dihapus pemilik tidak dihitung dan
-tidak pernah diunggah ulang; draf privat lama nd02 dibiarkan apa adanya.
+**Repo ini = STATE seri Kisah Nicol. Mesinnya = [bayu-projek](https://github.com/kikiehhh/bayu-projek).**
+Setiap run, workflow mengambil kode bayu-projek (`vars.NICOL_ENGINE_REF`, default `main`) lalu
+`nicol_tools/overlay_engine.sh` menaruhnya di atas checkout ini. Jadi Kisah Nicol memakai pipeline yang SAMA dengan
+Bayu Vlog: naskah → suara (bank suara dulu, Gemini, cadangan Edge) → render & fisika → satpam, QA produser,
+ekspresi sesuai situasi (drama_expr / cek senyum), gerbang lari antar-set (drama_run_gate, t874u), hook cek properti
+(t875u), peninjau visual (verdict lari = peringatan saja, issue #39) → Short otomatis → publikasi dengan publishAt.
 
-## Jadwal Pararel Story (t871u) — satu episode baru per serial per hari
+## Isi repo (hanya milik seri Nicol)
+| path | isi |
+|---|---|
+| `drama_auto/config.json` | panel kontrol: merek (`series`, `branding`), jadwal, kunci, `enabled`, `start_after`, `auto_write=false` |
+| `drama_auto/episodes/epNN.json` | naskah Kisah Nicol (Eps. 1 = ep01). Ditulis pemilik/Loki, bukan LLM otomatis |
+| `drama_auto/meta/`, `published.json` | metadata YouTube & catatan unggah seri ini (terpisah dari Bayu → tidak ada dobel posting) |
+| `drama_assets/v3/audio/` | suara baris Kisah Nicol (append-only, tidak pernah dihapus) |
+| `nicol_tools/` | overlay mesin + simpan state (hanya path di atas yang di-commit) |
+| release `nicol-queue` | episode jadi yang menunggu slot |
 
-| WITA | UTC | Isi | Repo |
-|---|---|---|---|
-| 06:00 | 22:00 (hari sebelumnya) | episode Bayu baru | bayu-projek |
-| 06:30 | 22:30 (hari sebelumnya) | Short episode Bayu itu | bayu-projek |
-| **19:00** | **11:00** | **episode Nicol baru** | **repo ini** |
-| **19:30** | **11:30** | **Short episode Nicol itu** (momen paling hidup, vertikal, judul bervariasi, link ke episode penuh) | **repo ini** |
+Cast, sifat, tampilan, tempat dan **registri suara bersama** (`cast/voices.json`) datang dari
+[drama-shared](https://github.com/kikiehhh/drama-shared) lewat `tools/sync_shared.sh`, sama seperti bayu-projek —
+Udin, Nicol, Bayu dll. bersuara sama di kedua seri.
 
-Cron `Nicol_yt.yml`: 13:00 WITA unggah privat + `publishAt` 19:00 (episode) & 19:30 (Short); 19:00 dan 19:30 cek slot
-(catch-up sampai 19:40, lewat itu pindah ke 19:00 besok); produksi 16:45 & 22:45 WITA + rantai. Episode yang selesai
-duluan ditahan di release `nicol-queue` (maks 3) dan baru tayang di slotnya.
+## Jadwal harian Pararel Story (t871u)
+| WITA | apa | repo |
+|---|---|---|
+| 06:00 | episode Bayu Vlog | bayu-projek |
+| 06:30 | Short Bayu (dipotong dari episode pagi itu, link ke episode) | bayu-projek |
+| **19:00** | **episode Kisah Nicol** | nicolas-projek |
+| **19:30** | **Short Kisah Nicol** (momen hook terbaik, vertikal, judul beda, link ke episode) | nicolas-projek |
 
-Anti dobel posting: tiap video membawa penanda `[Kisah Nicol: knNN]` / `[Kisah Nicol: knNN-short]` di deskripsi; channel
-dicek dulu sebelum unggah, dan `yt_guard` (branch `guard-state`) menolak duplikat & batas harian. Judul
-`<judul> | Kisah Nicol Eps. N`, thumbnail khas seri (pita hijau toska "KISAH NICOL" + "EPS. N"), beda dari gaya Bayu.
+Cron (UTC): `0 6` 14:00 unggah privat + publishAt 19:00 · `0 11` slot 19:00 · `30 11` Short 19:30 · `50 11` & `30 13`
+catch-up · `30 9` 17:30 & `30 15` 23:30 produksi. Satu episode + satu Short per hari, diproduksi duluan dan ditahan.
+Satpam (`satpam.yml`, tiap 10 menit) menghidupkan rantai produksi; tidak pernah mengunggah.
 
-## 4 job
-1. **Plan** — status tiap episode di YouTube + antrean → `produce` (episode berikut yang belum punya master) & `publish`.
-2. **Naskah & Suara** — suara per tokoh dari checkpoint (yang sudah jadi tidak diulang), log `nicol suara k/N`.
-3. **Render & Fisika + QA produser** — render penuh sekali jalan + QA, master ke `nicol-queue`.
-4. **Publikasi** — unggah privat + `publishAt`, thumbnail, playlist, Short.
-- **Drive review** (job terpisah, `continue-on-error`) → `Loki Review / Komplek Diamond (Home)`.
-- **Rantai**: render sukses → langsung memicu produksi episode berikutnya. `satpam.yml` tiap 10 menit mengulang run macet/gagal.
+## Aturan seri
+* Penomoran mulai lagi dari **Eps. 1** (t872u). Eps. 1 lama (dihapus pemilik) dan draf nd02 lama
+  (https://youtu.be/6vrd8FbDebw, privat) tidak dihitung dan tidak pernah disentuh.
+* **Eps. 1 tayang setelah Bayu ep21 (arc rumah sakit) tayang** — `start_after` di config; gerbang hilang sendiri
+  setelah Nicol pernah tayang.
+* Kanon: Nicol selalu naik **motor ojol** (`matic_ojol_polos`), tidak pernah mobil; maks. 2 orang per motor.
+* Semua film selucu mungkin (timing komedi, arahan suara ekspresif), ekspresi tetap sesuai situasi.
+* Judul `<judul> | Kisah Nicol Eps. N`, thumbnail lencana teal "KISAH NICOL EPS. N" dengan Nicol sebagai host
+  (Bayu: lencana kuning "BAYU VLOG EPS. N").
 
-Saklar: variabel repo `REPO_ACTIVE=1`. Renderer + cast bersama: repo publik `kikiehhh/bayu-projek` (ref
-`vars.NICOL_RENDERER_REF`, default `main`); cast induk di `kikiehhh/drama-shared`.
-
-## Kunci API
-Pool utama Gemini: `GEMINI_API_KEY_7`, `_8` (+ `_10`, `_11`) — `NICOL_TTS_KEYS` / `DRAMA_KEY_POOL`; kunci lain = cadangan,
-rotasi model + cooldown otomatis. Bayu: 2, 3, 6 (+4, 5). Rosa: `GEMINI_API_KEY`, 9 (+12, 1).
-
-## Secrets
-Ada: `GEMINI_API_KEY`, `_2`, `_3`, `_6`, `_7`, `_8`, `_9`, `GROQ_API_KEY`, `OPENROUTER_API_KEY`, `YT_CLIENT_ID`,
-`YT_CLIENT_SECRET`, `YT_HORROR_REFRESH_TOKEN` (Pararel Story). Belum: `LOKI_GDRIVE_CLIENT_ID/SECRET/REFRESH_TOKEN`
-(salinan Drive review), opsional `GEMINI_API_KEY_10`, `_11`.
+## Menyalakan
+`drama_auto/config.json` → `"enabled": true` (cutover). Uji tanpa produksi: Actions → Kisah Nicol → Run workflow,
+`mode=plan` atau `mode=chaintest`. Secret yang dipakai: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_HORROR_REFRESH_TOKEN
+(Pararel Story), GEMINI_API_KEY_7/8 (+10/11 opsional), LOKI_GDRIVE_* (salinan Drive, tidak memblokir), CHAIN_PAT (opsional).

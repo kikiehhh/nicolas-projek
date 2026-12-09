@@ -1,15 +1,16 @@
-name: Satpam Nicol (tiap 10 menit)
+name: Satpam rantai produksi Kisah Nicol (tiap 10 menit)
 
-# Jalan sendiri di GitHub: run Nicol macet > 200 menit -> dibatalkan & diulang; run gagal -> dicoba lagi
-# (maks 3x per 3 jam). Mode retry-only: tidak memicu produksi saat diam (jadwal cron yang memicu).
-# Satpam tidak pernah memicu upload di luar logika slot release.py, jadi tidak mungkin dobel posting.
+# Sama dengan satpam bayu-projek (tools/satpam_guard.py dari mesin bayu-projek), untuk Nicol_yt.yml:
+# - run macet > 340 menit -> dibatalkan lalu dijalankan ulang; run gagal -> dicoba lagi (maks 3x / 3 jam)
+# - tidak ada yang jalan & antrean nicol-queue belum penuh & masih ada naskah yang belum tayang -> produksi dipicu
+# Satpam TIDAK pernah memicu upload, jadi tidak mungkin dobel posting.
 on:
   schedule:
     - cron: "*/10 * * * *"
   workflow_dispatch:
     inputs:
       dry:
-        description: "true = hanya lapor"
+        description: "true = hanya lapor, tidak memicu apa pun"
         default: "false"
 
 permissions:
@@ -17,22 +18,50 @@ permissions:
   contents: read
 
 concurrency:
-  group: satpam
+  group: satpam-nicol
   cancel-in-progress: true
 
 jobs:
   guard:
-    name: "Satpam: cek run Nicol"
-    if: vars.REPO_ACTIVE == '1' || github.event_name == 'workflow_dispatch'
+    name: "Satpam: cek & hidupkan rantai Nicol"
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
+          sparse-checkout: drama_auto
+      - uses: actions/checkout@v4
+        with:
+          repository: kikiehhh/bayu-projek
+          ref: ${{ vars.NICOL_ENGINE_REF || 'main' }}
           sparse-checkout: tools
+          path: _engine
+          persist-credentials: false
       - name: Cek run produksi
         env:
           GH_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 != '' && 'set' || '' }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 != '' && 'set' || '' }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 != '' && 'set' || '' }}
+          GEMINI_API_KEY_11: ${{ secrets.GEMINI_API_KEY_11 != '' && 'set' || '' }}
         run: |
+          ON=$(python3 -c "import json;print(str(json.load(open('drama_auto/config.json')).get('enabled',True)).lower())")
+          if [ "$ON" != "true" ]; then echo "config.enabled=false -> satpam diam"; exit 0; fi
+          # auto_write=false: only owner-written scripts are produced; nothing left -> stay idle (no empty runs)
+          LEFT=$(python3 - <<'PY'
+          import json, pathlib
+          c = json.load(open("drama_auto/config.json"))
+          pub = json.load(open("drama_auto/published.json")) if pathlib.Path("drama_auto/published.json").exists() else {}
+          done = {v.get("episode_id") for v in pub.get("videos", []) + pub.get("scheduled", [])}
+          eps = [p.stem for p in pathlib.Path("drama_auto/episodes").glob("ep*.json") if p.stem not in done]
+          print(len(eps) if c.get("auto_write", True) is False else 99)
+          PY
+          )
+          if [ "$LEFT" = "0" ]; then echo "tidak ada naskah Nicol yang belum tayang -> satpam diam"; exit 0; fi
           DRY=""; [ "${{ inputs.dry }}" = "true" ] && DRY="--dry"
-          python3 tools/satpam_guard.py --workflow Nicol_yt.yml --stuck-min 200 --retry-only $DRY
+          MAXB=$(python3 -c "import json;print(json.load(open('drama_auto/config.json')).get('max_backlog',4))")
+          python3 _engine/tools/satpam_guard.py --workflow Nicol_yt.yml \
+            --dispatch task=produce mode=full gated=true chain=true \
+            --queue-tag nicol-queue --published drama_auto/published.json --max-backlog "$MAXB" \
+            --cooldown drama_auto/key_cooldown.json \
+            --pool GEMINI_API_KEY_7,GEMINI_API_KEY_8,GEMINI_API_KEY_10,GEMINI_API_KEY_11 $DRY

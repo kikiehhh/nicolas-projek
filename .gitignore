@@ -1,5 +1,7 @@
-home-inputs/
-home-state/
-home-checkpoint.bin
-review/
+# Engine files copied from bayu-projek at run time (nicol_tools/overlay_engine.sh) are never committed here;
+# nicol_tools/save_state.sh adds only Kisah Nicol's own state paths.
+_engine/
+drama_out/
+drama_auto_build/
 __pycache__/
+*.pyc
