@@ -1,710 +1,712 @@
 {
- "id": "ep02",
- "status": "script",
- "final": false,
- "title": "ORDER PERTAMA: UDIN LAGI",
- "yt_title": "Order Pertama Nicol Ternyata Udin, Tujuannya Bandara. Penumpang Asli Malah Tanya Kerja Lamanya",
- "thumb_text": "ORDER PERTAMA: UDIN!",
- "description": "Hari pertama narik pakai Revo pinjaman. Order pertama Nicol sudah pasti Udin, lengkap dengan tujuan bandara karena dia pencet yang paling atas. Penumpang sungguhan pertamanya Bu Ningsih, yang penasaran dengan pekerjaan lama Nicol. Gosip pun berangkat dari pasar.",
- "tags": [
-  "nicol",
-  "komplek diamond",
-  "ojol",
-  "udin",
-  "bu ningsih",
-  "kartun lucu",
-  "animasi indonesia",
-  "pararel story"
- ],
- "end_question": "ORDER PERTAMAMU DULU APA?",
- "recap": "MOTOR NICOL SIAP, TAPI NYALINYA BELUM",
- "summary": "Sehari setelah malam rumah sakit (Nicol sudah pegang motor Revo pinjaman dari Om Dedi). Motor siap. Order pertama Nicol adalah Udin yang salah memilih tujuan (bandara); lalu Bu Ningsih jadi penumpang sungguhan pertama ke pasar dan bertanya soal pekerjaan lama Nicol. Bu Sumi mendengar dan gosip 'mantan preman jadi ojol' mulai menyebar.",
- "cliffhanger": "Gosip sudah sampai pos perbatasan.",
- "facts": [
-  "Order pertama Nicol: Udin (tujuan bandara, salah pencet).",
-  "Penumpang sungguhan pertama: Bu Ningsih ke pasar, bintang empat.",
-  "Bu Sumi mulai menyebar gosip mantan preman jadi ojol."
- ],
- "memory": [
-  {
-   "who": "nicol",
-   "remembers": "Order pertama Udin, penumpang pertama Bu Ningsih, bintang empat."
-  },
-  {
-   "who": "sumi",
-   "remembers": "Mendengar Nicol mantan jaga keamanan terminal; langsung bergosip."
-  }
- ],
- "relations": [
-  {
-   "a": "nicol",
-   "b": "ningsih",
-   "note": "penumpang pertama"
-  },
-  {
-   "a": "nicol",
-   "b": "sumi",
-   "note": "sumber gosip tentang Nicol"
-  }
- ],
- "events": [
-  "Nicol mulai narik.",
-  "Gosip mantan preman menyebar."
- ],
- "short": {
-  "scene": 2,
-  "from_line": 0,
-  "to_line": 4,
-  "hook": "UDIN PESAN OJOL KE BANDARA"
- },
- "live_viewers": [],
- "arc": {
-  "id": "arc_nicol1",
-  "title": "Jalan Baru Nicol",
-  "total": 4,
-  "index": 2
- },
- "author": "owner arc (t868u, Loki v1 plan t861u-t863u)",
- "cold_open": true,
- "scenes": [
-  {
-   "set": "ruang_tamu",
-   "time": "day",
-   "card": "SIANG, HARI PERTAMA NARIK (ESOK HARI SETELAH MALAM RUMAH SAKIT)...",
-   "cast": [
+  "id": "ep02",
+  "status": "voices_pending",
+  "final": false,
+  "title": "ORDER PERTAMA: UDIN LAGI",
+  "yt_title": "Order Pertama Nicol Ternyata Udin, Tujuannya Bandara. Penumpang Asli Malah Tanya Kerja Lamanya",
+  "thumb_text": "ORDER PERTAMA: UDIN!",
+  "description": "Hari pertama narik pakai Revo pinjaman. Order pertama Nicol sudah pasti Udin, lengkap dengan tujuan bandara karena dia pencet yang paling atas. Penumpang sungguhan pertamanya Bu Ningsih, yang penasaran dengan pekerjaan lama Nicol. Gosip pun berangkat dari pasar.",
+  "tags": [
     "nicol",
-    "sarah"
-   ],
-   "lines": [
+    "komplek diamond",
+    "ojol",
+    "udin",
+    "bu ningsih",
+    "kartun lucu",
+    "animasi indonesia",
+    "pararel story"
+  ],
+  "end_question": "ORDER PERTAMAMU DULU APA?",
+  "recap": "MOTOR NICOL SIAP, TAPI NYALINYA BELUM",
+  "summary": "Sehari setelah malam rumah sakit (Nicol sudah pegang motor Revo pinjaman dari Om Dedi). Motor siap. Order pertama Nicol adalah Udin yang salah memilih tujuan (bandara); lalu Bu Ningsih jadi penumpang sungguhan pertama ke pasar dan bertanya soal pekerjaan lama Nicol. Bu Sumi mendengar dan gosip 'mantan preman jadi ojol' mulai menyebar.",
+  "cliffhanger": "Gosip sudah sampai pos perbatasan.",
+  "facts": [
+    "Order pertama Nicol: Udin (tujuan bandara, salah pencet).",
+    "Penumpang sungguhan pertama: Bu Ningsih ke pasar, bintang empat.",
+    "Bu Sumi mulai menyebar gosip mantan preman jadi ojol."
+  ],
+  "memory": [
     {
-     "who": "sarah",
-     "text": "Mas, semalam pulang jam berapa? Tidurnya langsung pulas, ya.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "hangat, penasaran",
-     "sfx": "",
-     "enter": false,
-     "exit": false
+      "who": "nicol",
+      "remembers": "Order pertama Udin, penumpang pertama Bu Ningsih, bintang empat."
     },
     {
-     "who": "nicol",
-     "text": "Semalam gue jemput tiga bocah dari kamar mayat, Sar. Pakai motor ini. Konvoi. Santai weh, sekarang gue tukang ojek.",
-     "emo": "worried",
-     "gesture": "scratch_r",
-     "dir": "tenang, pelan, suara rendah berat, santai, pelan, geli, capek",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "beat": "joke"
-    },
-    {
-     "who": "sarah",
-     "text": "Jaket hijaunya udah kusetrika. Helmnya juga kulap.",
-     "emo": "happy",
-     "gesture": "explain",
-     "dir": "hangat, bangga",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Sar, jaketnya kekecilan. Gue kayak tahu bulat dibungkus daun pisang, euy.",
-     "emo": "worried",
-     "gesture": "scratch_r",
-     "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "beat": "joke"
-    },
-    {
-     "who": "sarah",
-     "text": "Itu bukan kekecilan, Mas. Itu otot.",
-     "emo": "normal",
-     "gesture": "point_r",
-     "dir": "tegas lucu",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Aplikasinya belum bunyi juga. Jangan-jangan nggak ada yang mau naik, lah.",
-     "emo": "sad",
-     "gesture": "shrug",
-     "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Ada yang order! Sar, ada yang order!",
-     "emo": "shock",
-     "gesture": "shock",
-     "dir": "tenang, pelan, suara rendah berat, santai, kaget lalu girang",
-     "sfx": "token_beep",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Penumpang pertama. Bentar, gue tarik napas dulu.",
-     "emo": "sad",
-     "gesture": "think_r",
-     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, pelan, mengenang, mulai melamun",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "inner": true
-    },
-    {
-     "who": "sarah",
-     "text": "Ngelamunnya nanti aja, Mas. Pelanggan nggak nunggu orang ngelamun.",
-     "emo": "normal",
-     "gesture": "point_r",
-     "dir": "tegas lucu",
-     "sfx": "",
-     "enter": false,
-     "exit": false
+      "who": "sumi",
+      "remembers": "Mendengar Nicol mantan jaga keamanan terminal; langsung bergosip."
     }
-   ]
+  ],
+  "relations": [
+    {
+      "a": "nicol",
+      "b": "ningsih",
+      "note": "penumpang pertama"
+    },
+    {
+      "a": "nicol",
+      "b": "sumi",
+      "note": "sumber gosip tentang Nicol"
+    }
+  ],
+  "events": [
+    "Nicol mulai narik.",
+    "Gosip mantan preman menyebar."
+  ],
+  "short": {
+    "scene": 2,
+    "from_line": 0,
+    "to_line": 4,
+    "hook": "UDIN PESAN OJOL KE BANDARA"
   },
-  {
-   "kind": "silent",
-   "set": "ruang_tamu",
-   "time": "day",
-   "mood": "fun",
-   "card": "",
-   "cast": [
-    "nicol",
-    "sarah"
-   ],
-   "steps": [
-    {
-     "do": "react",
-     "who": "nicol",
-     "emo": "worried",
-     "dur": 1.6,
-     "gesture": "scratch_r"
-    },
-    {
-     "do": "caption",
-     "text": "NICOL LATIHAN SENYUM DI CERMIN",
-     "dur": 2.4,
-     "sfx": "pop"
-    },
-    {
-     "do": "react",
-     "who": "nicol",
-     "emo": "happy",
-     "dur": 1.6,
-     "gesture": "both_out"
-    },
-    {
-     "do": "caption",
-     "text": "HASIL: LEBIH MENAKUTKAN",
-     "dur": 2.2,
-     "sfx": "sting"
-    }
-   ]
+  "live_viewers": [],
+  "arc": {
+    "id": "arc_nicol1",
+    "title": "Jalan Baru Nicol",
+    "total": 4,
+    "index": 2
   },
-  {
-   "kind": "silent",
-   "set": "jalan",
-   "time": "day",
-   "mood": "fun",
-   "card": "NICOL BERANGKAT KE TITIK JEMPUT...",
-   "cast": [
-    "nicol"
-   ],
-   "steps": [
+  "author": "owner arc (t868u, Loki v1 plan t861u-t863u)",
+  "cold_open": true,
+  "scenes": [
     {
-     "do": "walk",
-     "who": "nicol",
-     "to": "off_right",
-     "dur": 2.0,
-     "emo": "normal"
+      "set": "ruang_tamu",
+      "time": "day",
+      "card": "SIANG, HARI PERTAMA NARIK (ESOK HARI SETELAH MALAM RUMAH SAKIT)...",
+      "cast": [
+        "nicol",
+        "sarah"
+      ],
+      "lines": [
+        {
+          "who": "sarah",
+          "text": "Mas, semalam pulang jam berapa? Tidurnya langsung pulas, ya.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "hangat, penasaran",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Semalam gue jemput tiga bocah dari kamar mayat, Sar. Pakai motor ini. Konvoi. Santai weh, sekarang gue tukang ojek.",
+          "emo": "worried",
+          "gesture": "scratch_r",
+          "dir": "tenang, pelan, suara rendah berat, santai, pelan, geli, capek",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "beat": "joke"
+        },
+        {
+          "who": "sarah",
+          "text": "Jaket hijaunya udah kusetrika. Helmnya juga kulap.",
+          "emo": "happy",
+          "gesture": "explain",
+          "dir": "hangat, bangga",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Sar, jaketnya kekecilan. Gue kayak tahu bulat dibungkus daun pisang, euy.",
+          "emo": "worried",
+          "gesture": "scratch_r",
+          "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "beat": "joke"
+        },
+        {
+          "who": "sarah",
+          "text": "Itu bukan kekecilan, Mas. Itu otot.",
+          "emo": "normal",
+          "gesture": "point_r",
+          "dir": "tegas lucu",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Aplikasinya belum bunyi juga. Jangan-jangan nggak ada yang mau naik, lah.",
+          "emo": "sad",
+          "gesture": "shrug",
+          "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Ada yang order! Sar, ada yang order!",
+          "emo": "shock",
+          "gesture": "shock",
+          "dir": "tenang, pelan, suara rendah berat, santai, kaget lalu girang",
+          "sfx": "token_beep",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Penumpang pertama. Bentar, gue tarik napas dulu.",
+          "emo": "sad",
+          "gesture": "think_r",
+          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, pelan, mengenang, mulai melamun",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "inner": true
+        },
+        {
+          "who": "sarah",
+          "text": "Ngelamunnya nanti aja, Mas. Pelanggan nggak nunggu orang ngelamun.",
+          "emo": "normal",
+          "gesture": "point_r",
+          "dir": "tegas lucu",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        }
+      ]
     },
     {
-     "do": "caption",
-     "text": "NICOL NARIK PELAN. SANGAT PELAN.",
-     "dur": 2.4,
-     "sfx": "pop"
+      "kind": "silent",
+      "set": "ruang_tamu",
+      "time": "day",
+      "mood": "fun",
+      "card": "",
+      "cast": [
+        "nicol",
+        "sarah"
+      ],
+      "steps": [
+        {
+          "do": "react",
+          "who": "nicol",
+          "emo": "worried",
+          "dur": 1.6,
+          "gesture": "scratch_r"
+        },
+        {
+          "do": "caption",
+          "text": "NICOL LATIHAN SENYUM DI CERMIN",
+          "dur": 2.4,
+          "sfx": "pop"
+        },
+        {
+          "do": "react",
+          "who": "nicol",
+          "emo": "happy",
+          "dur": 1.6,
+          "gesture": "both_out"
+        },
+        {
+          "do": "caption",
+          "text": "HASIL: LEBIH MENAKUTKAN",
+          "dur": 2.2,
+          "sfx": "sting"
+        }
+      ]
     },
     {
-     "do": "react",
-     "who": "nicol",
-     "emo": "worried",
-     "dur": 1.4,
-     "gesture": "scratch_r"
+      "kind": "silent",
+      "set": "jalan",
+      "time": "day",
+      "mood": "fun",
+      "card": "NICOL BERANGKAT KE TITIK JEMPUT...",
+      "cast": [
+        "nicol"
+      ],
+      "steps": [
+        {
+          "do": "walk",
+          "who": "nicol",
+          "to": "off_right",
+          "dur": 2.0,
+          "emo": "normal"
+        },
+        {
+          "do": "caption",
+          "text": "NICOL NARIK PELAN. SANGAT PELAN.",
+          "dur": 2.4,
+          "sfx": "pop"
+        },
+        {
+          "do": "react",
+          "who": "nicol",
+          "emo": "worried",
+          "dur": 1.4,
+          "gesture": "scratch_r"
+        },
+        {
+          "do": "caption",
+          "text": "KATA APLIKASI: TUJUAN KURANG MASUK AKAL",
+          "dur": 2.6,
+          "sfx": "sting"
+        }
+      ]
     },
     {
-     "do": "caption",
-     "text": "KATA APLIKASI: TUJUAN KURANG MASUK AKAL",
-     "dur": 2.6,
-     "sfx": "sting"
-    }
-   ]
-  },
-  {
-   "set": "warung",
-   "time": "day",
-   "card": "TITIK JEMPUT: WARUNG...",
-   "cast": [
-    "nicol",
-    "udin"
-   ],
-   "lines": [
-    {
-     "who": "nicol",
-     "text": "Udin! Gue udah nyampe. Titik jemputnya bener, kan?",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "tenang, pelan, suara rendah berat, santai, sopan",
-     "sfx": "",
-     "enter": true,
-     "exit": false
+      "set": "warung",
+      "time": "day",
+      "card": "TITIK JEMPUT: WARUNG...",
+      "cast": [
+        "nicol",
+        "udin"
+      ],
+      "lines": [
+        {
+          "who": "nicol",
+          "text": "Udin! Gue udah nyampe. Titik jemputnya bener, kan?",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "tenang, pelan, suara rendah berat, santai, sopan",
+          "sfx": "",
+          "enter": true,
+          "exit": false
+        },
+        {
+          "who": "udin",
+          "text": "Udin mau. Udin jadi penumpang pertama.",
+          "emo": "happy",
+          "gesture": "fist_up",
+          "dir": "polos, lambat, suara berat, yakin, polos",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Iya, lo yang pertama. Naik, Din. Mau ke mana, bro?",
+          "emo": "normal",
+          "gesture": "idle",
+          "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "udin",
+          "text": "Ke bandara, Bang.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "polos, lambat, suara berat, polos, lambat",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Bandara jauh, Din. Empat puluh kilo. Gue baru sehari megang motor.",
+          "emo": "shock",
+          "gesture": "shock",
+          "dir": "tenang, pelan, suara rendah berat, santai, kaget",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "udin",
+          "text": "Tapi itu tujuan paling atas di aplikasi, Bang. Udin kira itu rekomendasi.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "polos, lambat, suara berat, polos",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Biarin aja. Dia yang bawa gue ke sini.",
+          "emo": "happy",
+          "gesture": "idle",
+          "dir": "tenang, pelan, suara rendah berat, santai, lembut, bersyukur",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Kita muter kompleks aja. Tujuan warung sebelah, lewat jalan jauh.",
+          "emo": "normal",
+          "gesture": "point_r",
+          "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        }
+      ]
     },
     {
-     "who": "udin",
-     "text": "Udin mau. Udin jadi penumpang pertama.",
-     "emo": "happy",
-     "gesture": "fist_up",
-     "dir": "polos, lambat, suara berat, yakin, polos",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Iya, lo yang pertama. Naik, Din. Mau ke mana, bro?",
-     "emo": "normal",
-     "gesture": "idle",
-     "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "udin",
-     "text": "Ke bandara, Bang.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "polos, lambat, suara berat, polos, lambat",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Bandara jauh, Din. Empat puluh kilo. Gue baru sehari megang motor.",
-     "emo": "shock",
-     "gesture": "shock",
-     "dir": "tenang, pelan, suara rendah berat, santai, kaget",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "udin",
-     "text": "Tapi itu tujuan paling atas di aplikasi, Bang. Udin kira itu rekomendasi.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "polos, lambat, suara berat, polos",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Biarin aja. Dia yang bawa gue ke sini.",
-     "emo": "happy",
-     "gesture": "idle",
-     "dir": "tenang, pelan, suara rendah berat, santai, lembut, bersyukur",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Kita muter kompleks aja. Tujuan warung sebelah, lewat jalan jauh.",
-     "emo": "normal",
-     "gesture": "point_r",
-     "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    }
-   ]
-  },
-  {
-   "set": "jalan",
-   "time": "day",
-   "card": "DI ATAS MOTOR REVO...",
-   "cast": [
-    "nicol",
-    "udin"
-   ],
-   "lines": [
-    {
-     "who": "udin",
-     "text": "Bang, kecepatannya kok sama kayak orang jalan kaki?",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "polos, lambat, suara berat, polos",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Ini bukan jalan kaki, Din. Ini namanya hati-hati. Santai weh.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "beat": "joke"
-    },
-    {
-     "who": "udin",
-     "text": "Bintang lima, Bang. Atau lima belas. Udin lupa maksimalnya.",
-     "emo": "happy",
-     "gesture": "both_out",
-     "dir": "polos, lambat, suara berat, polos, girang",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Order pertama gratis, penumpangnya satu, tujuannya salah. Tapi aneh, gue bangga.",
-     "emo": "happy",
-     "gesture": "clasp",
-     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "inner": true
-    },
-    {
-     "who": "nicol",
-     "text": "Dulu gue nolong dia tanpa mikir. Sekarang dia yang bantuin gue.",
-     "emo": "sad",
-     "gesture": "clasp",
-     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, reflektif, haru",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "inner": true
-    }
-   ],
-   "ride": {
-    "vehicle": "matic_ojol_polos",
-    "riders": {
-     "pengemudi": "nicol",
-     "boncengan": "udin"
-    }
-   }
-  },
-  {
-   "set": "warung",
-   "time": "day",
-   "card": "TITIK JEMPUT KEDUA: WARUNG BU NINGSIH...",
-   "cast": [
-    "ningsih",
-    "nicol"
-   ],
-   "lines": [
-    {
-     "who": "ningsih",
-     "text": "Mas ojol hijau? Aku Ningsih, mau ke pasar. Lho, kok mukanya mirip tukang tagih utang?",
-     "emo": "shock",
-     "gesture": "point_r",
-     "dir": "ibu warung, blak-blakan",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Bukan, Bu. Gue emang sangar dari lahir. Tapi hatinya adem.",
-     "emo": "worried",
-     "gesture": "scratch_r",
-     "dir": "tenang, pelan, suara rendah berat, santai, sopan, gugup",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "ningsih",
-     "text": "Mas dulunya kerja apa? Kok bisa pegang motor setenang ini?",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "penasaran",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Dulu jaga keamanan, Bu. Di terminal. Sekarang jaga keselamatan penumpang.",
-     "emo": "normal",
-     "gesture": "shrug",
-     "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Keamanan terminal. Dengan cara yang kurang aman, ya.",
-     "emo": "worried",
-     "gesture": "think_r",
-     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, datar, lucu",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "inner": true
-    },
-    {
-     "who": "ningsih",
-     "text": "Oh, satpam! Pantas lengannya kayak gambar peta.",
-     "emo": "happy",
-     "gesture": "both_out",
-     "dir": "ramah",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "beat": "joke"
-    }
-   ]
-  },
-  {
-   "set": "pasar",
-   "time": "day",
-   "card": "DI PASAR...",
-   "cast": [
-    "sumi",
-    "ningsih",
-    "nicol"
-   ],
-   "lines": [
-    {
-     "who": "sumi",
-     "text": "Ningsih! Itu bukan ojol bertato yang baru pindah dari kampung? Mantan preman, katanya!",
-     "emo": "shock",
-     "gesture": "point_r",
-     "dir": "biang gosip, cepat",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "ningsih",
-     "text": "Sum, jangan keras-keras. Orangnya baik, sopan, bintang empat.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "menenangkan",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Makasih, Bu. Turun di sini aja, ya.",
-     "emo": "normal",
-     "gesture": "idle",
-     "dir": "tenang, pelan, suara rendah berat, santai, sopan",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sumi",
-     "text": "Bintang empat! Bintang satunya hilang di mana? Di tato?",
-     "emo": "smug",
-     "gesture": "akimbo",
-     "dir": "usil",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Bintang empat. Lumayan. Pulang bawa bahagia, bukan bensin.",
-     "emo": "happy",
-     "gesture": "clasp",
-     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "inner": true
-    }
-   ]
-  },
-  {
-   "kind": "silent",
-   "set": "pasar",
-   "time": "day",
-   "mood": "fun",
-   "card": "SORE HARI...",
-   "cast": [
-    "sumi",
-    "ningsih"
-   ],
-   "steps": [
-    {
-     "do": "caption",
-     "text": "SORE: GOSIP BERKELILING KOMPLEK...",
-     "dur": 2.4,
-     "sfx": "whoosh"
-    },
-    {
-     "do": "react",
-     "who": "sumi",
-     "emo": "happy",
-     "dur": 1.4,
-     "gesture": "point_r",
-     "sfx": "pop"
-    },
-    {
-     "do": "caption",
-     "text": "VERSI GOSIP: PREMAN BARU, BAWA GOLOK",
-     "dur": 2.6,
-     "sfx": "sting"
-    },
-    {
-     "do": "react",
-     "who": "ningsih",
-     "emo": "worried",
-     "dur": 1.4,
-     "gesture": "clasp"
-    }
-   ]
-  },
-  {
-   "set": "ruang_tamu",
-   "time": "night",
-   "card": "MALAM, KONTRAKAN A-7...",
-   "cast": [
-    "sarah",
-    "nicol"
-   ],
-   "lines": [
-    {
-     "who": "sarah",
-     "text": "Rating hari ini, Mas?",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Empat dari Bu Ningsih. Lima dari Udin, sambil minta diskon.",
-     "emo": "happy",
-     "gesture": "explain",
-     "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sarah",
-     "text": "Gosipnya udah sampai sini, Mas. Katanya Mas bawa golok.",
-     "emo": "worried",
-     "gesture": "scratch_r",
-     "dir": "khawatir",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Katanya tato gue bikin orang minggir, Sar.",
-     "emo": "sad",
-     "gesture": "shrug",
-     "dir": "tenang, pelan, suara rendah berat, santai, pasrah",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sarah",
-     "text": "Tapi yang naik tadi tetap kasih bintang. Besok kita buktikan lagi.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "menguatkan",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Sar, tadi Udin nanya, bintang lima apa lima belas. Dia belum ngerti.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "tenang, pelan, suara rendah berat, santai, pelan, geli",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "beat": "joke"
-    },
-    {
-     "who": "sarah",
-     "text": "Yang penting Udin tidur nyenyak. Mas juga harus tidur.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "hangat",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Iya, besok narik lagi. Dan gue janji, nggak senyum ke penumpang.",
-     "emo": "normal",
-     "gesture": "idle",
-     "dir": "tenang, pelan, suara rendah berat, santai, pelan, tekad",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Awal yang canggung mah nggak apa-apa. Hormat itu dibangun pelan, bukan dipaksa.",
-     "emo": "normal",
-     "gesture": "think_r",
-     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, reflektif, hangat",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "after": [
-      {
-       "do": "caption",
-       "text": "PELAJARAN HARI INI:",
-       "dur": 2.2,
-       "sfx": ""
-      },
-      {
-       "do": "caption",
-       "text": "HORMAT DIBANGUN PELAN, BUKAN DIPAKSA",
-       "dur": 2.8,
-       "sfx": "ding"
+      "set": "jalan",
+      "time": "day",
+      "card": "DI ATAS MOTOR REVO...",
+      "cast": [
+        "nicol",
+        "udin"
+      ],
+      "lines": [
+        {
+          "who": "udin",
+          "text": "Bang, kecepatannya kok sama kayak orang jalan kaki?",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "polos, lambat, suara berat, polos",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Ini bukan jalan kaki, Din. Ini namanya hati-hati. Santai weh.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "beat": "joke"
+        },
+        {
+          "who": "udin",
+          "text": "Bintang lima, Bang. Atau lima belas. Udin lupa maksimalnya.",
+          "emo": "happy",
+          "gesture": "both_out",
+          "dir": "polos, lambat, suara berat, polos, girang",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Order pertama gratis, penumpangnya satu, tujuannya salah. Tapi aneh, gue bangga.",
+          "emo": "happy",
+          "gesture": "clasp",
+          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "inner": true
+        },
+        {
+          "who": "nicol",
+          "text": "Dulu gue nolong dia tanpa mikir. Sekarang dia yang bantuin gue.",
+          "emo": "sad",
+          "gesture": "clasp",
+          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, reflektif, haru",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "inner": true
+        }
+      ],
+      "ride": {
+        "vehicle": "matic_ojol_polos",
+        "riders": {
+          "pengemudi": "nicol",
+          "boncengan": "udin"
+        }
       }
-     ],
-     "inner": true
+    },
+    {
+      "set": "warung",
+      "time": "day",
+      "card": "TITIK JEMPUT KEDUA: WARUNG BU NINGSIH...",
+      "cast": [
+        "ningsih",
+        "nicol"
+      ],
+      "lines": [
+        {
+          "who": "ningsih",
+          "text": "Mas ojol hijau? Aku Ningsih, mau ke pasar. Lho, kok mukanya mirip tukang tagih utang?",
+          "emo": "shock",
+          "gesture": "point_r",
+          "dir": "ibu warung, blak-blakan",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Bukan, Bu. Gue emang sangar dari lahir. Tapi hatinya adem.",
+          "emo": "worried",
+          "gesture": "scratch_r",
+          "dir": "tenang, pelan, suara rendah berat, santai, sopan, gugup",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "ningsih",
+          "text": "Mas dulunya kerja apa? Kok bisa pegang motor setenang ini?",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "penasaran",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Dulu jaga keamanan, Bu. Di terminal. Sekarang jaga keselamatan penumpang.",
+          "emo": "normal",
+          "gesture": "shrug",
+          "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Keamanan terminal. Dengan cara yang kurang aman, ya.",
+          "emo": "worried",
+          "gesture": "think_r",
+          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, datar, lucu",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "inner": true
+        },
+        {
+          "who": "ningsih",
+          "text": "Oh, satpam! Pantas lengannya kayak gambar peta.",
+          "emo": "happy",
+          "gesture": "both_out",
+          "dir": "ramah",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "beat": "joke"
+        }
+      ]
+    },
+    {
+      "set": "pasar",
+      "time": "day",
+      "card": "DI PASAR...",
+      "cast": [
+        "sumi",
+        "ningsih",
+        "nicol"
+      ],
+      "lines": [
+        {
+          "who": "sumi",
+          "text": "Ningsih! Itu bukan ojol bertato yang baru pindah dari kampung? Mantan preman, katanya!",
+          "emo": "shock",
+          "gesture": "point_r",
+          "dir": "biang gosip, cepat",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "ningsih",
+          "text": "Sum, jangan keras-keras. Orangnya baik, sopan, bintang empat.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "menenangkan",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Makasih, Bu. Turun di sini aja, ya.",
+          "emo": "normal",
+          "gesture": "idle",
+          "dir": "tenang, pelan, suara rendah berat, santai, sopan",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "sumi",
+          "text": "Bintang empat! Bintang satunya hilang di mana? Di tato?",
+          "emo": "smug",
+          "gesture": "akimbo",
+          "dir": "usil",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Bintang empat. Lumayan. Pulang bawa bahagia, bukan bensin.",
+          "emo": "happy",
+          "gesture": "clasp",
+          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "inner": true
+        }
+      ]
+    },
+    {
+      "kind": "silent",
+      "set": "pasar",
+      "time": "day",
+      "mood": "fun",
+      "card": "SORE HARI...",
+      "cast": [
+        "sumi",
+        "ningsih"
+      ],
+      "steps": [
+        {
+          "do": "caption",
+          "text": "SORE: GOSIP BERKELILING KOMPLEK...",
+          "dur": 2.4,
+          "sfx": "whoosh"
+        },
+        {
+          "do": "react",
+          "who": "sumi",
+          "emo": "happy",
+          "dur": 1.4,
+          "gesture": "point_r",
+          "sfx": "pop"
+        },
+        {
+          "do": "caption",
+          "text": "VERSI GOSIP: PREMAN BARU, BAWA GOLOK",
+          "dur": 2.6,
+          "sfx": "sting"
+        },
+        {
+          "do": "react",
+          "who": "ningsih",
+          "emo": "worried",
+          "dur": 1.4,
+          "gesture": "clasp"
+        }
+      ]
+    },
+    {
+      "set": "ruang_tamu",
+      "time": "night",
+      "card": "MALAM, KONTRAKAN A-7...",
+      "cast": [
+        "sarah",
+        "nicol"
+      ],
+      "lines": [
+        {
+          "who": "sarah",
+          "text": "Rating hari ini, Mas?",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Empat dari Bu Ningsih. Lima dari Udin, sambil minta diskon.",
+          "emo": "happy",
+          "gesture": "explain",
+          "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "sarah",
+          "text": "Gosipnya udah sampai sini, Mas. Katanya Mas bawa golok.",
+          "emo": "worried",
+          "gesture": "scratch_r",
+          "dir": "khawatir",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Katanya tato gue bikin orang minggir, Sar.",
+          "emo": "sad",
+          "gesture": "shrug",
+          "dir": "tenang, pelan, suara rendah berat, santai, pasrah",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "sarah",
+          "text": "Tapi yang naik tadi tetap kasih bintang. Besok kita buktikan lagi.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "menguatkan",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Sar, tadi Udin nanya, bintang lima apa lima belas. Dia belum ngerti.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "tenang, pelan, suara rendah berat, santai, pelan, geli",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "beat": "joke"
+        },
+        {
+          "who": "sarah",
+          "text": "Yang penting Udin tidur nyenyak. Mas juga harus tidur.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "hangat",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Iya, besok narik lagi. Dan gue janji, nggak senyum ke penumpang.",
+          "emo": "normal",
+          "gesture": "idle",
+          "dir": "tenang, pelan, suara rendah berat, santai, pelan, tekad",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Awal yang canggung mah nggak apa-apa. Hormat itu dibangun pelan, bukan dipaksa.",
+          "emo": "normal",
+          "gesture": "think_r",
+          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, reflektif, hangat",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "after": [
+            {
+              "do": "caption",
+              "text": "PELAJARAN HARI INI:",
+              "dur": 2.2,
+              "sfx": ""
+            },
+            {
+              "do": "caption",
+              "text": "HORMAT DIBANGUN PELAN, BUKAN DIPAKSA",
+              "dur": 2.8,
+              "sfx": "ding"
+            }
+          ],
+          "inner": true
+        }
+      ]
     }
-   ]
-  }
- ],
- "subs_after": 0,
- "written_wita": "2026-12-09 22:30",
- "source_id": "nc02"
+  ],
+  "subs_after": 0,
+  "written_wita": "2026-12-09 22:30",
+  "source_id": "nc02",
+  "voice_missing": 6,
+  "voice_low_asr": []
 }
