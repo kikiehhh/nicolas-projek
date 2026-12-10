@@ -1,7 +1,7 @@
 {
   "_help": "Panel kontrol serial Kisah Nicol (repo nicolas-projek). Mesin = bayu-projek (pipeline sama: naskah, suara, render, gerbang satpam/produser/ekspresi/lari, Short). File ini hanya menimpa merek, jadwal, kunci dan status seri Nicol. Jangan taruh token/kunci di sini.",
   "series": "Kisah Nicol",
-  "enabled": false,
+  "enabled": true,
   "upload_enabled": true,
   "channel_id": "UCsYXONkxl1DxkmvkLUdhmnA",
   "channel_name": "Pararel Story",
@@ -127,7 +127,7 @@
   ],
   "tts_max_requests_per_run": 16,
   "premise_queue": [],
-  "notes_for_writer": "Kisah Nicol: Nicol (mantan preman tobat, botak bertato, suara berat, humor kering, inner voice) jadi driver ojol. KANON: Nicol SELALU naik MOTOR ojol (matic_ojol_polos), tidak pernah mobil. Komedi dulu; ekspresi sesuai situasi.",
+  "notes_for_writer": "Kisah Nicol: Nicol (mantan preman tobat, botak bertato, suara berat, humor kering, inner voice) jadi driver ojol. KANON: Nicol SELALU naik MOTOR ojol (matic_ojol_polos), tidak pernah mobil. Komedi dulu; ekspresi sesuai situasi. Cerita dari sudut pandang Nicol. Pakai kejadian arc sebelumnya dan karakter, lokasi, serta prop yang ada di Komplek Diamond. Bayu hanya cameo saat cocok dengan cerita.",
   "protagonist": "nicol",
   "ready_buffer_target": 3,
   "_premise_queue_help": "Opsional: tulis ide cerita baru (satu kalimat) di premise_queue; dipakai sebagai arc berikutnya (3-4 episode) begitu arc yang berjalan tamat. Kalau kosong, arc diambil dari world/arc_bank.json atau dibuat Gemini.",
@@ -156,8 +156,8 @@
   "qa_silence_hold_s": 6.0,
   "_qa_loosen_help": "t859u: producer_max_fail_lines = jumlah baris suara agak robot yang masih diloloskan; qa_silence_hold_s = jeda sunyi > ini baru ditahan (3s..ini cuma peringatan).",
   "_tts_keys_help": "t867u: kunci UTAMA bayu-projek (2,3,6 + 4,5 bila ditambah). Kunci lain yang ada otomatis jadi cadangan (overflow). nicolas-projek pakai 7,8,10,11; rahasiadunia pakai GEMINI_API_KEY,9,12,1.",
-  "max_backlog": 4,
-  "_max_backlog_help": "t866u: produksi jalan terus sampai sekian episode jadi menunggu slot tayang di release drama-queue.",
+  "max_backlog": 10,
+  "_max_backlog_help": "Jumlah maksimum episode selesai yang menunggu jadwal tayang.",
   "repo": "kikiehhh/nicolas-projek",
   "enabled_cutover_note": "Nyalakan (true) saat cutover setelah repo terverifikasi; jadwal & satpam hanya jalan bila true.",
   "short_window_end_wita": "23:30",
@@ -187,12 +187,14 @@
     ],
     "queue_tag": "nicol-queue"
   },
-  "auto_write": false,
-  "_auto_write_help": "false = hanya memproduksi naskah yang sudah ada di drama_auto/episodes/ (ep01-ep07 = Arc 1 + Arc 2). Setelah ep07 (TAMAT) produksi berhenti dengan status no_script sampai arc baru ditaruh di sini.",
+  "auto_write": true,
+  "lead_character": "nicol",
+  "_auto_write_help": "Gunakan naskah yang tersedia dulu; lanjutkan dengan penulis otomatis saat naskah berikutnya belum tersedia.",
   "start_after": {
     "repo": "kikiehhh/bayu-projek",
     "episode": "ep21",
     "lead_hours": 6
   },
-  "_start_after_help": "Kisah Nicol Eps. 1 tayang setelah episode rumah sakit Bayu ep21 tayang (satu timeline). Gerbang ini hilang sendiri setelah Nicol pernah tayang."
+  "_start_after_help": "Kisah Nicol Eps. 1 tayang setelah episode rumah sakit Bayu ep21 tayang (satu timeline). Gerbang ini hilang sendiri setelah Nicol pernah tayang.",
+  "max_short_backlog": 10
 }
