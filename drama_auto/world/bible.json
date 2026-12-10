@@ -39,8 +39,8 @@
   },
   {
    "id": "warung_kopi",
-   "name": "Warung kopi gerobak",
-   "desc": "kopi, gorengan, es teh; nongkrong sore/malam"
+   "name": "Warkop Mbak Tari",
+   "desc": "warung kopi di pinggir jalan dekat Komplek Diamond; pemilik TETAP: Tari (19, Klaten) dengan kucing jahe bernama Jahe; papan menu, kopi jahe kucing; tempat nongkrong siang Bayu, Udin, Iqbal."
   },
   {
    "id": "warung",
@@ -285,12 +285,52 @@
   {
    "id": "cuci_mobil",
    "name": "Cuci Mobil Kinclong Rp35rb",
-   "desc": "mobil berbusa, ngobrol sambil nunggu, Nicol bangga mobilnya kinclong."
+   "desc": "kendaraan berbusa, ngobrol sambil nunggu, Nicol bangga motornya kinclong."
   },
   {
    "id": "peta_kota",
    "name": "Peta Kota",
    "desc": "peta ilustrasi kota: Gang Kenari, Komplek Diamond, Danau Diamond, semua tempat kota; dipakai untuk adegan 'kita ke mana?'"
+  },
+  {
+   "id": "pos_perbatasan",
+   "name": "Pos Satpam Depan Komplek Diamond",
+   "desc": "pos Pak Burhan di gerbang Komplek Diamond; tempat ngopi, nunggu angkot, dan 'ADU NASIB' Bayu vs Nicol."
+  },
+  {
+   "id": "rs_lobi",
+   "name": "Lobi Gedung Lama RS Harapan Kota",
+   "desc": "kursi tunggu berdebu, loket kosong, lampu TL berkedip; ditutup lima tahun."
+  },
+  {
+   "id": "rs_lorong",
+   "name": "Lorong Lantai Dua RS Harapan Kota",
+   "desc": "lorong panjang, pintu bangsal, bekas seretan merah di lantai; wilayah suster ngesot."
+  },
+  {
+   "id": "rs_bangsal",
+   "name": "Bangsal Lama RS Harapan Kota",
+   "desc": "ranjang-ranjang besi bertirai; tempat visite tengah malam hantu dokter jaga."
+  },
+  {
+   "id": "rs_kamar_mayat",
+   "name": "Kamar Mayat RS Harapan Kota",
+   "desc": "laci-laci jenazah, brankar bertutup kain, dingin; pintu terbuka sendiri."
+  },
+  {
+   "id": "rs_parkir",
+   "name": "Parkiran Belakang RS Harapan Kota",
+   "desc": "parkiran belakang gelap (BUKAN depan IGD!), lampu jalan redup, ambulans tua."
+  },
+  {
+   "id": "polres_skck",
+   "name": "Polres Kota - Loket SKCK",
+   "desc": "tempat Nicol bikin SKCK untuk daftar ojol motor."
+  },
+  {
+   "id": "mobil_depan",
+   "name": "Dalam MPV Putih Sewaan",
+   "desc": "kabin MPV putih sewaan (bukan milik Nicol; Nicol hanya mengendarai motor ojol)."
   }
  ],
  "ghost": {
