@@ -1,6 +1,6 @@
 {
   "id": "ep01",
-  "status": "voiced",
+  "status": "ready",
   "final": false,
   "title": "MOTOR DULU, MOBIL NANTI",
   "yt_title": "Mantan Preman Mau Pinjam Mobil, Malah Dikasih Motor Butut. Tapi Dia Bilang Makasih",
@@ -845,7 +845,5 @@
   "source_id": "nc01",
   "voice_missing": 0,
   "voice_low_asr": [],
-  "held_reasons": [
-    "vision reviewer unavailable: penilai suara produser (Gemini audio) tidak tersedia"
-  ]
+  "thumb_layout": 2
 }
