@@ -1142,21 +1142,6 @@
    ],
    "voice": "Laomedeia"
   },
-  "231caee461b669c0a116": {
-   "character": "nicol",
-   "duration": 4.76,
-   "emotion": "worried",
-   "files": [
-    "ep01/line_400e378ac6a2f6ab.wav"
-   ],
-   "legacy_file": "line_400e378ac6a2f6ab.wav",
-   "style": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
-   "text": "Gue baca dulu. Dulu kalau lihat map setebal ini, gue biasanya kabur.",
-   "uses": [
-    "ep01#s1"
-   ],
-   "voice": "Algieba"
-  },
   "23dff3cf1d8e8aa8fc2f": {
    "character": "petugas",
    "duration": 4.92,
@@ -1831,7 +1816,7 @@
   },
   "3aeb4b25881def8ddfe2": {
    "character": "nicol",
-   "duration": 2.15,
+   "duration": 2.33,
    "emotion": "normal",
    "files": [
     "ep01/line_7ebf25db615cce79.wav"
@@ -2528,6 +2513,21 @@
     "ep06#s3"
    ],
    "voice": "Pulcherrima"
+  },
+  "568de29b709ec501971f": {
+   "character": "nicol",
+   "duration": 4.76,
+   "emotion": "worried",
+   "files": [
+    "ep01/line_400e378ac6a2f6ab.wav"
+   ],
+   "legacy_file": "line_400e378ac6a2f6ab.wav",
+   "style": "panik ketakutan, napas terengah-engah, berteriak cepat, tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+   "text": "Gue baca dulu. Dulu kalau lihat map setebal ini, gue biasanya kabur.",
+   "uses": [
+    "ep01#s1"
+   ],
+   "voice": "Algieba"
   },
   "57d37991dda20b765141": {
    "character": "bayu",
@@ -4736,21 +4736,6 @@
    ],
    "voice": "Fenrir"
   },
-  "a16aea103f6fd7eb86bb": {
-   "character": "nicol",
-   "duration": 7.09,
-   "emotion": "sad",
-   "files": [
-    "ep01/line_94a40bfe649bceb8.wav"
-   ],
-   "legacy_file": "line_94a40bfe649bceb8.wav",
-   "style": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, narasi pelan, melamun",
-   "text": "Dulu gue kira kalau semua orang takut, gue menang. Sampai gue sadar, orang juga jadi takut minta tolong.",
-   "uses": [
-    "ep01#s6"
-   ],
-   "voice": "Algieba"
-  },
   "a29ec8b26c6f71b5d919": {
    "character": "karto",
    "duration": 4.1,
@@ -5495,6 +5480,21 @@
    ],
    "voice": "Fenrir"
   },
+  "ba0f0efeaa60e3f88cee": {
+   "character": "nicol",
+   "duration": 7.09,
+   "emotion": "sad",
+   "files": [
+    "ep01/line_94a40bfe649bceb8.wav"
+   ],
+   "legacy_file": "line_94a40bfe649bceb8.wav",
+   "style": "panik ketakutan, napas terengah-engah, berteriak cepat, suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, narasi pelan, melamun",
+   "text": "Dulu gue kira kalau semua orang takut, gue menang. Sampai gue sadar, orang juga jadi takut minta tolong.",
+   "uses": [
+    "ep01#s6"
+   ],
+   "voice": "Algieba"
+  },
   "ba2bfaae0ba2e88b02fa": {
    "character": "dewi",
    "duration": 3.38,
@@ -5799,7 +5799,7 @@
   },
   "c762f72f2cfdf5dd1910": {
    "character": "dedi",
-   "duration": 3.4,
+   "duration": 4.67,
    "emotion": "shock",
    "files": [
     "ep01/line_56dacc79f37daf99.wav"
@@ -6259,7 +6259,7 @@
   },
   "de95e74d757be629800b": {
    "character": "nicol",
-   "duration": 2.82,
+   "duration": 4.09,
    "emotion": "worried",
    "files": [
     "ep01/line_cf2109132ec9f2f4.wav"
