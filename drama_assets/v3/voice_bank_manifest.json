@@ -457,7 +457,7 @@
   },
   "0e3dfd1fbc9a2bf0f1a9": {
    "character": "nicol",
-   "duration": 2.56,
+   "duration": 3.56,
    "emotion": "happy",
    "files": [
     "ep01/line_d97a122488d3eecf.wav"
@@ -1244,7 +1244,7 @@
   },
   "2789cfc5ad6c91dc2b49": {
    "character": "nicol",
-   "duration": 2.82,
+   "duration": 3.04,
    "emotion": "worried",
    "files": [
     "ep01/line_223c0507ac7b2c31.wav"
@@ -2133,7 +2133,7 @@
   },
   "483b315ca97db00c96df": {
    "character": "nicol",
-   "duration": 2.95,
+   "duration": 3.62,
    "emotion": "worried",
    "files": [
     "ep01/line_014dca5acbd1f7b2.wav"
@@ -5897,7 +5897,7 @@
   },
   "cc0b496702d327ef346e": {
    "character": "nicol",
-   "duration": 1.64,
+   "duration": 2.88,
    "emotion": "normal",
    "files": [
     "ep01/line_3f1e37ef31df76a5.wav"
