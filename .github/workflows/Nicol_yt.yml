@@ -55,6 +55,7 @@ env:
 
 jobs:
   plan:
+    if: github.event_name != 'repository_dispatch' || github.event.client_payload.relay_check != true
     name: "1 · Plan (tugas & parameter)"
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -432,3 +433,16 @@ jobs:
           repository: kikiehhh/fb-auto-poster
           event-type: nicol-production-ready
           client-payload: '{"source":"${{ github.repository }}","run_id":"${{ github.run_id }}"}'
+
+  check-relay:
+    if: github.event_name == 'repository_dispatch' && github.event.client_payload.relay_check == true && github.event.client_payload.source == 'kikiehhh/bayu-projek'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Forward relay check to Rosa
+        uses: peter-evans/repository-dispatch@v3
+        with:
+          token: ${{ secrets.GH_PAT || secrets.CHAIN_PAT }}
+          repository: kikiehhh/fb-auto-poster
+          event-type: nicol-production-ready
+          client-payload: '{"source":"${{ github.repository }}","run_id":"${{ github.run_id }}","relay_check":true}'
