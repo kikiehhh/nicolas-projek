@@ -1,0 +1,23 @@
+{
+  "pararel": {
+    "history": []
+  },
+  "diamond": {
+    "history": [
+      {
+        "id": "ep01",
+        "used": [
+          "bgm_tense_01",
+          "managing-mischief",
+          "bgm_chill_01",
+          "silly-boy",
+          "bgm_chill_02",
+          "bgm_daydream_01",
+          "bgm_chill_03",
+          "happy-whistling-ukulele",
+          "bgm_chill_04"
+        ]
+      }
+    ]
+  }
+}

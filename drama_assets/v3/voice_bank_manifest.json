@@ -102,6 +102,21 @@
    ],
    "voice": "Fenrir"
   },
+  "0215919c41750447dddd": {
+   "character": "nicol",
+   "duration": 2.08,
+   "emotion": "happy",
+   "files": [
+    "ep01/line_9d9e931d9dc7f232.wav"
+   ],
+   "legacy_file": "line_9d9e931d9dc7f232.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, senyum dipaksa, canggung",
+   "text": "Ini senyum paling ramah gue, Om.",
+   "uses": [
+    "ep01#s3"
+   ],
+   "voice": "Algieba"
+  },
   "025d66b257008e3cad64": {
    "character": "karto",
    "duration": 4.94,
@@ -118,6 +133,21 @@
     "ep08#s4"
    ],
    "voice": "Rasalgethi"
+  },
+  "03081951c1edbe4f34e6": {
+   "character": "petugas",
+   "duration": 3.42,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_610863302658f533.wav"
+   ],
+   "legacy_file": "line_610863302658f533.wav",
+   "style": "tenang",
+   "text": "Ada tukang foto kilat di dekat sini. Bapak balik sebelum loket tutup.",
+   "uses": [
+    "ep01#s7"
+   ],
+   "voice": "Charon"
   },
   "03300c64767289009c33": {
    "character": "dewi",
@@ -425,6 +455,21 @@
    ],
    "voice": "Fenrir"
   },
+  "0e3dfd1fbc9a2bf0f1a9": {
+   "character": "nicol",
+   "duration": 2.56,
+   "emotion": "happy",
+   "files": [
+    "ep01/line_d97a122488d3eecf.wav"
+   ],
+   "legacy_file": "line_d97a122488d3eecf.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, tersenyum lega, hangat",
+   "text": "Yang penting baru. Kayak gue.",
+   "uses": [
+    "ep01#s3"
+   ],
+   "voice": "Algieba"
+  },
   "0f3b5ab759633b2d6b63": {
    "character": "karto",
    "duration": 5.55,
@@ -526,6 +571,21 @@
     "ep05#s1"
    ],
    "voice": "Fenrir"
+  },
+  "121b89a7c11569c2fbc5": {
+   "character": "nicol",
+   "duration": 2.4,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_50c6fd50526858f2.wav"
+   ],
+   "legacy_file": "line_50c6fd50526858f2.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, datar",
+   "text": "Makasih. Sangat membantu.",
+   "uses": [
+    "ep01#s1"
+   ],
+   "voice": "Algieba"
   },
   "126c0b317a4b20c0050e": {
    "character": "sumi",
@@ -645,6 +705,21 @@
     "ep09#s7"
    ],
    "voice": "Fenrir"
+  },
+  "177afa969ce7ba007ec2": {
+   "character": "udin",
+   "duration": 5.83,
+   "emotion": "happy",
+   "files": [
+    "ep01/line_3265df143571983b.wav"
+   ],
+   "legacy_file": "line_3265df143571983b.wav",
+   "style": "polos, lambat, suara berat",
+   "text": "Makanya Om Dedi yang nyewain, Bang. Kata Udin, pasti bisa.",
+   "uses": [
+    "ep01#s1"
+   ],
+   "voice": "Alnilam"
   },
   "17ec8131aeac226cc198": {
    "character": "darmi",
@@ -918,6 +993,21 @@
    ],
    "voice": "Fenrir"
   },
+  "1f6722bd4792cacf2d1d": {
+   "character": "petugas",
+   "duration": 5.24,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_678569df0a93676f.wav"
+   ],
+   "legacy_file": "line_678569df0a93676f.wav",
+   "style": "tegas, ramah",
+   "text": "Tapi pas fotonya harus yang baru. Empat kali enam, latar merah, enam lembar.",
+   "uses": [
+    "ep01#s7"
+   ],
+   "voice": "Charon"
+  },
   "200404d8116f17639cd0": {
    "character": "sumi",
    "duration": 5.24,
@@ -1020,6 +1110,21 @@
    ],
    "voice": "Rasalgethi"
   },
+  "22752eb916a87de60afc": {
+   "character": "nicol",
+   "duration": 1.25,
+   "emotion": "worried",
+   "files": [
+    "ep01/line_8a9d8bd351b7b8a0.wav"
+   ],
+   "legacy_file": "line_8a9d8bd351b7b8a0.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+   "text": "Jadi gimana, Om?",
+   "uses": [
+    "ep01#s3"
+   ],
+   "voice": "Algieba"
+  },
   "22859fc72c2ec145d599": {
    "character": "dewi",
    "duration": 4.46,
@@ -1036,6 +1141,36 @@
     "ep08#s7"
    ],
    "voice": "Laomedeia"
+  },
+  "231caee461b669c0a116": {
+   "character": "nicol",
+   "duration": 4.76,
+   "emotion": "worried",
+   "files": [
+    "ep01/line_400e378ac6a2f6ab.wav"
+   ],
+   "legacy_file": "line_400e378ac6a2f6ab.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+   "text": "Gue baca dulu. Dulu kalau lihat map setebal ini, gue biasanya kabur.",
+   "uses": [
+    "ep01#s1"
+   ],
+   "voice": "Algieba"
+  },
+  "23dff3cf1d8e8aa8fc2f": {
+   "character": "petugas",
+   "duration": 4.92,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_310bfe361e4b53f7.wav"
+   ],
+   "legacy_file": "line_310bfe361e4b53f7.wav",
+   "style": "profesional, hangat sedikit",
+   "text": "Catatannya bersih, Pak. Memang terkenal galak dulu, tapi tidak pernah ada perkara.",
+   "uses": [
+    "ep01#s7"
+   ],
+   "voice": "Charon"
   },
   "240b28fe6ddfed0a3f83": {
    "character": "darmi",
@@ -1121,6 +1256,21 @@
     "ep07#s5"
    ],
    "voice": "Fenrir"
+  },
+  "2789cfc5ad6c91dc2b49": {
+   "character": "nicol",
+   "duration": 2.82,
+   "emotion": "worried",
+   "files": [
+    "ep01/line_223c0507ac7b2c31.wav"
+   ],
+   "legacy_file": "line_223c0507ac7b2c31.wav",
+   "style": "nyeletuk lucu, datar",
+   "text": "Sangarnya pensiun. Muka gue belum.",
+   "uses": [
+    "ep01#s3"
+   ],
+   "voice": "Algieba"
   },
   "27ceb543c3bbeef9a3bc": {
    "character": "karto",
@@ -1513,6 +1663,21 @@
    ],
    "voice": "Laomedeia"
   },
+  "3505fbf8dfd3825d9c47": {
+   "character": "nicol",
+   "duration": 6.58,
+   "emotion": "sad",
+   "files": [
+    "ep01/line_f3a5f9ece6f81483.wav"
+   ],
+   "legacy_file": "line_f3a5f9ece6f81483.wav",
+   "style": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, narasi pelan, terharu",
+   "text": "Yang susah itu bukan bikin orang minggir. Yang susah itu berhenti bikin mereka harus minggir.",
+   "uses": [
+    "ep01#s6"
+   ],
+   "voice": "Algieba"
+  },
   "356b574935a08b29cb33": {
    "character": "bayu",
    "duration": 4.26,
@@ -1615,6 +1780,21 @@
    ],
    "voice": "Pulcherrima"
   },
+  "38f78f5ade8e965a1fb5": {
+   "character": "nicol",
+   "duration": 2.31,
+   "emotion": "worried",
+   "files": [
+    "ep01/line_0c68c610b2c4375f.wav"
+   ],
+   "legacy_file": "line_0c68c610b2c4375f.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, sopan, gugup",
+   "text": "Iya, Pak. Untuk daftar mitra ojol.",
+   "uses": [
+    "ep01#s5"
+   ],
+   "voice": "Algieba"
+  },
   "39ccce661559f76b24db": {
    "character": "bayu",
    "duration": 3.8,
@@ -1648,6 +1828,21 @@
     "ep07#s7"
    ],
    "voice": "Fenrir"
+  },
+  "3aeb4b25881def8ddfe2": {
+   "character": "nicol",
+   "duration": 2.15,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_7ebf25db615cce79.wav"
+   ],
+   "legacy_file": "line_7ebf25db615cce79.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, pelan",
+   "text": "Iya, Din. Jangan ke mana-mana.",
+   "uses": [
+    "ep01#s7"
+   ],
+   "voice": "Algieba"
   },
   "3ba22e4225458397b21f": {
    "character": "bayu",
@@ -1734,6 +1929,21 @@
    ],
    "voice": "Kore"
   },
+  "3e768a74ac760a5ae159": {
+   "character": "dedi",
+   "duration": 8.06,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_5de8a5b1f669d347.wav"
+   ],
+   "legacy_file": "line_5de8a5b1f669d347.wav",
+   "style": "jujur tapi sopan",
+   "text": "Gini, Nic. Gue percaya sama lo. Tapi mobil ini baru lunas, dan penumpang bisa pingsan lihat lo di kaca spion.",
+   "uses": [
+    "ep01#s3"
+   ],
+   "voice": "Enceladus"
+  },
   "3f3e8d62cb0efb65eda8": {
    "character": "dewi",
    "duration": 3.1,
@@ -1801,6 +2011,21 @@
     "ep13#s5"
    ],
    "voice": "Fenrir"
+  },
+  "4401f2bc4bb6f3ab3c98": {
+   "character": "nicol",
+   "duration": 2.3,
+   "emotion": "happy",
+   "files": [
+    "ep01/line_a5938c6c7d50beee.wav"
+   ],
+   "legacy_file": "line_a5938c6c7d50beee.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, mantap, tekad bulat",
+   "text": "Oke, Din. Gue ikut.",
+   "uses": [
+    "ep01#s1"
+   ],
+   "voice": "Algieba"
   },
   "443a11658218f4cd2214": {
    "character": "bayu",
@@ -1921,6 +2146,21 @@
    ],
    "voice": "Laomedeia"
   },
+  "483b315ca97db00c96df": {
+   "character": "nicol",
+   "duration": 2.95,
+   "emotion": "worried",
+   "files": [
+    "ep01/line_014dca5acbd1f7b2.wav"
+   ],
+   "legacy_file": "line_014dca5acbd1f7b2.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+   "text": "Rambutnya doang yang pergi, Pak. Mukanya tetap setia.",
+   "uses": [
+    "ep01#s5"
+   ],
+   "voice": "Algieba"
+  },
   "48586df67ea664d268f6": {
    "character": "bayu",
    "duration": 2.6,
@@ -1937,6 +2177,21 @@
     "ep07#s7"
    ],
    "voice": "Fenrir"
+  },
+  "4944e23021c235087af4": {
+   "character": "nicol",
+   "duration": 4.5,
+   "emotion": "sad",
+   "files": [
+    "ep01/line_46823cb0cd99fe83.wav"
+   ],
+   "legacy_file": "line_46823cb0cd99fe83.wav",
+   "style": "ironi, menghela napas",
+   "text": "Masalahnya, yang tobat cuma gue. Lamaran kerja gue belum.",
+   "uses": [
+    "ep01#s1"
+   ],
+   "voice": "Algieba"
   },
   "4b03525290d99ea5fd57": {
    "character": "dewi",
@@ -2056,6 +2311,36 @@
     "ep09#s5"
    ],
    "voice": "Laomedeia"
+  },
+  "4e0bf4eaf8739161576a": {
+   "character": "petugas",
+   "duration": 1.5,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_d623806226c3e587.wav"
+   ],
+   "legacy_file": "line_d623806226c3e587.wav",
+   "style": "profesional, tenang",
+   "text": "Ini atas nama Nicol?",
+   "uses": [
+    "ep01#s5"
+   ],
+   "voice": "Charon"
+  },
+  "4eaf17be683f54f3e7ca": {
+   "character": "petugas",
+   "duration": 3.95,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_9fa05c97df966d3f.wav"
+   ],
+   "legacy_file": "line_9fa05c97df966d3f.wav",
+   "style": "datar, menahan senyum",
+   "text": "Pak Nicol, di foto ini Bapak lagi senyum atau lagi marah?",
+   "uses": [
+    "ep01#s5"
+   ],
+   "voice": "Charon"
   },
   "4f6f5dad6282d65a58c4": {
    "character": "bayu",
@@ -2363,6 +2648,36 @@
    ],
    "voice": "Alnilam"
   },
+  "59f2bc2fd4a5db653584": {
+   "character": "petugas",
+   "duration": 4.51,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_3803c2f0e3bf32dc.wav"
+   ],
+   "legacy_file": "line_3803c2f0e3bf32dc.wav",
+   "style": "datar, menahan senyum",
+   "text": "Foto di KTP-nya tahun dua ribu lima belas. Ini masih orang yang sama?",
+   "uses": [
+    "ep01#s5"
+   ],
+   "voice": "Charon"
+  },
+  "5a057087c078a91d015f": {
+   "character": "nicol",
+   "duration": 3.41,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_f6e00b4d4355c33d.wav"
+   ],
+   "legacy_file": "line_f6e00b4d4355c33d.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+   "text": "Kepala gue lebih kinclong, Om. Tapi mobilnya bagus.",
+   "uses": [
+    "ep01#s3"
+   ],
+   "voice": "Algieba"
+  },
   "5a0f69db895d9386ab57": {
    "character": "sumi",
    "duration": 4.63,
@@ -2379,6 +2694,21 @@
     "ep06#s5"
    ],
    "voice": "Callirrhoe"
+  },
+  "5a3233d3c9c302f10f2d": {
+   "character": "sarah",
+   "duration": 7.13,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_1be6cc1754eb43e7.wav"
+   ],
+   "legacy_file": "line_1be6cc1754eb43e7.wav",
+   "style": "tegas, hangat",
+   "text": "Fotokopi sudah, formulir sudah. Yang belum cuma berangkat.",
+   "uses": [
+    "ep01#s1"
+   ],
+   "voice": "Despina"
   },
   "5a683c8bf551a6b6a037": {
    "character": "bayu",
@@ -2413,6 +2743,21 @@
     "ep12#s5"
    ],
    "voice": "Pulcherrima"
+  },
+  "5d8c74b8ebb1e20cd5eb": {
+   "character": "sarah",
+   "duration": 2.41,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_02a5ef8659fc6d4e.wav"
+   ],
+   "legacy_file": "line_02a5ef8659fc6d4e.wav",
+   "style": "tegas tapi hangat, menguatkan",
+   "text": "Mas udah beda dari dulu. Aku lihat sendiri, tiap hari.",
+   "uses": [
+    "ep01#s1"
+   ],
+   "voice": "Despina"
   },
   "5df0dbe41944a67bdaaa": {
    "character": "bayu",
@@ -2754,6 +3099,21 @@
    ],
    "voice": "Fenrir"
   },
+  "698e766a416d997f55f5": {
+   "character": "nicol",
+   "duration": 3.36,
+   "emotion": "sad",
+   "files": [
+    "ep01/line_412290037180850f.wav"
+   ],
+   "legacy_file": "line_412290037180850f.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, setengah bercanda, pahit",
+   "text": "Gue nggak punya mobil, Din. Punya gue cuma masa lalu.",
+   "uses": [
+    "ep01#s1"
+   ],
+   "voice": "Algieba"
+  },
   "6ad3c92522aed94a81c0": {
    "character": "bayu",
    "duration": 4.93,
@@ -2906,6 +3266,21 @@
     "ep06#s1"
    ],
    "voice": "Fenrir"
+  },
+  "70bff9b84e9001f2a420": {
+   "character": "dedi",
+   "duration": 3.3,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_8e86b8ec950c682e.wav"
+   ],
+   "legacy_file": "line_8e86b8ec950c682e.wav",
+   "style": "santai",
+   "text": "Coba lo senyum, Nic. Gue mau lihat ekspresi calon pengemudi.",
+   "uses": [
+    "ep01#s3"
+   ],
+   "voice": "Enceladus"
   },
   "712a6676da2c9a1e3c06": {
    "character": "bayu",
@@ -3077,6 +3452,21 @@
    ],
    "voice": "Fenrir"
   },
+  "78027af4a89e49f72715": {
+   "character": "udin",
+   "duration": 7.8,
+   "emotion": "happy",
+   "files": [
+    "ep01/line_8dcb82f8574e24c2.wav"
+   ],
+   "legacy_file": "line_8dcb82f8574e24c2.wav",
+   "style": "polos, lambat, suara berat, polos, girang",
+   "text": "Bang, Om Dedi udah nunggu di tempat cuci mobil. Katanya mobilnya baru dimandiin.",
+   "uses": [
+    "ep01#s1"
+   ],
+   "voice": "Alnilam"
+  },
   "7882c95f67ad7d965d8f": {
    "character": "bayu",
    "duration": 4.93,
@@ -3110,6 +3500,21 @@
     "ep07#s3"
    ],
    "voice": "Fenrir"
+  },
+  "78a4c80d625c5685f06c": {
+   "character": "nicol",
+   "duration": 3.27,
+   "emotion": "worried",
+   "files": [
+    "ep01/line_71f9224b017ad547.wav"
+   ],
+   "legacy_file": "line_71f9224b017ad547.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, bingung, gugup",
+   "text": "Enam lembar? Gue kira satu lembar aja, Pak.",
+   "uses": [
+    "ep01#s7"
+   ],
+   "voice": "Algieba"
   },
   "78ab79225c491cedc360": {
    "character": "udin",
@@ -3638,6 +4043,21 @@
    ],
    "voice": "Fenrir"
   },
+  "8d276568d0cb61eb0ca4": {
+   "character": "petugas",
+   "duration": 2.02,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_d490e3dfae2e1c91.wav"
+   ],
+   "legacy_file": "line_d490e3dfae2e1c91.wav",
+   "style": "tenang, melirik tato",
+   "text": "Baik. Saya cek catatannya sebentar.",
+   "uses": [
+    "ep01#s5"
+   ],
+   "voice": "Charon"
+  },
   "8d6b863e0579957c370d": {
    "character": "bayu",
    "duration": 3.88,
@@ -3722,6 +4142,21 @@
     "ep07#s1"
    ],
    "voice": "Rasalgethi"
+  },
+  "9073761408481a4a839a": {
+   "character": "burhan",
+   "duration": 4.58,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_22cdacf8b5eb1ced.wav"
+   ],
+   "legacy_file": "line_22cdacf8b5eb1ced.wav",
+   "style": "berat, ngantuk, ramah",
+   "text": "Nic, kopinya diminum. Mukamu tegang kayak mau sidang.",
+   "uses": [
+    "ep01#s9"
+   ],
+   "voice": "Schedar"
   },
   "90ade445fa5773f4397d": {
    "character": "bayu",
@@ -4301,6 +4736,21 @@
    ],
    "voice": "Fenrir"
   },
+  "a16aea103f6fd7eb86bb": {
+   "character": "nicol",
+   "duration": 7.09,
+   "emotion": "sad",
+   "files": [
+    "ep01/line_94a40bfe649bceb8.wav"
+   ],
+   "legacy_file": "line_94a40bfe649bceb8.wav",
+   "style": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, narasi pelan, melamun",
+   "text": "Dulu gue kira kalau semua orang takut, gue menang. Sampai gue sadar, orang juga jadi takut minta tolong.",
+   "uses": [
+    "ep01#s6"
+   ],
+   "voice": "Algieba"
+  },
   "a29ec8b26c6f71b5d919": {
    "character": "karto",
    "duration": 4.1,
@@ -4368,6 +4818,21 @@
     "ep12#s9"
    ],
    "voice": "Alnilam"
+  },
+  "a4bdfe48208cfb8eb817": {
+   "character": "nicol",
+   "duration": 6.59,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_902432f01f6a4b98.wav"
+   ],
+   "legacy_file": "line_902432f01f6a4b98.wav",
+   "style": "datar lucu, sedikit getir",
+   "text": "Kenalin, gue Nicol. Botak, bertato, mantan preman. Sekarang udah tobat.",
+   "uses": [
+    "ep01#s1"
+   ],
+   "voice": "Algieba"
   },
   "a732e0b70d2c76591490": {
    "character": "udin",
@@ -4691,6 +5156,21 @@
     "ep10#s1"
    ],
    "voice": "Pulcherrima"
+  },
+  "b01deafb9741138f2269": {
+   "character": "nicol",
+   "duration": 4.12,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_1798998465feced6.wav"
+   ],
+   "legacy_file": "line_1798998465feced6.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, tulus",
+   "text": "Bukan sidang, Pak. SKCK. Tinggal pas foto.",
+   "uses": [
+    "ep01#s9"
+   ],
+   "voice": "Algieba"
   },
   "b206f38cb57ab1034ed5": {
    "character": "bayu",
@@ -5083,6 +5563,21 @@
    ],
    "voice": "Algenib"
   },
+  "bc8b7557a477662bea27": {
+   "character": "nicol",
+   "duration": 1.86,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_64ac6e57131d2947.wav"
+   ],
+   "legacy_file": "line_64ac6e57131d2947.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, sopan",
+   "text": "Ada, Pak. Ini.",
+   "uses": [
+    "ep01#s5"
+   ],
+   "voice": "Algieba"
+  },
   "bed87e227c64dfa2148b": {
    "character": "dewi",
    "duration": 3.13,
@@ -5236,6 +5731,21 @@
    ],
    "voice": "Fenrir"
   },
+  "c54b766034b4fe1f5dc8": {
+   "character": "nicol",
+   "duration": 2.95,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_3e580e77ca386e49.wav"
+   ],
+   "legacy_file": "line_3e580e77ca386e49.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, merendah",
+   "text": "Makasih, Pak. Dulu gue cuma terkenal.",
+   "uses": [
+    "ep01#s7"
+   ],
+   "voice": "Algieba"
+  },
   "c5bf9b0071dc448684c6": {
    "character": "bayu",
    "duration": 5.35,
@@ -5286,6 +5796,21 @@
     "ep12#s9"
    ],
    "voice": "Fenrir"
+  },
+  "c762f72f2cfdf5dd1910": {
+   "character": "dedi",
+   "duration": 3.4,
+   "emotion": "shock",
+   "files": [
+    "ep01/line_56dacc79f37daf99.wav"
+   ],
+   "legacy_file": "line_56dacc79f37daf99.wav",
+   "style": "kaget lalu menahan tawa",
+   "text": "Udah, udah. Jangan senyum lagi. Gue masih mau punya warnet besok pagi.",
+   "uses": [
+    "ep01#s3"
+   ],
+   "voice": "Enceladus"
   },
   "c7ebdd371b44627f9e2d": {
    "character": "bayu",
@@ -5338,6 +5863,21 @@
    ],
    "voice": "Fenrir"
   },
+  "cbbd9e29df5ac47ab7a0": {
+   "character": "dedi",
+   "duration": 5.25,
+   "emotion": "happy",
+   "files": [
+    "ep01/line_29a33ba47068ba8f.wav"
+   ],
+   "legacy_file": "line_29a33ba47068ba8f.wav",
+   "style": "humoris, santai",
+   "text": "Nic! Udin! Sini, MPV-nya baru gue cuci. Kinclong kayak kepala lo.",
+   "uses": [
+    "ep01#s3"
+   ],
+   "voice": "Enceladus"
+  },
   "cbda5b071f364c618b16": {
    "character": "bayu",
    "duration": 5.12,
@@ -5354,6 +5894,21 @@
     "ep14#s1"
    ],
    "voice": "Fenrir"
+  },
+  "cc0b496702d327ef346e": {
+   "character": "nicol",
+   "duration": 1.64,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_3f1e37ef31df76a5.wav"
+   ],
+   "legacy_file": "line_3f1e37ef31df76a5.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+   "text": "Senyum, Pak. Gue serius.",
+   "uses": [
+    "ep01#s5"
+   ],
+   "voice": "Algieba"
   },
   "cc5d5770629b5484d561": {
    "character": "bayu",
@@ -5405,6 +5960,21 @@
     "ep12#s3"
    ],
    "voice": "Alnilam"
+  },
+  "cf26b2813baf362df59a": {
+   "character": "dedi",
+   "duration": 3.48,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_c3225a028ab15b78.wav"
+   ],
+   "legacy_file": "line_c3225a028ab15b78.wav",
+   "style": "santai",
+   "text": "Tuanya cuma di body, Nic. Rantainya baru.",
+   "uses": [
+    "ep01#s3"
+   ],
+   "voice": "Enceladus"
   },
   "cf726a4ede777a8bd596": {
    "character": "udin",
@@ -5491,6 +6061,36 @@
    ],
    "voice": "Fenrir"
   },
+  "d2b1579599b44f5656c3": {
+   "character": "dedi",
+   "duration": 5.92,
+   "emotion": "worried",
+   "files": [
+    "ep01/line_021658108a1bfd3b.wav"
+   ],
+   "legacy_file": "line_021658108a1bfd3b.wav",
+   "style": "santai, geli",
+   "text": "Nanti sore ambil sendiri di bengkel. Kalau rantainya bunyi, itu bukan hantu, itu tua.",
+   "uses": [
+    "ep01#s3"
+   ],
+   "voice": "Enceladus"
+  },
+  "d3a07d54f1ba2716fe9c": {
+   "character": "petugas",
+   "duration": 1.84,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_6fcba3d07fc963b8.wav"
+   ],
+   "legacy_file": "line_6fcba3d07fc963b8.wav",
+   "style": "profesional",
+   "text": "Boleh saya lihat berkas aslinya?",
+   "uses": [
+    "ep01#s5"
+   ],
+   "voice": "Charon"
+  },
   "d5526523b8134538e335": {
    "character": "bayu",
    "duration": 4.11,
@@ -5507,6 +6107,21 @@
     "ep13#s5"
    ],
    "voice": "Fenrir"
+  },
+  "d55ffbccbbe62d96c1c1": {
+   "character": "udin",
+   "duration": 2.38,
+   "emotion": "happy",
+   "files": [
+    "ep01/line_9c0cfb146f1d082f.wav"
+   ],
+   "legacy_file": "line_9c0cfb146f1d082f.wav",
+   "style": "polos, lambat, suara berat, girang",
+   "text": "Yes! Abang jadi driver!",
+   "uses": [
+    "ep01#s3"
+   ],
+   "voice": "Alnilam"
   },
   "d646f3918f36013cf8e6": {
    "character": "darmi",
@@ -5576,6 +6191,21 @@
    ],
    "voice": "Fenrir"
   },
+  "da51b6ef3b601ea8b2e3": {
+   "character": "nicol",
+   "duration": 1.5,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_8d82b7213f444c15.wav"
+   ],
+   "legacy_file": "line_8d82b7213f444c15.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, tulus",
+   "text": "Siap, Om. Makasih banyak.",
+   "uses": [
+    "ep01#s3"
+   ],
+   "voice": "Algieba"
+  },
   "daecf840bf382e2d7f40": {
    "character": "darmi",
    "duration": 5.34,
@@ -5626,6 +6256,21 @@
     "ep09#s3"
    ],
    "voice": "Rasalgethi"
+  },
+  "de95e74d757be629800b": {
+   "character": "nicol",
+   "duration": 2.82,
+   "emotion": "worried",
+   "files": [
+    "ep01/line_cf2109132ec9f2f4.wav"
+   ],
+   "legacy_file": "line_cf2109132ec9f2f4.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, ragu",
+   "text": "Gue ambil dulu pas foto yang di rumah, Pak. Kayaknya ada.",
+   "uses": [
+    "ep01#s7"
+   ],
+   "voice": "Algieba"
   },
   "df7d5f90f40a1c590343": {
    "character": "bayu",
@@ -5746,6 +6391,21 @@
    ],
    "voice": "Fenrir"
   },
+  "e3a1e9d84403235fb3db": {
+   "character": "nicol",
+   "duration": 4.24,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_86fe99fd935856d1.wav"
+   ],
+   "legacy_file": "line_86fe99fd935856d1.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, tulus, lega",
+   "text": "Motor juga kendaraan, Om. Yang penting halal jalannya.",
+   "uses": [
+    "ep01#s3"
+   ],
+   "voice": "Algieba"
+  },
   "e42378e3ee978123a5f1": {
    "character": "suzuki",
    "duration": 3.9,
@@ -5762,6 +6422,36 @@
     "ep13#s5"
    ],
    "voice": "Sadachbia"
+  },
+  "e4f55d37721c4fa455ee": {
+   "character": "udin",
+   "duration": 4.38,
+   "emotion": "worried",
+   "files": [
+    "ep01/line_e023fea8712280f1.wav"
+   ],
+   "legacy_file": "line_e023fea8712280f1.wav",
+   "style": "polos, lambat, suara berat",
+   "text": "Udin laper, Bang. Udin nunggu di warkop Mbak Tari, ya?",
+   "uses": [
+    "ep01#s7"
+   ],
+   "voice": "Alnilam"
+  },
+  "e524e3ca1baecc1f2b71": {
+   "character": "udin",
+   "duration": 6.66,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_ab0500a45c0ca940.wav"
+   ],
+   "legacy_file": "line_ab0500a45c0ca940.wav",
+   "style": "polos, lambat, suara berat",
+   "text": "Sekarang juga bisa mundur, Bang. Tapi nanti antre lagi dari belakang.",
+   "uses": [
+    "ep01#s1"
+   ],
+   "voice": "Alnilam"
   },
   "e53d357adb1967729dbb": {
    "character": "ningsih",
@@ -6052,6 +6742,21 @@
    ],
    "voice": "Pulcherrima"
   },
+  "f16f1d559a20d155cfca": {
+   "character": "nicol",
+   "duration": 4.79,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_d08afeceeeec59cd.wav"
+   ],
+   "legacy_file": "line_d08afeceeeec59cd.wav",
+   "style": "pelan, tekad tenang, sedikit senyum",
+   "text": "Dulu gue nyari ribut. Mulai besok, gue nyari alamat.",
+   "uses": [
+    "ep01#s9"
+   ],
+   "voice": "Algieba"
+  },
   "f1b3574b8e50120f8177": {
    "character": "darmi",
    "duration": 3.71,
@@ -6171,6 +6876,21 @@
    ],
    "voice": "Pulcherrima"
   },
+  "f53e98ddd48f93618dbb": {
+   "character": "dedi",
+   "duration": 5.64,
+   "emotion": "normal",
+   "files": [
+    "ep01/line_835dce631ea19ade.wav"
+   ],
+   "legacy_file": "line_835dce631ea19ade.wav",
+   "style": "",
+   "text": "Motor dulu. Revo tua gue di bengkel sebelah, tinggal servis rantai sama rem. Sore ini jadi.",
+   "uses": [
+    "ep01#s3"
+   ],
+   "voice": "Enceladus"
+  },
   "f5a7ea9c5ab5541efb6f": {
    "character": "suzuki",
    "duration": 4.57,
@@ -6238,6 +6958,21 @@
     "ep03#s3"
    ],
    "voice": "Fenrir"
+  },
+  "f7471924fa6333b1701b": {
+   "character": "nicol",
+   "duration": 6.66,
+   "emotion": "worried",
+   "files": [
+    "ep01/line_f13db8779cfa413f.wav"
+   ],
+   "legacy_file": "line_f13db8779cfa413f.wav",
+   "style": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup",
+   "text": "Mobil beneran. Jangan gugup, Nic. Kali ini lo nggak bawa kepalan, cuma bawa map.",
+   "uses": [
+    "ep01#s1"
+   ],
+   "voice": "Algieba"
   },
   "f7c1822bb63e905e0dfe": {
    "character": "udin",

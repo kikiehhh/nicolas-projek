@@ -1,6 +1,6 @@
 {
   "id": "ep01",
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "MOTOR DULU, MOBIL NANTI",
   "yt_title": "Mantan Preman Mau Pinjam Mobil, Malah Dikasih Motor Butut. Tapi Dia Bilang Makasih",
@@ -118,7 +118,7 @@
           "text": "Gue baca dulu. Dulu kalau lihat map setebal ini, gue biasanya kabur.",
           "emo": "worried",
           "gesture": "scratch_r",
-          "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -216,7 +216,8 @@
           "exit": false,
           "inner": true
         }
-      ]
+      ],
+      "music": "bgm_tense_01"
     },
     {
       "kind": "silent",
@@ -231,32 +232,34 @@
       "steps": [
         {
           "do": "walk",
-          "who": "udin",
-          "to": "center",
           "dur": 1.8,
-          "emo": "normal"
+          "who": "udin",
+          "emo": "normal",
+          "to": "right"
         },
         {
           "do": "walk",
-          "who": "nicol",
-          "to": "right",
           "dur": 1.6,
-          "emo": "normal"
+          "who": "nicol",
+          "emo": "normal",
+          "to": "left"
         },
         {
           "do": "react",
+          "dur": 1.4,
           "who": "nicol",
           "emo": "worried",
-          "dur": 1.4,
           "gesture": "think_r"
         },
         {
           "do": "caption",
-          "text": "UDIN PEGANG PETA. TERBALIK.",
           "dur": 2.4,
-          "sfx": "pop"
+          "emo": "normal",
+          "sfx": "pop",
+          "text": "UDIN PEGANG PETA. TERBALIK."
         }
-      ]
+      ],
+      "music": "managing-mischief"
     },
     {
       "set": "cuci_mobil",
@@ -431,7 +434,8 @@
           "enter": false,
           "exit": false
         }
-      ]
+      ],
+      "music": "bgm_chill_01"
     },
     {
       "kind": "silent",
@@ -446,32 +450,34 @@
       "steps": [
         {
           "do": "caption",
-          "text": "SIANG: UDIN MENEMANI NICOL KE POLRES",
           "dur": 2.4,
-          "sfx": ""
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "SIANG: UDIN MENEMANI NICOL KE POLRES"
         },
         {
           "do": "walk",
-          "who": "udin",
-          "to": "center",
           "dur": 1.8,
-          "emo": "normal"
+          "who": "udin",
+          "emo": "normal",
+          "to": "right"
         },
         {
           "do": "walk",
-          "who": "nicol",
-          "to": "right",
           "dur": 1.6,
-          "emo": "normal"
+          "who": "nicol",
+          "emo": "normal",
+          "to": "left"
         },
         {
           "do": "react",
+          "dur": 1.4,
           "who": "nicol",
           "emo": "worried",
-          "dur": 1.4,
           "gesture": "think_r"
         }
-      ]
+      ],
+      "music": "silly-boy"
     },
     {
       "set": "polres_skck",
@@ -583,7 +589,8 @@
             }
           ]
         }
-      ]
+      ],
+      "music": "bgm_chill_02"
     },
     {
       "set": "bengkel",
@@ -598,7 +605,7 @@
           "text": "Dulu gue kira kalau semua orang takut, gue menang. Sampai gue sadar, orang juga jadi takut minta tolong.",
           "emo": "sad",
           "gesture": "think_r",
-          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, narasi pelan, melamun",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, narasi pelan, melamun",
           "sfx": "",
           "enter": false,
           "exit": false,
@@ -632,7 +639,8 @@
           "dur": 1.6,
           "gesture": "clasp"
         }
-      ]
+      ],
+      "music": "bgm_daydream_01"
     },
     {
       "set": "polres_skck",
@@ -724,7 +732,8 @@
           "enter": false,
           "exit": false
         }
-      ]
+      ],
+      "music": "bgm_chill_03"
     },
     {
       "kind": "silent",
@@ -738,37 +747,34 @@
       "steps": [
         {
           "do": "walk",
-          "who": "nicol",
-          "to": "center",
           "dur": 2.0,
-          "emo": "normal"
+          "who": "nicol",
+          "emo": "normal",
+          "to": "center"
         },
         {
           "do": "caption",
-          "text": "UDIN MENGHILANG DI JALAN. NICOL: LAH.",
           "dur": 2.4,
-          "sfx": "pop"
+          "emo": "normal",
+          "sfx": "pop",
+          "text": "UDIN MENGHILANG DI JALAN. NICOL: LAH."
         },
         {
           "do": "react",
+          "dur": 1.6,
           "who": "nicol",
           "emo": "worried",
-          "dur": 1.6,
           "gesture": "think_r"
         },
         {
           "do": "caption",
-          "text": "SISA SIANG ITU: ANGKOT GOYANG, RUMAH SAKIT, HANTU... LIHAT BAYU VLOG EPS 15 SAMPAI 19",
           "dur": 3.4,
-          "sfx": "ding"
-        },
-        {
-          "do": "caption",
-          "text": "MOTORNYA JADI SORE ITU. NICOL AMBIL, DAN MALAM ITU DIA LANGSUNG DIPAKAI.",
-          "dur": 3.0,
-          "sfx": "sting"
+          "emo": "normal",
+          "sfx": "ding",
+          "text": "SISA SIANG ITU: ANGKOT GOYANG, RUMAH..."
         }
-      ]
+      ],
+      "music": "happy-whistling-ukulele"
     },
     {
       "set": "pos_perbatasan",
@@ -830,12 +836,16 @@
           ],
           "inner": true
         }
-      ]
+      ],
+      "music": "bgm_chill_04"
     }
   ],
   "subs_after": 0,
   "written_wita": "2026-12-09 22:30",
   "source_id": "nc01",
   "voice_missing": 0,
-  "voice_low_asr": []
+  "voice_low_asr": [],
+  "held_reasons": [
+    "(b) (b) udin is standing on unwalkable ground in jalan (x=-25,y=1000) for 0.2s at 78.2s"
+  ]
 }
