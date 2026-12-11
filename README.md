@@ -34,6 +34,9 @@ catch-up · `30 9` 17:30 & `30 15` 23:30 produksi. Satu episode + satu Short per
 Satpam (`satpam.yml`, tiap 10 menit) menghidupkan rantai produksi; tidak pernah mengunggah.
 
 ## Aturan seri
+
+* **Musik latar wajib.** Mulai Eps. 3, musik latar wajib mengikuti situasi tiap adegan. Isi `score_mood` sesuai emosi utama, misalnya comedy untuk kelucuan, tense untuk ketegangan, action untuk kejar-kejaran, sad untuk kesedihan, romantic untuk momen romantis dan chill untuk suasana santai. Gunakan musik yang diizinkan, haluskan pergantian suasana dan turunkan volume saat dialog atau suara batin Nicol.
+* Saat review, dengarkan hasil akhir lewat speaker HP. Pastikan musik terdengar, perpindahan suasana sesuai aksi, dan ucapan tetap jelas.
 * Penomoran mulai lagi dari **Eps. 1** (t872u). Eps. 1 lama (dihapus pemilik) dan draf nd02 lama
   (https://youtu.be/6vrd8FbDebw, privat) tidak dihitung dan tidak pernah disentuh.
 * **Eps. 1 tayang setelah Bayu ep21 (arc rumah sakit) tayang** — `start_after` di config; gerbang hilang sendiri
