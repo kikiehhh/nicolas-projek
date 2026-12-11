@@ -1,0 +1,41 @@
+{
+  "episodes": [
+    {
+      "id": "ep01",
+      "title": "Mantan Preman Mau Pinjam Mobil, Malah Dikasih Motor Butut. Tapi Dia Bilang Makasih",
+      "status": "ready",
+      "cast": [
+        "nicol",
+        "sarah",
+        "udin",
+        "dedi",
+        "petugas",
+        "burhan"
+      ],
+      "sets": [
+        "ruang_tamu",
+        "jalan",
+        "cuci_mobil",
+        "jalan",
+        "polres_skck",
+        "bengkel",
+        "polres_skck",
+        "pos_perbatasan",
+        "pos_perbatasan"
+      ],
+      "summary": "Hari yang sama dengan Uji Nyali RS (Bayu Vlog ep.15-19), sebelum siang. Nicol dan Udin menemui Om Dedi yang tadinya menjanjikan mobil; melihat muka sangar Nicol, Om Dedi hanya meminjamkan motor Revo tua (servis selesai sore itu). Di polres, petugas melirik tato, catatan bersih, tapi pas foto harus baru dan enam lembar; Nicol pulang mengambil foto, Udin menunggu di warkop Mbak Tari karena lapar.",
+      "cliffhanger": "Nicol menuju pos perbatasan; sisa siang itu terjadi di cerita Bayu (Uji Nyali RS).",
+      "facts": [
+        "Nicol dan Sarah baru pindah ke kontrakan Blok A nomor tujuh Komplek Diamond.",
+        "Om Dedi hanya meminjamkan motor Revo tua (servis kilat, selesai sore itu); tidak ada mobil.",
+        "SKCK Nicol: catatan bersih, tinggal pas foto baru (enam lembar, latar merah)."
+      ],
+      "arc": {
+        "id": "arc_nicol1",
+        "title": "Jalan Baru Nicol",
+        "total": 4,
+        "index": 1
+      }
+    }
+  ]
+}
