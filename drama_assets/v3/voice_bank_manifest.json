@@ -198,6 +198,21 @@
    ],
    "voice": "Laomedeia"
   },
+  "0365ed5bea20700c0075": {
+   "character": "bambang",
+   "duration": 7.0,
+   "emotion": "normal",
+   "files": [
+    "ep03/line_7fa9d2c42e296427.wav"
+   ],
+   "legacy_file": "line_7fa9d2c42e296427.wav",
+   "style": "berwibawa",
+   "text": "Setelah rapat darurat, warga memutuskan: Pak Nicol boleh narik di perbatasan, dengan tiga syarat.",
+   "uses": [
+    "ep03#s9"
+   ],
+   "voice": "Charon"
+  },
   "03ae84c71adb540c6373": {
    "character": "darmi",
    "duration": 4.8,
@@ -214,6 +229,36 @@
     "ep04#s1"
    ],
    "voice": "Pulcherrima"
+  },
+  "045dfe13fd3ed396c3ef": {
+   "character": "darmi",
+   "duration": 3.83,
+   "emotion": "angry",
+   "files": [
+    "ep03/line_cdddccdb0ff8a433.wav"
+   ],
+   "legacy_file": "line_cdddccdb0ff8a433.wav",
+   "style": "",
+   "text": "Keamanan kok tangannya bertato api? Aku curiga, Pak RT!",
+   "uses": [
+    "ep03#s3"
+   ],
+   "voice": "Pulcherrima"
+  },
+  "05a7c2ff349f4ac35fb2": {
+   "character": "nicol",
+   "duration": 4.09,
+   "emotion": "worried",
+   "files": [
+    "ep03/line_b79e485d5752e512.wav"
+   ],
+   "legacy_file": "line_b79e485d5752e512.wav",
+   "style": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, datar lucu",
+   "text": "Keamanan buat siapa, Nic? Buat dompet orang.",
+   "uses": [
+    "ep03#s3"
+   ],
+   "voice": "Algieba"
   },
   "05d52068290beed78c95": {
    "character": "bayu",
@@ -483,6 +528,21 @@
    ],
    "voice": "Fenrir"
   },
+  "0ce64744c6300e0504b5": {
+   "character": "darmi",
+   "duration": 2.78,
+   "emotion": "normal",
+   "files": [
+    "ep03/line_a5696cdc57dfdcb2.wav"
+   ],
+   "legacy_file": "line_a5696cdc57dfdcb2.wav",
+   "style": "galak lucu",
+   "text": "Satu, jangan senyum di dekat es lilin.",
+   "uses": [
+    "ep03#s9"
+   ],
+   "voice": "Pulcherrima"
+  },
   "0cffea6d1d55c0ac70df": {
    "character": "bayu",
    "duration": 3.35,
@@ -631,6 +691,21 @@
     "ep01#s1"
    ],
    "voice": "Algieba"
+  },
+  "1259bec4ffbf5b82f801": {
+   "character": "bambang",
+   "duration": 2.28,
+   "emotion": "normal",
+   "files": [
+    "ep03/line_5997a8196093c5de.wav"
+   ],
+   "legacy_file": "line_5997a8196093c5de.wav",
+   "style": "",
+   "text": "Dua, klakson sekali saja.",
+   "uses": [
+    "ep03#s9"
+   ],
+   "voice": "Charon"
   },
   "126c0b317a4b20c0050e": {
    "character": "sumi",
@@ -985,6 +1060,21 @@
    ],
    "voice": "Puck"
   },
+  "1c8d2fc7c1ba5f840627": {
+   "character": "bambang",
+   "duration": 3.16,
+   "emotion": "normal",
+   "files": [
+    "ep03/line_ad81c57b548d373f.wav"
+   ],
+   "legacy_file": "line_ad81c57b548d373f.wav",
+   "style": "tegas, sopan",
+   "text": "Nicol, kita tanya baik-baik. Dulu kamu kerja apa?",
+   "uses": [
+    "ep03#s3"
+   ],
+   "voice": "Charon"
+  },
   "1d3f0c079e1b73ff8992": {
    "character": "bayu",
    "duration": 3.38,
@@ -1202,6 +1292,21 @@
    ],
    "voice": "Laomedeia"
   },
+  "22a78144113f786bf896": {
+   "character": "bambang",
+   "duration": 0.69,
+   "emotion": "normal",
+   "files": [
+    "ep03/line_69fdb8ec18963e3a.wav"
+   ],
+   "legacy_file": "line_69fdb8ec18963e3a.wav",
+   "style": "",
+   "text": "Setuju.",
+   "uses": [
+    "ep03#s9"
+   ],
+   "voice": "Charon"
+  },
   "23dff3cf1d8e8aa8fc2f": {
    "character": "petugas",
    "duration": 4.92,
@@ -1400,6 +1505,21 @@
    ],
    "voice": "Rasalgethi"
   },
+  "2b69953f72379f7f06e9": {
+   "character": "burhan",
+   "duration": 3.17,
+   "emotion": "normal",
+   "files": [
+    "ep03/line_1e778b95bd530905.wav"
+   ],
+   "legacy_file": "line_1e778b95bd530905.wav",
+   "style": "ngantuk, datar",
+   "text": "Bu Darmi, itu panas matahari.",
+   "uses": [
+    "ep03#s2"
+   ],
+   "voice": "Schedar"
+  },
   "2c4449f075f50131dd0d": {
    "character": "bayu",
    "duration": 4.8,
@@ -1484,6 +1604,21 @@
     "ep09#s3"
    ],
    "voice": "Pulcherrima"
+  },
+  "2dff8aa3bf525095e3ef": {
+   "character": "nicol",
+   "duration": 3.63,
+   "emotion": "sad",
+   "files": [
+    "ep03/line_8f373b0f4cb37b0e.wav"
+   ],
+   "legacy_file": "line_8f373b0f4cb37b0e.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, tulus",
+   "text": "Itu tato kenangan, Bu. Gue udah tobat, euy.",
+   "uses": [
+    "ep03#s3"
+   ],
+   "voice": "Algieba"
   },
   "2e2c5ddc6f0d280b443e": {
    "character": "rara",
@@ -2445,6 +2580,21 @@
    ],
    "voice": "Fenrir"
   },
+  "4e00d6ee33bb4bc45591": {
+   "character": "nicol",
+   "duration": 6.29,
+   "emotion": "worried",
+   "files": [
+    "ep03/line_ac1dfe2d92061697.wav"
+   ],
+   "legacy_file": "line_ac1dfe2d92061697.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, pelan, menahan panik",
+   "text": "Din, diem dulu. Sebelum lo bikin gue masuk penjara beneran.",
+   "uses": [
+    "ep03#s5"
+   ],
+   "voice": "Algieba"
+  },
   "4e0755952d9326500200": {
    "character": "dewi",
    "duration": 3.5,
@@ -2709,6 +2859,21 @@
    ],
    "voice": "Algieba"
   },
+  "57bb183c6854159504c9": {
+   "character": "nicol",
+   "duration": 7.52,
+   "emotion": "worried",
+   "files": [
+    "ep03/line_2870f1bf74922318.wav"
+   ],
+   "legacy_file": "line_2870f1bf74922318.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, napas tersengal",
+   "text": "Cil... balikin... amplopnya... gue nggak kuat lari lagi, bro.",
+   "uses": [
+    "ep03#s8"
+   ],
+   "voice": "Algieba"
+  },
   "57d37991dda20b765141": {
    "character": "bayu",
    "duration": 3.97,
@@ -2725,6 +2890,21 @@
     "ep11#s2"
    ],
    "voice": "Fenrir"
+  },
+  "57da903fa4891b7a022b": {
+   "character": "darmi",
+   "duration": 6.68,
+   "emotion": "angry",
+   "files": [
+    "ep03/line_c902f5055206161c.wav"
+   ],
+   "legacy_file": "line_c902f5055206161c.wav",
+   "style": "galak medok Jawa",
+   "text": "Preman, Pak RT! Aku lihat sendiri. Mukanya itu lho, bikin es lilin Pak Karto meleleh!",
+   "uses": [
+    "ep03#s2"
+   ],
+   "voice": "Pulcherrima"
   },
   "5818ba47734d41c24b50": {
    "character": "bayu",
@@ -2938,6 +3118,21 @@
     "ep01#s1"
    ],
    "voice": "Despina"
+  },
+  "5d9760c2ba011a4762bd": {
+   "character": "nicol",
+   "duration": 3.48,
+   "emotion": "worried",
+   "files": [
+    "ep03/line_cef231d84792fcd9.wav"
+   ],
+   "legacy_file": "line_cef231d84792fcd9.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, sopan, gugup",
+   "text": "Keamanan, Pak RT. Keamanan terminal, dulu.",
+   "uses": [
+    "ep03#s3"
+   ],
+   "voice": "Algieba"
   },
   "5df0dbe41944a67bdaaa": {
    "character": "bayu",
@@ -3192,6 +3387,21 @@
    ],
    "voice": "Laomedeia"
   },
+  "65714f9157d2adb68e99": {
+   "character": "nicol",
+   "duration": 5.14,
+   "emotion": "worried",
+   "files": [
+    "ep03/line_c63c43741dd8da3b.wav"
+   ],
+   "legacy_file": "line_c63c43741dd8da3b.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, napas tersengal, lucu",
+   "text": "Ucil... balikin... atau gue... ngomel sampai pagi.",
+   "uses": [
+    "ep03#s8"
+   ],
+   "voice": "Algieba"
+  },
   "65aaca06f5822d69dc6d": {
    "character": "sarah",
    "duration": 3.27,
@@ -3291,6 +3501,21 @@
     "ep03#s6"
    ],
    "voice": "Pulcherrima"
+  },
+  "6812f13d1b2563792070": {
+   "character": "bambang",
+   "duration": 5.67,
+   "emotion": "worried",
+   "files": [
+    "ep03/line_cdbf38fabf61b034.wav"
+   ],
+   "legacy_file": "line_cdbf38fabf61b034.wav",
+   "style": "serius, berwibawa",
+   "text": "Bapak Ibu, rapat dadakan. Ada laporan: ojol bertato mangkal di perbatasan.",
+   "uses": [
+    "ep03#s2"
+   ],
+   "voice": "Charon"
   },
   "68e4518b0d00cc1e07eb": {
    "character": "bayu",
@@ -4120,6 +4345,21 @@
    ],
    "voice": "Fenrir"
   },
+  "8236af05f4a1604759a2": {
+   "character": "nicol",
+   "duration": 6.0,
+   "emotion": "sad",
+   "files": [
+    "ep03/line_7980b190be2b9b91.wav"
+   ],
+   "legacy_file": "line_7980b190be2b9b91.wav",
+   "style": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, pelan",
+   "text": "Dulu gue nggak pernah minta izin buat apa pun. Sekarang minta izin buat narik. Aneh, tapi enak.",
+   "uses": [
+    "ep03#s3"
+   ],
+   "voice": "Algieba"
+  },
   "827b5369f8acda0f2d77": {
    "character": "karto",
    "duration": 4.1,
@@ -4341,6 +4581,21 @@
    ],
    "voice": "Pulcherrima"
   },
+  "8b3b3cfd81203384f714": {
+   "character": "burhan",
+   "duration": 4.79,
+   "emotion": "normal",
+   "files": [
+    "ep03/line_7ce0dca44e0a0a3b.wav"
+   ],
+   "legacy_file": "line_7ce0dca44e0a0a3b.wav",
+   "style": "ngantuk",
+   "text": "Siap, Pak. Tapi dia lagi narik. Aku tunggu sambil ngantuk.",
+   "uses": [
+    "ep03#s2"
+   ],
+   "voice": "Schedar"
+  },
   "8b8b9bf507fc2739439c": {
    "character": "bayu",
    "duration": 4.38,
@@ -4372,6 +4627,21 @@
     "ep01#s5"
    ],
    "voice": "Charon"
+  },
+  "8d2d383bbfb7bb6102ce": {
+   "character": "nicol",
+   "duration": 4.33,
+   "emotion": "happy",
+   "files": [
+    "ep03/line_5d48887fcd206736.wav"
+   ],
+   "legacy_file": "line_5d48887fcd206736.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, lega, lucu",
+   "text": "Tiga, bayarnya bintang lima. Santai.",
+   "uses": [
+    "ep03#s9"
+   ],
+   "voice": "Algieba"
   },
   "8d6b863e0579957c370d": {
    "character": "bayu",
@@ -4553,6 +4823,21 @@
     "ep10#s7"
    ],
    "voice": "Fenrir"
+  },
+  "9213c044b4f103c45cf0": {
+   "character": "nicol",
+   "duration": 2.96,
+   "emotion": "worried",
+   "files": [
+    "ep03/line_d64064f6235188bd.wav"
+   ],
+   "legacy_file": "line_d64064f6235188bd.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, heran, bingung",
+   "text": "Siapa tuh, ngomong sendirian sama HP?",
+   "uses": [
+    "ep03#s10"
+   ],
+   "voice": "Algieba"
   },
   "9369284b4ed11d191d46": {
    "character": "dewi",
@@ -5311,6 +5596,21 @@
    ],
    "voice": "Rasalgethi"
   },
+  "ab043ebf68d328eee21a": {
+   "character": "bambang",
+   "duration": 2.4,
+   "emotion": "worried",
+   "files": [
+    "ep03/line_888f5f100f25dfbf.wav"
+   ],
+   "legacy_file": "line_888f5f100f25dfbf.wav",
+   "style": "tegas",
+   "text": "Pak Burhan, tolong panggil yang bersangkutan, ya.",
+   "uses": [
+    "ep03#s2"
+   ],
+   "voice": "Charon"
+  },
   "ab3076cab62193e71471": {
    "character": "ujang",
    "duration": 3.83,
@@ -5696,6 +5996,21 @@
    ],
    "voice": "Fenrir"
   },
+  "b458cea82e9c8748cdac": {
+   "character": "nicol",
+   "duration": 2.32,
+   "emotion": "worried",
+   "files": [
+    "ep03/line_54384c9c8645ffc6.wav"
+   ],
+   "legacy_file": "line_54384c9c8645ffc6.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, setengah bercanda, waspada",
+   "text": "Asal gue nggak ikut ke-rekam.",
+   "uses": [
+    "ep03#s10"
+   ],
+   "voice": "Algieba"
+  },
   "b4fbcc42287bfd5b6251": {
    "character": "harjo",
    "duration": 4.7,
@@ -5882,6 +6197,21 @@
     "ep05#s8"
    ],
    "voice": "Iapetus"
+  },
+  "b924412fe3167ab60942": {
+   "character": "darmi",
+   "duration": 3.19,
+   "emotion": "angry",
+   "files": [
+    "ep03/line_7012714006cfc300.wav"
+   ],
+   "legacy_file": "line_7012714006cfc300.wav",
+   "style": "galak tegas",
+   "text": "Kami butuh bukti, Pak Nicol. Bukan cerita.",
+   "uses": [
+    "ep03#s5"
+   ],
+   "voice": "Pulcherrima"
   },
   "b98851957710ad697a69": {
    "character": "bayu",
@@ -6245,6 +6575,21 @@
    ],
    "voice": "Laomedeia"
   },
+  "c6a7bdf342f4ad04c867": {
+   "character": "bambang",
+   "duration": 3.16,
+   "emotion": "normal",
+   "files": [
+    "ep03/line_80423039db724984.wav"
+   ],
+   "legacy_file": "line_80423039db724984.wav",
+   "style": "tegas",
+   "text": "Boleh. Tapi kalau ada yang ngeluh, kamu berhenti narik.",
+   "uses": [
+    "ep03#s3"
+   ],
+   "voice": "Charon"
+  },
   "c6b0f93c8d1476ecd1c7": {
    "character": "nicol",
    "duration": 3.73,
@@ -6487,6 +6832,21 @@
     "ep13#s7"
    ],
    "voice": "Alnilam"
+  },
+  "d0a4398b6256e649f905": {
+   "character": "bambang",
+   "duration": 3.4,
+   "emotion": "normal",
+   "files": [
+    "ep03/line_d40eab189fe2d2a5.wav"
+   ],
+   "legacy_file": "line_d40eab189fe2d2a5.wav",
+   "style": "tegas, sabar",
+   "text": "Bu Darmi, tenang dulu. Kita dengerin dulu dari orangnya.",
+   "uses": [
+    "ep03#s2"
+   ],
+   "voice": "Charon"
   },
   "d0c0096917f44bc9d747": {
    "character": "dewi",
@@ -7080,6 +7440,21 @@
    ],
    "voice": "Kore"
   },
+  "e8cc9b9ff9f537bb23ec": {
+   "character": "darmi",
+   "duration": 2.12,
+   "emotion": "angry",
+   "files": [
+    "ep03/line_e45557794e5987aa.wav"
+   ],
+   "legacy_file": "line_e45557794e5987aa.wav",
+   "style": "",
+   "text": "Tobat kok tampangnya masih lembur?",
+   "uses": [
+    "ep03#s3"
+   ],
+   "voice": "Pulcherrima"
+  },
   "e9ee0808078aaa67a616": {
    "character": "bayu",
    "duration": 2.06,
@@ -7128,6 +7503,21 @@
    "text": "Bayu! Uang kos nunggak dua bulan, kerjaanmu cuma teriak depan kamera terus!",
    "uses": [
     "ep10#s1"
+   ],
+   "voice": "Pulcherrima"
+  },
+  "eb9edbdaebf705f2ce8b": {
+   "character": "darmi",
+   "duration": 4.35,
+   "emotion": "angry",
+   "files": [
+    "ep03/line_fbcff5dfe7da280f.wav"
+   ],
+   "legacy_file": "line_fbcff5dfe7da280f.wav",
+   "style": "galak medok",
+   "text": "Sabar-sabar! Es lilin aku udah dua kali meleleh minggu ini!",
+   "uses": [
+    "ep03#s2"
    ],
    "voice": "Pulcherrima"
   },
@@ -7608,6 +7998,21 @@
    ],
    "voice": "Alnilam"
   },
+  "f8782a425c426006422b": {
+   "character": "nicol",
+   "duration": 5.58,
+   "emotion": "normal",
+   "files": [
+    "ep03/line_97702b586b998228.wav"
+   ],
+   "legacy_file": "line_97702b586b998228.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, tulus, tegas",
+   "text": "Kasih gue waktu seminggu, Bu. Antar belanjaan, antar anak sekolah. Gue buktiin.",
+   "uses": [
+    "ep03#s3"
+   ],
+   "voice": "Algieba"
+  },
   "f94976d02d203ad266ce": {
    "character": "bayu",
    "duration": 2.97,
@@ -7757,6 +8162,21 @@
    ],
    "voice": "Algieba"
   },
+  "fd862571ce9b6bc2d556": {
+   "character": "darmi",
+   "duration": 1.88,
+   "emotion": "shock",
+   "files": [
+    "ep03/line_bb706ade12190cf6.wav"
+   ],
+   "legacy_file": "line_bb706ade12190cf6.wav",
+   "style": "galak",
+   "text": "Tuh kan, dulu malak!",
+   "uses": [
+    "ep03#s5"
+   ],
+   "voice": "Pulcherrima"
+  },
   "fe6f950f39c198289caa": {
    "character": "bayu",
    "duration": 4.14,
@@ -7807,6 +8227,21 @@
     "ep12#s7"
    ],
    "voice": "Alnilam"
+  },
+  "ffd41933d7f2c2f1ab53": {
+   "character": "nicol",
+   "duration": 5.64,
+   "emotion": "worried",
+   "files": [
+    "ep03/line_62e547af9c1faf37.wav"
+   ],
+   "legacy_file": "line_62e547af9c1faf37.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, napas tersengal, lucu",
+   "text": "Dulu gue nggak pernah lari. Orang yang lari ke gue, tau.",
+   "uses": [
+    "ep03#s8"
+   ],
+   "voice": "Algieba"
   }
  },
  "key": "sha1('vb1|cid|voice|normtext|style')[:20]",

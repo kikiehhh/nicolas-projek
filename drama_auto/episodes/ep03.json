@@ -730,6 +730,6 @@
   "_ingest_fixes": [
     "scene 7 set jalan->gang: the chase runs OUT of the street (scene 6) and ends in the alley; same set would be running in place (t874u run gate)"
   ],
-  "voice_missing": 14,
+  "voice_missing": 13,
   "voice_low_asr": []
 }
