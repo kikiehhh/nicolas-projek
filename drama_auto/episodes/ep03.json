@@ -427,7 +427,8 @@
       "card": "",
       "cast": [
         "sumi",
-        "ucil"
+        "ucil",
+        "nicol"
       ],
       "lines": [
         {
@@ -487,12 +488,20 @@
               "dur": 1.6,
               "emo": "strain",
               "direction": "left",
-              "distance": 2400.0
+              "distance": 2400,
+              "with": [
+                "nicol"
+              ]
             }
           ]
         }
       ],
-      "music": "bgm_tense_03"
+      "music": "bgm_tense_03",
+      "pos": {
+        "ucil": 420,
+        "nicol": 1040,
+        "sumi": 1630
+      }
     },
     {
       "kind": "silent",
@@ -507,28 +516,21 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "pop",
           "text": "UCIL KABUR BAWA AMPLOP!"
         },
         {
           "do": "run",
-          "dur": 2.0,
+          "dur": 2.4,
           "who": "ucil",
           "emo": "strain",
           "direction": "left",
           "distance": 1920,
-          "with": []
-        },
-        {
-          "do": "run",
-          "dur": 2.4,
-          "who": "nicol",
-          "emo": "strain",
-          "direction": "left",
-          "distance": 1920,
-          "with": []
+          "with": [
+            "nicol"
+          ]
         },
         {
           "do": "caption",
