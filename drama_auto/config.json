@@ -191,6 +191,7 @@
   "lead_character": "nicol",
   "_auto_write_help": "Gunakan naskah yang tersedia dulu; lanjutkan dengan penulis otomatis saat naskah berikutnya belum tersedia.",
   "start_after": {
+    "exempt": ["ep02"],
     "repo": "kikiehhh/bayu-projek",
     "episode": "ep21",
     "lead_hours": 6
