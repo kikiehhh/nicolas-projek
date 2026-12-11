@@ -1,14 +1,14 @@
 {
   "line_cdbf38fabf61b034.wav": {
-    "sha": "128a4da2247aa5f5",
+    "sha": "66a90927920f6323",
     "ok": true,
-    "score": 0.84,
+    "score": 1.0,
     "cid": "bambang"
   },
   "line_888f5f100f25dfbf.wav": {
-    "sha": "9018a4f2a772bb01",
+    "sha": "2214f99d35a7f05f",
     "ok": true,
-    "score": 0.85,
+    "score": 0.79,
     "cid": "bambang"
   },
   "line_d40eab189fe2d2a5.wav": {
@@ -246,7 +246,7 @@
     "cid": "ucil"
   },
   "line_ffc4af1d41f6894a.wav": {
-    "sha": "033977ffb917327b",
+    "sha": "c5cb5206194e608b",
     "ok": true,
     "score": 0.89,
     "cid": "ucil"

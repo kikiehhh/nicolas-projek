@@ -277,6 +277,35 @@
             "monstera"
           ]
         ]
+      },
+      {
+        "epid": "ep03",
+        "used": [
+          [
+            "rumput",
+            "rumput"
+          ],
+          [
+            "rumput",
+            "semak"
+          ],
+          [
+            "tanaman_pot",
+            "puring"
+          ],
+          [
+            "burung",
+            "gagak"
+          ],
+          [
+            "tanaman_pot",
+            "pucuk_merah"
+          ],
+          [
+            "kucing",
+            "oren"
+          ]
+        ]
       }
     ]
   }
