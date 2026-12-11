@@ -1,16 +1,16 @@
 {
   "id": "ep02",
-  "status": "ready",
+  "status": "draft",
   "final": false,
-  "title": "ORDER PERTAMA: UDIN LAGI",
-  "yt_title": "Order Pertama Nicol Ternyata Udin, Tujuannya Bandara",
-  "thumb_text": "ORDER PERTAMA: UDIN!",
-  "description": "Hari pertama narik pakai Revo pinjaman. Order pertama Nicol sudah pasti Udin, lengkap dengan tujuan bandara karena dia pencet yang paling atas. Penumpang sungguhan pertamanya Bu Ningsih, yang penasaran dengan pekerjaan lama Nicol. Gosip pun berangkat dari pasar.",
+  "title": "PENUMPANG PERTAMA NICOL: ALLYSS",
+  "yt_title": "Allyss Minta Sepi, Kok Malah Dia yang Banyak Tanya?",
+  "thumb_text": "KATANYA MAU DIAM?",
+  "description": "Penumpang pertama Nicol adalah Allyss, sepupu Iqbal yang juga tinggal di Komplek Diamond. Dia minta perjalanan yang tenang. Begitu Nicol menyebut bilik foto baru di Blok C, pertanyaannya mengalir terus. Setelah itu, giliran Bu Ningsih naik ke pasar.",
   "tags": [
     "nicol",
     "komplek diamond",
     "ojol",
-    "udin",
+    "allyss",
     "bu ningsih",
     "kartun lucu",
     "animasi indonesia",
@@ -18,17 +18,17 @@
   ],
   "end_question": "ORDER PERTAMAMU DULU APA?",
   "recap": "MOTOR NICOL SIAP, TAPI NYALINYA BELUM",
-  "summary": "Sehari setelah malam rumah sakit (Nicol sudah pegang motor Revo pinjaman dari Om Dedi). Motor siap. Order pertama Nicol adalah Udin yang salah memilih tujuan (bandara); lalu Bu Ningsih jadi penumpang sungguhan pertama ke pasar dan bertanya soal pekerjaan lama Nicol. Bu Sumi mendengar dan gosip 'mantan preman jadi ojol' mulai menyebar.",
+  "summary": "Allyss, warga Komplek Diamond dan sepupu Iqbal, jadi penumpang pertama Nicol. Ia awalnya ingin diam, lalu penasaran dengan bilik foto baru di Blok C. Setelah mengantar Allyss, Nicol mengantar Bu Ningsih ke pasar. Bu Sumi mulai menyebarkan gosip tentang masa lalu Nicol.",
   "cliffhanger": "Gosip sudah sampai pos perbatasan.",
   "facts": [
-    "Order pertama Nicol: Udin (tujuan bandara, salah pencet).",
-    "Penumpang sungguhan pertama: Bu Ningsih ke pasar, bintang empat.",
+    "Allyss, sepupu Iqbal dari arc 2 Bayu Vlog, tinggal di Komplek Diamond dan menjadi penumpang pertama Nicol.",
+    "Allyss memberi lima bintang. Penumpang kedua, Bu Ningsih, memberi empat bintang.",
     "Bu Sumi mulai menyebar gosip mantan preman jadi ojol."
   ],
   "memory": [
     {
       "who": "nicol",
-      "remembers": "Order pertama Udin, penumpang pertama Bu Ningsih, bintang empat."
+      "remembers": "Penumpang pertamaku Allyss, sepupu Iqbal. Katanya mau diam, tapi langsung penasaran soal bilik foto."
     },
     {
       "who": "sumi",
@@ -39,23 +39,33 @@
     {
       "a": "nicol",
       "b": "ningsih",
-      "note": "penumpang pertama"
+      "note": "penumpang kedua"
     },
     {
       "a": "nicol",
       "b": "sumi",
       "note": "sumber gosip tentang Nicol"
+    },
+    {
+      "a": "allyss",
+      "b": "iqbal",
+      "note": "sepupu, sesama warga Komplek Diamond"
+    },
+    {
+      "a": "allyss",
+      "b": "nicol",
+      "note": "penumpang pertama Nicol"
     }
   ],
   "events": [
-    "Nicol mulai narik.",
+    "Nicol mengantar Allyss, penumpang pertamanya, ke Blok C.",
     "Gosip mantan preman menyebar."
   ],
   "short": {
-    "scene": 2,
-    "from_line": 0,
-    "to_line": 4,
-    "hook": "UDIN PESAN OJOL KE BANDARA"
+    "scene": 3,
+    "from_line": 3,
+    "to_line": 7,
+    "hook": "KATANYA NGGAK MAU NGOBROL?"
   },
   "live_viewers": [],
   "arc": {
@@ -236,7 +246,7 @@
           "dur": 2.6,
           "emo": "normal",
           "sfx": "sting",
-          "text": "KATA APLIKASI: TUJUAN KURANG MASUK AKAL"
+          "text": "ORDER PERTAMA MASUK. JANGAN GROGI."
         }
       ],
       "music": "busybody",
@@ -252,88 +262,88 @@
     {
       "set": "warung",
       "time": "day",
-      "card": "TITIK JEMPUT: WARUNG...",
+      "card": "DI WARUNG KOMPLEK DIAMOND...",
       "cast": [
         "nicol",
-        "udin"
+        "allyss"
       ],
       "lines": [
         {
           "who": "nicol",
-          "text": "Udin! Gue udah nyampe. Titik jemputnya bener, kan?",
+          "text": "Mbak Allyss? Yang pesan ke Blok C, ya?",
           "emo": "normal",
           "gesture": "explain",
-          "dir": "tenang, pelan, suara rendah berat, santai, sopan",
+          "dir": "suara rendah khas Nicol, santai, sopan, agak gugup",
           "sfx": "",
           "enter": true,
           "exit": false
         },
         {
-          "who": "udin",
-          "text": "Udin mau. Udin jadi penumpang pertama.",
-          "emo": "happy",
-          "gesture": "fist_up",
-          "dir": "polos, lambat, suara berat, yakin, polos",
+          "who": "allyss",
+          "text": "Iya, Bang. Kalau bisa, nanti nggak usah ngobrol, ya.",
+          "emo": "smug",
+          "gesture": "idle",
+          "dir": "suara lembut, pelan dan jernih, cuek, sopan, jeda setelah Bang",
           "sfx": "",
           "enter": false,
           "exit": false
         },
         {
           "who": "nicol",
-          "text": "Iya, lo yang pertama. Naik, Din. Mau ke mana, bro?",
+          "text": "Siap. Eh, lo sepupunya Iqbal, kan?",
           "emo": "normal",
           "gesture": "idle",
-          "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+          "dir": "suara rendah khas Nicol, santai, baru ingat",
           "sfx": "",
           "enter": false,
           "exit": false
         },
         {
-          "who": "udin",
-          "text": "Ke bandara, Bang.",
+          "who": "allyss",
+          "text": "Iya. Rumahku juga di Komplek Diamond. Kenapa?",
           "emo": "normal",
-          "gesture": "explain",
-          "dir": "polos, lambat, suara berat, polos, lambat",
+          "gesture": "idle",
+          "dir": "suara lembut, pelan dan jernih, singkat, sedikit heran",
           "sfx": "",
           "enter": false,
           "exit": false
         },
         {
           "who": "nicol",
-          "text": "Bandara jauh, Din. Empat puluh kilo. Gue baru sehari megang motor.",
+          "text": "Kemarin dia bilang ada bilik foto baru dekat warung Blok C.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara rendah khas Nicol, santai, sambil mengingat",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "allyss",
+          "text": "Bentar. Baru? Yang bisa cetak foto kayak stiker itu?",
           "emo": "shock",
-          "gesture": "shock",
-          "dir": "tenang, pelan, suara rendah berat, santai, kaget",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "udin",
-          "text": "Tapi itu tujuan paling atas di aplikasi, Bang. Udin kira itu rekomendasi.",
-          "emo": "normal",
-          "gesture": "explain",
-          "dir": "polos, lambat, suara berat, polos",
+          "gesture": "clasp",
+          "dir": "suara lembut, pelan dan jernih, mendadak penasaran, nada naik tipis",
           "sfx": "",
           "enter": false,
           "exit": false
         },
         {
           "who": "nicol",
-          "text": "Biarin aja. Dia yang bawa gue ke sini.",
-          "emo": "happy",
+          "text": "Lho, katanya nggak mau ngobrol?",
+          "emo": "smug",
           "gesture": "idle",
-          "dir": "tenang, pelan, suara rendah berat, santai, lembut, bersyukur",
+          "dir": "suara rendah khas Nicol, santai, menahan tawa",
           "sfx": "",
           "enter": false,
           "exit": false
         },
         {
-          "who": "nicol",
-          "text": "Kita muter kompleks aja. Tujuan warung sebelah, lewat jalan jauh.",
-          "emo": "normal",
-          "gesture": "point_r",
-          "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+          "who": "allyss",
+          "text": "Aku berubah pikiran. Kita lewat situ, ya?",
+          "emo": "happy",
+          "gesture": "explain",
+          "dir": "suara lembut, pelan dan jernih, tersenyum kecil, antusias",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -344,71 +354,68 @@
     {
       "set": "jalan",
       "time": "day",
-      "card": "NICOL DAN UDIN KELILING KOMPLEKS...",
+      "card": "MENUJU BLOK C...",
       "cast": [
         "nicol",
-        "udin"
+        "allyss"
       ],
       "lines": [
         {
-          "who": "udin",
-          "text": "Bang, kecepatannya kok sama kayak orang jalan kaki?",
+          "who": "allyss",
+          "text": "Bisa pilih bingkai sendiri? Terus, kalau fotonya jelek, bisa ulang?",
           "emo": "normal",
-          "gesture": "explain",
-          "dir": "polos, lambat, suara berat, polos",
+          "gesture": "idle",
+          "dir": "suara lembut, pelan dan jernih, penasaran, dua pertanyaan beruntun",
           "sfx": "",
           "enter": false,
           "exit": false
         },
         {
           "who": "nicol",
-          "text": "Ini bukan jalan kaki, Din. Ini namanya hati-hati. Santai weh.",
+          "text": "Gue baru tahu ada biliknya. Belum sempat masuk.",
           "emo": "normal",
-          "gesture": "explain",
-          "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+          "gesture": "idle",
+          "dir": "suara rendah khas Nicol, santai, jujur, geli",
           "sfx": "",
           "enter": false,
-          "exit": false,
-          "beat": "joke"
+          "exit": false
         },
         {
-          "who": "udin",
-          "text": "Bintang lima, Bang. Atau lima belas. Udin lupa maksimalnya.",
+          "who": "allyss",
+          "text": "Kalau gitu kita coba. Abang kan belum punya foto sama penumpang pertama.",
           "emo": "happy",
-          "gesture": "both_out",
-          "dir": "polos, lambat, suara berat, polos, girang",
+          "gesture": "idle",
+          "dir": "suara lembut, pelan dan jernih, hangat, sedikit malu",
           "sfx": "",
           "enter": false,
           "exit": false
         },
         {
           "who": "nicol",
-          "text": "Order pertama gratis, penumpangnya satu, tujuannya salah. Tapi aneh, gue bangga.",
-          "emo": "happy",
-          "gesture": "clasp",
-          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup",
+          "text": "Kok tahu lo penumpang pertama gue?",
+          "emo": "shock",
+          "gesture": "idle",
+          "dir": "suara rendah khas Nicol, santai, kaget kecil",
           "sfx": "",
           "enter": false,
-          "exit": false,
-          "inner": true
+          "exit": false
         },
         {
-          "who": "nicol",
-          "text": "Dulu gue nolong dia tanpa mikir. Sekarang dia yang bantuin gue.",
-          "emo": "sad",
-          "gesture": "clasp",
-          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, reflektif, haru",
+          "who": "allyss",
+          "text": "Tadi sebelum aku naik, Abang bilang ke motor, akhirnya kita laku.",
+          "emo": "smug",
+          "gesture": "idle",
+          "dir": "suara lembut, pelan dan jernih, bercanda pelan, beri jeda sebelum akhirnya kita laku",
           "sfx": "",
           "enter": false,
-          "exit": false,
-          "inner": true
+          "exit": false
         }
       ],
       "ride": {
         "vehicle": "matic_ojol_polos",
         "riders": {
           "pengemudi": "nicol",
-          "boncengan": "udin"
+          "boncengan": "allyss"
         },
         "speed": 190,
         "ppc": 3.15
@@ -418,7 +425,7 @@
     {
       "set": "warung",
       "time": "day",
-      "card": "TITIK JEMPUT KEDUA: WARUNG BU NINGSIH...",
+      "card": "SETELAH ALLYSS TURUN DI BLOK C...",
       "cast": [
         "ningsih",
         "nicol"
@@ -638,7 +645,7 @@
         },
         {
           "who": "nicol",
-          "text": "Empat dari Bu Ningsih. Lima dari Udin, sambil minta diskon.",
+          "text": "Lima dari Allyss, empat dari Bu Ningsih. Lumayan, Sar.",
           "emo": "happy",
           "gesture": "explain",
           "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
@@ -678,7 +685,7 @@
         },
         {
           "who": "nicol",
-          "text": "Sar, tadi Udin nanya, bintang lima apa lima belas. Dia belum ngerti.",
+          "text": "Allyss tadi minta gue diem. Eh, sepanjang jalan malah dia yang nanya.",
           "emo": "normal",
           "gesture": "explain",
           "dir": "tenang, pelan, suara rendah berat, santai, pelan, geli",
@@ -689,7 +696,7 @@
         },
         {
           "who": "sarah",
-          "text": "Yang penting Udin tidur nyenyak. Mas juga harus tidur.",
+          "text": "Terus, Mas jawab nggak?",
           "emo": "normal",
           "gesture": "explain",
           "dir": "hangat",
@@ -699,7 +706,7 @@
         },
         {
           "who": "nicol",
-          "text": "Iya, besok narik lagi. Dan gue janji, nggak senyum ke penumpang.",
+          "text": "Gue jawab. Takut kalau diem, bintangnya ikut sepi.",
           "emo": "normal",
           "gesture": "idle",
           "dir": "tenang, pelan, suara rendah berat, santai, pelan, tekad",
@@ -739,7 +746,5 @@
   "subs_after": 0,
   "written_wita": "2026-12-09 22:30",
   "source_id": "nc02",
-  "voice_missing": 0,
-  "voice_low_asr": [],
   "thumb_layout": 2
 }
