@@ -1,14 +1,20 @@
 {
   "videos": [
     {
+      "episode_id": "ep01",
+      "video_id": "mQhufqqKCz0",
+      "url": "https://www.youtube.com/watch?v=mQhufqqKCz0",
+      "title": "Udin Ajak Mantan Preman | Komplek Diamond Eps. 1",
+      "published_wita": "2026-12-06"
+    },
+    {
       "episode_id": "ep02",
-      "video_id": "Oi7HoqdPZ2E",
-      "url": "https://youtu.be/Oi7HoqdPZ2E",
-      "title": "Order Pertama Nicol Ternyata Udin, Tujuannya Bandara | Kisah Nicol Eps. 2",
-      "published_wita": "2026-12-11 18:58",
-      "thumbnail": "ok",
-      "playlist": "PLPKNKzYTglAs"
+      "video_id": "qmVzL9wm_QE",
+      "url": "https://www.youtube.com/watch?v=qmVzL9wm_QE",
+      "title": "Allyss Minta Sepi, Kok Malah Dia yang Banyak Tanya? | Kisah Nicol Eps. 2",
+      "published_wita": "2026-12-11",
+      "playlist": "Kisah Nicol"
     }
   ],
-  "_note": "Kisah Nicol mulai dari Eps. 1 (t872u). Eps. 1 lama (dihapus pemilik) dan draf nd02 tidak dihitung."
+  "_note": "Sinkron dengan YouTube Studio Pararel Story. Tanggal tanpa jam untuk rilis manual. Video Udin ep02 yang ditarik tidak dihitung."
 }
