@@ -250,5 +250,107 @@
     "ok": true,
     "score": 0.95,
     "cid": "sumi"
+  },
+  "line_a77b5efe2f5be194.wav": {
+    "sha": "d735cfca3e1c1698",
+    "ok": true,
+    "score": 0.69,
+    "cid": "sarah"
+  },
+  "line_a2ac33bb470c7062.wav": {
+    "sha": "9b9e5b4161979b49",
+    "ok": true,
+    "score": 0.88,
+    "cid": "nicol"
+  },
+  "line_ccebb2787dd1a095.wav": {
+    "sha": "28cb44a862cd53bf",
+    "ok": true,
+    "score": 0.76,
+    "cid": "nicol"
+  },
+  "line_ee4ce5512e567ef9.wav": {
+    "sha": "0c49fbf5e218962a",
+    "ok": true,
+    "score": 0.91,
+    "cid": "nicol"
+  },
+  "line_3749352bbd0382a1.wav": {
+    "sha": "0b2e60833da77b7a",
+    "ok": true,
+    "score": 0.63,
+    "cid": "nicol"
+  },
+  "line_db73ba7b0a8188bd.wav": {
+    "sha": "335b57bd458efe10",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_aed1e342f8600b43.wav": {
+    "sha": "ac16b1325c48cc60",
+    "ok": true,
+    "score": 0.82,
+    "cid": "nicol"
+  },
+  "line_853004a966de4938.wav": {
+    "sha": "c90a8a4104721753",
+    "ok": true,
+    "score": 0.79,
+    "cid": "nicol"
+  },
+  "line_4e7b465be8760887.wav": {
+    "sha": "a52a78bf95a56014",
+    "ok": true,
+    "score": 0.92,
+    "cid": "nicol"
+  },
+  "line_823c06effdbbacec.wav": {
+    "sha": "6fa9ca27f8ba0682",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_527a9e396ea49ab6.wav": {
+    "sha": "f27cbca2e7894858",
+    "ok": true,
+    "score": 0.79,
+    "cid": "allyss"
+  },
+  "line_4ba82557751b2c40.wav": {
+    "sha": "f6a0b3bfd2a8cb01",
+    "ok": true,
+    "score": 1.0,
+    "cid": "allyss"
+  },
+  "line_7412d9ef272d278c.wav": {
+    "sha": "d3320f6a84a0fbef",
+    "ok": true,
+    "score": 0.89,
+    "cid": "allyss"
+  },
+  "line_468c8ad6700a14a8.wav": {
+    "sha": "8fc62a81036dac02",
+    "ok": true,
+    "score": 1.0,
+    "cid": "allyss"
+  },
+  "line_21a184c52c477998.wav": {
+    "sha": "24b5371be5adf82d",
+    "ok": true,
+    "score": 1.0,
+    "cid": "allyss"
+  },
+  "line_972e8821ac033c95.wav": {
+    "sha": "a9f16cdc26fbd109",
+    "ok": true,
+    "score": 1.0,
+    "cid": "allyss"
+  },
+  "line_8ac1a7bad60723d3.wav": {
+    "sha": "f5133cf5b9176fc6",
+    "ok": true,
+    "score": 1.0,
+    "cid": "allyss"
   }
 }
