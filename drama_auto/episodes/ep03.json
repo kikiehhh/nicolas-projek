@@ -1,733 +1,735 @@
 {
- "id": "ep03",
- "status": "script",
- "final": false,
- "title": "WARGA RESAH, OJOL BERTATO DIPANGGIL",
- "yt_title": "Ojol Bertato Diinterogasi Pak RT dan Bu Darmi. Pembelaan Udin Malah Bikin Makin Salah Paham",
- "thumb_text": "DIINTEROGASI PAK RT!",
- "description": "Gosip Bu Sumi bikin warga resah. Pak RT dan Bu Darmi memanggil Nicol ke pos perbatasan. Udin membela, tapi malah memperkeruh. Sampai amplop arisan Bu Sumi dibawa kabur Ucil dan Nicol berlari mengejarnya.",
- "tags": [
-  "nicol",
-  "komplek diamond",
-  "pak rt",
-  "bu darmi",
-  "ucil",
-  "udin",
-  "ojol",
-  "kartun lucu",
-  "pararel story"
- ],
- "end_question": "PERNAH DICURIGAI PADAHAL NGGAK SALAH?",
- "recap": "GOSIP BU SUMI SAMPAI KE POS PERBATASAN",
- "summary": "Pak RT Bambang, Bu Darmi, dan Pak Burhan mengadakan sidang kecil soal ojol bertato. Udin membela tapi memperburuk. Ucil mengambil amplop arisan Bu Sumi sebagai uji coba; Nicol mengejar dengan ngos-ngosan (tidak senyum, tidak sangar), Ucil sendiri bersaksi bahwa Nicol bukan preman. Warga memberi izin narik dengan tiga syarat.",
- "cliffhanger": "Bayu merekam semuanya.",
- "facts": [
-  "Warga memberi syarat: jangan senyum dekat es lilin, klakson sekali, bayar pakai bintang lima.",
-  "Ucil bersaksi Nicol cuma ngos-ngosan saat mengejar."
- ],
- "memory": [
-  {
-   "who": "ucil",
-   "remembers": "Menguji Nicol dengan amplop arisan; Nicol tidak marah."
-  },
-  {
-   "who": "bambang",
-   "remembers": "Memberi izin narik tiga syarat."
-  }
- ],
- "relations": [
-  {
-   "a": "nicol",
-   "b": "darmi",
-   "note": "awalnya curiga, mulai percaya"
-  }
- ],
- "events": [
-  "Warga resmi mengizinkan Nicol mangkal."
- ],
- "short": {
-  "scene": 2,
-  "from_line": 0,
-  "to_line": 4,
-  "hook": "UDIN MEMBELA, MALAH MAKIN PARAH"
- },
- "live_viewers": [],
- "arc": {
-  "id": "arc_nicol1",
-  "title": "Jalan Baru Nicol",
-  "total": 4,
-  "index": 3
- },
- "author": "owner arc (t868u, Loki v1 plan t861u-t863u)",
- "cold_open": true,
- "scenes": [
-  {
-   "kind": "silent",
-   "set": "pos_perbatasan",
-   "time": "day",
-   "mood": "fun",
-   "card": "PAGI, KOMPLEK DIAMOND...",
-   "cast": [
-    "darmi",
-    "burhan",
-    "bambang"
-   ],
-   "steps": [
-    {
-     "do": "react",
-     "who": "darmi",
-     "emo": "angry",
-     "dur": 1.4,
-     "gesture": "point_r"
-    },
-    {
-     "do": "caption",
-     "text": "GOSIP BU SUMI BERANTAI DARI WARUNG KE WARUNG",
-     "dur": 2.8,
-     "sfx": "whoosh"
-    },
-    {
-     "do": "react",
-     "who": "burhan",
-     "emo": "normal",
-     "dur": 1.6,
-     "gesture": "cross"
-    },
-    {
-     "do": "react",
-     "who": "bambang",
-     "emo": "worried",
-     "dur": 1.4,
-     "gesture": "scratch_r"
-    }
-   ]
-  },
-  {
-   "set": "pos_perbatasan",
-   "time": "day",
-   "card": "POS PERBATASAN, WARGA BERKUMPUL...",
-   "cast": [
-    "bambang",
-    "darmi",
-    "burhan"
-   ],
-   "lines": [
-    {
-     "who": "bambang",
-     "text": "Bapak Ibu, rapat dadakan. Ada laporan: ojol bertato mangkal di perbatasan.",
-     "emo": "worried",
-     "gesture": "explain",
-     "dir": "serius, berwibawa",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "darmi",
-     "text": "Preman, Pak RT! Aku lihat sendiri. Mukanya itu lho, bikin es lilin Pak Karto meleleh!",
-     "emo": "angry",
-     "gesture": "point_r",
-     "dir": "galak medok Jawa",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "burhan",
-     "text": "Bu Darmi, itu panas matahari.",
-     "emo": "normal",
-     "gesture": "shrug",
-     "dir": "ngantuk, datar",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "beat": "joke"
-    },
-    {
-     "who": "bambang",
-     "text": "Pak Burhan, tolong panggil yang bersangkutan, ya.",
-     "emo": "worried",
-     "gesture": "explain",
-     "dir": "tegas",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "burhan",
-     "text": "Siap, Pak. Tapi dia lagi narik. Aku tunggu sambil ngantuk.",
-     "emo": "normal",
-     "gesture": "idle",
-     "dir": "ngantuk",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "bambang",
-     "text": "Bu Darmi, tenang dulu. Kita dengerin dulu dari orangnya.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "tegas, sabar",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "darmi",
-     "text": "Sabar-sabar! Es lilin aku udah dua kali meleleh minggu ini!",
-     "emo": "angry",
-     "gesture": "akimbo",
-     "dir": "galak medok",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    }
-   ]
-  },
-  {
-   "set": "pos_perbatasan",
-   "time": "day",
-   "card": "",
-   "cast": [
-    "bambang",
-    "darmi",
-    "nicol"
-   ],
-   "lines": [
-    {
-     "who": "bambang",
-     "text": "Nicol, kita tanya baik-baik. Dulu kamu kerja apa?",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "tegas, sopan",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Keamanan, Pak RT. Keamanan terminal, dulu.",
-     "emo": "worried",
-     "gesture": "scratch_r",
-     "dir": "tenang, pelan, suara rendah berat, santai, sopan, gugup",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Keamanan buat siapa, Nic? Buat dompet orang.",
-     "emo": "worried",
-     "gesture": "think_r",
-     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, datar lucu",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "inner": true
-    },
-    {
-     "who": "darmi",
-     "text": "Keamanan kok tangannya bertato api? Aku curiga, Pak RT!",
-     "emo": "angry",
-     "gesture": "point_r",
-     "dir": "",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Itu tato kenangan, Bu. Gue udah tobat, euy.",
-     "emo": "sad",
-     "gesture": "clasp",
-     "dir": "tenang, pelan, suara rendah berat, santai, tulus",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "darmi",
-     "text": "Tobat kok tampangnya masih lembur?",
-     "emo": "angry",
-     "gesture": "akimbo",
-     "dir": "",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "beat": "joke"
-    },
-    {
-     "who": "nicol",
-     "text": "Kasih gue waktu seminggu, Bu. Antar belanjaan, antar anak sekolah. Gue buktiin.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "tenang, pelan, suara rendah berat, santai, tulus, tegas",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "bambang",
-     "text": "Boleh. Tapi kalau ada yang ngeluh, kamu berhenti narik.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "tegas",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Siap, Pak RT. Gue terima.",
-     "emo": "normal",
-     "gesture": "idle",
-     "dir": "tenang, pelan, suara rendah berat, santai, tulus",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Dulu gue nggak pernah minta izin buat apa pun. Sekarang minta izin buat narik. Aneh, tapi enak.",
-     "emo": "sad",
-     "gesture": "think_r",
-     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, pelan",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "inner": true
-    }
-   ]
-  },
-  {
-   "kind": "silent",
-   "set": "pos_perbatasan",
-   "time": "day",
-   "mood": "fun",
-   "card": "",
-   "cast": [
-    "udin",
-    "darmi",
-    "nicol"
-   ],
-   "steps": [
-    {
-     "do": "walk",
-     "who": "udin",
-     "to": "center",
-     "dur": 1.6,
-     "emo": "normal"
-    },
-    {
-     "do": "react",
-     "who": "darmi",
-     "emo": "shock",
-     "dur": 1.4,
-     "gesture": "shock",
-     "sfx": "boing"
-    },
-    {
-     "do": "caption",
-     "text": "UDIN TERLAMBAT. TAPI SEMANGAT.",
-     "dur": 2.4,
-     "sfx": "pop"
-    },
-    {
-     "do": "react",
-     "who": "nicol",
-     "emo": "worried",
-     "dur": 1.4,
-     "gesture": "scratch_r"
-    }
-   ]
-  },
-  {
-   "set": "pos_perbatasan",
-   "time": "day",
-   "card": "",
-   "cast": [
-    "udin",
-    "darmi",
-    "nicol"
-   ],
-   "lines": [
-    {
-     "who": "udin",
-     "text": "Pak RT, Bu Darmi, Bang Nicol itu baik! Dulu dia ngembaliin HP Udin padahal bisa malak!",
-     "emo": "happy",
-     "gesture": "both_out",
-     "dir": "polos, lambat, suara berat, polos, semangat",
-     "sfx": "",
-     "enter": true,
-     "exit": false
-    },
-    {
-     "who": "darmi",
-     "text": "Tuh kan, dulu malak!",
-     "emo": "shock",
-     "gesture": "point_r",
-     "dir": "galak",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "udin",
-     "text": "Bukan, Bu! Sekarang cuma malak senyum!",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "polos, lambat, suara berat, polos",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "udin",
-     "text": "Abang preman paling baik yang Udin kenal.",
-     "emo": "happy",
-     "gesture": "clasp",
-     "dir": "polos, lambat, suara berat, tulus",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Din, diem dulu. Sebelum lo bikin gue masuk penjara beneran.",
-     "emo": "worried",
-     "gesture": "facepalm_r",
-     "dir": "tenang, pelan, suara rendah berat, santai, pelan, menahan panik",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "darmi",
-     "text": "Kami butuh bukti, Pak Nicol. Bukan cerita.",
-     "emo": "angry",
-     "gesture": "point_r",
-     "dir": "galak tegas",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    }
-   ]
-  },
-  {
-   "set": "pos_perbatasan",
-   "time": "day",
-   "card": "",
-   "cast": [
-    "sumi",
-    "ucil"
-   ],
-   "lines": [
-    {
-     "who": "sumi",
-     "text": "Pak RT! Amplop arisan aku hilang! Tadi Ucil lewat!",
-     "emo": "shock",
-     "gesture": "shock",
-     "dir": "panik cepat",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sumi",
-     "text": "Ucil! Kamu lagi pegang apa?!",
-     "emo": "angry",
-     "gesture": "point_r",
-     "dir": "biang gosip, keras",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "ucil",
-     "text": "Bukan Ucil, Bu! Ucil cuma lewat!",
-     "emo": "normal",
-     "gesture": "shrug",
-     "dir": "bocah jail, polos pura-pura",
-     "sfx": "",
-     "enter": true,
-     "exit": false
-    },
-    {
-     "who": "sumi",
-     "text": "Itu di tangan kamu apa?! Amplop aku!",
-     "emo": "angry",
-     "gesture": "point_r",
-     "dir": "",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "ucil",
-     "text": "Hehehe, selamat tinggal!",
-     "emo": "strain",
-     "gesture": "wave_r",
-     "dir": "jail",
-     "sfx": "giggle",
-     "enter": false,
-     "exit": false,
-     "after": [
-      {
-       "do": "run",
-       "who": "ucil",
-       "to": "off_left",
-       "dur": 1.6,
-       "emo": "strain"
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "kind": "silent",
-   "set": "jalan",
-   "time": "day",
-   "mood": "fun",
-   "card": "KEJAR-KEJARAN DI JALAN...",
-   "cast": [
+  "id": "ep03",
+  "status": "voices_pending",
+  "final": false,
+  "title": "WARGA RESAH, OJOL BERTATO DIPANGGIL",
+  "yt_title": "Ojol Bertato Diinterogasi Pak RT dan Bu Darmi. Pembelaan Udin Malah Bikin Makin Salah Paham",
+  "thumb_text": "DIINTEROGASI PAK RT!",
+  "description": "Gosip Bu Sumi bikin warga resah. Pak RT dan Bu Darmi memanggil Nicol ke pos perbatasan. Udin membela, tapi malah memperkeruh. Sampai amplop arisan Bu Sumi dibawa kabur Ucil dan Nicol berlari mengejarnya.",
+  "tags": [
     "nicol",
-    "ucil"
-   ],
-   "steps": [
+    "komplek diamond",
+    "pak rt",
+    "bu darmi",
+    "ucil",
+    "udin",
+    "ojol",
+    "kartun lucu",
+    "pararel story"
+  ],
+  "end_question": "PERNAH DICURIGAI PADAHAL NGGAK SALAH?",
+  "recap": "GOSIP BU SUMI SAMPAI KE POS PERBATASAN",
+  "summary": "Pak RT Bambang, Bu Darmi, dan Pak Burhan mengadakan sidang kecil soal ojol bertato. Udin membela tapi memperburuk. Ucil mengambil amplop arisan Bu Sumi sebagai uji coba; Nicol mengejar dengan ngos-ngosan (tidak senyum, tidak sangar), Ucil sendiri bersaksi bahwa Nicol bukan preman. Warga memberi izin narik dengan tiga syarat.",
+  "cliffhanger": "Bayu merekam semuanya.",
+  "facts": [
+    "Warga memberi syarat: jangan senyum dekat es lilin, klakson sekali, bayar pakai bintang lima.",
+    "Ucil bersaksi Nicol cuma ngos-ngosan saat mengejar."
+  ],
+  "memory": [
     {
-     "do": "caption",
-     "text": "UCIL KABUR BAWA AMPLOP!",
-     "dur": 2.0,
-     "sfx": "pop"
+      "who": "ucil",
+      "remembers": "Menguji Nicol dengan amplop arisan; Nicol tidak marah."
     },
     {
-     "do": "run",
-     "who": "ucil",
-     "to": "off_left",
-     "dur": 2.0,
-     "emo": "strain"
-    },
-    {
-     "do": "run",
-     "who": "nicol",
-     "to": "off_left",
-     "dur": 2.4,
-     "emo": "strain"
-    },
-    {
-     "do": "caption",
-     "text": "NICOL: GUE BUKAN ATLET!",
-     "dur": 2.2,
-     "sfx": "boing"
+      "who": "bambang",
+      "remembers": "Memberi izin narik tiga syarat."
     }
-   ]
+  ],
+  "relations": [
+    {
+      "a": "nicol",
+      "b": "darmi",
+      "note": "awalnya curiga, mulai percaya"
+    }
+  ],
+  "events": [
+    "Warga resmi mengizinkan Nicol mangkal."
+  ],
+  "short": {
+    "scene": 2,
+    "from_line": 0,
+    "to_line": 4,
+    "hook": "UDIN MEMBELA, MALAH MAKIN PARAH"
   },
-  {
-   "set": "gang",
-   "time": "day",
-   "card": "UJUNG JALAN, NAFAS HABIS...",
-   "cast": [
-    "nicol",
-    "ucil"
-   ],
-   "lines": [
-    {
-     "who": "nicol",
-     "text": "Cil... balikin... amplopnya... gue nggak kuat lari lagi, bro.",
-     "emo": "worried",
-     "gesture": "shrug",
-     "dir": "tenang, pelan, suara rendah berat, santai, napas tersengal",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "ucil",
-     "text": "Bang, Abang dulu jagoan terminal kok capek?",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "bocah jail, polos",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Ucil... balikin... atau gue... ngomel sampai pagi.",
-     "emo": "worried",
-     "gesture": "scratch_r",
-     "dir": "tenang, pelan, suara rendah berat, santai, napas tersengal, lucu",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Dulu gue nggak pernah lari. Orang yang lari ke gue, tau.",
-     "emo": "worried",
-     "gesture": "scratch_r",
-     "dir": "tenang, pelan, suara rendah berat, santai, napas tersengal, lucu",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "ucil",
-     "text": "Ucil cuma tes Abang. Kalau Abang marah, berarti beneran preman.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "polos",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "ucil",
-     "text": "Tapi Abang cuma ngos-ngosan. Berarti bukan preman, Bang.",
-     "emo": "worried",
-     "gesture": "both_out",
-     "dir": "polos, girang",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    }
-   ]
+  "live_viewers": [],
+  "arc": {
+    "id": "arc_nicol1",
+    "title": "Jalan Baru Nicol",
+    "total": 4,
+    "index": 3
   },
-  {
-   "set": "pos_perbatasan",
-   "time": "day",
-   "card": "SORE, KEPUTUSAN WARGA...",
-   "cast": [
-    "bambang",
-    "darmi",
-    "nicol"
-   ],
-   "lines": [
+  "author": "owner arc (t868u, Loki v1 plan t861u-t863u)",
+  "cold_open": true,
+  "scenes": [
     {
-     "who": "bambang",
-     "text": "Setelah rapat darurat, warga memutuskan: Pak Nicol boleh narik di perbatasan, dengan tiga syarat.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "berwibawa",
-     "sfx": "",
-     "enter": false,
-     "exit": false
+      "kind": "silent",
+      "set": "pos_perbatasan",
+      "time": "day",
+      "mood": "fun",
+      "card": "PAGI, KOMPLEK DIAMOND...",
+      "cast": [
+        "darmi",
+        "burhan",
+        "bambang"
+      ],
+      "steps": [
+        {
+          "do": "react",
+          "who": "darmi",
+          "emo": "angry",
+          "dur": 1.4,
+          "gesture": "point_r"
+        },
+        {
+          "do": "caption",
+          "text": "GOSIP BU SUMI BERANTAI DARI WARUNG KE WARUNG",
+          "dur": 2.8,
+          "sfx": "whoosh"
+        },
+        {
+          "do": "react",
+          "who": "burhan",
+          "emo": "normal",
+          "dur": 1.6,
+          "gesture": "cross"
+        },
+        {
+          "do": "react",
+          "who": "bambang",
+          "emo": "worried",
+          "dur": 1.4,
+          "gesture": "scratch_r"
+        }
+      ]
     },
     {
-     "who": "darmi",
-     "text": "Satu, jangan senyum di dekat es lilin.",
-     "emo": "normal",
-     "gesture": "point_r",
-     "dir": "galak lucu",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "beat": "joke"
+      "set": "pos_perbatasan",
+      "time": "day",
+      "card": "POS PERBATASAN, WARGA BERKUMPUL...",
+      "cast": [
+        "bambang",
+        "darmi",
+        "burhan"
+      ],
+      "lines": [
+        {
+          "who": "bambang",
+          "text": "Bapak Ibu, rapat dadakan. Ada laporan: ojol bertato mangkal di perbatasan.",
+          "emo": "worried",
+          "gesture": "explain",
+          "dir": "serius, berwibawa",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "darmi",
+          "text": "Preman, Pak RT! Aku lihat sendiri. Mukanya itu lho, bikin es lilin Pak Karto meleleh!",
+          "emo": "angry",
+          "gesture": "point_r",
+          "dir": "galak medok Jawa",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "burhan",
+          "text": "Bu Darmi, itu panas matahari.",
+          "emo": "normal",
+          "gesture": "shrug",
+          "dir": "ngantuk, datar",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "beat": "joke"
+        },
+        {
+          "who": "bambang",
+          "text": "Pak Burhan, tolong panggil yang bersangkutan, ya.",
+          "emo": "worried",
+          "gesture": "explain",
+          "dir": "tegas",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "burhan",
+          "text": "Siap, Pak. Tapi dia lagi narik. Aku tunggu sambil ngantuk.",
+          "emo": "normal",
+          "gesture": "idle",
+          "dir": "ngantuk",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "bambang",
+          "text": "Bu Darmi, tenang dulu. Kita dengerin dulu dari orangnya.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "tegas, sabar",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "darmi",
+          "text": "Sabar-sabar! Es lilin aku udah dua kali meleleh minggu ini!",
+          "emo": "angry",
+          "gesture": "akimbo",
+          "dir": "galak medok",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        }
+      ]
     },
     {
-     "who": "bambang",
-     "text": "Dua, klakson sekali saja.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "",
-     "sfx": "",
-     "enter": false,
-     "exit": false
+      "set": "pos_perbatasan",
+      "time": "day",
+      "card": "",
+      "cast": [
+        "bambang",
+        "darmi",
+        "nicol"
+      ],
+      "lines": [
+        {
+          "who": "bambang",
+          "text": "Nicol, kita tanya baik-baik. Dulu kamu kerja apa?",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "tegas, sopan",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Keamanan, Pak RT. Keamanan terminal, dulu.",
+          "emo": "worried",
+          "gesture": "scratch_r",
+          "dir": "tenang, pelan, suara rendah berat, santai, sopan, gugup",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Keamanan buat siapa, Nic? Buat dompet orang.",
+          "emo": "worried",
+          "gesture": "think_r",
+          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, datar lucu",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "inner": true
+        },
+        {
+          "who": "darmi",
+          "text": "Keamanan kok tangannya bertato api? Aku curiga, Pak RT!",
+          "emo": "angry",
+          "gesture": "point_r",
+          "dir": "",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Itu tato kenangan, Bu. Gue udah tobat, euy.",
+          "emo": "sad",
+          "gesture": "clasp",
+          "dir": "tenang, pelan, suara rendah berat, santai, tulus",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "darmi",
+          "text": "Tobat kok tampangnya masih lembur?",
+          "emo": "angry",
+          "gesture": "akimbo",
+          "dir": "",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "beat": "joke"
+        },
+        {
+          "who": "nicol",
+          "text": "Kasih gue waktu seminggu, Bu. Antar belanjaan, antar anak sekolah. Gue buktiin.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "tenang, pelan, suara rendah berat, santai, tulus, tegas",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "bambang",
+          "text": "Boleh. Tapi kalau ada yang ngeluh, kamu berhenti narik.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "tegas",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Siap, Pak RT. Gue terima.",
+          "emo": "normal",
+          "gesture": "idle",
+          "dir": "tenang, pelan, suara rendah berat, santai, tulus",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Dulu gue nggak pernah minta izin buat apa pun. Sekarang minta izin buat narik. Aneh, tapi enak.",
+          "emo": "sad",
+          "gesture": "think_r",
+          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, pelan",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "inner": true
+        }
+      ]
     },
     {
-     "who": "nicol",
-     "text": "Tiga, bayarnya bintang lima. Santai.",
-     "emo": "happy",
-     "gesture": "fist_up",
-     "dir": "tenang, pelan, suara rendah berat, santai, lega, lucu",
-     "sfx": "",
-     "enter": false,
-     "exit": false
+      "kind": "silent",
+      "set": "pos_perbatasan",
+      "time": "day",
+      "mood": "fun",
+      "card": "",
+      "cast": [
+        "udin",
+        "darmi",
+        "nicol"
+      ],
+      "steps": [
+        {
+          "do": "walk",
+          "who": "udin",
+          "to": "center",
+          "dur": 1.6,
+          "emo": "normal"
+        },
+        {
+          "do": "react",
+          "who": "darmi",
+          "emo": "shock",
+          "dur": 1.4,
+          "gesture": "shock",
+          "sfx": "boing"
+        },
+        {
+          "do": "caption",
+          "text": "UDIN TERLAMBAT. TAPI SEMANGAT.",
+          "dur": 2.4,
+          "sfx": "pop"
+        },
+        {
+          "do": "react",
+          "who": "nicol",
+          "emo": "worried",
+          "dur": 1.4,
+          "gesture": "scratch_r"
+        }
+      ]
     },
     {
-     "who": "bambang",
-     "text": "Setuju.",
-     "emo": "normal",
-     "gesture": "idle",
-     "dir": "",
-     "sfx": "",
-     "enter": false,
-     "exit": false
+      "set": "pos_perbatasan",
+      "time": "day",
+      "card": "",
+      "cast": [
+        "udin",
+        "darmi",
+        "nicol"
+      ],
+      "lines": [
+        {
+          "who": "udin",
+          "text": "Pak RT, Bu Darmi, Bang Nicol itu baik! Dulu dia ngembaliin HP Udin padahal bisa malak!",
+          "emo": "happy",
+          "gesture": "both_out",
+          "dir": "polos, lambat, suara berat, polos, semangat",
+          "sfx": "",
+          "enter": true,
+          "exit": false
+        },
+        {
+          "who": "darmi",
+          "text": "Tuh kan, dulu malak!",
+          "emo": "shock",
+          "gesture": "point_r",
+          "dir": "galak",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "udin",
+          "text": "Bukan, Bu! Sekarang cuma malak senyum!",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "polos, lambat, suara berat, polos",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "udin",
+          "text": "Abang preman paling baik yang Udin kenal.",
+          "emo": "happy",
+          "gesture": "clasp",
+          "dir": "polos, lambat, suara berat, tulus",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Din, diem dulu. Sebelum lo bikin gue masuk penjara beneran.",
+          "emo": "worried",
+          "gesture": "facepalm_r",
+          "dir": "tenang, pelan, suara rendah berat, santai, pelan, menahan panik",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "darmi",
+          "text": "Kami butuh bukti, Pak Nicol. Bukan cerita.",
+          "emo": "angry",
+          "gesture": "point_r",
+          "dir": "galak tegas",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        }
+      ]
+    },
+    {
+      "set": "pos_perbatasan",
+      "time": "day",
+      "card": "",
+      "cast": [
+        "sumi",
+        "ucil"
+      ],
+      "lines": [
+        {
+          "who": "sumi",
+          "text": "Pak RT! Amplop arisan aku hilang! Tadi Ucil lewat!",
+          "emo": "shock",
+          "gesture": "shock",
+          "dir": "panik cepat",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "sumi",
+          "text": "Ucil! Kamu lagi pegang apa?!",
+          "emo": "angry",
+          "gesture": "point_r",
+          "dir": "biang gosip, keras",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "ucil",
+          "text": "Bukan Ucil, Bu! Ucil cuma lewat!",
+          "emo": "normal",
+          "gesture": "shrug",
+          "dir": "bocah jail, polos pura-pura",
+          "sfx": "",
+          "enter": true,
+          "exit": false
+        },
+        {
+          "who": "sumi",
+          "text": "Itu di tangan kamu apa?! Amplop aku!",
+          "emo": "angry",
+          "gesture": "point_r",
+          "dir": "",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "ucil",
+          "text": "Hehehe, selamat tinggal!",
+          "emo": "strain",
+          "gesture": "wave_r",
+          "dir": "jail",
+          "sfx": "giggle",
+          "enter": false,
+          "exit": false,
+          "after": [
+            {
+              "do": "run",
+              "who": "ucil",
+              "to": "off_left",
+              "dur": 1.6,
+              "emo": "strain"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "kind": "silent",
+      "set": "jalan",
+      "time": "day",
+      "mood": "fun",
+      "card": "KEJAR-KEJARAN DI JALAN...",
+      "cast": [
+        "nicol",
+        "ucil"
+      ],
+      "steps": [
+        {
+          "do": "caption",
+          "text": "UCIL KABUR BAWA AMPLOP!",
+          "dur": 2.0,
+          "sfx": "pop"
+        },
+        {
+          "do": "run",
+          "who": "ucil",
+          "to": "off_left",
+          "dur": 2.0,
+          "emo": "strain"
+        },
+        {
+          "do": "run",
+          "who": "nicol",
+          "to": "off_left",
+          "dur": 2.4,
+          "emo": "strain"
+        },
+        {
+          "do": "caption",
+          "text": "NICOL: GUE BUKAN ATLET!",
+          "dur": 2.2,
+          "sfx": "boing"
+        }
+      ]
+    },
+    {
+      "set": "gang",
+      "time": "day",
+      "card": "UJUNG JALAN, NAFAS HABIS...",
+      "cast": [
+        "nicol",
+        "ucil"
+      ],
+      "lines": [
+        {
+          "who": "nicol",
+          "text": "Cil... balikin... amplopnya... gue nggak kuat lari lagi, bro.",
+          "emo": "worried",
+          "gesture": "shrug",
+          "dir": "tenang, pelan, suara rendah berat, santai, napas tersengal",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "ucil",
+          "text": "Bang, Abang dulu jagoan terminal kok capek?",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "bocah jail, polos",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Ucil... balikin... atau gue... ngomel sampai pagi.",
+          "emo": "worried",
+          "gesture": "scratch_r",
+          "dir": "tenang, pelan, suara rendah berat, santai, napas tersengal, lucu",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Dulu gue nggak pernah lari. Orang yang lari ke gue, tau.",
+          "emo": "worried",
+          "gesture": "scratch_r",
+          "dir": "tenang, pelan, suara rendah berat, santai, napas tersengal, lucu",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "ucil",
+          "text": "Ucil cuma tes Abang. Kalau Abang marah, berarti beneran preman.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "polos",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "ucil",
+          "text": "Tapi Abang cuma ngos-ngosan. Berarti bukan preman, Bang.",
+          "emo": "worried",
+          "gesture": "both_out",
+          "dir": "polos, girang",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        }
+      ]
+    },
+    {
+      "set": "pos_perbatasan",
+      "time": "day",
+      "card": "SORE, KEPUTUSAN WARGA...",
+      "cast": [
+        "bambang",
+        "darmi",
+        "nicol"
+      ],
+      "lines": [
+        {
+          "who": "bambang",
+          "text": "Setelah rapat darurat, warga memutuskan: Pak Nicol boleh narik di perbatasan, dengan tiga syarat.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "berwibawa",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "darmi",
+          "text": "Satu, jangan senyum di dekat es lilin.",
+          "emo": "normal",
+          "gesture": "point_r",
+          "dir": "galak lucu",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "beat": "joke"
+        },
+        {
+          "who": "bambang",
+          "text": "Dua, klakson sekali saja.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Tiga, bayarnya bintang lima. Santai.",
+          "emo": "happy",
+          "gesture": "fist_up",
+          "dir": "tenang, pelan, suara rendah berat, santai, lega, lucu",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "bambang",
+          "text": "Setuju.",
+          "emo": "normal",
+          "gesture": "idle",
+          "dir": "",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        }
+      ]
+    },
+    {
+      "set": "pos_perbatasan",
+      "time": "day",
+      "card": "",
+      "cast": [
+        "bayu",
+        "nicol"
+      ],
+      "lines": [
+        {
+          "who": "bayu",
+          "text": "Eh, udah nyala ya? Kok live-nya nyala sendiri, padahal gue belum siap?",
+          "emo": "shock",
+          "gesture": "phone_r",
+          "dir": "kaget, salah sapa",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Asal gue nggak ikut ke-rekam.",
+          "emo": "worried",
+          "gesture": "shrug",
+          "dir": "tenang, pelan, suara rendah berat, santai, setengah bercanda, waspada",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Siapa tuh, ngomong sendirian sama HP?",
+          "emo": "worried",
+          "gesture": "scratch_r",
+          "dir": "tenang, pelan, suara rendah berat, santai, heran, bingung",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Firasat gue, gue bakal jadi bahan videonya.",
+          "emo": "shock",
+          "gesture": "idle",
+          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, pasrah lucu, datar",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "after": [
+            {
+              "do": "caption",
+              "text": "PELAJARAN HARI INI:",
+              "dur": 2.2,
+              "sfx": ""
+            },
+            {
+              "do": "caption",
+              "text": "YANG DIBUKTIKAN BUKAN KATA, TAPI LAKU",
+              "dur": 2.8,
+              "sfx": "ding"
+            }
+          ],
+          "inner": true
+        }
+      ]
     }
-   ]
-  },
-  {
-   "set": "pos_perbatasan",
-   "time": "day",
-   "card": "",
-   "cast": [
-    "bayu",
-    "nicol"
-   ],
-   "lines": [
-    {
-     "who": "bayu",
-     "text": "Eh, udah nyala ya? Kok live-nya nyala sendiri, padahal gue belum siap?",
-     "emo": "shock",
-     "gesture": "phone_r",
-     "dir": "kaget, salah sapa",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Asal gue nggak ikut ke-rekam.",
-     "emo": "worried",
-     "gesture": "shrug",
-     "dir": "tenang, pelan, suara rendah berat, santai, setengah bercanda, waspada",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Siapa tuh, ngomong sendirian sama HP?",
-     "emo": "worried",
-     "gesture": "scratch_r",
-     "dir": "tenang, pelan, suara rendah berat, santai, heran, bingung",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Firasat gue, gue bakal jadi bahan videonya.",
-     "emo": "shock",
-     "gesture": "idle",
-     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, pasrah lucu, datar",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "after": [
-      {
-       "do": "caption",
-       "text": "PELAJARAN HARI INI:",
-       "dur": 2.2,
-       "sfx": ""
-      },
-      {
-       "do": "caption",
-       "text": "YANG DIBUKTIKAN BUKAN KATA, TAPI LAKU",
-       "dur": 2.8,
-       "sfx": "ding"
-      }
-     ],
-     "inner": true
-    }
-   ]
-  }
- ],
- "subs_after": 0,
- "written_wita": "2026-12-09 22:30",
- "source_id": "nc03",
- "_ingest_fixes": [
-  "scene 7 set jalan->gang: the chase runs OUT of the street (scene 6) and ends in the alley; same set would be running in place (t874u run gate)"
- ]
+  ],
+  "subs_after": 0,
+  "written_wita": "2026-12-09 22:30",
+  "source_id": "nc03",
+  "_ingest_fixes": [
+    "scene 7 set jalan->gang: the chase runs OUT of the street (scene 6) and ends in the alley; same set would be running in place (t874u run gate)"
+  ],
+  "voice_missing": 14,
+  "voice_low_asr": []
 }
