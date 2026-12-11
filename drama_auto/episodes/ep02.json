@@ -235,18 +235,32 @@
       ],
       "steps": [
         {
-          "do": "caption",
-          "dur": 3,
-          "emo": "normal",
-          "sfx": "pop",
-          "text": "NICOL NARIK PELAN. SANGAT PELAN."
+          "do": "react",
+          "dur": 1.3,
+          "who": "nicol",
+          "emo": "worried",
+          "gesture": "idle"
         },
         {
           "do": "caption",
-          "dur": 2.6,
+          "dur": 2.1,
           "emo": "normal",
           "sfx": "sting",
           "text": "ORDER PERTAMA MASUK. JANGAN GROGI."
+        },
+        {
+          "do": "react",
+          "dur": 1.5,
+          "who": "nicol",
+          "emo": "normal",
+          "gesture": "idle"
+        },
+        {
+          "do": "caption",
+          "dur": 2.4,
+          "emo": "normal",
+          "sfx": "pop",
+          "text": "NICOL NARIK PELAN. SANGAT PELAN."
         }
       ],
       "music": "busybody",
