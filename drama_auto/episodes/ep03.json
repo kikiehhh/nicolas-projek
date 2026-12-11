@@ -1,6 +1,6 @@
 {
   "id": "ep03",
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "WARGA RESAH, OJOL BERTATO DIPANGGIL",
   "yt_title": "Ojol Bertato Diinterogasi Pak RT dan Bu Darmi. Pembelaan Udin Malah Bikin Makin Salah Paham",
@@ -763,6 +763,6 @@
   "voice_missing": 0,
   "voice_low_asr": [],
   "held_reasons": [
-    "(produser) 3 baris suara masih kayak robot/bermasalah setelah diperbaiki"
+    "(b) (b) scene 9 nicol/ucil overlap 81% for 0.5s at 156.8s"
   ]
 }
