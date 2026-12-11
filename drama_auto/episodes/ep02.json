@@ -3,7 +3,7 @@
   "status": "ready",
   "final": false,
   "title": "ORDER PERTAMA: UDIN LAGI",
-  "yt_title": "Order Pertama Nicol Ternyata Udin, Tujuannya Bandara. Penumpang Asli Malah Tanya Kerja Lamanya",
+  "yt_title": "Order Pertama Nicol Ternyata Udin, Tujuannya Bandara",
   "thumb_text": "ORDER PERTAMA: UDIN!",
   "description": "Hari pertama narik pakai Revo pinjaman. Order pertama Nicol sudah pasti Udin, lengkap dengan tujuan bandara karena dia pencet yang paling atas. Penumpang sungguhan pertamanya Bu Ningsih, yang penasaran dengan pekerjaan lama Nicol. Gosip pun berangkat dari pasar.",
   "tags": [
@@ -225,25 +225,11 @@
       ],
       "steps": [
         {
-          "do": "walk",
-          "dur": 2.0,
-          "who": "nicol",
-          "emo": "normal",
-          "to": "off_right"
-        },
-        {
           "do": "caption",
-          "dur": 2.4,
+          "dur": 3,
           "emo": "normal",
           "sfx": "pop",
           "text": "NICOL NARIK PELAN. SANGAT PELAN."
-        },
-        {
-          "do": "react",
-          "dur": 1.4,
-          "who": "nicol",
-          "emo": "worried",
-          "gesture": "scratch_r"
         },
         {
           "do": "caption",
@@ -253,7 +239,15 @@
           "text": "KATA APLIKASI: TUJUAN KURANG MASUK AKAL"
         }
       ],
-      "music": "busybody"
+      "music": "busybody",
+      "ride": {
+        "vehicle": "matic_ojol_polos",
+        "riders": {
+          "pengemudi": "nicol"
+        },
+        "speed": 330,
+        "ppc": 3.15
+      }
     },
     {
       "set": "warung",
@@ -350,7 +344,7 @@
     {
       "set": "jalan",
       "time": "day",
-      "card": "DI ATAS MOTOR REVO...",
+      "card": "NICOL DAN UDIN KELILING KOMPLEKS...",
       "cast": [
         "nicol",
         "udin"
@@ -415,7 +409,9 @@
         "riders": {
           "pengemudi": "nicol",
           "boncengan": "udin"
-        }
+        },
+        "speed": 190,
+        "ppc": 3.15
       },
       "music": "bgm_chill_01"
     },
@@ -447,7 +443,19 @@
           "sfx": "",
           "enter": false,
           "exit": false
-        },
+        }
+      ],
+      "music": "bgm_chill_01"
+    },
+    {
+      "set": "jalan",
+      "time": "day",
+      "card": "DALAM PERJALANAN KE PASAR...",
+      "cast": [
+        "ningsih",
+        "nicol"
+      ],
+      "lines": [
         {
           "who": "ningsih",
           "text": "Mas dulunya kerja apa? Kok bisa pegang motor setenang ini?",
@@ -491,7 +499,16 @@
           "beat": "joke"
         }
       ],
-      "music": "bgm_chill_01"
+      "music": "bgm_chill_01",
+      "ride": {
+        "vehicle": "matic_ojol_polos",
+        "riders": {
+          "pengemudi": "nicol",
+          "boncengan": "ningsih"
+        },
+        "speed": 410,
+        "ppc": 3.15
+      }
     },
     {
       "set": "pasar",
