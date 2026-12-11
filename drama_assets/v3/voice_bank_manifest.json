@@ -511,6 +511,21 @@
    ],
    "voice": "Alnilam"
   },
+  "0c043b3be08802f809b1": {
+   "character": "nicol",
+   "duration": 2.38,
+   "emotion": "normal",
+   "files": [
+    "ep03/line_b06dd9953c5bb797.wav"
+   ],
+   "legacy_file": "line_b06dd9953c5bb797.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, tulus",
+   "text": "Siap, Pak RT. Gue terima.",
+   "uses": [
+    "ep03#s3"
+   ],
+   "voice": "Algieba"
+  },
   "0c131159bec3e0b422f3": {
    "character": "bayu",
    "duration": 2,
