@@ -2297,6 +2297,21 @@
    ],
    "voice": "Fenrir"
   },
+  "418eb1c7b4094f19db07": {
+   "character": "nicol",
+   "duration": 7.52,
+   "emotion": "worried",
+   "files": [
+    "ep03/line_2870f1bf74922318.wav"
+   ],
+   "legacy_file": "line_2870f1bf74922318.wav",
+   "style": "panik ketakutan, napas terengah-engah, berteriak cepat, tenang, pelan, suara rendah berat, santai, napas tersengal",
+   "text": "Cil... balikin... amplopnya... gue nggak kuat lari lagi, bro.",
+   "uses": [
+    "ep03#s8"
+   ],
+   "voice": "Algieba"
+  },
   "42e3d4bf6638eff274b0": {
    "character": "sarah",
    "duration": 3.81,
@@ -2612,7 +2627,7 @@
   },
   "4e00d6ee33bb4bc45591": {
    "character": "nicol",
-   "duration": 6.29,
+   "duration": 5.25,
    "emotion": "worried",
    "files": [
     "ep03/line_ac1dfe2d92061697.wav"
@@ -2904,21 +2919,6 @@
    ],
    "voice": "Algieba"
   },
-  "57bb183c6854159504c9": {
-   "character": "nicol",
-   "duration": 7.52,
-   "emotion": "worried",
-   "files": [
-    "ep03/line_2870f1bf74922318.wav"
-   ],
-   "legacy_file": "line_2870f1bf74922318.wav",
-   "style": "tenang, pelan, suara rendah berat, santai, napas tersengal",
-   "text": "Cil... balikin... amplopnya... gue nggak kuat lari lagi, bro.",
-   "uses": [
-    "ep03#s8"
-   ],
-   "voice": "Algieba"
-  },
   "57d37991dda20b765141": {
    "character": "bayu",
    "duration": 3.97,
@@ -3148,6 +3148,21 @@
     "ep12#s5"
    ],
    "voice": "Pulcherrima"
+  },
+  "5d29f21a979710034776": {
+   "character": "ucil",
+   "duration": 4.07,
+   "emotion": "worried",
+   "files": [
+    "ep03/line_ffc4af1d41f6894a.wav"
+   ],
+   "legacy_file": "line_ffc4af1d41f6894a.wav",
+   "style": "panik ketakutan, napas terengah-engah, berteriak cepat, polos, girang",
+   "text": "Tapi Abang cuma ngos-ngosan. Berarti bukan preman, Bang.",
+   "uses": [
+    "ep03#s8"
+   ],
+   "voice": "Zephyr"
   },
   "5d8c74b8ebb1e20cd5eb": {
    "character": "sarah",
@@ -3670,21 +3685,6 @@
     "ep03#s1"
    ],
    "voice": "Fenrir"
-  },
-  "6af3c970c4bc3b730e1f": {
-   "character": "ucil",
-   "duration": 4.07,
-   "emotion": "worried",
-   "files": [
-    "ep03/line_ffc4af1d41f6894a.wav"
-   ],
-   "legacy_file": "line_ffc4af1d41f6894a.wav",
-   "style": "polos, girang",
-   "text": "Tapi Abang cuma ngos-ngosan. Berarti bukan preman, Bang.",
-   "uses": [
-    "ep03#s8"
-   ],
-   "voice": "Zephyr"
   },
   "6cc63d70571fdbd8e79e": {
    "character": "darmi",
@@ -4467,7 +4467,7 @@
   },
   "8236af05f4a1604759a2": {
    "character": "nicol",
-   "duration": 6.0,
+   "duration": 8.95,
    "emotion": "sad",
    "files": [
     "ep03/line_7980b190be2b9b91.wav"
@@ -5716,21 +5716,6 @@
    ],
    "voice": "Rasalgethi"
   },
-  "ab043ebf68d328eee21a": {
-   "character": "bambang",
-   "duration": 2.4,
-   "emotion": "worried",
-   "files": [
-    "ep03/line_888f5f100f25dfbf.wav"
-   ],
-   "legacy_file": "line_888f5f100f25dfbf.wav",
-   "style": "tegas",
-   "text": "Pak Burhan, tolong panggil yang bersangkutan, ya.",
-   "uses": [
-    "ep03#s2"
-   ],
-   "voice": "Charon"
-  },
   "ab3076cab62193e71471": {
    "character": "ujang",
    "duration": 3.83,
@@ -6414,7 +6399,7 @@
   },
   "bade4c2e0c6ba97447bc": {
    "character": "nicol",
-   "duration": 3.88,
+   "duration": 3.98,
    "emotion": "shock",
    "files": [
     "ep03/line_54e00845db77e214.wav"
@@ -7027,6 +7012,21 @@
     "ep13#s7"
    ],
    "voice": "Alnilam"
+  },
+  "d0990be82b1c2ab9e3f1": {
+   "character": "bambang",
+   "duration": 2.4,
+   "emotion": "worried",
+   "files": [
+    "ep03/line_888f5f100f25dfbf.wav"
+   ],
+   "legacy_file": "line_888f5f100f25dfbf.wav",
+   "style": "panik ketakutan, napas terengah-engah, berteriak cepat, tegas",
+   "text": "Pak Burhan, tolong panggil yang bersangkutan, ya.",
+   "uses": [
+    "ep03#s2"
+   ],
+   "voice": "Charon"
   },
   "d0a4398b6256e649f905": {
    "character": "bambang",
@@ -7850,6 +7850,21 @@
    ],
    "voice": "Pulcherrima"
   },
+  "f08e4e89906460956a23": {
+   "character": "nicol",
+   "duration": 5.64,
+   "emotion": "worried",
+   "files": [
+    "ep03/line_62e547af9c1faf37.wav"
+   ],
+   "legacy_file": "line_62e547af9c1faf37.wav",
+   "style": "panik ketakutan, napas terengah-engah, berteriak cepat, tenang, pelan, suara rendah berat, santai, napas tersengal, lucu",
+   "text": "Dulu gue nggak pernah lari. Orang yang lari ke gue, tau.",
+   "uses": [
+    "ep03#s8"
+   ],
+   "voice": "Algieba"
+  },
   "f0f1695eabd2d56f0fe0": {
    "character": "darmi",
    "duration": 6.29,
@@ -8437,21 +8452,6 @@
     "ep12#s7"
    ],
    "voice": "Alnilam"
-  },
-  "ffd41933d7f2c2f1ab53": {
-   "character": "nicol",
-   "duration": 5.64,
-   "emotion": "worried",
-   "files": [
-    "ep03/line_62e547af9c1faf37.wav"
-   ],
-   "legacy_file": "line_62e547af9c1faf37.wav",
-   "style": "tenang, pelan, suara rendah berat, santai, napas tersengal, lucu",
-   "text": "Dulu gue nggak pernah lari. Orang yang lari ke gue, tau.",
-   "uses": [
-    "ep03#s8"
-   ],
-   "voice": "Algieba"
   }
  },
  "key": "sha1('vb1|cid|voice|normtext|style')[:20]",
