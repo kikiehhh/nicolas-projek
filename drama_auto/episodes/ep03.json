@@ -539,7 +539,11 @@
         }
       ],
       "run_continuation": true,
-      "music": "bgm_comedy_04"
+      "music": "bgm_comedy_04",
+      "pos": {
+        "ucil": 620,
+        "nicol": 1300
+      }
     },
     {
       "set": "gang",
@@ -612,7 +616,11 @@
         }
       ],
       "run_continuation": true,
-      "music": "bgm_tense_04"
+      "music": "bgm_tense_04",
+      "pos": {
+        "ucil": 620,
+        "nicol": 1300
+      }
     },
     {
       "set": "pos_perbatasan",
