@@ -1,4 +1,14 @@
 {
- "videos": [],
- "_note": "Kisah Nicol mulai dari Eps. 1 (t872u). Eps. 1 lama (dihapus pemilik) dan draf nd02 tidak dihitung."
+  "videos": [
+    {
+      "episode_id": "ep02",
+      "video_id": "Oi7HoqdPZ2E",
+      "url": "https://youtu.be/Oi7HoqdPZ2E",
+      "title": "Order Pertama Nicol Ternyata Udin, Tujuannya Bandara | Kisah Nicol Eps. 2",
+      "published_wita": "2026-12-11 18:58",
+      "thumbnail": "ok",
+      "playlist": "PLPKNKzYTglAs"
+    }
+  ],
+  "_note": "Kisah Nicol mulai dari Eps. 1 (t872u). Eps. 1 lama (dihapus pemilik) dan draf nd02 tidak dihitung."
 }

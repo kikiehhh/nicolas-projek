@@ -35,12 +35,13 @@
         "title": "Jalan Baru Nicol",
         "total": 4,
         "index": 1
-      }
+      },
+      "public_episode": 1
     },
     {
       "id": "ep02",
       "title": "Order Pertama Nicol Ternyata Udin, Tujuannya Bandara. Penumpang Asli Malah Tanya Kerja Lamanya",
-      "status": "ready",
+      "status": "published",
       "cast": [
         "sarah",
         "nicol",
@@ -71,7 +72,9 @@
         "title": "Jalan Baru Nicol",
         "total": 4,
         "index": 2
-      }
+      },
+      "public_episode": 2,
+      "url": "https://youtu.be/Oi7HoqdPZ2E"
     }
   ]
 }
