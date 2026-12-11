@@ -214,5 +214,41 @@
     "ok": true,
     "score": 1.0,
     "cid": "udin"
+  },
+  "line_4180b4ec00039f9b.wav": {
+    "sha": "4a5a55153f2bbadf",
+    "ok": true,
+    "score": 0.77,
+    "cid": "ningsih"
+  },
+  "line_b2ff089920f647a8.wav": {
+    "sha": "e1477232b2d39b88",
+    "ok": true,
+    "score": 1.0,
+    "cid": "ningsih"
+  },
+  "line_3eab46593f0d7c93.wav": {
+    "sha": "8c4a2178540e7df5",
+    "ok": true,
+    "score": 0.8,
+    "cid": "ningsih"
+  },
+  "line_6bbbf6f412cc5447.wav": {
+    "sha": "8f03478a1a45d522",
+    "ok": true,
+    "score": 0.8,
+    "cid": "ningsih"
+  },
+  "line_3baf6e7c54f22814.wav": {
+    "sha": "8fc6c7d8d4e9d8ba",
+    "ok": true,
+    "score": 0.89,
+    "cid": "sumi"
+  },
+  "line_df67670836160439.wav": {
+    "sha": "da66aa60e15d4eb8",
+    "ok": true,
+    "score": 0.95,
+    "cid": "sumi"
   }
 }

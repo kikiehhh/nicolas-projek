@@ -1,6 +1,6 @@
 {
   "id": "ep02",
-  "status": "voices_pending",
+  "status": "voiced",
   "final": false,
   "title": "ORDER PERTAMA: UDIN LAGI",
   "yt_title": "Order Pertama Nicol Ternyata Udin, Tujuannya Bandara. Penumpang Asli Malah Tanya Kerja Lamanya",
@@ -707,6 +707,6 @@
   "subs_after": 0,
   "written_wita": "2026-12-09 22:30",
   "source_id": "nc02",
-  "voice_missing": 6,
+  "voice_missing": 0,
   "voice_low_asr": []
 }
