@@ -20,7 +20,7 @@ for f in "$E"/drama_auto/world/*.json; do [ -e "drama_auto/world/$(basename "$f"
 [ -f drama_auto/published.json ] || echo '{"videos": []}' > drama_auto/published.json
 echo "engine overlay: bayu-projek@$(git -C "$E" rev-parse --short HEAD) -> Kisah Nicol"
 
-# One requested early release. Only the matching push can select this episode.
+# Read-only verification. Only the matching push can select this episode.
 if [[ "${GITHUB_EVENT_NAME:-}" == push && "${GITHUB_JOB:-}" == publish && "$(git log -1 --format=%s)" == 'Release Kisah Nicol ep02 now on Pararel Story (20261211 single release)' ]]; then
   mv drama_auto_publish.py nicol_regular_publish.py
   cat > drama_auto_publish.py <<'PY'
@@ -39,21 +39,15 @@ meta_path = p.A/"meta"/"ep02.json"
 meta = json.loads(meta_path.read_text())
 if meta["episode_id"] != ep or meta["playlist"] != "Kisah Nicol":
     raise SystemExit("Unexpected metadata")
-if not record():
-    assets = {v["name"] for v in json.loads(p.gh("release","view",p.QUEUE_TAG,"--json","assets"))["assets"]}
-    dest = p.ROOT/"drama_out"/"publish"
-    dest.mkdir(exist_ok=True,parents=True)
-    if meta["title"].endswith("Penumpang Asli M | Kisah Nicol Eps. 2"):
-        meta["title"] = "Order Pertama Nicol Ternyata Udin, Tujuannya Bandara | Kisah Nicol Eps. 2"
-        meta_path.write_text(json.dumps(meta,ensure_ascii=False,indent=2)+"\n")
-    print("Release result:",p.attempt_upload(ep,assets,dest))
 row = record()
+if not row or row["video_id"] != "Oi7HoqdPZ2E":
+    raise SystemExit("Unexpected release record")
 if not row:
     raise SystemExit("No upload recorded for ep02")
 vid = row["video_id"]
 token = yt.access_token()
-for i in range(6):
-    _,data = yt.http("GET","https://www.googleapis.com/youtube/v3/videos?part=snippet,status&id="+vid,token)
+for i in range(15):
+    _,data,_headers = yt.http("GET","https://www.googleapis.com/youtube/v3/videos?part=snippet,status&id="+vid,token)
     for item in data.get("items",[]):
         s = item["status"]
         print("YouTube:",vid,item["snippet"]["title"],s["privacyStatus"],s["uploadStatus"])
