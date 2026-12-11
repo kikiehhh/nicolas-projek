@@ -1801,6 +1801,21 @@
    ],
    "voice": "Rasalgethi"
   },
+  "3291e0815efd4d77ada6": {
+   "character": "udin",
+   "duration": 3.77,
+   "emotion": "normal",
+   "files": [
+    "ep03/line_96fcacb96f9d05a0.wav"
+   ],
+   "legacy_file": "line_96fcacb96f9d05a0.wav",
+   "style": "polos, lambat, suara berat, polos",
+   "text": "Bukan, Bu! Sekarang cuma malak senyum!",
+   "uses": [
+    "ep03#s5"
+   ],
+   "voice": "Alnilam"
+  },
   "3301b26fa765fe5cdde0": {
    "character": "nicol",
    "duration": 3.5,
@@ -2810,6 +2825,21 @@
    ],
    "voice": "Alnilam"
   },
+  "5455658e39fe9ce18978": {
+   "character": "udin",
+   "duration": 3.2,
+   "emotion": "happy",
+   "files": [
+    "ep03/line_572a764d9f884203.wav"
+   ],
+   "legacy_file": "line_572a764d9f884203.wav",
+   "style": "polos, lambat, suara berat, tulus",
+   "text": "Abang preman paling baik yang Udin kenal.",
+   "uses": [
+    "ep03#s5"
+   ],
+   "voice": "Alnilam"
+  },
   "557297e31b3bd68b7cbe": {
    "character": "bayu",
    "duration": 1.02,
@@ -3234,6 +3264,21 @@
    ],
    "voice": "Pulcherrima"
   },
+  "60551ea955f77f8fec8a": {
+   "character": "udin",
+   "duration": 8.82,
+   "emotion": "happy",
+   "files": [
+    "ep03/line_71a528e1641f9e2a.wav"
+   ],
+   "legacy_file": "line_71a528e1641f9e2a.wav",
+   "style": "polos, lambat, suara berat, polos, semangat",
+   "text": "Pak RT, Bu Darmi, Bang Nicol itu baik! Dulu dia ngembaliin HP Udin padahal bisa malak!",
+   "uses": [
+    "ep03#s5"
+   ],
+   "voice": "Alnilam"
+  },
   "613ea2cc57b2b9fa8f61": {
    "character": "karto",
    "duration": 6.38,
@@ -3594,6 +3639,21 @@
    ],
    "voice": "Algieba"
   },
+  "69ac19ff4b7a32f04401": {
+   "character": "sumi",
+   "duration": 3.52,
+   "emotion": "shock",
+   "files": [
+    "ep03/line_34da4d982aae374e.wav"
+   ],
+   "legacy_file": "line_34da4d982aae374e.wav",
+   "style": "panik cepat",
+   "text": "Pak RT! Amplop arisan aku hilang! Tadi Ucil lewat!",
+   "uses": [
+    "ep03#s6"
+   ],
+   "voice": "Callirrhoe"
+  },
   "6ad3c92522aed94a81c0": {
    "character": "bayu",
    "duration": 4.93,
@@ -3610,6 +3670,21 @@
     "ep03#s1"
    ],
    "voice": "Fenrir"
+  },
+  "6af3c970c4bc3b730e1f": {
+   "character": "ucil",
+   "duration": 4.07,
+   "emotion": "worried",
+   "files": [
+    "ep03/line_ffc4af1d41f6894a.wav"
+   ],
+   "legacy_file": "line_ffc4af1d41f6894a.wav",
+   "style": "polos, girang",
+   "text": "Tapi Abang cuma ngos-ngosan. Berarti bukan preman, Bang.",
+   "uses": [
+    "ep03#s8"
+   ],
+   "voice": "Zephyr"
   },
   "6cc63d70571fdbd8e79e": {
    "character": "darmi",
@@ -4043,6 +4118,21 @@
    ],
    "voice": "Despina"
   },
+  "79230677bdd9d9fb4939": {
+   "character": "sumi",
+   "duration": 2.02,
+   "emotion": "angry",
+   "files": [
+    "ep03/line_bc6b000e38eab1d0.wav"
+   ],
+   "legacy_file": "line_bc6b000e38eab1d0.wav",
+   "style": "biang gosip, keras",
+   "text": "Ucil! Kamu lagi pegang apa?!",
+   "uses": [
+    "ep03#s6"
+   ],
+   "voice": "Callirrhoe"
+  },
   "7a26ec114af468dbdb1b": {
    "character": "udin",
    "duration": 3,
@@ -4310,6 +4400,21 @@
     "ep03#s3"
    ],
    "voice": "Callirrhoe"
+  },
+  "806c37b1e406ac3dace0": {
+   "character": "ucil",
+   "duration": 4.61,
+   "emotion": "normal",
+   "files": [
+    "ep03/line_f7f310ee563d9662.wav"
+   ],
+   "legacy_file": "line_f7f310ee563d9662.wav",
+   "style": "polos",
+   "text": "Ucil cuma tes Abang. Kalau Abang marah, berarti beneran preman.",
+   "uses": [
+    "ep03#s8"
+   ],
+   "voice": "Zephyr"
   },
   "80b30eb70bb5db7d5581": {
    "character": "sarah",
@@ -5728,6 +5833,21 @@
    ],
    "voice": "Fenrir"
   },
+  "ade724400a866ff15fca": {
+   "character": "ucil",
+   "duration": 2.98,
+   "emotion": "normal",
+   "files": [
+    "ep03/line_11c9e7a8c0dcdba1.wav"
+   ],
+   "legacy_file": "line_11c9e7a8c0dcdba1.wav",
+   "style": "bocah jail, polos",
+   "text": "Bang, Abang dulu jagoan terminal kok capek?",
+   "uses": [
+    "ep03#s8"
+   ],
+   "voice": "Zephyr"
+  },
   "ae6b8ee79be9259003c7": {
    "character": "rara",
    "duration": 5.84,
@@ -6292,6 +6412,21 @@
    ],
    "voice": "Laomedeia"
   },
+  "bade4c2e0c6ba97447bc": {
+   "character": "nicol",
+   "duration": 3.88,
+   "emotion": "shock",
+   "files": [
+    "ep03/line_54e00845db77e214.wav"
+   ],
+   "legacy_file": "line_54e00845db77e214.wav",
+   "style": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, pasrah lucu, datar",
+   "text": "Firasat gue, gue bakal jadi bahan videonya.",
+   "uses": [
+    "ep03#s10"
+   ],
+   "voice": "Algieba"
+  },
   "bb3c5725e732d79a5974": {
    "character": "dewi",
    "duration": 1.94,
@@ -6424,6 +6559,21 @@
    ],
    "voice": "Fenrir"
   },
+  "c0709e9f7ae772e03cc7": {
+   "character": "ucil",
+   "duration": 2.79,
+   "emotion": "normal",
+   "files": [
+    "ep03/line_e8f26b4374defe18.wav"
+   ],
+   "legacy_file": "line_e8f26b4374defe18.wav",
+   "style": "bocah jail, polos pura-pura",
+   "text": "Bukan Ucil, Bu! Ucil cuma lewat!",
+   "uses": [
+    "ep03#s6"
+   ],
+   "voice": "Zephyr"
+  },
   "c1150b91822185633dbe": {
    "character": "bayu",
    "duration": 3.54,
@@ -6508,6 +6658,36 @@
     "ep04#s1"
    ],
    "voice": "Rasalgethi"
+  },
+  "c48d7894be5c7f8988c4": {
+   "character": "ucil",
+   "duration": 1.74,
+   "emotion": "strain",
+   "files": [
+    "ep03/line_c1dd0443b95fab3b.wav"
+   ],
+   "legacy_file": "line_c1dd0443b95fab3b.wav",
+   "style": "jail",
+   "text": "Hehehe, selamat tinggal!",
+   "uses": [
+    "ep03#s6"
+   ],
+   "voice": "Zephyr"
+  },
+  "c4add696ebe7b85f6734": {
+   "character": "sumi",
+   "duration": 2.81,
+   "emotion": "angry",
+   "files": [
+    "ep03/line_ba3f691da7192881.wav"
+   ],
+   "legacy_file": "line_ba3f691da7192881.wav",
+   "style": "",
+   "text": "Itu di tangan kamu apa?! Amplop aku!",
+   "uses": [
+    "ep03#s6"
+   ],
+   "voice": "Callirrhoe"
   },
   "c539b903b5a18df2606b": {
    "character": "bayu",
@@ -8093,6 +8273,21 @@
     "ep09#s3"
    ],
    "voice": "Rasalgethi"
+  },
+  "fa54125b5000024470a4": {
+   "character": "bayu",
+   "duration": 3.87,
+   "emotion": "shock",
+   "files": [
+    "ep03/line_8212bcd85b508135.wav"
+   ],
+   "legacy_file": "line_8212bcd85b508135.wav",
+   "style": "kaget, salah sapa",
+   "text": "Eh, udah nyala ya? Kok live-nya nyala sendiri, padahal gue belum siap?",
+   "uses": [
+    "ep03#s10"
+   ],
+   "voice": "Fenrir"
   },
   "fab6d9240fd88e3a3152": {
    "character": "bayu",

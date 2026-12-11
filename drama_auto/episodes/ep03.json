@@ -1,6 +1,6 @@
 {
   "id": "ep03",
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "WARGA RESAH, OJOL BERTATO DIPANGGIL",
   "yt_title": "Ojol Bertato Diinterogasi Pak RT dan Bu Darmi. Pembelaan Udin Malah Bikin Makin Salah Paham",
@@ -75,32 +75,34 @@
       "steps": [
         {
           "do": "react",
+          "dur": 1.4,
           "who": "darmi",
           "emo": "angry",
-          "dur": 1.4,
           "gesture": "point_r"
         },
         {
           "do": "caption",
-          "text": "GOSIP BU SUMI BERANTAI DARI WARUNG KE WARUNG",
           "dur": 2.8,
-          "sfx": "whoosh"
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "GOSIP BU SUMI BERANTAI DARI WARUNG KE..."
         },
         {
           "do": "react",
+          "dur": 1.6,
           "who": "burhan",
           "emo": "normal",
-          "dur": 1.6,
           "gesture": "cross"
         },
         {
           "do": "react",
+          "dur": 1.4,
           "who": "bambang",
           "emo": "worried",
-          "dur": 1.4,
           "gesture": "scratch_r"
         }
-      ]
+      ],
+      "music": "bgm_comedy_02"
     },
     {
       "set": "pos_perbatasan",
@@ -148,7 +150,7 @@
           "text": "Pak Burhan, tolong panggil yang bersangkutan, ya.",
           "emo": "worried",
           "gesture": "explain",
-          "dir": "tegas",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, tegas",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -183,7 +185,8 @@
           "enter": false,
           "exit": false
         }
-      ]
+      ],
+      "music": "bgm_tense_02"
     },
     {
       "set": "pos_perbatasan",
@@ -298,14 +301,15 @@
           "exit": false,
           "inner": true
         }
-      ]
+      ],
+      "music": "bgm_chill_01"
     },
     {
       "kind": "silent",
       "set": "pos_perbatasan",
       "time": "day",
       "mood": "fun",
-      "card": "",
+      "card": "SEMENTARA ITU...",
       "cast": [
         "udin",
         "darmi",
@@ -314,33 +318,35 @@
       "steps": [
         {
           "do": "walk",
-          "who": "udin",
-          "to": "center",
           "dur": 1.6,
-          "emo": "normal"
+          "who": "udin",
+          "emo": "normal",
+          "to": "left"
         },
         {
           "do": "react",
+          "dur": 1.4,
           "who": "darmi",
           "emo": "shock",
-          "dur": 1.4,
           "gesture": "shock",
           "sfx": "boing"
         },
         {
           "do": "caption",
-          "text": "UDIN TERLAMBAT. TAPI SEMANGAT.",
           "dur": 2.4,
-          "sfx": "pop"
+          "emo": "normal",
+          "sfx": "pop",
+          "text": "UDIN TERLAMBAT. TAPI SEMANGAT."
         },
         {
           "do": "react",
+          "dur": 1.4,
           "who": "nicol",
           "emo": "worried",
-          "dur": 1.4,
           "gesture": "scratch_r"
         }
-      ]
+      ],
+      "music": "bgm_comedy_03"
     },
     {
       "set": "pos_perbatasan",
@@ -412,7 +418,8 @@
           "enter": false,
           "exit": false
         }
-      ]
+      ],
+      "music": "bgm_tense_03"
     },
     {
       "set": "pos_perbatasan",
@@ -478,11 +485,14 @@
               "who": "ucil",
               "to": "off_left",
               "dur": 1.6,
-              "emo": "strain"
+              "emo": "strain",
+              "direction": "left",
+              "distance": 2400.0
             }
           ]
         }
-      ]
+      ],
+      "music": "bgm_tense_03"
     },
     {
       "kind": "silent",
@@ -497,31 +507,39 @@
       "steps": [
         {
           "do": "caption",
-          "text": "UCIL KABUR BAWA AMPLOP!",
           "dur": 2.0,
-          "sfx": "pop"
+          "emo": "normal",
+          "sfx": "pop",
+          "text": "UCIL KABUR BAWA AMPLOP!"
         },
         {
           "do": "run",
+          "dur": 2.0,
           "who": "ucil",
-          "to": "off_left",
-          "dur": 2.0,
-          "emo": "strain"
+          "emo": "strain",
+          "direction": "left",
+          "distance": 1920,
+          "with": []
         },
         {
           "do": "run",
-          "who": "nicol",
-          "to": "off_left",
           "dur": 2.4,
-          "emo": "strain"
+          "who": "nicol",
+          "emo": "strain",
+          "direction": "left",
+          "distance": 1920,
+          "with": []
         },
         {
           "do": "caption",
-          "text": "NICOL: GUE BUKAN ATLET!",
           "dur": 2.2,
-          "sfx": "boing"
+          "emo": "normal",
+          "sfx": "boing",
+          "text": "NICOL: GUE BUKAN ATLET!"
         }
-      ]
+      ],
+      "run_continuation": true,
+      "music": "bgm_comedy_04"
     },
     {
       "set": "gang",
@@ -537,7 +555,7 @@
           "text": "Cil... balikin... amplopnya... gue nggak kuat lari lagi, bro.",
           "emo": "worried",
           "gesture": "shrug",
-          "dir": "tenang, pelan, suara rendah berat, santai, napas tersengal",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, tenang, pelan, suara rendah berat, santai, napas tersengal",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -567,7 +585,7 @@
           "text": "Dulu gue nggak pernah lari. Orang yang lari ke gue, tau.",
           "emo": "worried",
           "gesture": "scratch_r",
-          "dir": "tenang, pelan, suara rendah berat, santai, napas tersengal, lucu",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, tenang, pelan, suara rendah berat, santai, napas tersengal, lucu",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -587,12 +605,14 @@
           "text": "Tapi Abang cuma ngos-ngosan. Berarti bukan preman, Bang.",
           "emo": "worried",
           "gesture": "both_out",
-          "dir": "polos, girang",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, polos, girang",
           "sfx": "",
           "enter": false,
           "exit": false
         }
-      ]
+      ],
+      "run_continuation": true,
+      "music": "bgm_tense_04"
     },
     {
       "set": "pos_perbatasan",
@@ -655,7 +675,8 @@
           "enter": false,
           "exit": false
         }
-      ]
+      ],
+      "music": "bgm_chill_02"
     },
     {
       "set": "pos_perbatasan",
@@ -721,7 +742,8 @@
           ],
           "inner": true
         }
-      ]
+      ],
+      "music": "bgm_chill_02"
     }
   ],
   "subs_after": 0,
@@ -731,5 +753,8 @@
     "scene 7 set jalan->gang: the chase runs OUT of the street (scene 6) and ends in the alley; same set would be running in place (t874u run gate)"
   ],
   "voice_missing": 0,
-  "voice_low_asr": []
+  "voice_low_asr": [],
+  "held_reasons": [
+    "(b) (b) scene 9 nicol/ucil overlap 100% for 0.8s at 158.6s"
+  ]
 }

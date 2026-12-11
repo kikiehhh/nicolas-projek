@@ -27,6 +27,19 @@
           "bgm_comedy_01",
           "fright-night-twist"
         ]
+      },
+      {
+        "id": "ep03",
+        "used": [
+          "bgm_comedy_02",
+          "bgm_tense_02",
+          "bgm_chill_01",
+          "bgm_comedy_03",
+          "bgm_tense_03",
+          "bgm_comedy_04",
+          "bgm_tense_04",
+          "bgm_chill_02"
+        ]
       }
     ]
   }
