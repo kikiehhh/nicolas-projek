@@ -1590,6 +1590,21 @@
    ],
    "voice": "Pulcherrima"
   },
+  "2df2945c8648e7e7b203": {
+   "character": "nicol",
+   "duration": 3.5,
+   "emotion": "normal",
+   "files": [
+    "ep02/line_db73ba7b0a8188bd.wav"
+   ],
+   "legacy_file": "line_db73ba7b0a8188bd.wav",
+   "style": "suara rendah khas Nicol, santai, jujur, geli",
+   "text": "Gue baru tahu ada biliknya. Belum sempat masuk.",
+   "uses": [
+    "ep02#s5"
+   ],
+   "voice": "Algieba"
+  },
   "2dff8aa3bf525095e3ef": {
    "character": "nicol",
    "duration": 3.63,
@@ -1917,6 +1932,21 @@
     "ep01#s6"
    ],
    "voice": "Algieba"
+  },
+  "351d9b481a56f59e8641": {
+   "character": "allyss",
+   "duration": 4.86,
+   "emotion": "happy",
+   "files": [
+    "ep02/line_972e8821ac033c95.wav"
+   ],
+   "legacy_file": "line_972e8821ac033c95.wav",
+   "style": "suara lembut, pelan dan jernih, hangat, sedikit malu",
+   "text": "Kalau gitu kita coba. Abang kan belum punya foto sama penumpang pertama.",
+   "uses": [
+    "ep02#s5"
+   ],
+   "voice": "Vindemiatrix"
   },
   "356b574935a08b29cb33": {
    "character": "bayu",
@@ -2859,6 +2889,21 @@
    ],
    "voice": "Pulcherrima"
   },
+  "567108a2f49ff857ebce": {
+   "character": "nicol",
+   "duration": 2.84,
+   "emotion": "normal",
+   "files": [
+    "ep02/line_a2ac33bb470c7062.wav"
+   ],
+   "legacy_file": "line_a2ac33bb470c7062.wav",
+   "style": "suara rendah khas Nicol, santai, sopan, agak gugup",
+   "text": "Mbak Allyss? Yang pesan ke Blok C, ya?",
+   "uses": [
+    "ep02#s4"
+   ],
+   "voice": "Algieba"
+  },
   "568de29b709ec501971f": {
    "character": "nicol",
    "duration": 4.76,
@@ -3365,6 +3410,21 @@
     "ep10#s1"
    ],
    "voice": "Fenrir"
+  },
+  "63f339479f7c71093efa": {
+   "character": "nicol",
+   "duration": 3.51,
+   "emotion": "normal",
+   "files": [
+    "ep02/line_ee4ce5512e567ef9.wav"
+   ],
+   "legacy_file": "line_ee4ce5512e567ef9.wav",
+   "style": "suara rendah khas Nicol, santai, sambil mengingat",
+   "text": "Kemarin dia bilang ada bilik foto baru dekat warung Blok C.",
+   "uses": [
+    "ep02#s4"
+   ],
+   "voice": "Algieba"
   },
   "647277f704c3596bdc41": {
    "character": "darmi",
@@ -4628,6 +4688,21 @@
    ],
    "voice": "Fenrir"
   },
+  "8bad7ffac7a157472cde": {
+   "character": "nicol",
+   "duration": 4.22,
+   "emotion": "normal",
+   "files": [
+    "ep02/line_823c06effdbbacec.wav"
+   ],
+   "legacy_file": "line_823c06effdbbacec.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, pelan, tekad",
+   "text": "Gue jawab. Takut kalau diem, bintangnya ikut sepi.",
+   "uses": [
+    "ep02#s10"
+   ],
+   "voice": "Algieba"
+  },
   "8d276568d0cb61eb0ca4": {
    "character": "petugas",
    "duration": 2.02,
@@ -4889,6 +4964,21 @@
     "ep05#s5"
    ],
    "voice": "Fenrir"
+  },
+  "9580f17fbbaae2e12dda": {
+   "character": "nicol",
+   "duration": 3.1,
+   "emotion": "normal",
+   "files": [
+    "ep02/line_ccebb2787dd1a095.wav"
+   ],
+   "legacy_file": "line_ccebb2787dd1a095.wav",
+   "style": "suara rendah khas Nicol, santai, baru ingat",
+   "text": "Siap. Eh, lo sepupunya Iqbal, kan?",
+   "uses": [
+    "ep02#s4"
+   ],
+   "voice": "Algieba"
   },
   "95bbce03c824b071d929": {
    "character": "karto",
@@ -5449,6 +5539,21 @@
    ],
    "voice": "Algieba"
   },
+  "a59022272dd0f2d085fd": {
+   "character": "nicol",
+   "duration": 2.08,
+   "emotion": "smug",
+   "files": [
+    "ep02/line_3749352bbd0382a1.wav"
+   ],
+   "legacy_file": "line_3749352bbd0382a1.wav",
+   "style": "suara rendah khas Nicol, santai, menahan tawa",
+   "text": "Lho, katanya nggak mau ngobrol?",
+   "uses": [
+    "ep02#s4"
+   ],
+   "voice": "Algieba"
+  },
   "a732e0b70d2c76591490": {
    "character": "udin",
    "duration": 1.5,
@@ -5718,6 +5823,21 @@
     "ep12#s7"
    ],
    "voice": "Alnilam"
+  },
+  "aec8c5c42c01b7903dc9": {
+   "character": "allyss",
+   "duration": 4.11,
+   "emotion": "smug",
+   "files": [
+    "ep02/line_527a9e396ea49ab6.wav"
+   ],
+   "legacy_file": "line_527a9e396ea49ab6.wav",
+   "style": "suara lembut, pelan dan jernih, cuek, sopan, jeda setelah Bang",
+   "text": "Iya, Bang. Kalau bisa, nanti nggak usah ngobrol, ya.",
+   "uses": [
+    "ep02#s4"
+   ],
+   "voice": "Vindemiatrix"
   },
   "aed8a487f2749b571ff3": {
    "character": "nicol",
@@ -6330,6 +6450,21 @@
    ],
    "voice": "Laomedeia"
   },
+  "bfb9426b22733a147f07": {
+   "character": "allyss",
+   "duration": 3.21,
+   "emotion": "happy",
+   "files": [
+    "ep02/line_468c8ad6700a14a8.wav"
+   ],
+   "legacy_file": "line_468c8ad6700a14a8.wav",
+   "style": "suara lembut, pelan dan jernih, tersenyum kecil, antusias",
+   "text": "Aku berubah pikiran. Kita lewat situ, ya?",
+   "uses": [
+    "ep02#s4"
+   ],
+   "voice": "Vindemiatrix"
+  },
   "bfed78b7a84dcedca537": {
    "character": "karto",
    "duration": 4.58,
@@ -6673,6 +6808,21 @@
    ],
    "voice": "Fenrir"
   },
+  "c9a259b2cda68e65ace2": {
+   "character": "allyss",
+   "duration": 5.39,
+   "emotion": "smug",
+   "files": [
+    "ep02/line_8ac1a7bad60723d3.wav"
+   ],
+   "legacy_file": "line_8ac1a7bad60723d3.wav",
+   "style": "suara lembut, pelan dan jernih, bercanda pelan, beri jeda sebelum akhirnya kita laku",
+   "text": "Tadi sebelum aku naik, Abang bilang ke motor, akhirnya kita laku.",
+   "uses": [
+    "ep02#s5"
+   ],
+   "voice": "Vindemiatrix"
+  },
   "cb35c0c561ca79cb6088": {
    "character": "sumi",
    "duration": 4.08,
@@ -6752,6 +6902,21 @@
    ],
    "voice": "Fenrir"
   },
+  "ccc52d793c7ed24efe94": {
+   "character": "nicol",
+   "duration": 4.48,
+   "emotion": "happy",
+   "files": [
+    "ep02/line_853004a966de4938.wav"
+   ],
+   "legacy_file": "line_853004a966de4938.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
+   "text": "Lima dari Allyss, empat dari Bu Ningsih. Lumayan, Sar.",
+   "uses": [
+    "ep02#s10"
+   ],
+   "voice": "Algieba"
+  },
   "ce0ef6cd3b70bd7ce229": {
    "character": "bayu",
    "duration": 4.05,
@@ -6785,6 +6950,21 @@
     "ep12#s3"
    ],
    "voice": "Alnilam"
+  },
+  "cef60774a745e467ed0d": {
+   "character": "allyss",
+   "duration": 5.38,
+   "emotion": "shock",
+   "files": [
+    "ep02/line_7412d9ef272d278c.wav"
+   ],
+   "legacy_file": "line_7412d9ef272d278c.wav",
+   "style": "suara lembut, pelan dan jernih, mendadak penasaran, nada naik tipis",
+   "text": "Bentar. Baru? Yang bisa cetak foto kayak stiker itu?",
+   "uses": [
+    "ep02#s4"
+   ],
+   "voice": "Vindemiatrix"
   },
   "cf26b2813baf362df59a": {
    "character": "dedi",
@@ -7046,6 +7226,21 @@
    ],
    "voice": "Fenrir"
   },
+  "da039774da05b0f008db": {
+   "character": "sarah",
+   "duration": 1.98,
+   "emotion": "normal",
+   "files": [
+    "ep02/line_a77b5efe2f5be194.wav"
+   ],
+   "legacy_file": "line_a77b5efe2f5be194.wav",
+   "style": "hangat",
+   "text": "Terus, Mas jawab nggak?",
+   "uses": [
+    "ep02#s10"
+   ],
+   "voice": "Despina"
+  },
   "da51b6ef3b601ea8b2e3": {
    "character": "nicol",
    "duration": 1.5,
@@ -7077,6 +7272,36 @@
     "ep09#s5"
    ],
    "voice": "Pulcherrima"
+  },
+  "daf7de144c3d47af984a": {
+   "character": "allyss",
+   "duration": 4.81,
+   "emotion": "normal",
+   "files": [
+    "ep02/line_4ba82557751b2c40.wav"
+   ],
+   "legacy_file": "line_4ba82557751b2c40.wav",
+   "style": "suara lembut, pelan dan jernih, singkat, sedikit heran",
+   "text": "Iya. Rumahku juga di Komplek Diamond. Kenapa?",
+   "uses": [
+    "ep02#s4"
+   ],
+   "voice": "Vindemiatrix"
+  },
+  "dc64e650a8afe82f9cff": {
+   "character": "nicol",
+   "duration": 4.64,
+   "emotion": "normal",
+   "files": [
+    "ep02/line_4e7b465be8760887.wav"
+   ],
+   "legacy_file": "line_4e7b465be8760887.wav",
+   "style": "tenang, pelan, suara rendah berat, santai, pelan, geli",
+   "text": "Allyss tadi minta gue diem. Eh, sepanjang jalan malah dia yang nanya.",
+   "uses": [
+    "ep02#s10"
+   ],
+   "voice": "Algieba"
   },
   "dd798a0b8830ec1cf725": {
    "character": "bayu",
@@ -7542,6 +7767,21 @@
    ],
    "voice": "Fenrir"
   },
+  "ec7b01b2c7ec11a70a8d": {
+   "character": "nicol",
+   "duration": 1.8,
+   "emotion": "shock",
+   "files": [
+    "ep02/line_aed1e342f8600b43.wav"
+   ],
+   "legacy_file": "line_aed1e342f8600b43.wav",
+   "style": "suara rendah khas Nicol, santai, kaget kecil",
+   "text": "Kok tahu lo penumpang pertama gue?",
+   "uses": [
+    "ep02#s5"
+   ],
+   "voice": "Algieba"
+  },
   "ecd7719ca517a2f05a5e": {
    "character": "bayu",
    "duration": 4.06,
@@ -7852,6 +8092,21 @@
     "ep13#s5"
    ],
    "voice": "Sadachbia"
+  },
+  "f5e67dc777ad2fdd583a": {
+   "character": "allyss",
+   "duration": 6.07,
+   "emotion": "normal",
+   "files": [
+    "ep02/line_21a184c52c477998.wav"
+   ],
+   "legacy_file": "line_21a184c52c477998.wav",
+   "style": "suara lembut, pelan dan jernih, penasaran, dua pertanyaan beruntun",
+   "text": "Bisa pilih bingkai sendiri? Terus, kalau fotonya jelek, bisa ulang?",
+   "uses": [
+    "ep02#s5"
+   ],
+   "voice": "Vindemiatrix"
   },
   "f5fc4588f576756fda1a": {
    "character": "darmi",

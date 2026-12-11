@@ -138,15 +138,15 @@
         "used": [
           [
             "burung",
-            "merpati"
+            "gagak"
+          ],
+          [
+            "kucing",
+            "tabby_coklat"
           ],
           [
             "rumput",
-            "ilalang"
-          ],
-          [
-            "tanaman_pot",
-            "pucuk_merah"
+            "rumput"
           ],
           [
             "kucing",
@@ -233,20 +233,16 @@
             "murai"
           ],
           [
-            "kucing",
-            "belang_tiga"
-          ],
-          [
             "burung",
             "merpati"
           ],
           [
-            "tanaman_pot",
-            "lidah_mertua"
+            "rumput",
+            "semak"
           ],
           [
-            "kucing",
-            "tabby_coklat"
+            "burung",
+            "pipit"
           ],
           [
             "burung",
@@ -257,12 +253,28 @@
             "gagak"
           ],
           [
+            "kucing",
+            "putih"
+          ],
+          [
+            "kucing",
+            "tuxedo"
+          ],
+          [
+            "burung",
+            "gagak"
+          ],
+          [
+            "burung",
+            "pipit"
+          ],
+          [
             "ayam",
             "jago"
           ],
           [
             "tanaman_pot",
-            "pucuk_merah"
+            "monstera"
           ]
         ]
       }

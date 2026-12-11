@@ -1,7 +1,7 @@
 {
   "episode_id": "ep02",
   "title": "Allyss Minta Sepi, Kok Malah Dia yang Banyak Tanya? | Kisah Nicol Eps. 2",
-  "description": "Penumpang pertama Nicol adalah Allyss, sepupu Iqbal yang juga tinggal di Komplek Diamond. Dia minta perjalanan yang tenang. Begitu Nicol menyebut bilik foto baru di Blok C, pertanyaannya mengalir terus. Setelah itu, giliran Bu Ningsih naik ke pasar.\n\nOrder pertamamu dulu apa? Tulis di kolom komentar!\n\nKisah Nicol adalah serial kartun komedi orisinal tentang Nicol, mantan preman botak bertato yang tobat dan jadi driver ojol motor di Komplek Diamond, bersama istrinya Sarah, Allyss, Om Dedi dan warga sekitar. Episode baru tiap hari jam 19:00 WITA di Pararel Story.\n\nCerita, karakter dan gambar orisinal. Suara karakter dibuat dengan AI text-to-speech (suara bawaan, bukan tiruan suara orang).\n\n#KisahNicol #OjolSangar #kartunlucu #komediindonesia #animasiindonesia",
+  "description": "Penumpang pertama Nicol adalah Allyss, sepupu Iqbal yang juga tinggal di Komplek Diamond. Dia minta perjalanan yang tenang. Begitu Nicol menyebut bilik foto baru di Blok C, pertanyaannya mengalir terus. Setelah itu, giliran Bu Ningsih naik ke pasar.\n\nOrder pertamamu dulu apa? Tulis di kolom komentar!\n\nKisah Nicol adalah serial kartun komedi orisinal tentang Nicol, mantan preman botak bertato yang tobat dan jadi driver ojol motor di Komplek Diamond, bersama istrinya Sarah, Udin, Om Dedi dan warga sekitar. Episode baru tiap hari jam 19:00 WITA di Pararel Story.\n\nCerita, karakter dan gambar orisinal. Suara karakter dibuat dengan AI text-to-speech (suara bawaan, bukan tiruan suara orang).\n\n#KisahNicol #OjolSangar #kartunlucu #komediindonesia #animasiindonesia",
   "tags": [
     "Kisah Nicol",
     "Ojol Sangar",
@@ -16,5 +16,7 @@
     "bu ningsih",
     "pararel story"
   ],
-  "playlist": "Kisah Nicol"
+  "playlist": "Kisah Nicol",
+  "source_episode": "ep02",
+  "kind": "fixed"
 }
