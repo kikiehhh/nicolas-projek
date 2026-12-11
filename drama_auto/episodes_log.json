@@ -36,6 +36,42 @@
         "total": 4,
         "index": 1
       }
+    },
+    {
+      "id": "ep02",
+      "title": "Order Pertama Nicol Ternyata Udin, Tujuannya Bandara. Penumpang Asli Malah Tanya Kerja Lamanya",
+      "status": "ready",
+      "cast": [
+        "sarah",
+        "nicol",
+        "udin",
+        "ningsih",
+        "sumi"
+      ],
+      "sets": [
+        "ruang_tamu",
+        "ruang_tamu",
+        "jalan",
+        "warung",
+        "jalan",
+        "warung",
+        "pasar",
+        "pasar",
+        "ruang_tamu"
+      ],
+      "summary": "Sehari setelah malam rumah sakit (Nicol sudah pegang motor Revo pinjaman dari Om Dedi). Motor siap. Order pertama Nicol adalah Udin yang salah memilih tujuan (bandara); lalu Bu Ningsih jadi penumpang sungguhan pertama ke pasar dan bertanya soal pekerjaan lama Nicol. Bu Sumi mendengar dan gosip 'mantan preman jadi ojol' mulai menyebar.",
+      "cliffhanger": "Gosip sudah sampai pos perbatasan.",
+      "facts": [
+        "Order pertama Nicol: Udin (tujuan bandara, salah pencet).",
+        "Penumpang sungguhan pertama: Bu Ningsih ke pasar, bintang empat.",
+        "Bu Sumi mulai menyebar gosip mantan preman jadi ojol."
+      ],
+      "arc": {
+        "id": "arc_nicol1",
+        "title": "Jalan Baru Nicol",
+        "total": 4,
+        "index": 2
+      }
     }
   ]
 }

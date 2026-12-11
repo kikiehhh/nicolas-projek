@@ -403,7 +403,8 @@
   "sumi": {
    "memory": [
     "Tetangga biang gosip, sahabat sekaligus saingan Bu Darmi, borong es lilin untuk arisan",
-    "Memborong lima puluh es lilin untuk arisan RT setelah lihat video Bayu"
+    "Memborong lima puluh es lilin untuk arisan RT setelah lihat video Bayu",
+    "Mendengar Nicol mantan jaga keamanan terminal; langsung bergosip."
    ],
    "wants": "info pertama",
    "fears": "ketinggalan gosip",
@@ -552,7 +553,9 @@
    "personality": "nakal banget, suka nendang bola sembarangan"
   },
   "nicol": {
-   "memory": [],
+   "memory": [
+    "Order pertama Udin, penumpang pertama Bu Ningsih, bintang empat."
+   ],
    "wants": "",
    "fears": "",
    "personality": "Mantan preman muka sangar hatinya lembut & kocak, punya suara hati (monolog batin) kontras (di luar tenang/sanggar, di batin panik/curhat ala Tekotok), takut sama Sarah (istrinya), mau hidup jujur jadi tukang ojek."
@@ -650,7 +653,9 @@
   "sastro|inem": "Suami-istri; Nek Inem dominan, curiga Mbah makan gorengan",
   "sastro|wiryo": "Dua sesepuh: Mbah Wiryo penasehat sungguhan, Mbah Sastro sok bijak yang melenceng",
   "inem|darmi": "Langganan jamu Bu Darmi; Nek Inem satu-satunya yang tidak takut padanya",
-  "sastro|bayu": "Mbah Sastro salah dengar tiap Bayu pamer subscriber"
+  "sastro|bayu": "Mbah Sastro salah dengar tiap Bayu pamer subscriber",
+  "nicol|ningsih": "penumpang pertama",
+  "nicol|sumi": "sumber gosip tentang Nicol"
  },
  "timeline": [
   {
@@ -748,6 +753,14 @@
   {
    "ep": "ep13",
    "event": "Bayu dan Udin naik Angkot Goyang Mas Suzuki ke gedung tua."
+  },
+  {
+   "ep": "ep02",
+   "event": "Nicol mulai narik."
+  },
+  {
+   "ep": "ep02",
+   "event": "Gosip mantan preman menyebar."
   }
  ],
  "running_gags": [
@@ -767,15 +780,12 @@
  "bayu_channel": {
   "_help": "Status channel Bayu di dalam cerita. subs naik 2-3 tiap episode (otomatis setelah episode selesai); penonton live selalu kecil (2-10, paling banyak belasan).",
   "subs": 12,
-  "live_viewers": [
-   8,
-   10
-  ],
+  "live_viewers": [],
   "per_episode": [
    2,
    3
   ],
-  "last_ep": "ep13"
+  "last_ep": "ep02"
  },
  "komplek": {
   "name": "Komplek Gang Kenari",

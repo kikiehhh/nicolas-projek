@@ -1700,6 +1700,21 @@
    ],
    "voice": "Kore"
   },
+  "3417a958ef84417da408": {
+   "character": "ningsih",
+   "duration": 4.22,
+   "emotion": "happy",
+   "files": [
+    "ep02/line_3eab46593f0d7c93.wav"
+   ],
+   "legacy_file": "line_3eab46593f0d7c93.wav",
+   "style": "ramah",
+   "text": "Oh, satpam! Pantas lengannya kayak gambar peta.",
+   "uses": [
+    "ep02#s6"
+   ],
+   "voice": "Kore"
+  },
   "34b6945c32f0db6149a8": {
    "character": "darmi",
    "duration": 4.77,
@@ -3308,6 +3323,21 @@
     "ep02#s4"
    ],
    "voice": "Alnilam"
+  },
+  "692573afa7f7e486b8f0": {
+   "character": "ningsih",
+   "duration": 3.95,
+   "emotion": "normal",
+   "files": [
+    "ep02/line_b2ff089920f647a8.wav"
+   ],
+   "legacy_file": "line_b2ff089920f647a8.wav",
+   "style": "penasaran",
+   "text": "Mas dulunya kerja apa? Kok bisa pegang motor setenang ini?",
+   "uses": [
+    "ep02#s6"
+   ],
+   "voice": "Kore"
   },
   "698e766a416d997f55f5": {
    "character": "nicol",
@@ -6313,6 +6343,21 @@
    ],
    "voice": "Fenrir"
   },
+  "cb35c0c561ca79cb6088": {
+   "character": "sumi",
+   "duration": 4.08,
+   "emotion": "smug",
+   "files": [
+    "ep02/line_df67670836160439.wav"
+   ],
+   "legacy_file": "line_df67670836160439.wav",
+   "style": "usil",
+   "text": "Bintang empat! Bintang satunya hilang di mana? Di tato?",
+   "uses": [
+    "ep02#s7"
+   ],
+   "voice": "Callirrhoe"
+  },
   "cbbd9e29df5ac47ab7a0": {
    "character": "dedi",
    "duration": 5.25,
@@ -7188,6 +7233,21 @@
    ],
    "voice": "Pulcherrima"
   },
+  "ee92f91b62c0f5bfb77a": {
+   "character": "ningsih",
+   "duration": 6.58,
+   "emotion": "shock",
+   "files": [
+    "ep02/line_4180b4ec00039f9b.wav"
+   ],
+   "legacy_file": "line_4180b4ec00039f9b.wav",
+   "style": "ibu warung, blak-blakan",
+   "text": "Mas ojol hijau? Aku Ningsih, mau ke pasar. Lho, kok mukanya mirip tukang tagih utang?",
+   "uses": [
+    "ep02#s6"
+   ],
+   "voice": "Kore"
+  },
   "efa9eec06418a0843b64": {
    "character": "darmi",
    "duration": 3.51,
@@ -7336,6 +7396,21 @@
     "ep04#s5"
    ],
    "voice": "Fenrir"
+  },
+  "f4ed9b70d0c3dcd92b05": {
+   "character": "sumi",
+   "duration": 5.51,
+   "emotion": "shock",
+   "files": [
+    "ep02/line_3baf6e7c54f22814.wav"
+   ],
+   "legacy_file": "line_3baf6e7c54f22814.wav",
+   "style": "biang gosip, cepat",
+   "text": "Ningsih! Itu bukan ojol bertato yang baru pindah dari kampung? Mantan preman, katanya!",
+   "uses": [
+    "ep02#s7"
+   ],
+   "voice": "Callirrhoe"
   },
   "f50ce7127ed61813928a": {
    "character": "darmi",
@@ -7549,6 +7624,21 @@
     "ep04#s3"
    ],
    "voice": "Fenrir"
+  },
+  "f97cf37d24206d72d20c": {
+   "character": "ningsih",
+   "duration": 3.9,
+   "emotion": "normal",
+   "files": [
+    "ep02/line_6bbbf6f412cc5447.wav"
+   ],
+   "legacy_file": "line_6bbbf6f412cc5447.wav",
+   "style": "menenangkan",
+   "text": "Sum, jangan keras-keras. Orangnya baik, sopan, bintang empat.",
+   "uses": [
+    "ep02#s7"
+   ],
+   "voice": "Kore"
   },
   "f98f2c582586dbc49439": {
    "character": "bayu",

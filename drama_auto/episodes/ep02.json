@@ -1,6 +1,6 @@
 {
   "id": "ep02",
-  "status": "voiced",
+  "status": "ready",
   "final": false,
   "title": "ORDER PERTAMA: UDIN LAGI",
   "yt_title": "Order Pertama Nicol Ternyata Udin, Tujuannya Bandara. Penumpang Asli Malah Tanya Kerja Lamanya",
@@ -169,14 +169,15 @@
           "enter": false,
           "exit": false
         }
-      ]
+      ],
+      "music": "bgm_chill_05"
     },
     {
       "kind": "silent",
       "set": "ruang_tamu",
       "time": "day",
       "mood": "fun",
-      "card": "",
+      "card": "SEMENTARA ITU...",
       "cast": [
         "nicol",
         "sarah"
@@ -184,31 +185,34 @@
       "steps": [
         {
           "do": "react",
+          "dur": 1.6,
           "who": "nicol",
           "emo": "worried",
-          "dur": 1.6,
           "gesture": "scratch_r"
         },
         {
           "do": "caption",
-          "text": "NICOL LATIHAN SENYUM DI CERMIN",
           "dur": 2.4,
-          "sfx": "pop"
+          "emo": "normal",
+          "sfx": "pop",
+          "text": "NICOL LATIHAN SENYUM DI CERMIN"
         },
         {
           "do": "react",
+          "dur": 1.6,
           "who": "nicol",
           "emo": "happy",
-          "dur": 1.6,
           "gesture": "both_out"
         },
         {
           "do": "caption",
-          "text": "HASIL: LEBIH MENAKUTKAN",
           "dur": 2.2,
-          "sfx": "sting"
+          "emo": "normal",
+          "sfx": "sting",
+          "text": "HASIL: LEBIH MENAKUTKAN"
         }
-      ]
+      ],
+      "music": "busybody"
     },
     {
       "kind": "silent",
@@ -222,31 +226,34 @@
       "steps": [
         {
           "do": "walk",
-          "who": "nicol",
-          "to": "off_right",
           "dur": 2.0,
-          "emo": "normal"
+          "who": "nicol",
+          "emo": "normal",
+          "to": "off_right"
         },
         {
           "do": "caption",
-          "text": "NICOL NARIK PELAN. SANGAT PELAN.",
           "dur": 2.4,
-          "sfx": "pop"
+          "emo": "normal",
+          "sfx": "pop",
+          "text": "NICOL NARIK PELAN. SANGAT PELAN."
         },
         {
           "do": "react",
+          "dur": 1.4,
           "who": "nicol",
           "emo": "worried",
-          "dur": 1.4,
           "gesture": "scratch_r"
         },
         {
           "do": "caption",
-          "text": "KATA APLIKASI: TUJUAN KURANG MASUK AKAL",
           "dur": 2.6,
-          "sfx": "sting"
+          "emo": "normal",
+          "sfx": "sting",
+          "text": "KATA APLIKASI: TUJUAN KURANG MASUK AKAL"
         }
-      ]
+      ],
+      "music": "busybody"
     },
     {
       "set": "warung",
@@ -337,7 +344,8 @@
           "enter": false,
           "exit": false
         }
-      ]
+      ],
+      "music": "bgm_chill_01"
     },
     {
       "set": "jalan",
@@ -408,7 +416,8 @@
           "pengemudi": "nicol",
           "boncengan": "udin"
         }
-      }
+      },
+      "music": "bgm_chill_01"
     },
     {
       "set": "warung",
@@ -481,7 +490,8 @@
           "exit": false,
           "beat": "joke"
         }
-      ]
+      ],
+      "music": "bgm_chill_01"
     },
     {
       "set": "pasar",
@@ -544,7 +554,8 @@
           "exit": false,
           "inner": true
         }
-      ]
+      ],
+      "music": "bgm_chill_01"
     },
     {
       "kind": "silent",
@@ -559,32 +570,35 @@
       "steps": [
         {
           "do": "caption",
-          "text": "SORE: GOSIP BERKELILING KOMPLEK...",
           "dur": 2.4,
-          "sfx": "whoosh"
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "SORE: GOSIP BERKELILING KOMPLEK..."
         },
         {
           "do": "react",
+          "dur": 1.4,
           "who": "sumi",
           "emo": "happy",
-          "dur": 1.4,
           "gesture": "point_r",
           "sfx": "pop"
         },
         {
           "do": "caption",
-          "text": "VERSI GOSIP: PREMAN BARU, BAWA GOLOK",
           "dur": 2.6,
-          "sfx": "sting"
+          "emo": "normal",
+          "sfx": "sting",
+          "text": "VERSI GOSIP: PREMAN BARU, BAWA GOLOK"
         },
         {
           "do": "react",
+          "dur": 1.4,
           "who": "ningsih",
           "emo": "worried",
-          "dur": 1.4,
           "gesture": "clasp"
         }
-      ]
+      ],
+      "music": "bgm_comedy_01"
     },
     {
       "set": "ruang_tamu",
@@ -701,12 +715,14 @@
           ],
           "inner": true
         }
-      ]
+      ],
+      "music": "fright-night-twist"
     }
   ],
   "subs_after": 0,
   "written_wita": "2026-12-09 22:30",
   "source_id": "nc02",
   "voice_missing": 0,
-  "voice_low_asr": []
+  "voice_low_asr": [],
+  "thumb_layout": 2
 }

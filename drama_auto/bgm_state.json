@@ -17,6 +17,16 @@
           "happy-whistling-ukulele",
           "bgm_chill_04"
         ]
+      },
+      {
+        "id": "ep02",
+        "used": [
+          "bgm_chill_05",
+          "busybody",
+          "bgm_chill_01",
+          "bgm_comedy_01",
+          "fright-night-twist"
+        ]
       }
     ]
   }
