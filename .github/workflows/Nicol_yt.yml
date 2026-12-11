@@ -49,6 +49,7 @@ permissions:
 
 env:
   DRIVE_REVIEW_FOLDER: 1qvejD4wh1gm0Kwic16IP3kVfqqShzHYi   # riplexyz45 Loki Review / Kisah Nicol
+  DRAMA_TTS_EDGE_FALLBACK: "0"  # resume with the same voices after quota recovery
   DRAMA_KEY_POOL: GEMINI_API_KEY_7,GEMINI_API_KEY_8,GEMINI_API_KEY_10,GEMINI_API_KEY_11   # pool utama Nicol (LLM); TTS: config tts_keys
   DRAMA_QUEUE_TAG: nicol-queue
   ENGINE_REPO: kikiehhh/bayu-projek

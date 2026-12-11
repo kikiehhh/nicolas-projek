@@ -125,7 +125,7 @@
     "GEMINI_API_KEY_10",
     "GEMINI_API_KEY_11"
   ],
-  "tts_max_requests_per_run": 16,
+  "tts_max_requests_per_run": 0,
   "premise_queue": [],
   "notes_for_writer": "Kisah Nicol: Nicol (mantan preman tobat, botak bertato, suara berat, humor kering, inner voice) jadi driver ojol. KANON: Nicol SELALU naik MOTOR ojol (matic_ojol_polos), tidak pernah mobil. Komedi dulu; ekspresi sesuai situasi. Cerita dari sudut pandang Nicol. Pakai kejadian arc sebelumnya dan karakter, lokasi, serta prop yang ada di Komplek Diamond. Bayu hanya cameo saat cocok dengan cerita.",
   "protagonist": "nicol",

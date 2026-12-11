@@ -8,7 +8,7 @@ E="${1:-_engine}"
 [ -d "$E/drama_auto" ] || { echo "::error::engine checkout missing at $E"; exit 1; }
 tar -C "$E" -cf - \
   --exclude=./.git --exclude=./.gitignore --exclude=./.github --exclude='./README*' --exclude=./nicol_tools \
-  --exclude=./drama_auto/config.json --exclude=./drama_auto/episodes --exclude=./drama_auto/meta \
+  --exclude=./drama_auto/key_cooldown.json --exclude=./drama_auto/config.json --exclude=./drama_auto/episodes --exclude=./drama_auto/meta \
   --exclude=./drama_auto/published.json --exclude=./drama_auto/state.json --exclude=./drama_auto/episodes_log.json \
   --exclude=./drama_auto/requests --exclude=./drama_auto/world --exclude=./drama_auto/scenarios \
   --exclude=./drama_auto/bgm_state.json --exclude=./drama_auto/ambient_state.json \
