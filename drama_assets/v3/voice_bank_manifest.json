@@ -345,6 +345,21 @@
    ],
    "voice": "Algenib"
   },
+  "07d7ea633a353d7ac219": {
+   "character": "nicol",
+   "duration": 2.52,
+   "emotion": "sad",
+   "files": [
+    "ep04/line_9406c5919f829039.wav"
+   ],
+   "legacy_file": "line_9406c5919f829039.wav",
+   "style": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, terharu, suara bergetar sedikit Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Baru kali ini ada orang manggil gue baik.",
+   "uses": [
+    "ep04#s1"
+   ],
+   "voice": "Algieba"
+  },
   "07db980d29d4338f5f2a": {
    "character": "bayu",
    "duration": 3.34,
@@ -412,6 +427,21 @@
     "ep08#s2"
    ],
    "voice": "Fenrir"
+  },
+  "0a3b87565ef7f4df8521": {
+   "character": "nicol",
+   "duration": 5.49,
+   "emotion": "worried",
+   "files": [
+    "ep04/line_c1c9e478bed29a21.wav"
+   ],
+   "legacy_file": "line_c1c9e478bed29a21.wav",
+   "style": "tenang, suara rendah berat, santai, jujur Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Dari... dari bikin orang nggak berani lewat gang, Sar. Udah lama itu.",
+   "uses": [
+    "ep04#s7"
+   ],
+   "voice": "Algieba"
   },
   "0a66ffc1e92ac96076fa": {
    "character": "dewi",
@@ -709,6 +739,21 @@
    ],
    "voice": "Callirrhoe"
   },
+  "12a5718e252a50b8f4f8": {
+   "character": "burhan",
+   "duration": 5.44,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_1d1b947418f52790.wav"
+   ],
+   "legacy_file": "line_1d1b947418f52790.wav",
+   "style": "ngantuk Nada santai dengan logat sesuai profil tokoh. Tahan reaksi sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Plat nomornya udah aku catat, Pak. Terus aku tidur.",
+   "uses": [
+    "ep04#s1"
+   ],
+   "voice": "Schedar"
+  },
   "12d138fbfd689a946edf": {
    "character": "bayu",
    "duration": 2.94,
@@ -891,6 +936,36 @@
     "ep03#s6"
    ],
    "voice": "Rasalgethi"
+  },
+  "188445581de9c16433ac": {
+   "character": "nicol",
+   "duration": 7.75,
+   "emotion": "smug",
+   "files": [
+    "ep04/line_d3e123cee8495cda.wav"
+   ],
+   "legacy_file": "line_d3e123cee8495cda.wav",
+   "style": "suara berat santai, logat Sunda tipis, jeda pendek sebelum uangnya ke mana Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Ya itu kan duit belanja, Bu. Gue tahu rasanya pulang bawa plastik kosong dan ditanya, uangnya ke mana.",
+   "uses": [
+    "ep04#s1"
+   ],
+   "voice": "Algieba"
+  },
+  "18d5f7938e56e47725ad": {
+   "character": "udin",
+   "duration": 4.29,
+   "emotion": "happy",
+   "files": [
+    "ep04/line_f784caa612ed8146.wav"
+   ],
+   "legacy_file": "line_f784caa612ed8146.wav",
+   "style": "polos, suara berat, girang Suara berat khas Udin dan polos. Beri jeda antargagasan, lalu selesaikan tiap kata dengan jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Bang, Udin juga mau dikasih es lilin kalau jadi penumpang setia.",
+   "uses": [
+    "ep04#s3"
+   ],
+   "voice": "Alnilam"
   },
   "19557355d379fbe2803e": {
    "character": "bayu",
@@ -1128,6 +1203,21 @@
    ],
    "voice": "Fenrir"
   },
+  "1edf95a443d997f67129": {
+   "character": "sarah",
+   "duration": 2.75,
+   "emotion": "happy",
+   "files": [
+    "ep04/line_8bc283328addf0a6.wav"
+   ],
+   "legacy_file": "line_8bc283328addf0a6.wav",
+   "style": "hangat Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Mas udah makan? Aku masak sayur asem.",
+   "uses": [
+    "ep04#s3"
+   ],
+   "voice": "Despina"
+  },
   "1f6722bd4792cacf2d1d": {
    "character": "petugas",
    "duration": 5.24,
@@ -1324,6 +1414,21 @@
    ],
    "voice": "Pulcherrima"
   },
+  "24a8db1c92799a99d8fb": {
+   "character": "udin",
+   "duration": 4.08,
+   "emotion": "happy",
+   "files": [
+    "ep04/line_8ad6b1d669e5a595.wav"
+   ],
+   "legacy_file": "line_8ad6b1d669e5a595.wav",
+   "style": "polos, suara berat Suara berat khas Udin dan polos. Beri jeda antargagasan, lalu selesaikan tiap kata dengan jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Udin pulang dulu ya, Bang. Rumah Udin cuma lima menit dari sini.",
+   "uses": [
+    "ep04#s3"
+   ],
+   "voice": "Alnilam"
+  },
   "25412dcffa0d630879b2": {
    "character": "bayu",
    "duration": 4.17,
@@ -1490,6 +1595,21 @@
    ],
    "voice": "Rasalgethi"
   },
+  "2a64b6651e9e949572cf": {
+   "character": "sarah",
+   "duration": 3.98,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_4e431e31d2997536.wav"
+   ],
+   "legacy_file": "line_4e431e31d2997536.wav",
+   "style": "tegas tapi hangat, menguatkan Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Yang penting sekarang Mas pulang. Aku nggak nanya masa lalu.",
+   "uses": [
+    "ep04#s3"
+   ],
+   "voice": "Despina"
+  },
   "2b69953f72379f7f06e9": {
    "character": "burhan",
    "duration": 3.17,
@@ -1572,6 +1692,21 @@
     "ep06#s1"
    ],
    "voice": "Laomedeia"
+  },
+  "2cfba91682d59ce49d20": {
+   "character": "burhan",
+   "duration": 4.31,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_06d65192ebf809b0.wav"
+   ],
+   "legacy_file": "line_06d65192ebf809b0.wav",
+   "style": "ngantuk, lucu Nada santai dengan logat sesuai profil tokoh. Tahan reaksi sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Aku bangun kalau ada klakson. Itu perjanjian kita.",
+   "uses": [
+    "ep04#s1"
+   ],
+   "voice": "Schedar"
   },
   "2da6d22fcf9df1adc75f": {
    "character": "darmi",
@@ -1818,6 +1953,21 @@
    ],
    "voice": "Callirrhoe"
   },
+  "3330d282fff02bd2a346": {
+   "character": "udin",
+   "duration": 12.38,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_67bfcabe9ae25f16.wav"
+   ],
+   "legacy_file": "line_67bfcabe9ae25f16.wav",
+   "style": "polos, suara berat, setiap nomor diberi jeda singkat Suara berat khas Udin dan polos. Beri jeda antargagasan, lalu selesaikan tiap kata dengan jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Udin udah bikin daftar penumpang setia, Bang. Nomor satu Bu Darmi. Nomor dua Udin. Nomor tiga masih kosong, siapa tahu Udin boleh daftar lagi.",
+   "uses": [
+    "ep04#s3"
+   ],
+   "voice": "Alnilam"
+  },
   "33ae4001dece76395ded": {
    "character": "ningsih",
    "duration": 3.9,
@@ -2050,6 +2200,21 @@
    ],
    "voice": "Pulcherrima"
   },
+  "384282bca2b93537a665": {
+   "character": "nicol",
+   "duration": 10.12,
+   "emotion": "smug",
+   "files": [
+    "ep04/line_ce5a74b0fd3382f4.wav"
+   ],
+   "legacy_file": "line_ce5a74b0fd3382f4.wav",
+   "style": "suara berat santai, sisakan jeda sebelum kalimat terakhir Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Dua tamu, dua gelas. Gue sanggup. Tapi kalau Kardi nyasar lagi, jangan kasih patokan pohon mangga. Di ujung gang ada tiga.",
+   "uses": [
+    "ep04#s7"
+   ],
+   "voice": "Algieba"
+  },
   "38f78f5ade8e965a1fb5": {
    "character": "nicol",
    "duration": 2.31,
@@ -2182,6 +2347,21 @@
    ],
    "voice": "Fenrir"
   },
+  "3d35703e6b3ae4c3bed6": {
+   "character": "darmi",
+   "duration": 5.75,
+   "emotion": "happy",
+   "files": [
+    "ep04/line_ecab33e10e16dbbf.wav"
+   ],
+   "legacy_file": "line_ecab33e10e16dbbf.wav",
+   "style": "galak tapi ramah medok Logat Jawa ringan dan natural. Nada boleh tegas, akhir kalimat tetap jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Mas Nicol! Antar aku ke pasar. Nanti kukasih bintang lima, tambah es lilin.",
+   "uses": [
+    "ep04#s1"
+   ],
+   "voice": "Pulcherrima"
+  },
   "3d592123a175611b7ef0": {
    "character": "ningsih",
    "duration": 4.9,
@@ -2247,6 +2427,21 @@
     "ep10#s4"
    ],
    "voice": "Fenrir"
+  },
+  "3faa817f4d473c80e955": {
+   "character": "sarah",
+   "duration": 4.83,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_c6a5dec85306af6c.wav"
+   ],
+   "legacy_file": "line_c6a5dec85306af6c.wav",
+   "style": "tegas lucu Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Mas tenang saja. Kalau mereka aneh-aneh, aku punya panci.",
+   "uses": [
+    "ep04#s7"
+   ],
+   "voice": "Despina"
   },
   "404dacca893272948d48": {
    "character": "bayu",
@@ -2410,6 +2605,21 @@
    ],
    "voice": "Fenrir"
   },
+  "4736b3e394068e28a9e6": {
+   "character": "kardi",
+   "duration": 4.59,
+   "emotion": "happy",
+   "files": [
+    "ep04/line_e3b9c726963e0b07.wav"
+   ],
+   "legacy_file": "line_e3b9c726963e0b07.wav",
+   "style": "ramah, heboh Enerjik, dengan logat bawaan tokoh. Saat heboh, beri penekanan dan jeda kecil agar kata tetap kebaca. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Siap, Bang. Halo? Nic? Ini Kardi. Masih ingat suara kami?",
+   "uses": [
+    "ep04#s6"
+   ],
+   "voice": "Sadaltager"
+  },
   "475056fdf8f2eb8b5b91": {
    "character": "dewi",
    "duration": 3.5,
@@ -2507,6 +2717,21 @@
     "ep01#s1"
    ],
    "voice": "Algieba"
+  },
+  "49ad9b923540b57fc915": {
+   "character": "sarah",
+   "duration": 5.54,
+   "emotion": "smug",
+   "files": [
+    "ep04/line_b1cf4657717a0feb.wav"
+   ],
+   "legacy_file": "line_b1cf4657717a0feb.wav",
+   "style": "geli, pengucapan jelas Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Din, kalau nama kamu dua kali, besok Mas Nicol dapat dua pesanan palsu dong.",
+   "uses": [
+    "ep04#s3"
+   ],
+   "voice": "Despina"
   },
   "4b03525290d99ea5fd57": {
    "character": "dewi",
@@ -2622,6 +2847,21 @@
    "text": "Din, diem dulu. Sebelum lo bikin gue masuk penjara beneran.",
    "uses": [
     "ep03#s5"
+   ],
+   "voice": "Algieba"
+  },
+  "4e02ade0708136420c4a": {
+   "character": "nicol",
+   "duration": 4.51,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_40f3eab375b770f6.wav"
+   ],
+   "legacy_file": "line_40f3eab375b770f6.wav",
+   "style": "tenang, suara rendah berat, santai, meyakinkan Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Reuni, Sar. Cuma ngobrol. Sama makan rempeyek.",
+   "uses": [
+    "ep04#s7"
    ],
    "voice": "Algieba"
   },
@@ -2840,6 +3080,21 @@
    ],
    "voice": "Alnilam"
   },
+  "54f14c5ba000a07182c2": {
+   "character": "sarah",
+   "duration": 4.84,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_c8f0a08f17beade7.wav"
+   ],
+   "legacy_file": "line_c8f0a08f17beade7.wav",
+   "style": "hangat, menguatkan Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Sekarang mereka lihat dua-duanya, Mas. Lengan sama hati.",
+   "uses": [
+    "ep04#s3"
+   ],
+   "voice": "Despina"
+  },
   "557297e31b3bd68b7cbe": {
    "character": "bayu",
    "duration": 1.02,
@@ -3019,6 +3274,21 @@
    ],
    "voice": "Fenrir"
   },
+  "58e79aca33d4305eaead": {
+   "character": "sarah",
+   "duration": 5.3,
+   "emotion": "happy",
+   "files": [
+    "ep04/line_9c3ab6a960adbdb4.wav"
+   ],
+   "legacy_file": "line_9c3ab6a960adbdb4.wav",
+   "style": "bangga, hangat Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Mas, hari ini dua puluh tiga order. Empat belas bintang lima.",
+   "uses": [
+    "ep04#s3"
+   ],
+   "voice": "Despina"
+  },
   "58e889070439ec7c8a45": {
    "character": "bayu",
    "duration": 5.36,
@@ -3035,6 +3305,21 @@
     "ep06#s1"
    ],
    "voice": "Fenrir"
+  },
+  "599a2eb0cb8ee4f93738": {
+   "character": "darmi",
+   "duration": 10.11,
+   "emotion": "worried",
+   "files": [
+    "ep04/line_c641d4e52b7b65e9.wav"
+   ],
+   "legacy_file": "line_c641d4e52b7b65e9.wav",
+   "style": "hangat, logat Jawa ringan, tekan kata dompetku Logat Jawa ringan dan natural. Nada boleh tegas, akhir kalimat tetap jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Orang pasar suka nanya, kok aku percaya sama Mas Nicol. Ya karena kemarin Mas Nicol balik lagi nganterin dompetku. Takut telat, tapi tetap balik.",
+   "uses": [
+    "ep04#s1"
+   ],
+   "voice": "Pulcherrima"
   },
   "59ad4431b5f61262ed65": {
    "character": "udin",
@@ -3639,6 +3924,21 @@
    ],
    "voice": "Kore"
   },
+  "695883742d2c9a70c578": {
+   "character": "sarah",
+   "duration": 1.29,
+   "emotion": "worried",
+   "files": [
+    "ep04/line_d715e3614176b62b.wav"
+   ],
+   "legacy_file": "line_d715e3614176b62b.wav",
+   "style": "Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Siapa, Mas?",
+   "uses": [
+    "ep04#s7"
+   ],
+   "voice": "Despina"
+  },
   "698e766a416d997f55f5": {
    "character": "nicol",
    "duration": 3.36,
@@ -3685,6 +3985,21 @@
     "ep03#s1"
    ],
    "voice": "Fenrir"
+  },
+  "6c09e20726947c509d60": {
+   "character": "sarah",
+   "duration": 1.97,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_2884775a2b56824d.wav"
+   ],
+   "legacy_file": "line_2884775a2b56824d.wav",
+   "style": "tegas lucu Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Semua tamu itu pelanggan, Mas.",
+   "uses": [
+    "ep04#s7"
+   ],
+   "voice": "Despina"
   },
   "6cc63d70571fdbd8e79e": {
    "character": "darmi",
@@ -3854,6 +4169,21 @@
    ],
    "voice": "Fenrir"
   },
+  "71b7fd2820c65abd687a": {
+   "character": "jago",
+   "duration": 5.91,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_583b3385702d55ef.wav"
+   ],
+   "legacy_file": "line_583b3385702d55ef.wav",
+   "style": "berat, wibawa Suara berat dan tenang, dengan logat bawaan tokoh. Tekankan kata penting. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Telepon dulu, Di. Jangan kebanyakan senyum. Nanti dia kira kita mau malak.",
+   "uses": [
+    "ep04#s6"
+   ],
+   "voice": "Orus"
+  },
   "720afb67ad7958781e29": {
    "character": "bayu",
    "duration": 2.42,
@@ -3870,6 +4200,21 @@
     "ep08#s4"
    ],
    "voice": "Fenrir"
+  },
+  "72d1143c44383446fdc6": {
+   "character": "udin",
+   "duration": 5.63,
+   "emotion": "happy",
+   "files": [
+    "ep04/line_3b2c88b4f7770314.wav"
+   ],
+   "legacy_file": "line_3b2c88b4f7770314.wav",
+   "style": "polos, suara berat, jeda kecil sebelum pertanyaan Suara berat khas Udin dan polos. Beri jeda antargagasan, lalu selesaikan tiap kata dengan jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Oh iya. Kalau begitu pesanannya satu aja, Mak. Tapi es lilinnya boleh dua, kan?",
+   "uses": [
+    "ep04#s3"
+   ],
+   "voice": "Alnilam"
   },
   "7316cc1133ede4817041": {
    "character": "darmi",
@@ -3989,6 +4334,21 @@
     "ep03#s3"
    ],
    "voice": "Pulcherrima"
+  },
+  "773d17773006b9844e4f": {
+   "character": "nicol",
+   "duration": 3.98,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_051c5906092208f5.wav"
+   ],
+   "legacy_file": "line_051c5906092208f5.wav",
+   "style": "tenang, suara rendah berat, santai, preman tua yang sudah tobat, humor kering Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Siap, Bu. Tapi gue nggak senyum, ya. Syaratnya.",
+   "uses": [
+    "ep04#s1"
+   ],
+   "voice": "Algieba"
   },
   "77534d9ed7fc4d8625af": {
    "character": "bayu",
@@ -4203,6 +4563,21 @@
    ],
    "voice": "Fenrir"
   },
+  "7ca7a6fc849c9128bfd1": {
+   "character": "nicol",
+   "duration": 6.25,
+   "emotion": "worried",
+   "files": [
+    "ep04/line_6db33923b68736e0.wav"
+   ],
+   "legacy_file": "line_6db33923b68736e0.wav",
+   "style": "tenang, suara rendah berat, santai, preman tua yang sudah tobat, humor kering Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Komandan terminal gue dulu, Sar. Sama penagih pasar. Katanya udah pensiun juga.",
+   "uses": [
+    "ep04#s7"
+   ],
+   "voice": "Algieba"
+  },
   "7cb2dc71aa57a6f4a6c0": {
    "character": "dewi",
    "duration": 4.08,
@@ -4322,6 +4697,21 @@
    ],
    "voice": "Iapetus"
   },
+  "7f96a59bf4391ced72b8": {
+   "character": "darmi",
+   "duration": 3.29,
+   "emotion": "happy",
+   "files": [
+    "ep04/line_8f0f909a0bea0f18.wav"
+   ],
+   "legacy_file": "line_8f0f909a0bea0f18.wav",
+   "style": "Logat Jawa ringan dan natural. Nada boleh tegas, akhir kalimat tetap jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Senyum sedikit boleh. Es lilinnya udah di termos.",
+   "uses": [
+    "ep04#s1"
+   ],
+   "voice": "Pulcherrima"
+  },
   "7fd85346bbb1792e3357": {
    "character": "suzuki",
    "duration": 1.7,
@@ -4355,6 +4745,21 @@
     "ep03#s3"
    ],
    "voice": "Callirrhoe"
+  },
+  "804a5eedbf51b365269e": {
+   "character": "nicol",
+   "duration": 2.92,
+   "emotion": "worried",
+   "files": [
+    "ep04/line_0c936409f018d294.wav"
+   ],
+   "legacy_file": "line_0c936409f018d294.wav",
+   "style": "tenang, suara rendah berat, santai, preman tua yang sudah tobat, humor kering Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Sar, mereka bukan tamu arisan, euy.",
+   "uses": [
+    "ep04#s7"
+   ],
+   "voice": "Algieba"
   },
   "806c37b1e406ac3dace0": {
    "character": "ucil",
@@ -4468,6 +4873,21 @@
     "ep09#s7"
    ],
    "voice": "Pulcherrima"
+  },
+  "84c03620e817cc0747fa": {
+   "character": "sarah",
+   "duration": 2.33,
+   "emotion": "happy",
+   "files": [
+    "ep04/line_cb79a4ec58fe8dbf.wav"
+   ],
+   "legacy_file": "line_cb79a4ec58fe8dbf.wav",
+   "style": "lega, lembut Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Rumahnya kecil, tapi tenang.",
+   "uses": [
+    "ep04#s3"
+   ],
+   "voice": "Despina"
   },
   "85070335ccc85640f012": {
    "character": "bayu",
@@ -4639,6 +5059,21 @@
    ],
    "voice": "Fenrir"
   },
+  "89e80084547e036026a0": {
+   "character": "nicol",
+   "duration": 4.32,
+   "emotion": "sad",
+   "files": [
+    "ep04/line_5115c8b9258ae923.wav"
+   ],
+   "legacy_file": "line_5115c8b9258ae923.wav",
+   "style": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, mengingat Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Orang mah nggak lihat hati, Sar. Yang dilihat lengan.",
+   "uses": [
+    "ep04#s3"
+   ],
+   "voice": "Algieba"
+  },
   "8b1960d6a001b10bff1b": {
    "character": "darmi",
    "duration": 2.44,
@@ -4702,6 +5137,21 @@
     "ep02#s10"
    ],
    "voice": "Algieba"
+  },
+  "8bffc3e9a9da09ae7c58": {
+   "character": "jago",
+   "duration": 5.44,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_644bb9fa81f62ab3.wav"
+   ],
+   "legacy_file": "line_644bb9fa81f62ab3.wav",
+   "style": "berat Suara berat dan tenang, dengan logat bawaan tokoh. Tekankan kata penting. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Tanya dia, rumahnya di mana. Terakhir kita nyasar tiga kali.",
+   "uses": [
+    "ep04#s6"
+   ],
+   "voice": "Orus"
   },
   "8d276568d0cb61eb0ca4": {
    "character": "petugas",
@@ -5030,6 +5480,21 @@
     "ep10#s4"
    ],
    "voice": "Fenrir"
+  },
+  "970bbb0393ad3ed9d517": {
+   "character": "sarah",
+   "duration": 2.1,
+   "emotion": "happy",
+   "files": [
+    "ep04/line_a378c1155444988c.wav"
+   ],
+   "legacy_file": "line_a378c1155444988c.wav",
+   "style": "hangat, bercanda Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Itu namanya naik pangkat, Mas.",
+   "uses": [
+    "ep04#s3"
+   ],
+   "voice": "Despina"
   },
   "975444d93662645fb2d1": {
    "character": "bayu",
@@ -5539,6 +6004,21 @@
    ],
    "voice": "Algieba"
   },
+  "a563da2cda157e19c324": {
+   "character": "kardi",
+   "duration": 3.33,
+   "emotion": "happy",
+   "files": [
+    "ep04/line_28ce004856d5f15c.wav"
+   ],
+   "legacy_file": "line_28ce004856d5f15c.wav",
+   "style": "ramah, heboh Enerjik, dengan logat bawaan tokoh. Saat heboh, beri penekanan dan jeda kecil agar kata tetap kebaca. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Nic, besok kami ke sana. Kirim lokasi rumahnya, ya.",
+   "uses": [
+    "ep04#s6"
+   ],
+   "voice": "Sadaltager"
+  },
   "a59022272dd0f2d085fd": {
    "character": "nicol",
    "duration": 2.08,
@@ -5553,6 +6033,21 @@
     "ep02#s4"
    ],
    "voice": "Algieba"
+  },
+  "a711c854df33e8f32d26": {
+   "character": "sarah",
+   "duration": 3.98,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_28ea985b471a188a.wav"
+   ],
+   "legacy_file": "line_28ea985b471a188a.wav",
+   "style": "tegas, tenang Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Ya udah. Jamu dua gelas, nasi uduk sepuluh bungkus.",
+   "uses": [
+    "ep04#s7"
+   ],
+   "voice": "Despina"
   },
   "a732e0b70d2c76591490": {
    "character": "udin",
@@ -5570,6 +6065,21 @@
     "ep12#s3"
    ],
    "voice": "Alnilam"
+  },
+  "a74c2feacf4534eb842d": {
+   "character": "nicol",
+   "duration": 5.04,
+   "emotion": "happy",
+   "files": [
+    "ep04/line_c2a5c09389caaedd.wav"
+   ],
+   "legacy_file": "line_c2a5c09389caaedd.wav",
+   "style": "tenang, suara rendah berat, santai, geli, lega Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Kemarin gue dikira penagih utang. Hari ini dikasih es lilin.",
+   "uses": [
+    "ep04#s3"
+   ],
+   "voice": "Algieba"
   },
   "a7e186e4d307122f001d": {
    "character": "bayu",
@@ -5604,6 +6114,21 @@
     "ep07#s3"
    ],
    "voice": "Laomedeia"
+  },
+  "a81a9a902c989a61f8b2": {
+   "character": "nicol",
+   "duration": 5.3,
+   "emotion": "worried",
+   "files": [
+    "ep04/line_e28a2f43d200dd6a.wav"
+   ],
+   "legacy_file": "line_e28a2f43d200dd6a.wav",
+   "style": "tenang, suara rendah berat, santai, geli Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Itu yang gue takutin, Sar. Panci kamu lebih ngeri dari mereka berdua.",
+   "uses": [
+    "ep04#s7"
+   ],
+   "voice": "Algieba"
   },
   "a94d755dab15a0391ed8": {
    "character": "dewi",
@@ -6205,6 +6730,36 @@
    ],
    "voice": "Rasalgethi"
   },
+  "b84bc5948e694a526347": {
+   "character": "nicol",
+   "duration": 1.6,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_999aca7dde0c98ef.wav"
+   ],
+   "legacy_file": "line_999aca7dde0c98ef.wav",
+   "style": "tenang, suara rendah berat, santai Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Rumah ini kecil, ya, Sar.",
+   "uses": [
+    "ep04#s3"
+   ],
+   "voice": "Algieba"
+  },
+  "b86616d37a55fbf870a1": {
+   "character": "kardi",
+   "duration": 3.53,
+   "emotion": "worried",
+   "files": [
+    "ep04/line_f2a934951d854010.wav"
+   ],
+   "legacy_file": "line_f2a934951d854010.wav",
+   "style": "ramah, ragu Enerjik, dengan logat bawaan tokoh. Saat heboh, beri penekanan dan jeda kecil agar kata tetap kebaca. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Bang, Nicol nanya ada perlu apa. Gue jawab apa?",
+   "uses": [
+    "ep04#s6"
+   ],
+   "voice": "Sadaltager"
+  },
   "b87038b5b74ebc88199d": {
    "character": "bayu",
    "duration": 3.81,
@@ -6514,6 +7069,21 @@
    ],
    "voice": "Zephyr"
   },
+  "c1105298e82fff4c234f": {
+   "character": "nicol",
+   "duration": 3.09,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_09afd730cb779c33.wav"
+   ],
+   "legacy_file": "line_09afd730cb779c33.wav",
+   "style": "tenang, suara rendah berat, santai, geli Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Pak Burhan, kok nggak pernah bangun, ya?",
+   "uses": [
+    "ep04#s1"
+   ],
+   "voice": "Algieba"
+  },
   "c1150b91822185633dbe": {
    "character": "bayu",
    "duration": 3.54,
@@ -6582,6 +7152,21 @@
    ],
    "voice": "Fenrir"
   },
+  "c39ca11a47b7630947ad": {
+   "character": "sarah",
+   "duration": 2.63,
+   "emotion": "worried",
+   "files": [
+    "ep04/line_f9d6987c86ba785d.wav"
+   ],
+   "legacy_file": "line_f9d6987c86ba785d.wav",
+   "style": "heran Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Terus mereka mau ngapain ke sini, Mas? Nginep?",
+   "uses": [
+    "ep04#s7"
+   ],
+   "voice": "Despina"
+  },
   "c3da2b5e754324d0c4d2": {
    "character": "karto",
    "duration": 5.36,
@@ -6598,6 +7183,21 @@
     "ep04#s1"
    ],
    "voice": "Rasalgethi"
+  },
+  "c3e790d072cc52642447": {
+   "character": "darmi",
+   "duration": 3.94,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_f4fb587630f5c529.wav"
+   ],
+   "legacy_file": "line_f4fb587630f5c529.wav",
+   "style": "galak tapi ramah Logat Jawa ringan dan natural. Nada boleh tegas, akhir kalimat tetap jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Mas Nicol, besok antar aku ke arisan. Pakai jaket yang bersih.",
+   "uses": [
+    "ep04#s1"
+   ],
+   "voice": "Pulcherrima"
   },
   "c48d7894be5c7f8988c4": {
    "character": "ucil",
@@ -7111,6 +7711,21 @@
    ],
    "voice": "Enceladus"
   },
+  "d393f1bae958b1c1e434": {
+   "character": "jago",
+   "duration": 4.42,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_876ad899fe4929dc.wav"
+   ],
+   "legacy_file": "line_876ad899fe4929dc.wav",
+   "style": "berat Suara berat dan tenang, dengan logat bawaan tokoh. Tekankan kata penting. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Bilang kita datang besok. Reuni. Bawa rempeyek.",
+   "uses": [
+    "ep04#s6"
+   ],
+   "voice": "Orus"
+  },
   "d3a07d54f1ba2716fe9c": {
    "character": "petugas",
    "duration": 1.84,
@@ -7175,6 +7790,21 @@
    ],
    "voice": "Pulcherrima"
   },
+  "d6aa50d65930bbc2a535": {
+   "character": "nicol",
+   "duration": 5.96,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_b7d8f4e804857d9c.wav"
+   ],
+   "legacy_file": "line_b7d8f4e804857d9c.wav",
+   "style": "tenang, suara rendah berat, santai, geli Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Din, penumpang setia itu bayar, bukan minta. Santai, besok gue traktir.",
+   "uses": [
+    "ep04#s3"
+   ],
+   "voice": "Algieba"
+  },
   "d7022ea0d50b1e080c46": {
    "character": "udin",
    "duration": 1.02,
@@ -7191,6 +7821,21 @@
     "ep12#s9"
    ],
    "voice": "Alnilam"
+  },
+  "d86dc126a86823f8f4eb": {
+   "character": "nicol",
+   "duration": 3.05,
+   "emotion": "shock",
+   "files": [
+    "ep04/line_33909b7d59b17f49.wav"
+   ],
+   "legacy_file": "line_33909b7d59b17f49.wav",
+   "style": "tenang, suara rendah berat, santai, panik, suara naik Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Kardi, gue kirim lokasi lewat pesan, ya. Sampai besok.",
+   "uses": [
+    "ep04#s7"
+   ],
+   "voice": "Algieba"
   },
   "d8d420e9609a6b189e43": {
    "character": "dewi",
@@ -7420,6 +8065,21 @@
    ],
    "voice": "Laomedeia"
   },
+  "e0bc281194e23d05558b": {
+   "character": "sarah",
+   "duration": 10.18,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_5d3254094176380c.wav"
+   ],
+   "legacy_file": "line_5d3254094176380c.wav",
+   "style": "tenang, hangat dan tegas, sebut nama dengan jelas Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Kalau mereka datang baik-baik, kita terima di teras. Udin bisa bantu beli gelas. Mas cukup kasih tahu Pak Burhan ada dua tamu dari terminal.",
+   "uses": [
+    "ep04#s7"
+   ],
+   "voice": "Despina"
+  },
   "e228a86f23bb73c29eeb": {
    "character": "suzuki",
    "duration": 2.23,
@@ -7503,6 +8163,21 @@
    ],
    "voice": "Sadachbia"
   },
+  "e4e59329d84460833506": {
+   "character": "nicol",
+   "duration": 9.35,
+   "emotion": "worried",
+   "files": [
+    "ep04/line_b40bce1d2b00744f.wav"
+   ],
+   "legacy_file": "line_b40bce1d2b00744f.wav",
+   "style": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, reflektif Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Masa lalu nggak hilang, tapi arahnya bisa diganti. Semoga arahnya masih bener.",
+   "uses": [
+    "ep04#s7"
+   ],
+   "voice": "Algieba"
+  },
   "e4f55d37721c4fa455ee": {
    "character": "udin",
    "duration": 4.38,
@@ -7566,6 +8241,21 @@
     "ep12#s7"
    ],
    "voice": "Fenrir"
+  },
+  "e6b675c5e925f5a44c92": {
+   "character": "sarah",
+   "duration": 1.31,
+   "emotion": "normal",
+   "files": [
+    "ep04/line_d5e5a4ddcbdfae31.wav"
+   ],
+   "legacy_file": "line_d5e5a4ddcbdfae31.wav",
+   "style": "tenang, curiga Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Pensiun dari apa, Mas?",
+   "uses": [
+    "ep04#s7"
+   ],
+   "voice": "Despina"
   },
   "e70d85c544e405f6d3ba": {
    "character": "dewi",
@@ -7733,6 +8423,21 @@
    ],
    "voice": "Fenrir"
   },
+  "ebc55f7e772172b1fc62": {
+   "character": "kardi",
+   "duration": 4.12,
+   "emotion": "happy",
+   "files": [
+    "ep04/line_a18a3595f0d54b81.wav"
+   ],
+   "legacy_file": "line_a18a3595f0d54b81.wav",
+   "style": "ramah, heboh Enerjik, dengan logat bawaan tokoh. Saat heboh, beri penekanan dan jeda kecil agar kata tetap kebaca. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Bang Jago bilang besok kami datang, Nic. Reuni Preman Pensiun!",
+   "uses": [
+    "ep04#s6"
+   ],
+   "voice": "Sadaltager"
+  },
   "ec430f1e0e7dd4348d24": {
    "character": "darmi",
    "duration": 4.67,
@@ -7815,6 +8520,21 @@
     "ep05#s5"
    ],
    "voice": "Fenrir"
+  },
+  "ed5d13553914a02aea1f": {
+   "character": "nicol",
+   "duration": 8.71,
+   "emotion": "happy",
+   "files": [
+    "ep04/line_74e985c39bfb0a4e.wav"
+   ],
+   "legacy_file": "line_74e985c39bfb0a4e.wav",
+   "style": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Ojol Garang tapi Baik. Julukan paling aneh yang pernah gue dapet, tapi gue suka.",
+   "uses": [
+    "ep04#s1"
+   ],
+   "voice": "Algieba"
   },
   "ee26fad9ee4ade1fdbc9": {
    "character": "darmi",
@@ -8354,6 +9074,21 @@
     "ep06#s5"
    ],
    "voice": "Laomedeia"
+  },
+  "fd748806ebdf268b6a3d": {
+   "character": "sarah",
+   "duration": 6.75,
+   "emotion": "happy",
+   "files": [
+    "ep04/line_c7857f6e551128a4.wav"
+   ],
+   "legacy_file": "line_c7857f6e551128a4.wav",
+   "style": "humor hangat, jangan terburu-buru Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+   "text": "Pakai patokan suara Mas aja. Tinggal bilang, siapa bawa rempeyek? Pasti kedengeran sampai pos.",
+   "uses": [
+    "ep04#s7"
+   ],
+   "voice": "Despina"
   },
   "fd79d5ec1dad186022de": {
    "character": "bayu",

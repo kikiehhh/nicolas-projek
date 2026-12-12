@@ -1,6 +1,6 @@
 {
   "id": "ep04",
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "PANGGILAN DARI TERMINAL",
   "yt_title": "Ojol Garang Tapi Baik: Nicol Diakui Warga, Lalu Telepon Misterius dari Terminal Masuk",
@@ -138,7 +138,7 @@
           "text": "Orang pasar suka nanya, kok aku percaya sama Mas Nicol. Ya karena kemarin Mas Nicol balik lagi nganterin dompetku. Takut telat, tapi tetap balik.",
           "emo": "worried",
           "gesture": "explain",
-          "dir": "hangat, logat Jawa ringan, tekan kata dompetku Logat Jawa ringan dan natural. Nada boleh tegas, akhir kalimat tetap jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, hangat, logat Jawa ringan, tekan kata dompetku Logat Jawa ringan dan natural. Nada boleh tegas, akhir ka",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -185,7 +185,8 @@
           "exit": false,
           "inner": true
         }
-      ]
+      ],
+      "music": "bgm_tense_05"
     },
     {
       "kind": "silent",
@@ -199,30 +200,34 @@
       "steps": [
         {
           "do": "caption",
-          "text": "SEMINGGU KEMUDIAN...",
-          "dur": 2,
-          "sfx": "whoosh"
+          "dur": 2.0,
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "SEMINGGU KEMUDIAN..."
         },
         {
           "do": "caption",
-          "text": "DUA PULUH TIGA ORDER. EMPAT BELAS BINTANG LIMA.",
           "dur": 2.8,
-          "sfx": "ding"
+          "emo": "normal",
+          "sfx": "ding",
+          "text": "DUA PULUH TIGA ORDER. EMPAT BELAS..."
         },
         {
           "do": "react",
+          "dur": 1.6,
           "who": "nicol",
           "emo": "happy",
-          "dur": 1.6,
           "gesture": "fist_up"
         },
         {
           "do": "caption",
-          "text": "TABUNGAN BUAT RANTAI REVO MULAI TERKUMPUL",
           "dur": 2.4,
-          "sfx": "pop"
+          "emo": "normal",
+          "sfx": "pop",
+          "text": "TABUNGAN BUAT RANTAI REVO MULAI..."
         }
-      ]
+      ],
+      "music": "bgm_pentatonic_01"
     },
     {
       "set": "ruang_tamu",
@@ -399,14 +404,15 @@
         "sarah": 400,
         "nicol": 960,
         "udin": 1500
-      }
+      },
+      "music": "bgm_pentatonic_02"
     },
     {
       "kind": "silent",
       "set": "ruang_tamu",
       "time": "night",
       "mood": "fun",
-      "card": "",
+      "card": "MALAM ITU...",
       "cast": [
         "nicol",
         "sarah"
@@ -414,35 +420,38 @@
       "steps": [
         {
           "do": "react",
+          "dur": 1.6,
           "who": "nicol",
           "emo": "happy",
-          "dur": 1.6,
           "gesture": "both_out"
         },
         {
           "do": "caption",
-          "text": "TABUNGAN HARI INI UNTUK RANTAI REVO",
           "dur": 2.6,
-          "sfx": "ding"
+          "emo": "normal",
+          "sfx": "ding",
+          "text": "TABUNGAN HARI INI UNTUK RANTAI REVO"
         },
         {
           "do": "react",
+          "dur": 1.4,
           "who": "sarah",
           "emo": "happy",
-          "dur": 1.4,
           "gesture": "clasp"
         },
         {
           "do": "caption",
-          "text": "TABUNGAN: CUKUP BELI RANTAI MOTOR BARU",
           "dur": 2.4,
-          "sfx": "pop"
+          "emo": "normal",
+          "sfx": "pop",
+          "text": "TABUNGAN: CUKUP BELI RANTAI MOTOR BARU"
         }
       ],
       "pos": {
         "sarah": 400,
         "nicol": 960
-      }
+      },
+      "music": "bgm_comedy_05"
     },
     {
       "kind": "silent",
@@ -457,31 +466,34 @@
       "steps": [
         {
           "do": "caption",
-          "text": "TERMINAL KOTA, MALAM...",
           "dur": 2.2,
-          "sfx": "crickets"
+          "emo": "normal",
+          "sfx": "crickets",
+          "text": "TERMINAL KOTA, MALAM..."
         },
         {
           "do": "react",
+          "dur": 1.6,
           "who": "jago",
           "emo": "normal",
-          "dur": 1.6,
           "gesture": "cross"
         },
         {
           "do": "react",
+          "dur": 1.4,
           "who": "kardi",
           "emo": "happy",
-          "dur": 1.4,
           "gesture": "wave_r"
         },
         {
           "do": "caption",
-          "text": "KARDI SIAP MENGHUBUNGI NICOL",
           "dur": 2.4,
-          "sfx": "pop"
+          "emo": "normal",
+          "sfx": "pop",
+          "text": "KARDI SIAP MENGHUBUNGI NICOL"
         }
-      ]
+      ],
+      "music": "bgm_comedy_05"
     },
     {
       "set": "stasiun",
@@ -563,7 +575,8 @@
           "enter": false,
           "exit": false
         }
-      ]
+      ],
+      "music": "bgm_night_01"
     },
     {
       "set": "ruang_tamu",
@@ -680,7 +693,7 @@
           "text": "Itu yang gue takutin, Sar. Panci kamu lebih ngeri dari mereka berdua.",
           "emo": "worried",
           "gesture": "scratch_r",
-          "dir": "tenang, suara rendah berat, santai, geli Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, tenang, suara rendah berat, santai, geli Suara berat yang tetap santai, logat Sunda ringan saat celetuka",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -754,7 +767,8 @@
       "pos": {
         "sarah": 400,
         "nicol": 960
-      }
+      },
+      "music": "bgm_tense_01"
     },
     {
       "kind": "silent",
@@ -768,43 +782,50 @@
       "steps": [
         {
           "do": "caption",
-          "text": "KEESOKAN PAGINYA...",
-          "dur": 2,
-          "sfx": "whoosh"
+          "dur": 2.0,
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "KEESOKAN PAGINYA..."
         },
         {
           "do": "caption",
-          "text": "SUARA DUA MOTOR DARI ARAH GERBANG",
           "dur": 2.6,
-          "sfx": "engine"
+          "emo": "normal",
+          "sfx": "engine",
+          "text": "SUARA DUA MOTOR DARI ARAH GERBANG"
         },
         {
           "do": "walk",
-          "who": "burhan",
-          "to": "center",
           "dur": 1.6,
-          "emo": "normal"
+          "who": "burhan",
+          "emo": "normal",
+          "to": "center"
         },
         {
           "do": "react",
+          "dur": 1.4,
           "who": "burhan",
           "emo": "shock",
-          "dur": 1.4,
           "gesture": "shock",
           "sfx": "boing"
         },
         {
           "do": "caption",
-          "text": "BERSAMBUNG: PREMAN PENSIUN",
           "dur": 2.4,
-          "sfx": "ding"
+          "emo": "normal",
+          "sfx": "ding",
+          "text": "BERSAMBUNG: PREMAN PENSIUN"
         }
-      ]
+      ],
+      "music": "managing-mischief"
     }
   ],
   "subs_after": 0,
   "written_wita": "2026-12-09 22:30",
   "source_id": "nc04",
   "voice_missing": 0,
-  "voice_low_asr": []
+  "voice_low_asr": [],
+  "held_reasons": [
+    "(produser) 3 baris suara masih kayak robot/bermasalah setelah diperbaiki"
+  ]
 }

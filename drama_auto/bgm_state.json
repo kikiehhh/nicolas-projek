@@ -40,6 +40,18 @@
           "bgm_tense_04",
           "bgm_chill_02"
         ]
+      },
+      {
+        "id": "ep04",
+        "used": [
+          "bgm_tense_05",
+          "bgm_pentatonic_01",
+          "bgm_pentatonic_02",
+          "bgm_comedy_05",
+          "bgm_night_01",
+          "bgm_tense_01",
+          "managing-mischief"
+        ]
       }
     ]
   }
