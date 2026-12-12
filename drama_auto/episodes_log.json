@@ -75,6 +75,45 @@
       },
       "public_episode": 2,
       "url": "https://youtu.be/Oi7HoqdPZ2E"
+    },
+    {
+      "id": "ep03",
+      "title": "Ojol Bertato Diinterogasi Pak RT dan Bu Darmi. Pembelaan Udin Malah Bikin Makin Salah Paham",
+      "status": "ready",
+      "cast": [
+        "bambang",
+        "darmi",
+        "burhan",
+        "nicol",
+        "udin",
+        "sumi",
+        "ucil",
+        "bayu"
+      ],
+      "sets": [
+        "pos_perbatasan",
+        "pos_perbatasan",
+        "pos_perbatasan",
+        "pos_perbatasan",
+        "pos_perbatasan",
+        "pos_perbatasan",
+        "jalan",
+        "gang",
+        "pos_perbatasan",
+        "pos_perbatasan"
+      ],
+      "summary": "Pak RT Bambang, Bu Darmi, dan Pak Burhan mengadakan sidang kecil soal ojol bertato. Udin membela tapi memperburuk. Ucil mengambil amplop arisan Bu Sumi sebagai uji coba; Nicol mengejar dengan ngos-ngosan (tidak senyum, tidak sangar), Ucil sendiri bersaksi bahwa Nicol bukan preman. Warga memberi izin narik dengan tiga syarat.",
+      "cliffhanger": "Bayu merekam semuanya.",
+      "facts": [
+        "Warga memberi syarat: jangan senyum dekat es lilin, klakson sekali, bayar pakai bintang lima.",
+        "Ucil bersaksi Nicol cuma ngos-ngosan saat mengejar."
+      ],
+      "arc": {
+        "id": "arc_nicol1",
+        "title": "Jalan Baru Nicol",
+        "total": 4,
+        "index": 3
+      }
     }
   ]
 }

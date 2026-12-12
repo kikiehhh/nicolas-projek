@@ -286,14 +286,6 @@
             "rumput"
           ],
           [
-            "rumput",
-            "semak"
-          ],
-          [
-            "tanaman_pot",
-            "puring"
-          ],
-          [
             "burung",
             "gagak"
           ],
@@ -302,8 +294,12 @@
             "pucuk_merah"
           ],
           [
+            "tanaman_pot",
+            "puring"
+          ],
+          [
             "kucing",
-            "oren"
+            "siam"
           ]
         ]
       }

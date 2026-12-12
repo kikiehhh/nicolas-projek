@@ -1,6 +1,6 @@
 {
   "id": "ep03",
-  "status": "voiced",
+  "status": "ready",
   "final": false,
   "title": "WARGA RESAH, OJOL BERTATO DIPANGGIL",
   "yt_title": "Ojol Bertato Diinterogasi Pak RT dan Bu Darmi. Pembelaan Udin Malah Bikin Makin Salah Paham",
@@ -541,7 +541,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2,
+          "dur": 2.0,
           "emo": "normal",
           "sfx": "pop",
           "text": "UCIL KABUR BAWA AMPLOP!"
@@ -798,7 +798,5 @@
   ],
   "voice_missing": 0,
   "voice_low_asr": [],
-  "held_reasons": [
-    "(b) (b) scene 9 nicol/ucil overlap 81% for 0.5s at 156.8s"
-  ]
+  "thumb_layout": 2
 }

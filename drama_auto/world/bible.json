@@ -535,7 +535,9 @@
    "personality": "lucu, ngelawak terus orangnya"
   },
   "bambang": {
-   "memory": [],
+   "memory": [
+    "Memberi izin narik tiga syarat."
+   ],
    "wants": "RT yang jujur dan bersih dari korupsi",
    "fears": "warga tidak percaya",
    "personality": "berkarisma, jujur, anti korupsi"
@@ -567,7 +569,9 @@
    "personality": "Tegas, galak tapi perhatian, paling ditakuti Nicol kalau kumat sifat premannya"
   },
   "ucil": {
-   "memory": [],
+   "memory": [
+    "Menguji Nicol dengan amplop arisan; Nicol tidak marah."
+   ],
    "wants": "rencana prank besar yang akhirnya berhasil tanpa kena sapu ijuk dan masuk vlog Bayu",
    "fears": "sapu ijuk Bu Darmi dan catatan Naya",
    "personality": "jail level dewa pakai jebakan dan skema bertingkat, selalu bilang percobaan ilmiah, cengengesan kalau gagal",
@@ -655,7 +659,8 @@
   "inem|darmi": "Langganan jamu Bu Darmi; Nek Inem satu-satunya yang tidak takut padanya",
   "sastro|bayu": "Mbah Sastro salah dengar tiap Bayu pamer subscriber",
   "nicol|ningsih": "penumpang pertama",
-  "nicol|sumi": "sumber gosip tentang Nicol"
+  "nicol|sumi": "sumber gosip tentang Nicol",
+  "darmi|nicol": "awalnya curiga, mulai percaya"
  },
  "timeline": [
   {
@@ -761,6 +766,10 @@
   {
    "ep": "ep02",
    "event": "Gosip mantan preman menyebar."
+  },
+  {
+   "ep": "ep03",
+   "event": "Warga resmi mengizinkan Nicol mangkal."
   }
  ],
  "running_gags": [
@@ -785,7 +794,7 @@
    2,
    3
   ],
-  "last_ep": "ep02"
+  "last_ep": "ep03"
  },
  "komplek": {
   "name": "Komplek Gang Kenari",
