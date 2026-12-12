@@ -3151,7 +3151,7 @@
   },
   "5d29f21a979710034776": {
    "character": "ucil",
-   "duration": 3.61,
+   "duration": 5.03,
    "emotion": "worried",
    "files": [
     "ep03/line_ffc4af1d41f6894a.wav"
@@ -3594,7 +3594,7 @@
   },
   "6812f13d1b2563792070": {
    "character": "bambang",
-   "duration": 5.67,
+   "duration": 7.18,
    "emotion": "worried",
    "files": [
     "ep03/line_cdbf38fabf61b034.wav"
@@ -7000,7 +7000,7 @@
   },
   "d0990be82b1c2ab9e3f1": {
    "character": "bambang",
-   "duration": 2.38,
+   "duration": 2.34,
    "emotion": "worried",
    "files": [
     "ep03/line_888f5f100f25dfbf.wav"
