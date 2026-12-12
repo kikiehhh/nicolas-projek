@@ -302,6 +302,23 @@
             "siam"
           ]
         ]
+      },
+      {
+        "epid": "ep04",
+        "used": [
+          [
+            "rumput",
+            "rumput"
+          ],
+          [
+            "burung",
+            "merpati"
+          ],
+          [
+            "cicak",
+            "abu"
+          ]
+        ]
       }
     ]
   }

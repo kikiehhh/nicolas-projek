@@ -1,6 +1,6 @@
 {
   "id": "ep04",
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "PANGGILAN DARI TERMINAL",
   "yt_title": "Ojol Garang Tapi Baik: Nicol Diakui Warga, Lalu Telepon Misterius dari Terminal Masuk",
@@ -826,6 +826,7 @@
   "voice_missing": 0,
   "voice_low_asr": [],
   "held_reasons": [
-    "(produser) 3 baris suara masih kayak robot/bermasalah setelah diperbaiki"
-  ]
+    "sc7 teleport: Cast list specifies only burhan, but Sarah appears at 310.5s without any setup or walk-in, and characters shift locations abruptly."
+  ],
+  "thumb_layout": 2
 }
