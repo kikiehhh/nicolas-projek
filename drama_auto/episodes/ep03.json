@@ -68,9 +68,9 @@
       "mood": "fun",
       "card": "PAGI, KOMPLEK DIAMOND...",
       "cast": [
+        "bambang",
         "darmi",
-        "burhan",
-        "bambang"
+        "burhan"
       ],
       "steps": [
         {
@@ -102,7 +102,12 @@
           "gesture": "scratch_r"
         }
       ],
-      "music": "bgm_comedy_02"
+      "music": "bgm_comedy_02",
+      "pos": {
+        "bambang": 380,
+        "darmi": 960,
+        "burhan": 1540
+      }
     },
     {
       "set": "pos_perbatasan",
@@ -186,7 +191,12 @@
           "exit": false
         }
       ],
-      "music": "bgm_tense_02"
+      "music": "bgm_tense_02",
+      "pos": {
+        "bambang": 380,
+        "darmi": 960,
+        "burhan": 1540
+      }
     },
     {
       "set": "pos_perbatasan",
@@ -302,7 +312,12 @@
           "inner": true
         }
       ],
-      "music": "bgm_chill_01"
+      "music": "bgm_chill_01",
+      "pos": {
+        "bambang": 380,
+        "darmi": 960,
+        "nicol": 1540
+      }
     },
     {
       "kind": "silent",
@@ -346,7 +361,12 @@
           "gesture": "scratch_r"
         }
       ],
-      "music": "bgm_comedy_03"
+      "music": "bgm_comedy_03",
+      "pos": {
+        "udin": 380,
+        "darmi": 960,
+        "nicol": 1540
+      }
     },
     {
       "set": "pos_perbatasan",
@@ -365,7 +385,7 @@
           "gesture": "both_out",
           "dir": "polos, lambat, suara berat, polos, semangat",
           "sfx": "",
-          "enter": true,
+          "enter": false,
           "exit": false
         },
         {
@@ -419,12 +439,17 @@
           "exit": false
         }
       ],
-      "music": "bgm_tense_03"
+      "music": "bgm_tense_03",
+      "pos": {
+        "udin": 380,
+        "darmi": 960,
+        "nicol": 1540
+      }
     },
     {
       "set": "pos_perbatasan",
       "time": "day",
-      "card": "",
+      "card": "SEUSAI RAPAT, DI DEPAN POS...",
       "cast": [
         "sumi",
         "ucil",
@@ -686,7 +711,12 @@
           "exit": false
         }
       ],
-      "music": "bgm_chill_02"
+      "music": "bgm_chill_02",
+      "pos": {
+        "bambang": 380,
+        "darmi": 960,
+        "nicol": 1540
+      }
     },
     {
       "set": "pos_perbatasan",
@@ -753,7 +783,11 @@
           "inner": true
         }
       ],
-      "music": "bgm_chill_02"
+      "music": "bgm_chill_02",
+      "pos": {
+        "bayu": 620,
+        "nicol": 1540
+      }
     }
   ],
   "subs_after": 0,
