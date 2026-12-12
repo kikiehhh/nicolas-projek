@@ -1,6 +1,6 @@
 {
   "id": "ep04",
-  "status": "voices_pending",
+  "status": "voiced",
   "final": false,
   "title": "PANGGILAN DARI TERMINAL",
   "yt_title": "Ojol Garang Tapi Baik: Nicol Diakui Warga, Lalu Telepon Misterius dari Terminal Masuk",
@@ -805,6 +805,6 @@
   "subs_after": 0,
   "written_wita": "2026-12-09 22:30",
   "source_id": "nc04",
-  "voice_missing": 49,
+  "voice_missing": 0,
   "voice_low_asr": []
 }

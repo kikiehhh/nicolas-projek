@@ -1,1 +1,296 @@
-{}
+{
+  "line_ecab33e10e16dbbf.wav": {
+    "sha": "1fb2b9b48f089a16",
+    "ok": true,
+    "score": 0.81,
+    "cid": "darmi"
+  },
+  "line_8f0f909a0bea0f18.wav": {
+    "sha": "529b0e6ddbad658a",
+    "ok": true,
+    "score": 0.84,
+    "cid": "darmi"
+  },
+  "line_c641d4e52b7b65e9.wav": {
+    "sha": "5bb61023b06d1753",
+    "ok": true,
+    "score": 0.83,
+    "cid": "darmi"
+  },
+  "line_f4fb587630f5c529.wav": {
+    "sha": "87feda40344e734a",
+    "ok": true,
+    "score": 0.82,
+    "cid": "darmi"
+  },
+  "line_051c5906092208f5.wav": {
+    "sha": "0aa000cdda803425",
+    "ok": true,
+    "score": 0.88,
+    "cid": "nicol"
+  },
+  "line_09afd730cb779c33.wav": {
+    "sha": "54b8f0db28beab96",
+    "ok": true,
+    "score": 0.86,
+    "cid": "nicol"
+  },
+  "line_d3e123cee8495cda.wav": {
+    "sha": "863d123ae2680ded",
+    "ok": true,
+    "score": 0.86,
+    "cid": "nicol"
+  },
+  "line_74e985c39bfb0a4e.wav": {
+    "sha": "14d69f93cf6e32ca",
+    "ok": true,
+    "score": 0.93,
+    "cid": "nicol"
+  },
+  "line_9406c5919f829039.wav": {
+    "sha": "7f2c3c1208b2c991",
+    "ok": true,
+    "score": 0.88,
+    "cid": "nicol"
+  },
+  "line_5115c8b9258ae923.wav": {
+    "sha": "987f76c2dd999d9d",
+    "ok": true,
+    "score": 0.83,
+    "cid": "nicol"
+  },
+  "line_999aca7dde0c98ef.wav": {
+    "sha": "2d5288b8f34fd108",
+    "ok": true,
+    "score": 0.8,
+    "cid": "nicol"
+  },
+  "line_c2a5c09389caaedd.wav": {
+    "sha": "309a632a1f392d0e",
+    "ok": true,
+    "score": 0.9,
+    "cid": "nicol"
+  },
+  "line_b7d8f4e804857d9c.wav": {
+    "sha": "b4ebd2669a1801c9",
+    "ok": true,
+    "score": 0.91,
+    "cid": "nicol"
+  },
+  "line_33909b7d59b17f49.wav": {
+    "sha": "339436e08ac175a6",
+    "ok": true,
+    "score": 0.89,
+    "cid": "nicol"
+  },
+  "line_6db33923b68736e0.wav": {
+    "sha": "b3a86a5a709ab2ad",
+    "ok": true,
+    "score": 0.92,
+    "cid": "nicol"
+  },
+  "line_c1c9e478bed29a21.wav": {
+    "sha": "213df52c5a58960c",
+    "ok": true,
+    "score": 0.87,
+    "cid": "nicol"
+  },
+  "line_40f3eab375b770f6.wav": {
+    "sha": "eec88c6b033e9e5e",
+    "ok": true,
+    "score": 0.85,
+    "cid": "nicol"
+  },
+  "line_0c936409f018d294.wav": {
+    "sha": "8ea0186cee8e9659",
+    "ok": true,
+    "score": 0.79,
+    "cid": "nicol"
+  },
+  "line_e28a2f43d200dd6a.wav": {
+    "sha": "1a8af503f8e01a45",
+    "ok": true,
+    "score": 0.84,
+    "cid": "nicol"
+  },
+  "line_ce5a74b0fd3382f4.wav": {
+    "sha": "c509fd91ab5f0856",
+    "ok": true,
+    "score": 0.83,
+    "cid": "nicol"
+  },
+  "line_b40bce1d2b00744f.wav": {
+    "sha": "a07c28aeb7d74bf2",
+    "ok": true,
+    "score": 0.92,
+    "cid": "nicol"
+  },
+  "line_1d1b947418f52790.wav": {
+    "sha": "03b37beea757b42c",
+    "ok": true,
+    "score": 0.79,
+    "cid": "burhan"
+  },
+  "line_06d65192ebf809b0.wav": {
+    "sha": "e50a006320977df6",
+    "ok": true,
+    "score": 1.0,
+    "cid": "burhan"
+  },
+  "line_9c3ab6a960adbdb4.wav": {
+    "sha": "a6aef0bc9f366ac1",
+    "ok": true,
+    "score": 1.0,
+    "cid": "sarah"
+  },
+  "line_c8f0a08f17beade7.wav": {
+    "sha": "09ce3ef7eff7fede",
+    "ok": true,
+    "score": 1.0,
+    "cid": "sarah"
+  },
+  "line_4e431e31d2997536.wav": {
+    "sha": "936793e6990caf8f",
+    "ok": true,
+    "score": 0.9,
+    "cid": "sarah"
+  },
+  "line_cb79a4ec58fe8dbf.wav": {
+    "sha": "d439684adaafe491",
+    "ok": true,
+    "score": 1.0,
+    "cid": "sarah"
+  },
+  "line_a378c1155444988c.wav": {
+    "sha": "1273ba934224d123",
+    "ok": true,
+    "score": 1.0,
+    "cid": "sarah"
+  },
+  "line_8bc283328addf0a6.wav": {
+    "sha": "e71d82b3275d9850",
+    "ok": true,
+    "score": 0.82,
+    "cid": "sarah"
+  },
+  "line_b1cf4657717a0feb.wav": {
+    "sha": "a018cd4f05b9b70a",
+    "ok": true,
+    "score": 0.93,
+    "cid": "sarah"
+  },
+  "line_d715e3614176b62b.wav": {
+    "sha": "36b458c7ec231814",
+    "ok": true,
+    "score": 0.9,
+    "cid": "sarah"
+  },
+  "line_d5e5a4ddcbdfae31.wav": {
+    "sha": "df7f391cb75e3171",
+    "ok": true,
+    "score": 0.8,
+    "cid": "sarah"
+  },
+  "line_f9d6987c86ba785d.wav": {
+    "sha": "27c7ce22aeab78dd",
+    "ok": true,
+    "score": 0.83,
+    "cid": "sarah"
+  },
+  "line_28ea985b471a188a.wav": {
+    "sha": "9dd0abef6336da7d",
+    "ok": true,
+    "score": 0.85,
+    "cid": "sarah"
+  },
+  "line_c6a5dec85306af6c.wav": {
+    "sha": "d9512789856f3f6c",
+    "ok": true,
+    "score": 1.0,
+    "cid": "sarah"
+  },
+  "line_2884775a2b56824d.wav": {
+    "sha": "ca9f31b454e5e155",
+    "ok": true,
+    "score": 1.0,
+    "cid": "sarah"
+  },
+  "line_5d3254094176380c.wav": {
+    "sha": "359f378c989450fc",
+    "ok": true,
+    "score": 1.0,
+    "cid": "sarah"
+  },
+  "line_c7857f6e551128a4.wav": {
+    "sha": "33a5d3559b38c0e8",
+    "ok": true,
+    "score": 0.93,
+    "cid": "sarah"
+  },
+  "line_f784caa612ed8146.wav": {
+    "sha": "963e5efe960eed08",
+    "ok": true,
+    "score": 1.0,
+    "cid": "udin"
+  },
+  "line_67bfcabe9ae25f16.wav": {
+    "sha": "680b8828b2bda0b4",
+    "ok": true,
+    "score": 0.92,
+    "cid": "udin"
+  },
+  "line_3b2c88b4f7770314.wav": {
+    "sha": "3187a0f382bb37cf",
+    "ok": true,
+    "score": 1.0,
+    "cid": "udin"
+  },
+  "line_8ad6b1d669e5a595.wav": {
+    "sha": "f226db51d1db05e1",
+    "ok": true,
+    "score": 1.0,
+    "cid": "udin"
+  },
+  "line_583b3385702d55ef.wav": {
+    "sha": "28f7d904eabef138",
+    "ok": true,
+    "score": 1.0,
+    "cid": "jago"
+  },
+  "line_876ad899fe4929dc.wav": {
+    "sha": "de3809a470c472f3",
+    "ok": true,
+    "score": 1.0,
+    "cid": "jago"
+  },
+  "line_644bb9fa81f62ab3.wav": {
+    "sha": "4d316bcaeb405ce8",
+    "ok": true,
+    "score": 0.85,
+    "cid": "jago"
+  },
+  "line_e3b9c726963e0b07.wav": {
+    "sha": "6f70131b6e8996be",
+    "ok": true,
+    "score": 0.8,
+    "cid": "kardi"
+  },
+  "line_f2a934951d854010.wav": {
+    "sha": "6a9120d586eb211a",
+    "ok": true,
+    "score": 0.84,
+    "cid": "kardi"
+  },
+  "line_a18a3595f0d54b81.wav": {
+    "sha": "765669aaa7988295",
+    "ok": true,
+    "score": 0.82,
+    "cid": "kardi"
+  },
+  "line_28ce004856d5f15c.wav": {
+    "sha": "e414d7abc13ba739",
+    "ok": true,
+    "score": 0.83,
+    "cid": "kardi"
+  }
+}
