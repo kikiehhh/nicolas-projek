@@ -17,8 +17,8 @@
   ],
   "max_cast_per_episode": 5,
   "target_lines": [
-    26,
-    34
+    47,
+    57
   ],
   "main_cast": [
     "nicol",
@@ -127,7 +127,7 @@
   ],
   "tts_max_requests_per_run": 0,
   "premise_queue": [],
-  "notes_for_writer": "Kisah Nicol: Nicol (mantan preman tobat, botak bertato, suara berat, humor kering, inner voice) jadi driver ojol. KANON: Nicol SELALU naik MOTOR ojol (matic_ojol_polos), tidak pernah mobil. Komedi dulu; ekspresi sesuai situasi. Cerita dari sudut pandang Nicol. Pakai kejadian arc sebelumnya dan karakter, lokasi, serta prop yang ada di Komplek Diamond. Bayu hanya cameo saat cocok dengan cerita.",
+  "notes_for_writer": "Kisah Nicol: Nicol (mantan preman tobat, botak bertato, suara berat, humor kering, inner voice) jadi driver ojol. KANON: Nicol SELALU naik MOTOR ojol (matic_ojol_polos), tidak pernah mobil. Komedi dulu; ekspresi sesuai situasi. Cerita dari sudut pandang Nicol. Pakai kejadian arc sebelumnya dan karakter, lokasi, serta prop yang ada di Komplek Diamond. Bayu hanya cameo saat cocok dengan cerita. MULAI EPS. 4: durasi episode utuh minimal 5 menit. Bidik 5:10–5:45 dengan sekitar 460–510 kata dialog, 47–57 balasan singkat dan aksi yang benar-benar terlihat. Tambah perkembangan cerita yang punya akibat, seperti keputusan tokoh, reaksi yang mengubah situasi, atau komedi dari tindakan. Jaga tempo percakapan, logat karakter, artikulasi, serta jeda pendek untuk reaksi. Jangan tambah durasi dengan jeda kosong, pengulangan, atau memanjangkan kartu judul.",
   "protagonist": "nicol",
   "ready_buffer_target": 3,
   "_premise_queue_help": "Opsional: tulis ide cerita baru (satu kalimat) di premise_queue; dipakai sebagai arc berikutnya (3-4 episode) begitu arc yang berjalan tamat. Kalau kosong, arc diambil dari world/arc_bank.json atau dibuat Gemini.",
@@ -153,7 +153,7 @@
   "_producer_help": "BT-49 produser: nilai tiap suara (Gemini audio, >=6/10, bukan robot) + cek aktivitas di layar; gagal -> diperbaiki otomatis (maks producer_tts_budget request TTS per episode), masih gagal -> HOLD + issue, tidak di-upload.",
   "episode_briefs": {},
   "producer_max_fail_lines": 2,
-  "qa_silence_hold_s": 6.0,
+  "qa_silence_hold_s": 6,
   "_qa_loosen_help": "t859u: producer_max_fail_lines = jumlah baris suara agak robot yang masih diloloskan; qa_silence_hold_s = jeda sunyi > ini baru ditahan (3s..ini cuma peringatan).",
   "_tts_keys_help": "t867u: kunci UTAMA bayu-projek (2,3,6 + 4,5 bila ditambah). Kunci lain yang ada otomatis jadi cadangan (overflow). nicolas-projek pakai 7,8,10,11; rahasiadunia pakai GEMINI_API_KEY,9,12,1.",
   "max_backlog": 10,
@@ -191,7 +191,9 @@
   "lead_character": "nicol",
   "_auto_write_help": "Gunakan naskah yang tersedia dulu; lanjutkan dengan penulis otomatis saat naskah berikutnya belum tersedia.",
   "start_after": {
-    "exempt": ["ep02"],
+    "exempt": [
+      "ep02"
+    ],
     "repo": "kikiehhh/bayu-projek",
     "episode": "ep21",
     "lead_hours": 6
