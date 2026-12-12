@@ -218,7 +218,7 @@
         },
         {
           "do": "caption",
-          "text": "MOTOR REVO MASIH NARIK. RANTAINYA PUTUS NANTI.",
+          "text": "TABUNGAN BUAT RANTAI REVO MULAI TERKUMPUL",
           "dur": 2.4,
           "sfx": "pop"
         }
@@ -388,13 +388,18 @@
             {
               "do": "walk",
               "who": "udin",
-              "to": "off_left",
+              "to": "off_right",
               "dur": 2,
               "emo": "normal"
             }
           ]
         }
-      ]
+      ],
+      "pos": {
+        "sarah": 400,
+        "nicol": 960,
+        "udin": 1500
+      }
     },
     {
       "kind": "silent",
@@ -416,7 +421,7 @@
         },
         {
           "do": "caption",
-          "text": "NICOL MENGHITUNG UANG NARIK. SARAH MENCATAT.",
+          "text": "TABUNGAN HARI INI UNTUK RANTAI REVO",
           "dur": 2.6,
           "sfx": "ding"
         },
@@ -433,7 +438,11 @@
           "dur": 2.4,
           "sfx": "pop"
         }
-      ]
+      ],
+      "pos": {
+        "sarah": 400,
+        "nicol": 960
+      }
     },
     {
       "kind": "silent",
@@ -468,7 +477,7 @@
         },
         {
           "do": "caption",
-          "text": "DUA ORANG, SATU TERMOS, SATU PONSEL",
+          "text": "KARDI SIAP MENGHUBUNGI NICOL",
           "dur": 2.4,
           "sfx": "pop"
         }
@@ -505,9 +514,9 @@
         },
         {
           "who": "kardi",
-          "text": "Bang, kita bilang apa? Nanti dia kira kita mau malak.",
+          "text": "Bang, Nicol nanya ada perlu apa. Gue jawab apa?",
           "emo": "worried",
-          "gesture": "scratch_r",
+          "gesture": "phone_low",
           "dir": "ramah, ragu Enerjik, dengan logat bawaan tokoh. Saat heboh, beri penekanan dan jeda kecil agar kata tetap kebaca. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
           "sfx": "",
           "enter": false,
@@ -546,7 +555,7 @@
         },
         {
           "who": "kardi",
-          "text": "Nic! Di mana? Besok kami kesana!",
+          "text": "Nic, besok kami ke sana. Kirim lokasi rumahnya, ya.",
           "emo": "happy",
           "gesture": "phone_r",
           "dir": "ramah, heboh Enerjik, dengan logat bawaan tokoh. Saat heboh, beri penekanan dan jeda kecil agar kata tetap kebaca. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
@@ -559,7 +568,7 @@
     {
       "set": "ruang_tamu",
       "time": "night",
-      "card": "LANGSUNG TELEPON KE SARAH...",
+      "card": "TELEPON DARI TERMINAL, DI KONTRAKAN A-7...",
       "cast": [
         "nicol",
         "sarah"
@@ -567,9 +576,9 @@
       "lines": [
         {
           "who": "nicol",
-          "text": "Bang Jago? Kardi? Besok? Ke komplek? Kumaha atuh ini.",
+          "text": "Kardi, gue kirim lokasi lewat pesan, ya. Sampai besok.",
           "emo": "shock",
-          "gesture": "shock",
+          "gesture": "phone_r",
           "dir": "tenang, suara rendah berat, santai, panik, suara naik Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
           "sfx": "",
           "enter": false,
@@ -741,7 +750,11 @@
           ],
           "inner": true
         }
-      ]
+      ],
+      "pos": {
+        "sarah": 400,
+        "nicol": 960
+      }
     },
     {
       "kind": "silent",
@@ -761,9 +774,9 @@
         },
         {
           "do": "caption",
-          "text": "DUA MOTOR HITAM MASUK GERBANG DIAMOND",
+          "text": "SUARA DUA MOTOR DARI ARAH GERBANG",
           "dur": 2.6,
-          "sfx": "thump"
+          "sfx": "engine"
         },
         {
           "do": "walk",
