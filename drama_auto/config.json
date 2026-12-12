@@ -199,5 +199,6 @@
     "lead_hours": 6
   },
   "_start_after_help": "Kisah Nicol Eps. 1 tayang setelah episode rumah sakit Bayu ep21 tayang (satu timeline). Gerbang ini hilang sendiri setelah Nicol pernah tayang.",
-  "max_short_backlog": 10
+  "max_short_backlog": 10,
+  "episode_min_seconds": 300
 }
