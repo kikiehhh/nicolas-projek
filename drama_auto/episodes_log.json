@@ -3,7 +3,7 @@
     {
       "id": "ep01",
       "title": "Mantan Preman Mau Pinjam Mobil, Malah Dikasih Motor Butut. Tapi Dia Bilang Makasih",
-      "status": "ready",
+      "status": "published",
       "cast": [
         "nicol",
         "sarah",
@@ -36,7 +36,8 @@
         "total": 4,
         "index": 1
       },
-      "public_episode": 1
+      "public_episode": 1,
+      "url": "https://www.youtube.com/watch?v=mQhufqqKCz0"
     },
     {
       "id": "ep02",
@@ -74,12 +75,12 @@
         "index": 2
       },
       "public_episode": 2,
-      "url": "https://youtu.be/Oi7HoqdPZ2E"
+      "url": "https://www.youtube.com/watch?v=qmVzL9wm_QE"
     },
     {
       "id": "ep03",
       "title": "Ojol Bertato Diinterogasi Pak RT dan Bu Darmi. Pembelaan Udin Malah Bikin Makin Salah Paham",
-      "status": "ready",
+      "status": "published",
       "cast": [
         "bambang",
         "darmi",
@@ -113,7 +114,9 @@
         "title": "Jalan Baru Nicol",
         "total": 4,
         "index": 3
-      }
+      },
+      "public_episode": 3,
+      "url": "https://youtu.be/QkH-YZjXqOs"
     }
   ]
 }
