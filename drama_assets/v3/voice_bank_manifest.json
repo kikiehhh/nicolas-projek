@@ -2349,7 +2349,7 @@
   },
   "3d35703e6b3ae4c3bed6": {
    "character": "darmi",
-   "duration": 5.75,
+   "duration": 6.56,
    "emotion": "happy",
    "files": [
     "ep04/line_ecab33e10e16dbbf.wav"
@@ -3065,6 +3065,21 @@
    ],
    "voice": "Alnilam"
   },
+  "53fad20513a727f28349": {
+   "character": "darmi",
+   "duration": 10.11,
+   "emotion": "worried",
+   "files": [
+    "ep04/line_c641d4e52b7b65e9.wav"
+   ],
+   "legacy_file": "line_c641d4e52b7b65e9.wav",
+   "style": "panik ketakutan, napas terengah-engah, berteriak cepat, hangat, logat Jawa ringan, tekan kata dompetku Logat Jawa ringan dan natural. Nada boleh tegas, akhir ka",
+   "text": "Orang pasar suka nanya, kok aku percaya sama Mas Nicol. Ya karena kemarin Mas Nicol balik lagi nganterin dompetku. Takut telat, tapi tetap balik.",
+   "uses": [
+    "ep04#s1"
+   ],
+   "voice": "Pulcherrima"
+  },
   "5455658e39fe9ce18978": {
    "character": "udin",
    "duration": 4.11,
@@ -3305,21 +3320,6 @@
     "ep06#s1"
    ],
    "voice": "Fenrir"
-  },
-  "599a2eb0cb8ee4f93738": {
-   "character": "darmi",
-   "duration": 10.11,
-   "emotion": "worried",
-   "files": [
-    "ep04/line_c641d4e52b7b65e9.wav"
-   ],
-   "legacy_file": "line_c641d4e52b7b65e9.wav",
-   "style": "hangat, logat Jawa ringan, tekan kata dompetku Logat Jawa ringan dan natural. Nada boleh tegas, akhir kalimat tetap jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
-   "text": "Orang pasar suka nanya, kok aku percaya sama Mas Nicol. Ya karena kemarin Mas Nicol balik lagi nganterin dompetku. Takut telat, tapi tetap balik.",
-   "uses": [
-    "ep04#s1"
-   ],
-   "voice": "Pulcherrima"
   },
   "59ad4431b5f61262ed65": {
    "character": "udin",
@@ -4171,7 +4171,7 @@
   },
   "71b7fd2820c65abd687a": {
    "character": "jago",
-   "duration": 5.91,
+   "duration": 5.21,
    "emotion": "normal",
    "files": [
     "ep04/line_583b3385702d55ef.wav"
@@ -6115,21 +6115,6 @@
    ],
    "voice": "Laomedeia"
   },
-  "a81a9a902c989a61f8b2": {
-   "character": "nicol",
-   "duration": 5.3,
-   "emotion": "worried",
-   "files": [
-    "ep04/line_e28a2f43d200dd6a.wav"
-   ],
-   "legacy_file": "line_e28a2f43d200dd6a.wav",
-   "style": "tenang, suara rendah berat, santai, geli Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
-   "text": "Itu yang gue takutin, Sar. Panci kamu lebih ngeri dari mereka berdua.",
-   "uses": [
-    "ep04#s7"
-   ],
-   "voice": "Algieba"
-  },
   "a94d755dab15a0391ed8": {
    "character": "dewi",
    "duration": 4.87,
@@ -6627,6 +6612,21 @@
     "ep05#s5"
    ],
    "voice": "Iapetus"
+  },
+  "b544b26928979673e9ae": {
+   "character": "nicol",
+   "duration": 5.3,
+   "emotion": "worried",
+   "files": [
+    "ep04/line_e28a2f43d200dd6a.wav"
+   ],
+   "legacy_file": "line_e28a2f43d200dd6a.wav",
+   "style": "panik ketakutan, napas terengah-engah, berteriak cepat, tenang, suara rendah berat, santai, geli Suara berat yang tetap santai, logat Sunda ringan saat celetuka",
+   "text": "Itu yang gue takutin, Sar. Panci kamu lebih ngeri dari mereka berdua.",
+   "uses": [
+    "ep04#s7"
+   ],
+   "voice": "Algieba"
   },
   "b549313248c10f474af9": {
    "character": "darmi",
@@ -7186,7 +7186,7 @@
   },
   "c3e790d072cc52642447": {
    "character": "darmi",
-   "duration": 3.94,
+   "duration": 5.31,
    "emotion": "normal",
    "files": [
     "ep04/line_f4fb587630f5c529.wav"
@@ -7713,7 +7713,7 @@
   },
   "d393f1bae958b1c1e434": {
    "character": "jago",
-   "duration": 4.42,
+   "duration": 5.01,
    "emotion": "normal",
    "files": [
     "ep04/line_876ad899fe4929dc.wav"
