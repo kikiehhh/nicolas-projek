@@ -1047,7 +1047,7 @@
   },
   "1c8d2fc7c1ba5f840627": {
    "character": "bambang",
-   "duration": 3.16,
+   "duration": 4.75,
    "emotion": "normal",
    "files": [
     "ep03/line_ad81c57b548d373f.wav"
@@ -3594,7 +3594,7 @@
   },
   "6812f13d1b2563792070": {
    "character": "bambang",
-   "duration": 7.18,
+   "duration": 6.31,
    "emotion": "worried",
    "files": [
     "ep03/line_cdbf38fabf61b034.wav"
@@ -7015,7 +7015,7 @@
   },
   "d0a4398b6256e649f905": {
    "character": "bambang",
-   "duration": 3.4,
+   "duration": 3.38,
    "emotion": "normal",
    "files": [
     "ep03/line_d40eab189fe2d2a5.wav"
