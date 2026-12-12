@@ -1,715 +1,795 @@
 {
- "id": "ep04",
- "status": "script",
- "final": false,
- "title": "PANGGILAN DARI TERMINAL",
- "yt_title": "Ojol Garang Tapi Baik: Nicol Diakui Warga, Lalu Telepon Misterius dari Terminal Masuk",
- "thumb_text": "DITELEPON KAWAN LAMA!",
- "description": "Seminggu narik, Nicol dipanggil 'Ojol Garang tapi Baik'. Sarah bangga, rumah kecil terasa tenang. Lalu telepon dari nomor tak dikenal: Bang Jago dan Kardi dari terminal, kawan lama yang datang besok untuk reuni. Preman Pensiun mau masuk komplek.",
- "tags": [
-  "nicol",
-  "komplek diamond",
-  "ojol garang tapi baik",
-  "preman pensiun",
-  "sarah",
-  "kartun lucu",
-  "pararel story"
- ],
- "end_question": "ADA KAWAN LAMA YANG TIBA-TIBA MENELEPON?",
- "recap": "WARGA MULAI PERCAYA NICOL",
- "summary": "Nicol diakui warga sebagai Ojol Garang tapi Baik; Bu Darmi memberi bintang lima. Sarah dan Nicol menghitung rating di rumah kecil. Malam itu Bang Jago dan Bang Kardi dari terminal menelepon: mereka datang besok untuk reuni Preman Pensiun.",
- "cliffhanger": "Dua motor hitam masuk gerbang pagi-pagi.",
- "facts": [
-  "Nicol dikenal warga sebagai Ojol Garang tapi Baik.",
-  "Bang Jago dan Bang Kardi, kawan lama Nicol dari terminal, datang besok."
- ],
- "memory": [
-  {
-   "who": "nicol",
-   "remembers": "Bang Jago komandan terminal dulu; Kardi tukang tagih pasar; keduanya sudah pensiun."
-  }
- ],
- "relations": [
-  {
-   "a": "nicol",
-   "b": "jago",
-   "note": "bekas komandan terminal, kini pensiun"
-  },
-  {
-   "a": "nicol",
-   "b": "kardi",
-   "note": "bekas penagih pasar, kini pensiun"
-  }
- ],
- "events": [
-  "Warga mengakui Nicol.",
-  "Jago dan Kardi akan reuni."
- ],
- "short": {
-  "scene": 4,
-  "from_line": 0,
-  "to_line": 4,
-  "hook": "KAWAN LAMA TELEPON TENGAH MALAM"
- },
- "live_viewers": [],
- "arc": {
-  "id": "arc_nicol1",
-  "title": "Jalan Baru Nicol",
-  "total": 4,
-  "index": 4
- },
- "author": "owner arc (t868u, Loki v1 plan t861u-t863u)",
- "cold_open": true,
- "scenes": [
-  {
-   "set": "pos_perbatasan",
-   "time": "day",
-   "card": "PAGI, POS PERBATASAN...",
-   "cast": [
-    "darmi",
+  "id": "ep04",
+  "status": "script",
+  "final": false,
+  "title": "PANGGILAN DARI TERMINAL",
+  "yt_title": "Ojol Garang Tapi Baik: Nicol Diakui Warga, Lalu Telepon Misterius dari Terminal Masuk",
+  "thumb_text": "DITELEPON KAWAN LAMA!",
+  "description": "Seminggu narik, Nicol dipanggil 'Ojol Garang tapi Baik'. Sarah bangga, rumah kecil terasa tenang. Lalu telepon dari nomor tak dikenal: Bang Jago dan Kardi dari terminal, kawan lama yang datang besok untuk reuni. Preman Pensiun mau masuk komplek.",
+  "tags": [
     "nicol",
-    "burhan"
-   ],
-   "lines": [
-    {
-     "who": "darmi",
-     "text": "Mas Nicol! Antar aku ke pasar. Nanti kukasih bintang lima, tambah es lilin.",
-     "emo": "happy",
-     "gesture": "point_r",
-     "dir": "galak tapi ramah medok",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Siap, Bu. Tapi gue nggak senyum, ya. Syaratnya.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "beat": "joke"
-    },
-    {
-     "who": "darmi",
-     "text": "Senyum sedikit boleh. Es lilinnya udah di termos.",
-     "emo": "happy",
-     "gesture": "explain",
-     "dir": "",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "burhan",
-     "text": "Plat nomornya udah aku catat, Pak. Terus aku tidur.",
-     "emo": "normal",
-     "gesture": "idle",
-     "dir": "ngantuk",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "beat": "joke"
-    },
-    {
-     "who": "nicol",
-     "text": "Pak Burhan, kok nggak pernah bangun, ya?",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "tenang, pelan, suara rendah berat, santai, geli",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "burhan",
-     "text": "Aku bangun kalau ada klakson. Itu perjanjian kita.",
-     "emo": "normal",
-     "gesture": "idle",
-     "dir": "ngantuk, lucu",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "darmi",
-     "text": "Mas Nicol, besok antar aku ke arisan. Pakai jaket yang bersih.",
-     "emo": "normal",
-     "gesture": "point_r",
-     "dir": "galak tapi ramah",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Ojol Garang tapi Baik. Julukan paling aneh yang pernah gue dapet, tapi gue suka.",
-     "emo": "happy",
-     "gesture": "clasp",
-     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "inner": true
-    },
-    {
-     "who": "nicol",
-     "text": "Baru kali ini ada orang manggil gue baik.",
-     "emo": "sad",
-     "gesture": "clasp",
-     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, terharu, pelan, suara bergetar sedikit",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "inner": true
-    }
-   ]
-  },
-  {
-   "kind": "silent",
-   "set": "jalan",
-   "time": "day",
-   "mood": "fun",
-   "card": "MASA PERCOBAAN SELESAI...",
-   "cast": [
-    "nicol"
-   ],
-   "steps": [
-    {
-     "do": "caption",
-     "text": "SEMINGGU KEMUDIAN...",
-     "dur": 2.0,
-     "sfx": "whoosh"
-    },
-    {
-     "do": "caption",
-     "text": "DUA PULUH TIGA ORDER. EMPAT BELAS BINTANG LIMA.",
-     "dur": 2.8,
-     "sfx": "ding"
-    },
-    {
-     "do": "react",
-     "who": "nicol",
-     "emo": "happy",
-     "dur": 1.6,
-     "gesture": "fist_up"
-    },
-    {
-     "do": "caption",
-     "text": "MOTOR REVO MASIH NARIK. RANTAINYA PUTUS NANTI.",
-     "dur": 2.4,
-     "sfx": "pop"
-    }
-   ]
-  },
-  {
-   "set": "ruang_tamu",
-   "time": "day",
-   "card": "SORE, KONTRAKAN A-7...",
-   "cast": [
+    "komplek diamond",
+    "ojol garang tapi baik",
+    "preman pensiun",
     "sarah",
-    "nicol",
-    "udin"
-   ],
-   "lines": [
+    "kartun lucu",
+    "pararel story"
+  ],
+  "end_question": "ADA KAWAN LAMA YANG TIBA-TIBA MENELEPON?",
+  "recap": "WARGA MULAI PERCAYA NICOL",
+  "summary": "Nicol diakui warga sebagai Ojol Garang tapi Baik; Bu Darmi memberi bintang lima. Sarah dan Nicol menghitung rating di rumah kecil. Malam itu Bang Jago dan Bang Kardi dari terminal menelepon: mereka datang besok untuk reuni Preman Pensiun.",
+  "cliffhanger": "Dua motor hitam masuk gerbang pagi-pagi.",
+  "facts": [
+    "Nicol dikenal warga sebagai Ojol Garang tapi Baik.",
+    "Bang Jago dan Bang Kardi, kawan lama Nicol dari terminal, datang besok."
+  ],
+  "memory": [
     {
-     "who": "sarah",
-     "text": "Mas, hari ini dua puluh tiga order. Empat belas bintang lima.",
-     "emo": "happy",
-     "gesture": "both_out",
-     "dir": "bangga, hangat",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Orang mah nggak lihat hati, Sar. Yang dilihat lengan.",
-     "emo": "sad",
-     "gesture": "think_r",
-     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, pelan, mengingat",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "inner": true
-    },
-    {
-     "who": "sarah",
-     "text": "Sekarang mereka lihat dua-duanya, Mas. Lengan sama hati.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "hangat, menguatkan",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sarah",
-     "text": "Yang penting sekarang Mas pulang. Aku nggak nanya masa lalu.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "tegas tapi hangat, menguatkan",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Rumah ini kecil, ya, Sar.",
-     "emo": "normal",
-     "gesture": "idle",
-     "dir": "tenang, pelan, suara rendah berat, santai, pelan",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sarah",
-     "text": "Rumahnya kecil, tapi tenang.",
-     "emo": "happy",
-     "gesture": "clasp",
-     "dir": "lega, lembut",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Kemarin gue dikira penagih utang. Hari ini dikasih es lilin.",
-     "emo": "happy",
-     "gesture": "explain",
-     "dir": "tenang, pelan, suara rendah berat, santai, geli, lega",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sarah",
-     "text": "Itu namanya naik pangkat, Mas.",
-     "emo": "happy",
-     "gesture": "explain",
-     "dir": "hangat, bercanda",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sarah",
-     "text": "Mas udah makan? Aku masak sayur asem.",
-     "emo": "happy",
-     "gesture": "explain",
-     "dir": "hangat",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "udin",
-     "text": "Bang, Udin juga mau dikasih es lilin kalau jadi penumpang setia.",
-     "emo": "happy",
-     "gesture": "both_out",
-     "dir": "polos, lambat, suara berat, polos, girang",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Din, penumpang setia itu bayar, bukan minta. Santai, besok gue traktir.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "tenang, pelan, suara rendah berat, santai, datar, geli",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "udin",
-     "text": "Udin pulang dulu ya, Bang. Rumah Udin cuma lima menit dari sini.",
-     "emo": "happy",
-     "gesture": "wave_r",
-     "dir": "polos, lambat, suara berat",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "after": [
-      {
-       "do": "walk",
-       "who": "udin",
-       "to": "off_left",
-       "dur": 2.0,
-       "emo": "normal"
-      }
-     ]
+      "who": "nicol",
+      "remembers": "Bang Jago komandan terminal dulu; Kardi tukang tagih pasar; keduanya sudah pensiun."
     }
-   ]
+  ],
+  "relations": [
+    {
+      "a": "nicol",
+      "b": "jago",
+      "note": "bekas komandan terminal, kini pensiun"
+    },
+    {
+      "a": "nicol",
+      "b": "kardi",
+      "note": "bekas penagih pasar, kini pensiun"
+    }
+  ],
+  "events": [
+    "Warga mengakui Nicol.",
+    "Jago dan Kardi akan reuni."
+  ],
+  "short": {
+    "scene": 4,
+    "from_line": 0,
+    "to_line": 4,
+    "hook": "KAWAN LAMA TELEPON TENGAH MALAM"
   },
-  {
-   "kind": "silent",
-   "set": "ruang_tamu",
-   "time": "night",
-   "mood": "fun",
-   "card": "",
-   "cast": [
-    "nicol",
-    "sarah"
-   ],
-   "steps": [
-    {
-     "do": "react",
-     "who": "nicol",
-     "emo": "happy",
-     "dur": 1.6,
-     "gesture": "both_out"
-    },
-    {
-     "do": "caption",
-     "text": "NICOL MENGHITUNG UANG NARIK. SARAH MENCATAT.",
-     "dur": 2.6,
-     "sfx": "ding"
-    },
-    {
-     "do": "react",
-     "who": "sarah",
-     "emo": "happy",
-     "dur": 1.4,
-     "gesture": "clasp"
-    },
-    {
-     "do": "caption",
-     "text": "TABUNGAN: CUKUP BELI RANTAI MOTOR BARU",
-     "dur": 2.4,
-     "sfx": "pop"
-    }
-   ]
+  "live_viewers": [],
+  "arc": {
+    "id": "arc_nicol1",
+    "title": "Jalan Baru Nicol",
+    "total": 4,
+    "index": 4
   },
-  {
-   "kind": "silent",
-   "set": "stasiun",
-   "time": "night",
-   "mood": "fun",
-   "card": "MALAM, TERMINAL KOTA...",
-   "cast": [
-    "jago",
-    "kardi"
-   ],
-   "steps": [
+  "author": "owner arc (t868u, Loki v1 plan t861u-t863u)",
+  "cold_open": true,
+  "scenes": [
     {
-     "do": "caption",
-     "text": "TERMINAL KOTA, MALAM...",
-     "dur": 2.2,
-     "sfx": "crickets"
+      "set": "pos_perbatasan",
+      "time": "day",
+      "card": "PAGI, POS PERBATASAN...",
+      "cast": [
+        "darmi",
+        "nicol",
+        "burhan"
+      ],
+      "lines": [
+        {
+          "who": "darmi",
+          "text": "Mas Nicol! Antar aku ke pasar. Nanti kukasih bintang lima, tambah es lilin.",
+          "emo": "happy",
+          "gesture": "point_r",
+          "dir": "galak tapi ramah medok Logat Jawa ringan dan natural. Nada boleh tegas, akhir kalimat tetap jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Siap, Bu. Tapi gue nggak senyum, ya. Syaratnya.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "tenang, suara rendah berat, santai, preman tua yang sudah tobat, humor kering Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "beat": "joke"
+        },
+        {
+          "who": "darmi",
+          "text": "Senyum sedikit boleh. Es lilinnya udah di termos.",
+          "emo": "happy",
+          "gesture": "explain",
+          "dir": "Logat Jawa ringan dan natural. Nada boleh tegas, akhir kalimat tetap jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "burhan",
+          "text": "Plat nomornya udah aku catat, Pak. Terus aku tidur.",
+          "emo": "normal",
+          "gesture": "idle",
+          "dir": "ngantuk Nada santai dengan logat sesuai profil tokoh. Tahan reaksi sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "beat": "joke"
+        },
+        {
+          "who": "nicol",
+          "text": "Pak Burhan, kok nggak pernah bangun, ya?",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "tenang, suara rendah berat, santai, geli Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "burhan",
+          "text": "Aku bangun kalau ada klakson. Itu perjanjian kita.",
+          "emo": "normal",
+          "gesture": "idle",
+          "dir": "ngantuk, lucu Nada santai dengan logat sesuai profil tokoh. Tahan reaksi sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "darmi",
+          "text": "Orang pasar suka nanya, kok aku percaya sama Mas Nicol. Ya karena kemarin Mas Nicol balik lagi nganterin dompetku. Takut telat, tapi tetap balik.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "hangat, logat Jawa ringan, tekan kata dompetku Logat Jawa ringan dan natural. Nada boleh tegas, akhir kalimat tetap jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Ya itu kan duit belanja, Bu. Gue tahu rasanya pulang bawa plastik kosong dan ditanya, uangnya ke mana.",
+          "emo": "smug",
+          "gesture": "shrug",
+          "dir": "suara berat santai, logat Sunda tipis, jeda pendek sebelum uangnya ke mana Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "darmi",
+          "text": "Mas Nicol, besok antar aku ke arisan. Pakai jaket yang bersih.",
+          "emo": "normal",
+          "gesture": "point_r",
+          "dir": "galak tapi ramah Logat Jawa ringan dan natural. Nada boleh tegas, akhir kalimat tetap jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Ojol Garang tapi Baik. Julukan paling aneh yang pernah gue dapet, tapi gue suka.",
+          "emo": "happy",
+          "gesture": "clasp",
+          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "inner": true
+        },
+        {
+          "who": "nicol",
+          "text": "Baru kali ini ada orang manggil gue baik.",
+          "emo": "sad",
+          "gesture": "clasp",
+          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, terharu, suara bergetar sedikit Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "inner": true
+        }
+      ]
     },
     {
-     "do": "react",
-     "who": "jago",
-     "emo": "normal",
-     "dur": 1.6,
-     "gesture": "cross"
+      "kind": "silent",
+      "set": "jalan",
+      "time": "day",
+      "mood": "fun",
+      "card": "MASA PERCOBAAN SELESAI...",
+      "cast": [
+        "nicol"
+      ],
+      "steps": [
+        {
+          "do": "caption",
+          "text": "SEMINGGU KEMUDIAN...",
+          "dur": 2,
+          "sfx": "whoosh"
+        },
+        {
+          "do": "caption",
+          "text": "DUA PULUH TIGA ORDER. EMPAT BELAS BINTANG LIMA.",
+          "dur": 2.8,
+          "sfx": "ding"
+        },
+        {
+          "do": "react",
+          "who": "nicol",
+          "emo": "happy",
+          "dur": 1.6,
+          "gesture": "fist_up"
+        },
+        {
+          "do": "caption",
+          "text": "MOTOR REVO MASIH NARIK. RANTAINYA PUTUS NANTI.",
+          "dur": 2.4,
+          "sfx": "pop"
+        }
+      ]
     },
     {
-     "do": "react",
-     "who": "kardi",
-     "emo": "happy",
-     "dur": 1.4,
-     "gesture": "wave_r"
+      "set": "ruang_tamu",
+      "time": "day",
+      "card": "SORE, KONTRAKAN A-7...",
+      "cast": [
+        "sarah",
+        "nicol",
+        "udin"
+      ],
+      "lines": [
+        {
+          "who": "sarah",
+          "text": "Mas, hari ini dua puluh tiga order. Empat belas bintang lima.",
+          "emo": "happy",
+          "gesture": "both_out",
+          "dir": "bangga, hangat Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Orang mah nggak lihat hati, Sar. Yang dilihat lengan.",
+          "emo": "sad",
+          "gesture": "think_r",
+          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, mengingat Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "inner": true
+        },
+        {
+          "who": "sarah",
+          "text": "Sekarang mereka lihat dua-duanya, Mas. Lengan sama hati.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "hangat, menguatkan Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "sarah",
+          "text": "Yang penting sekarang Mas pulang. Aku nggak nanya masa lalu.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "tegas tapi hangat, menguatkan Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Rumah ini kecil, ya, Sar.",
+          "emo": "normal",
+          "gesture": "idle",
+          "dir": "tenang, suara rendah berat, santai Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "sarah",
+          "text": "Rumahnya kecil, tapi tenang.",
+          "emo": "happy",
+          "gesture": "clasp",
+          "dir": "lega, lembut Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Kemarin gue dikira penagih utang. Hari ini dikasih es lilin.",
+          "emo": "happy",
+          "gesture": "explain",
+          "dir": "tenang, suara rendah berat, santai, geli, lega Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "sarah",
+          "text": "Itu namanya naik pangkat, Mas.",
+          "emo": "happy",
+          "gesture": "explain",
+          "dir": "hangat, bercanda Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "sarah",
+          "text": "Mas udah makan? Aku masak sayur asem.",
+          "emo": "happy",
+          "gesture": "explain",
+          "dir": "hangat Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "udin",
+          "text": "Bang, Udin juga mau dikasih es lilin kalau jadi penumpang setia.",
+          "emo": "happy",
+          "gesture": "both_out",
+          "dir": "polos, suara berat, girang Suara berat khas Udin dan polos. Beri jeda antargagasan, lalu selesaikan tiap kata dengan jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Din, penumpang setia itu bayar, bukan minta. Santai, besok gue traktir.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "tenang, suara rendah berat, santai, geli Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "udin",
+          "text": "Udin udah bikin daftar penumpang setia, Bang. Nomor satu Bu Darmi. Nomor dua Udin. Nomor tiga masih kosong, siapa tahu Udin boleh daftar lagi.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "polos, suara berat, setiap nomor diberi jeda singkat Suara berat khas Udin dan polos. Beri jeda antargagasan, lalu selesaikan tiap kata dengan jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "sarah",
+          "text": "Din, kalau nama kamu dua kali, besok Mas Nicol dapat dua pesanan palsu dong.",
+          "emo": "smug",
+          "gesture": "talk_r",
+          "dir": "geli, pengucapan jelas Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "udin",
+          "text": "Oh iya. Kalau begitu pesanannya satu aja, Mak. Tapi es lilinnya boleh dua, kan?",
+          "emo": "happy",
+          "gesture": "shrug",
+          "dir": "polos, suara berat, jeda kecil sebelum pertanyaan Suara berat khas Udin dan polos. Beri jeda antargagasan, lalu selesaikan tiap kata dengan jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "udin",
+          "text": "Udin pulang dulu ya, Bang. Rumah Udin cuma lima menit dari sini.",
+          "emo": "happy",
+          "gesture": "wave_r",
+          "dir": "polos, suara berat Suara berat khas Udin dan polos. Beri jeda antargagasan, lalu selesaikan tiap kata dengan jelas. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "after": [
+            {
+              "do": "walk",
+              "who": "udin",
+              "to": "off_left",
+              "dur": 2,
+              "emo": "normal"
+            }
+          ]
+        }
+      ]
     },
     {
-     "do": "caption",
-     "text": "DUA ORANG, SATU TERMOS, SATU PONSEL",
-     "dur": 2.4,
-     "sfx": "pop"
+      "kind": "silent",
+      "set": "ruang_tamu",
+      "time": "night",
+      "mood": "fun",
+      "card": "",
+      "cast": [
+        "nicol",
+        "sarah"
+      ],
+      "steps": [
+        {
+          "do": "react",
+          "who": "nicol",
+          "emo": "happy",
+          "dur": 1.6,
+          "gesture": "both_out"
+        },
+        {
+          "do": "caption",
+          "text": "NICOL MENGHITUNG UANG NARIK. SARAH MENCATAT.",
+          "dur": 2.6,
+          "sfx": "ding"
+        },
+        {
+          "do": "react",
+          "who": "sarah",
+          "emo": "happy",
+          "dur": 1.4,
+          "gesture": "clasp"
+        },
+        {
+          "do": "caption",
+          "text": "TABUNGAN: CUKUP BELI RANTAI MOTOR BARU",
+          "dur": 2.4,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "kind": "silent",
+      "set": "stasiun",
+      "time": "night",
+      "mood": "fun",
+      "card": "MALAM, TERMINAL KOTA...",
+      "cast": [
+        "jago",
+        "kardi"
+      ],
+      "steps": [
+        {
+          "do": "caption",
+          "text": "TERMINAL KOTA, MALAM...",
+          "dur": 2.2,
+          "sfx": "crickets"
+        },
+        {
+          "do": "react",
+          "who": "jago",
+          "emo": "normal",
+          "dur": 1.6,
+          "gesture": "cross"
+        },
+        {
+          "do": "react",
+          "who": "kardi",
+          "emo": "happy",
+          "dur": 1.4,
+          "gesture": "wave_r"
+        },
+        {
+          "do": "caption",
+          "text": "DUA ORANG, SATU TERMOS, SATU PONSEL",
+          "dur": 2.4,
+          "sfx": "pop"
+        }
+      ]
+    },
+    {
+      "set": "stasiun",
+      "time": "night",
+      "card": "",
+      "cast": [
+        "jago",
+        "kardi"
+      ],
+      "lines": [
+        {
+          "who": "jago",
+          "text": "Telepon dulu, Di. Jangan kebanyakan senyum. Nanti dia kira kita mau malak.",
+          "emo": "normal",
+          "gesture": "point_r",
+          "dir": "berat, wibawa Suara berat dan tenang, dengan logat bawaan tokoh. Tekankan kata penting. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "kardi",
+          "text": "Siap, Bang. Halo? Nic? Ini Kardi. Masih ingat suara kami?",
+          "emo": "happy",
+          "gesture": "phone_r",
+          "dir": "ramah, heboh Enerjik, dengan logat bawaan tokoh. Saat heboh, beri penekanan dan jeda kecil agar kata tetap kebaca. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "kardi",
+          "text": "Bang, kita bilang apa? Nanti dia kira kita mau malak.",
+          "emo": "worried",
+          "gesture": "scratch_r",
+          "dir": "ramah, ragu Enerjik, dengan logat bawaan tokoh. Saat heboh, beri penekanan dan jeda kecil agar kata tetap kebaca. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "jago",
+          "text": "Bilang kita datang besok. Reuni. Bawa rempeyek.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "berat Suara berat dan tenang, dengan logat bawaan tokoh. Tekankan kata penting. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "kardi",
+          "text": "Bang Jago bilang besok kami datang, Nic. Reuni Preman Pensiun!",
+          "emo": "happy",
+          "gesture": "both_out",
+          "dir": "ramah, heboh Enerjik, dengan logat bawaan tokoh. Saat heboh, beri penekanan dan jeda kecil agar kata tetap kebaca. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "jago",
+          "text": "Tanya dia, rumahnya di mana. Terakhir kita nyasar tiga kali.",
+          "emo": "normal",
+          "gesture": "point_r",
+          "dir": "berat Suara berat dan tenang, dengan logat bawaan tokoh. Tekankan kata penting. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "beat": "joke"
+        },
+        {
+          "who": "kardi",
+          "text": "Nic! Di mana? Besok kami kesana!",
+          "emo": "happy",
+          "gesture": "phone_r",
+          "dir": "ramah, heboh Enerjik, dengan logat bawaan tokoh. Saat heboh, beri penekanan dan jeda kecil agar kata tetap kebaca. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        }
+      ]
+    },
+    {
+      "set": "ruang_tamu",
+      "time": "night",
+      "card": "LANGSUNG TELEPON KE SARAH...",
+      "cast": [
+        "nicol",
+        "sarah"
+      ],
+      "lines": [
+        {
+          "who": "nicol",
+          "text": "Bang Jago? Kardi? Besok? Ke komplek? Kumaha atuh ini.",
+          "emo": "shock",
+          "gesture": "shock",
+          "dir": "tenang, suara rendah berat, santai, panik, suara naik Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "sarah",
+          "text": "Siapa, Mas?",
+          "emo": "worried",
+          "gesture": "scratch_r",
+          "dir": "Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Komandan terminal gue dulu, Sar. Sama penagih pasar. Katanya udah pensiun juga.",
+          "emo": "worried",
+          "gesture": "explain",
+          "dir": "tenang, suara rendah berat, santai, preman tua yang sudah tobat, humor kering Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "sarah",
+          "text": "Pensiun dari apa, Mas?",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "tenang, curiga Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Dari... dari bikin orang nggak berani lewat gang, Sar. Udah lama itu.",
+          "emo": "worried",
+          "gesture": "scratch_r",
+          "dir": "tenang, suara rendah berat, santai, jujur Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "sarah",
+          "text": "Terus mereka mau ngapain ke sini, Mas? Nginep?",
+          "emo": "worried",
+          "gesture": "scratch_r",
+          "dir": "heran Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Reuni, Sar. Cuma ngobrol. Sama makan rempeyek.",
+          "emo": "normal",
+          "gesture": "idle",
+          "dir": "tenang, suara rendah berat, santai, meyakinkan Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "sarah",
+          "text": "Ya udah. Jamu dua gelas, nasi uduk sepuluh bungkus.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "tegas, tenang Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Sar, mereka bukan tamu arisan, euy.",
+          "emo": "worried",
+          "gesture": "scratch_r",
+          "dir": "tenang, suara rendah berat, santai, preman tua yang sudah tobat, humor kering Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "beat": "joke"
+        },
+        {
+          "who": "sarah",
+          "text": "Mas tenang saja. Kalau mereka aneh-aneh, aku punya panci.",
+          "emo": "normal",
+          "gesture": "point_r",
+          "dir": "tegas lucu Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Itu yang gue takutin, Sar. Panci kamu lebih ngeri dari mereka berdua.",
+          "emo": "worried",
+          "gesture": "scratch_r",
+          "dir": "tenang, suara rendah berat, santai, geli Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "sarah",
+          "text": "Semua tamu itu pelanggan, Mas.",
+          "emo": "normal",
+          "gesture": "point_r",
+          "dir": "tegas lucu Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "sarah",
+          "text": "Kalau mereka datang baik-baik, kita terima di teras. Udin bisa bantu beli gelas. Mas cukup kasih tahu Pak Burhan ada dua tamu dari terminal.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "tenang, hangat dan tegas, sebut nama dengan jelas Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Dua tamu, dua gelas. Gue sanggup. Tapi kalau Kardi nyasar lagi, jangan kasih patokan pohon mangga. Di ujung gang ada tiga.",
+          "emo": "smug",
+          "gesture": "think_r",
+          "dir": "suara berat santai, sisakan jeda sebelum kalimat terakhir Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "sarah",
+          "text": "Pakai patokan suara Mas aja. Tinggal bilang, siapa bawa rempeyek? Pasti kedengeran sampai pos.",
+          "emo": "happy",
+          "gesture": "talk_r",
+          "dir": "humor hangat, jangan terburu-buru Suara hangat dan tegas, artikulasi bersih. Tanggapi seperti ngobrol langsung, dengan sedikit jeda sebelum kalimat berikutnya. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Masa lalu nggak hilang, tapi arahnya bisa diganti. Semoga arahnya masih bener.",
+          "emo": "worried",
+          "gesture": "think_r",
+          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, reflektif Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "after": [
+            {
+              "do": "caption",
+              "text": "PELAJARAN HARI INI:",
+              "dur": 2.2,
+              "sfx": ""
+            },
+            {
+              "do": "caption",
+              "text": "MASA LALU TIDAK HILANG, ARAHNYA BISA DIGANTI",
+              "dur": 2.8,
+              "sfx": "ding"
+            }
+          ],
+          "inner": true
+        }
+      ]
+    },
+    {
+      "kind": "silent",
+      "set": "pos_perbatasan",
+      "time": "day",
+      "mood": "fun",
+      "card": "PAGI HARI, GERBANG DIAMOND...",
+      "cast": [
+        "burhan"
+      ],
+      "steps": [
+        {
+          "do": "caption",
+          "text": "KEESOKAN PAGINYA...",
+          "dur": 2,
+          "sfx": "whoosh"
+        },
+        {
+          "do": "caption",
+          "text": "DUA MOTOR HITAM MASUK GERBANG DIAMOND",
+          "dur": 2.6,
+          "sfx": "thump"
+        },
+        {
+          "do": "walk",
+          "who": "burhan",
+          "to": "center",
+          "dur": 1.6,
+          "emo": "normal"
+        },
+        {
+          "do": "react",
+          "who": "burhan",
+          "emo": "shock",
+          "dur": 1.4,
+          "gesture": "shock",
+          "sfx": "boing"
+        },
+        {
+          "do": "caption",
+          "text": "BERSAMBUNG: PREMAN PENSIUN",
+          "dur": 2.4,
+          "sfx": "ding"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "set": "stasiun",
-   "time": "night",
-   "card": "",
-   "cast": [
-    "jago",
-    "kardi"
-   ],
-   "lines": [
-    {
-     "who": "jago",
-     "text": "Telepon dulu, Di. Jangan kebanyakan senyum. Nanti dia kira kita mau malak.",
-     "emo": "normal",
-     "gesture": "point_r",
-     "dir": "berat, pelan, wibawa",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "kardi",
-     "text": "Siap, Bang. Halo? Nic? Ini Kardi. Masih ingat suara kami?",
-     "emo": "happy",
-     "gesture": "phone_r",
-     "dir": "ramah, heboh",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "kardi",
-     "text": "Bang, kita bilang apa? Nanti dia kira kita mau malak.",
-     "emo": "worried",
-     "gesture": "scratch_r",
-     "dir": "ramah, ragu",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "jago",
-     "text": "Bilang kita datang besok. Reuni. Bawa rempeyek.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "berat, pelan",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "kardi",
-     "text": "Bang Jago bilang besok kami datang, Nic. Reuni Preman Pensiun!",
-     "emo": "happy",
-     "gesture": "both_out",
-     "dir": "ramah, heboh",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "jago",
-     "text": "Tanya dia, rumahnya di mana. Terakhir kita nyasar tiga kali.",
-     "emo": "normal",
-     "gesture": "point_r",
-     "dir": "berat, pelan, datar",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "beat": "joke"
-    },
-    {
-     "who": "kardi",
-     "text": "Nic! Di mana? Besok kami kesana!",
-     "emo": "happy",
-     "gesture": "phone_r",
-     "dir": "ramah, heboh",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    }
-   ]
-  },
-  {
-   "set": "ruang_tamu",
-   "time": "night",
-   "card": "LANGSUNG TELEPON KE SARAH...",
-   "cast": [
-    "nicol",
-    "sarah"
-   ],
-   "lines": [
-    {
-     "who": "nicol",
-     "text": "Bang Jago? Kardi? Besok? Ke komplek? Kumaha atuh ini.",
-     "emo": "shock",
-     "gesture": "shock",
-     "dir": "tenang, pelan, suara rendah berat, santai, panik, suara naik",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sarah",
-     "text": "Siapa, Mas?",
-     "emo": "worried",
-     "gesture": "scratch_r",
-     "dir": "",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Komandan terminal gue dulu, Sar. Sama penagih pasar. Katanya udah pensiun juga.",
-     "emo": "worried",
-     "gesture": "explain",
-     "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sarah",
-     "text": "Pensiun dari apa, Mas?",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "tenang, curiga",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sarah",
-     "text": "Terus mereka mau ngapain ke sini, Mas? Nginep?",
-     "emo": "worried",
-     "gesture": "scratch_r",
-     "dir": "heran",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Reuni, Sar. Cuma ngobrol. Sama makan rempeyek.",
-     "emo": "normal",
-     "gesture": "idle",
-     "dir": "tenang, pelan, suara rendah berat, santai, pelan, meyakinkan",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Dari... dari bikin orang nggak berani lewat gang, Sar. Udah lama itu.",
-     "emo": "worried",
-     "gesture": "scratch_r",
-     "dir": "tenang, pelan, suara rendah berat, santai, pelan, jujur",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sarah",
-     "text": "Ya udah. Jamu dua gelas, nasi uduk sepuluh bungkus.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "tegas, tenang",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Sar, mereka bukan tamu arisan, euy.",
-     "emo": "worried",
-     "gesture": "scratch_r",
-     "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "beat": "joke"
-    },
-    {
-     "who": "sarah",
-     "text": "Mas tenang saja. Kalau mereka aneh-aneh, aku punya panci.",
-     "emo": "normal",
-     "gesture": "point_r",
-     "dir": "tegas lucu",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Itu yang gue takutin, Sar. Panci kamu lebih ngeri dari mereka berdua.",
-     "emo": "worried",
-     "gesture": "scratch_r",
-     "dir": "tenang, pelan, suara rendah berat, santai, pelan, geli",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sarah",
-     "text": "Semua tamu itu pelanggan, Mas.",
-     "emo": "normal",
-     "gesture": "point_r",
-     "dir": "tegas lucu",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Masa lalu nggak hilang, tapi arahnya bisa diganti. Semoga arahnya masih bener.",
-     "emo": "worried",
-     "gesture": "think_r",
-     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, reflektif",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "after": [
-      {
-       "do": "caption",
-       "text": "PELAJARAN HARI INI:",
-       "dur": 2.2,
-       "sfx": ""
-      },
-      {
-       "do": "caption",
-       "text": "MASA LALU TIDAK HILANG, ARAHNYA BISA DIGANTI",
-       "dur": 2.8,
-       "sfx": "ding"
-      }
-     ],
-     "inner": true
-    }
-   ]
-  },
-  {
-   "kind": "silent",
-   "set": "pos_perbatasan",
-   "time": "day",
-   "mood": "fun",
-   "card": "PAGI HARI, GERBANG DIAMOND...",
-   "cast": [
-    "burhan"
-   ],
-   "steps": [
-    {
-     "do": "caption",
-     "text": "KEESOKAN PAGINYA...",
-     "dur": 2.0,
-     "sfx": "whoosh"
-    },
-    {
-     "do": "caption",
-     "text": "DUA MOTOR HITAM MASUK GERBANG DIAMOND",
-     "dur": 2.6,
-     "sfx": "thump"
-    },
-    {
-     "do": "walk",
-     "who": "burhan",
-     "to": "center",
-     "dur": 1.6,
-     "emo": "normal"
-    },
-    {
-     "do": "react",
-     "who": "burhan",
-     "emo": "shock",
-     "dur": 1.4,
-     "gesture": "shock",
-     "sfx": "boing"
-    },
-    {
-     "do": "caption",
-     "text": "BERSAMBUNG: PREMAN PENSIUN",
-     "dur": 2.4,
-     "sfx": "ding"
-    }
-   ]
-  }
- ],
- "subs_after": 0,
- "written_wita": "2026-12-09 22:30",
- "source_id": "nc04"
+  ],
+  "subs_after": 0,
+  "written_wita": "2026-12-09 22:30",
+  "source_id": "nc04"
 }
