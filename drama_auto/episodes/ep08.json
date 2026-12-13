@@ -130,7 +130,7 @@
           "emo": "worried",
           "gesture": "phone_low",
           "dir": "ragu sebentar, pelan, kalimat utuh; suara berat serak, humor kering",
-          "text": "Itu masalahnya. Di pesan ini cuma ada warna, tidak ada patokan.",
+          "text": "Itu masalahnya. Di pesan ini cuma ada warna, nggak ada patokan.",
           "sfx": ""
         },
         {
@@ -313,7 +313,7 @@
           "emo": "normal",
           "gesture": "explain",
           "dir": "jelas, santai, artikulasi Indonesia natural; suara berat serak, humor kering",
-          "text": "Kalau aku salah sampai warung, kuenya tidak boleh aku buka sendiri.",
+          "text": "Kalau aku salah sampai warung, kuenya nggak boleh aku buka sendiri.",
           "sfx": "",
           "after": [
             {
@@ -510,7 +510,7 @@
           "emo": "normal",
           "gesture": "explain",
           "dir": "jelas, santai, artikulasi Indonesia natural; suara berat serak, humor kering",
-          "text": "Pagi, Bu. Saya dari kos mau mengantar pesanan untuk Bu Sumi.",
+          "text": "Pagi, Bu. Dari kos, mau nganter pesanan buat Bu Sumi.",
           "sfx": ""
         },
         {
@@ -560,7 +560,7 @@
           "emo": "happy",
           "gesture": "both_out",
           "dir": "hangat, senyum tipis, humor natural; suara berat serak, humor kering",
-          "text": "Bagus. Saya hampir kembali ke teras untuk menanyakan nama ibu sendiri.",
+          "text": "Bagus, Bu. Aku hampir balik ke teras buat nanya namanya lagi.",
           "sfx": ""
         },
         {
@@ -576,7 +576,7 @@
           "emo": "normal",
           "gesture": "explain",
           "dir": "jelas, santai, artikulasi Indonesia natural; suara berat serak, humor kering",
-          "text": "Awalnya saya baca pintu hijau. Di sini ada dua, jadi saya pilih tanya dulu.",
+          "text": "Awalnya aku baca pintu hijau. Di sini ada dua, jadi aku pilih tanya dulu.",
           "sfx": ""
         },
         {
@@ -592,7 +592,7 @@
           "emo": "smug",
           "gesture": "akimbo",
           "dir": "kering dan santai, jenaka tanpa berlebihan; suara berat serak, humor kering",
-          "text": "Kalau saya ke sana, satu-satunya yang bisa kasih bintang lima cuma pintunya.",
+          "text": "Kalau aku ke sana, yang bisa kasih bintang lima cuma pintunya.",
           "sfx": "",
           "after": [
             {
@@ -617,7 +617,7 @@
           "emo": "normal",
           "gesture": "explain",
           "dir": "jelas, santai, artikulasi Indonesia natural; suara berat serak, humor kering",
-          "text": "Kalau pesan lagi, tulis nama, tempat ketemu, dan patokan yang tidak berubah.",
+          "text": "Kalau pesan lagi, tulis nama, tempat ketemu, sama patokan yang tetap.",
           "sfx": ""
         },
         {
@@ -762,7 +762,7 @@
           "emo": "smug",
           "gesture": "akimbo",
           "dir": "kering dan santai, jenaka tanpa berlebihan; suara berat serak, humor kering",
-          "text": "Kalau mukaku ikut berubah, Bu Sumi tidak akan mengenali kurirnya.",
+          "text": "Kalau mukaku ikut berubah, Bu Sumi nggak bakal kenal kurirnya.",
           "sfx": "",
           "after": [
             {
@@ -787,7 +787,7 @@
           "emo": "happy",
           "gesture": "both_out",
           "dir": "hangat, senyum tipis, humor natural; suara berat serak, humor kering",
-          "text": "Satu, Sar. Yang kedua aku cuma ulang supaya tidak salah dengar.",
+          "text": "Satu, Sar. Yang kedua aku cuma ulang biar nggak salah dengar.",
           "sfx": ""
         },
         {
