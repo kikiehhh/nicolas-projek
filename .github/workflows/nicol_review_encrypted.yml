@@ -38,7 +38,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: kikiehhh/bayu-projek
-          ref: de67a60ae2bb3cdedc7b15ed11019d761f6c7ac9
+          ref: 34baa4e9f3ed2992c41f144ef2908829a8b950d9
           path: _engine
           persist-credentials: false
       - name: Overlay engine without changing Nicol ledger or existing voices
@@ -103,6 +103,7 @@ jobs:
           print(f"Gemini key slots: {len(slots)} configured, {len(set(slots))} distinct values (not account count).")
           
           hits = {"tts": 0, "review": 0, "producer": 0}
+          coverage = None
           phase, cause = "unknown", "error not classified"
           messages = {
               "Gemini TTS/QA secrets are not configured in the review runner": ("preflight", "no Gemini key available"),
@@ -123,6 +124,10 @@ jobs:
           with log_path.open(encoding="utf-8", errors="replace") as stream:
               for raw in stream:
                   line = raw.strip()
+                  count = re.fullmatch(r"producer voice coverage: valid=([0-9]{1,4}) expected=([0-9]{1,4}) "
+                                       r"missing=([0-9]{1,4}) malformed=([0-9]{1,4}) unavailable=([0-9]{1,4})", line)
+                  if count:
+                      coverage = tuple(map(int, count.groups()))
                   # Only emit locally defined labels and integer counts, never log text.
                   if re.search(r"quota limit on " + key + r" \(" + model + r"\), trying next\Z", line):
                       hits["tts"] += 1
@@ -200,6 +205,10 @@ jobs:
                       labels.add((i + 1, kind))
               if labels:
                   print("Blocked visual scenes: " + ", ".join(f"{i}:{kind}" for i, kind in sorted(labels)))
+          if coverage is not None:
+              done, expected, missing, malformed, unavailable = coverage
+              print(f"Producer voice review coverage: {done}/{expected}; missing={missing}, "
+                    f"malformed={malformed}, unavailable={unavailable}.")
           print("Gemini 429 observations: " + ", ".join(f"{k}={v}" for k, v in hits.items()) + ".")
           print("429 means a request was rate limited; it does not prove every key or the daily quota was exhausted.")
           SAFE_DIAGNOSTIC
