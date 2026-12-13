@@ -37,7 +37,7 @@ jobs:
         if: inputs.episode == 'ep04'
         uses: actions/checkout@v4
         with:
-          ref: d3834460bd68bebc4cde0d7492a30b28294f41ab
+          ref: a871447f879205439c84ba89d8b3962910d1cb96
           sparse-checkout: drama_auto/episodes
           path: _nicol_repair
           persist-credentials: false
@@ -45,7 +45,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: kikiehhh/bayu-projek
-          ref: 39b5d248e1aabadcf4de0d55f09e4e532a9d9a81
+          ref: 31d5e9b8a5ebed76a38dd0ee13efa5dd9415d968
           path: _engine
           persist-credentials: false
       - name: Overlay engine without changing Nicol ledger or existing voices
@@ -58,7 +58,7 @@ jobs:
           [[ "$(git hash-object drama_auto/cast_looks.json)" == 1a49699d0577f46f1e1ea2bb660ae2e098423faa ]]
           if [[ "$EPISODE" == ep04 ]]; then
             repair="_nicol_repair/drama_auto/episodes/ep04.json"
-            [[ "$(git hash-object "$repair")" == e4bdf5bf92ae603666d9cb5537c8a78483701a3f ]]
+            [[ "$(git hash-object "$repair")" == ab1028636a28f38da39a59343c1752e5a2dd416a ]]
             cp "$repair" drama_auto/episodes/ep04.json
           fi
       - uses: actions/setup-python@v5
@@ -150,6 +150,8 @@ jobs:
                           phase, cause = "preflight", "a mandatory production gate is disabled"
                       elif why.startswith("review re-render failed for "):
                           phase, cause = "render", "quality re-render failed"
+                  if re.match(r"(?:bayu_review_drive\.)?ReserveScriptHold:", line):
+                      phase, cause = "preflight", "deterministic script QA stopped before voice requests"
                   if re.match(r"(?:drama_auto_produce\.)?\w*Satpam\w*(?:Error|Hold)?:", line):
                       phase, cause = "quality", "Satpam held the episode"
                   if re.match(r"(?:drama_auto_review\.)?ReviewHold:", line):
