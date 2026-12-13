@@ -431,7 +431,7 @@
           "dur": 2.6,
           "emo": "normal",
           "sfx": "ding",
-          "text": "TABUNGAN HARI INI UNTUK RANTAI REVO"
+          "text": "KESIMPULAN OBROLAN: TABUNGAN SUDAH CUKUP"
         },
         {
           "do": "react",
@@ -445,7 +445,7 @@
           "dur": 2.4,
           "emo": "normal",
           "sfx": "pop",
-          "text": "TABUNGAN: CUKUP BELI RANTAI MOTOR BARU"
+          "text": "RENCANA BESOK: GANTI RANTAI REVO"
         },
         {
           "do": "caption",
@@ -460,7 +460,7 @@
         "nicol": 960
       },
       "music": "bgm_comedy_05",
-      "action": "Sarah dan Nicol menghitung tabungan di ruang tamu. Keduanya tetap di rumah ketika cerita berpindah ke Jago dan Kardi, bukan berjalan ke terminal."
+      "action": "Nicol dan Sarah tetap di ruang tamu. Nicol membuka kedua tangan dengan senang, lalu Sarah merapatkan kedua tangan sambil tersenyum. Kartu di layar merangkum hasil obrolan sebelumnya."
     },
     {
       "kind": "silent",
@@ -670,10 +670,10 @@
       "lines": [
         {
           "who": "nicol",
-          "text": "Kardi, gue kirim lokasi lewat pesan, ya. Sampai besok.",
-          "emo": "shock",
+          "text": "Kardi, gue kirim lokasinya lewat pesan. Sampai besok, ya.",
+          "emo": "normal",
           "gesture": "phone_r",
-          "dir": "tenang, suara rendah berat, santai, panik, suara naik Suara berat yang tetap santai, logat Sunda ringan saat celetukan. Akhiri tiap kata dengan jelas. Jeda sebentar sebelum punchline. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
+          "dir": "Jawab Kardi seperti ngobrol biasa. Suara Nicol tetap berat dan tenang; ucapkan tiap kalimat utuh, dengan jeda singkat sesudah kata pesan.",
           "sfx": "",
           "enter": false,
           "exit": false
