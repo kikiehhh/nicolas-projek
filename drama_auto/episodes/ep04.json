@@ -47,8 +47,8 @@
   ],
   "short": {
     "scene": 6,
-    "from_line": 0,
-    "to_line": 4,
+    "from_line": 2,
+    "to_line": 6,
     "hook": "KAWAN LAMA TELEPON TENGAH MALAM"
   },
   "live_viewers": [],
@@ -200,7 +200,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "SEMINGGU KEMUDIAN..."
@@ -478,7 +478,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "text": "JAGO & KARDI, DEKAT TERMINAL"
         },
         {
@@ -864,7 +864,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "KEESOKAN PAGINYA..."
