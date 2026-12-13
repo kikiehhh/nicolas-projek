@@ -413,6 +413,7 @@
       "time": "night",
       "mood": "fun",
       "card": "MALAM ITU...",
+      "review_wide_camera": true,
       "cast": [
         "nicol",
         "sarah"
