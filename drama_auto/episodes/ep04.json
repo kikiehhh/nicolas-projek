@@ -46,9 +46,9 @@
     "Jago dan Kardi akan reuni."
   ],
   "short": {
-    "scene": 4,
-    "from_line": 0,
-    "to_line": 4,
+    "scene": 6,
+    "from_line": 2,
+    "to_line": 6,
     "hook": "KAWAN LAMA TELEPON TENGAH MALAM"
   },
   "live_viewers": [],
@@ -200,7 +200,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "SEMINGGU KEMUDIAN..."
@@ -412,7 +412,7 @@
       "set": "ruang_tamu",
       "time": "night",
       "mood": "fun",
-      "card": "MALAM ITU...",
+      "card": "MALAM, SARAH & NICOL DI KONTRAKAN A-7",
       "review_wide_camera": true,
       "cast": [
         "nicol",
@@ -446,58 +446,110 @@
           "emo": "normal",
           "sfx": "pop",
           "text": "TABUNGAN: CUKUP BELI RANTAI MOTOR BARU"
+        },
+        {
+          "do": "caption",
+          "dur": 2.8,
+          "emo": "normal",
+          "sfx": "pop",
+          "text": "SARAH DAN NICOL TETAP DI KONTRAKAN"
         }
       ],
       "pos": {
         "sarah": 400,
         "nicol": 960
       },
-      "music": "bgm_comedy_05"
+      "music": "bgm_comedy_05",
+      "action": "Sarah dan Nicol menghitung tabungan di ruang tamu. Keduanya tetap di rumah ketika cerita berpindah ke Jago dan Kardi, bukan berjalan ke terminal."
     },
     {
       "kind": "silent",
-      "set": "stasiun",
+      "set": "gang",
       "time": "night",
       "mood": "fun",
-      "card": "MALAM, TERMINAL KOTA...",
+      "card": "SEMENTARA ITU, JAGO & KARDI MENYUSURI GANG",
+      "action": "Jago lalu Kardi keluar dari gang menuju area keberangkatan angkot dengan arah kiri ke kanan dan meninggalkan bingkai satu per satu.",
+      "cast": [
+        "jago",
+        "kardi"
+      ],
+      "review_wide_camera": true,
+      "music": "bgm_night_01",
+      "steps": [
+        {
+          "do": "caption",
+          "dur": 2,
+          "text": "JAGO & KARDI, DEKAT TERMINAL"
+        },
+        {
+          "do": "walk",
+          "who": "jago",
+          "to": "off_right",
+          "dur": 3.6,
+          "emo": "normal"
+        },
+        {
+          "do": "walk",
+          "who": "kardi",
+          "to": "off_right",
+          "dur": 3.6,
+          "emo": "normal"
+        },
+        {
+          "do": "caption",
+          "dur": 2.1,
+          "text": "MEREKA MENUJU PINTU TERMINAL"
+        }
+      ]
+    },
+    {
+      "kind": "silent",
+      "set": "jalan_angkot",
+      "time": "night",
+      "mood": "fun",
+      "card": "JAGO & KARDI TIBA DI HALTE TERMINAL",
       "cast": [
         "jago",
         "kardi"
       ],
       "steps": [
         {
+          "do": "walk",
+          "who": "jago",
+          "to": "right",
+          "dur": 3.4,
+          "emo": "normal"
+        },
+        {
+          "do": "walk",
+          "who": "kardi",
+          "to": "left",
+          "dur": 2.7,
+          "emo": "normal"
+        },
+        {
           "do": "caption",
           "dur": 2.2,
-          "emo": "normal",
-          "sfx": "crickets",
-          "text": "TERMINAL KOTA, MALAM..."
+          "text": "JAGO & KARDI DI HALTE TERMINAL"
         },
         {
           "do": "react",
-          "dur": 1.6,
-          "who": "jago",
-          "emo": "normal",
-          "gesture": "cross"
-        },
-        {
-          "do": "react",
-          "dur": 1.4,
           "who": "kardi",
-          "emo": "happy",
-          "gesture": "wave_r"
-        },
-        {
-          "do": "caption",
-          "dur": 2.4,
           "emo": "normal",
-          "sfx": "pop",
-          "text": "KARDI SIAP MENGHUBUNGI NICOL"
+          "gesture": "phone_low",
+          "dur": 1.8
         }
       ],
-      "music": "bgm_comedy_05"
+      "music": "bgm_comedy_05",
+      "action": "Mereka tiba di area halte terminal angkot dari kiri dan berhenti di dua tempat terpisah. Ada angkot parkir di dekat halte; Kardi mengangkat ponselnya.",
+      "pos": {
+        "jago": 1300,
+        "kardi": 620
+      },
+      "review_wide_camera": true
     },
     {
-      "set": "stasiun",
+      "set": "jalan_angkot",
       "time": "night",
       "card": "",
       "cast": [
@@ -523,13 +575,14 @@
           "dir": "ramah, heboh Enerjik, dengan logat bawaan tokoh. Saat heboh, beri penekanan dan jeda kecil agar kata tetap kebaca. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "act": null
         },
         {
           "who": "kardi",
           "text": "Bang, Nicol nanya ada perlu apa. Gue jawab apa?",
           "emo": "worried",
-          "gesture": "phone_low",
+          "gesture": "phone_r",
           "dir": "ramah, ragu Enerjik, dengan logat bawaan tokoh. Saat heboh, beri penekanan dan jeda kecil agar kata tetap kebaca. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
           "sfx": "",
           "enter": false,
@@ -543,13 +596,22 @@
           "dir": "berat Suara berat dan tenang, dengan logat bawaan tokoh. Tekankan kata penting. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "before": [
+            {
+              "do": "react",
+              "who": "kardi",
+              "emo": "normal",
+              "gesture": "phone_r",
+              "dur": 1.4
+            }
+          ]
         },
         {
           "who": "kardi",
           "text": "Bang Jago bilang besok kami datang, Nic. Reuni Preman Pensiun!",
           "emo": "happy",
-          "gesture": "both_out",
+          "gesture": "phone_r",
           "dir": "ramah, heboh Enerjik, dengan logat bawaan tokoh. Saat heboh, beri penekanan dan jeda kecil agar kata tetap kebaca. Tempo ngobrol santai dan hidup. Jeda pendek di tanda baca dan ucapkan semua suku kata dengan jelas.",
           "sfx": "",
           "enter": false,
@@ -564,7 +626,16 @@
           "sfx": "",
           "enter": false,
           "exit": false,
-          "beat": "joke"
+          "beat": "joke",
+          "before": [
+            {
+              "do": "react",
+              "who": "kardi",
+              "emo": "normal",
+              "gesture": "phone_r",
+              "dur": 1.4
+            }
+          ]
         },
         {
           "who": "kardi",
@@ -577,12 +648,21 @@
           "exit": false
         }
       ],
-      "music": "bgm_night_01"
+      "music": "bgm_night_01",
+      "pos": {
+        "jago": 1300,
+        "kardi": 620
+      },
+      "review_wide_camera": true,
+      "action": "Di halte terminal angkot, Jago menyuruh Kardi menelepon. Kardi menekan ponsel di depan dada lalu menempelkannya ke telinga. Nicol dan Sarah tidak hadir di halte.",
+      "acts": {
+        "kardi": "main_hp"
+      }
     },
     {
       "set": "ruang_tamu",
       "time": "night",
-      "card": "TELEPON DARI TERMINAL, DI KONTRAKAN A-7...",
+      "card": "PANGGILAN TERHUBUNG, KONTRAKAN A-7",
       "cast": [
         "nicol",
         "sarah"
@@ -769,7 +849,8 @@
         "sarah": 400,
         "nicol": 960
       },
-      "music": "bgm_tense_01"
+      "music": "bgm_tense_01",
+      "action": "Di ujung telepon yang lain, Nicol memegang ponsel di ruang tamu kontrakannya, bersama Sarah. Jago dan Kardi tidak ada di ruangan."
     },
     {
       "kind": "silent",
@@ -783,7 +864,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "KEESOKAN PAGINYA..."
