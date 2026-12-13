@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       episode:
-        description: Internal Nicol episode ID (ep04 through ep07)
+        description: Internal Nicol episode ID (ep04 through ep08)
         required: true
         type: string
       recipient:
@@ -53,7 +53,7 @@ jobs:
           EPISODE: ${{ inputs.episode }}
         run: |
           set -euo pipefail
-          case "$EPISODE" in ep04|ep05|ep06|ep07) ;; *) exit 1 ;; esac
+          case "$EPISODE" in ep04|ep05|ep06|ep07|ep08) ;; *) exit 1 ;; esac
           bash nicol_tools/overlay_engine.sh _engine
           [[ "$(git hash-object drama_auto/cast_looks.json)" == 1a49699d0577f46f1e1ea2bb660ae2e098423faa ]]
           if [[ "$EPISODE" == ep04 ]]; then
