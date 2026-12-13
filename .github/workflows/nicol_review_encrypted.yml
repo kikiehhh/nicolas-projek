@@ -38,7 +38,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: kikiehhh/bayu-projek
-          ref: c0cb0371699222237ae6029b2535ab25c6a49379
+          ref: de67a60ae2bb3cdedc7b15ed11019d761f6c7ac9
           path: _engine
           persist-credentials: false
       - name: Overlay engine without changing Nicol ledger or existing voices
@@ -48,6 +48,7 @@ jobs:
           set -euo pipefail
           case "$EPISODE" in ep04|ep05|ep06|ep07) ;; *) exit 1 ;; esac
           bash nicol_tools/overlay_engine.sh _engine
+          [[ "$(git hash-object drama_auto/cast_looks.json)" == 1a49699d0577f46f1e1ea2bb660ae2e098423faa ]]
           if [[ "$EPISODE" == ep04 ]]; then
             repair="_nicol_repair/drama_auto/episodes/ep04.json"
             [[ "$(git hash-object "$repair")" == e4bdf5bf92ae603666d9cb5537c8a78483701a3f ]]
@@ -111,6 +112,7 @@ jobs:
               "Authentic voice takes incomplete; nothing copied": ("voice", "one or more voice takes missing or rejected"),
               "Full film did not pass all production gates": ("quality", "one or more mandatory full episode checks failed"),
               "Full vision review evidence missing": ("quality", "vision review evidence missing"),
+              "Full and Short do not have the same verified cast-voice proof": ("voice", "full and Short cast proof did not match"),
               "Short did not pass stream, duration and portrait checks": ("quality", "Short media checks failed"),
               "Matching full/Short assets or approved score provenance missing": ("quality", "episode identity or approved score check failed"),
               "Authenticated age encryption failed": ("packaging", "encrypted package failed"),
@@ -161,6 +163,8 @@ jobs:
                       (r"\(produser\).*(?:baris suara|voice|robot)", "producer_voice"),
                       (r"\(produser\).*(?:aksi|visual|kamera|framing|terlihat|action|blocking)", "producer_visual"),
                       (r"\(produser\)", "producer"),
+                      (r"kunci suara", "cast_identity"),
+                      (r"aktivitas|ekspresi|pijakan", "staged_activity"),
                       (r"\(lari\)", "running_motion"),
                       (r"\(properti\)", "prop_contact"),
                       (r"\(b\)", "geometry"),
