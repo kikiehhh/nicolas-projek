@@ -1,6 +1,6 @@
 {
   "id": "ep04",
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "PANGGILAN DARI TERMINAL",
   "yt_title": "Ojol Garang Tapi Baik: Nicol Diakui Warga, Lalu Telepon Misterius dari Terminal Masuk",
@@ -827,7 +827,7 @@
   "voice_missing": 0,
   "voice_low_asr": [],
   "held_reasons": [
-    "sc4 action_mismatch: Dialogue says 'Telepon dulu, Di', but character Bang Jago is not shown making a phone call or holding a phone in any frame."
+    "sc3 teleport: Nicol teleports from the living room to the train station without any transition, and his shirt color changes instantly from orange to black/green."
   ],
   "thumb_layout": 2
 }
