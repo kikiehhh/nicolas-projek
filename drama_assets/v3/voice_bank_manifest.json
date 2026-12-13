@@ -2349,7 +2349,7 @@
   },
   "3d35703e6b3ae4c3bed6": {
    "character": "darmi",
-   "duration": 6.56,
+   "duration": 5.97,
    "emotion": "happy",
    "files": [
     "ep04/line_ecab33e10e16dbbf.wav"
@@ -3067,7 +3067,7 @@
   },
   "53fad20513a727f28349": {
    "character": "darmi",
-   "duration": 10.11,
+   "duration": 11.08,
    "emotion": "worried",
    "files": [
     "ep04/line_c641d4e52b7b65e9.wav"
@@ -4699,7 +4699,7 @@
   },
   "7f96a59bf4391ced72b8": {
    "character": "darmi",
-   "duration": 3.29,
+   "duration": 4.33,
    "emotion": "happy",
    "files": [
     "ep04/line_8f0f909a0bea0f18.wav"
@@ -7186,7 +7186,7 @@
   },
   "c3e790d072cc52642447": {
    "character": "darmi",
-   "duration": 4.75,
+   "duration": 5.08,
    "emotion": "normal",
    "files": [
     "ep04/line_f4fb587630f5c529.wav"
