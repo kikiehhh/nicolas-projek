@@ -1,6 +1,6 @@
 {
   "id": "ep04",
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "PANGGILAN DARI TERMINAL",
   "yt_title": "Ojol Garang Tapi Baik: Nicol Diakui Warga, Lalu Telepon Misterius dari Terminal Masuk",
@@ -826,7 +826,7 @@
   "voice_missing": 0,
   "voice_low_asr": [],
   "held_reasons": [
-    "(produser) 5 baris suara masih kayak robot/bermasalah setelah diperbaiki"
+    "sc3 vanish: Nicol completely vanishes between frame 157.6s and frame 165.7s while Sarah remains sitting on the sofa."
   ],
   "thumb_layout": 2
 }
