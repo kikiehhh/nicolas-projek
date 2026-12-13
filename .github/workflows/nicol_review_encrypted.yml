@@ -10,10 +10,17 @@ on:
         description: Native age public recipient (age1...), not its private identity
         required: true
         type: string
+      gemini_priority:
+        description: "Reserve normally uses other keys first; urgent only for a pending release"
+        type: choice
+        options: [background, urgent]
+        default: background
 permissions:
   contents: read
 env:
   DRAMA_QUEUE_TAG: nicol-queue
+  DRAMA_KEY_POOL: GEMINI_API_KEY_7,GEMINI_API_KEY_8,GEMINI_API_KEY_10,GEMINI_API_KEY_11
+  DRAMA_GEMINI_PRIORITY: ${{ inputs.gemini_priority || 'background' }}
 jobs:
   review:
     if: github.ref == 'refs/heads/main'
@@ -38,7 +45,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: kikiehhh/bayu-projek
-          ref: 34baa4e9f3ed2992c41f144ef2908829a8b950d9
+          ref: 39b5d248e1aabadcf4de0d55f09e4e532a9d9a81
           path: _engine
           persist-credentials: false
       - name: Overlay engine without changing Nicol ledger or existing voices
