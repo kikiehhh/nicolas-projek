@@ -41,6 +41,11 @@ on:
       chain:
         description: "true = setelah selesai langsung lanjut produksi berikutnya"
         default: "true"
+      gemini_priority:
+        description: "auto = slot mendekati tayang diprioritaskan; pilih urgent untuk pemulihan tayang"
+        type: choice
+        options: [auto, urgent, background]
+        default: auto
 
 permissions:
   contents: write
@@ -65,6 +70,7 @@ jobs:
       episode: ${{ steps.p.outputs.episode }}
       mode: ${{ steps.p.outputs.mode }}
       chain: ${{ steps.p.outputs.chain }}
+      gemini_priority: ${{ steps.p.outputs.gemini_priority }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -84,6 +90,7 @@ jobs:
           REQUESTED_MODE: ${{ inputs.mode }}
           REQUESTED_REPLACEMENT: ${{ inputs.replace }}
           REQUESTED_CHAIN: ${{ inputs.chain }}
+          REQUESTED_GEMINI_PRIORITY: ${{ inputs.gemini_priority }}
           EVENT: ${{ github.event_name }}
           SCHEDULE: ${{ github.event.schedule }}
         run: |
@@ -114,7 +121,15 @@ jobs:
           fi
           case "$MODE" in full|plan|selftest|rerender|chaintest) ;; *) MODE=full ;; esac
           case "$CHAIN" in true|false) ;; *) CHAIN=true ;; esac
-          { echo "task=$TASK"; echo "episode=$EP"; echo "mode=$MODE"; echo "chain=$CHAIN"; } >> "$GITHUB_OUTPUT"
+          GEMINI_PRIORITY=background
+          if [[ "$EVENT" == schedule && "$SCHEDULE" == "30 9 * * *" ]]; then GEMINI_PRIORITY=urgent; fi
+          if [[ "$EVENT" == workflow_dispatch ]]; then
+            case "$REQUESTED_GEMINI_PRIORITY" in
+              urgent|background) GEMINI_PRIORITY="$REQUESTED_GEMINI_PRIORITY" ;;
+              *) if [[ "$TASK" == both ]]; then GEMINI_PRIORITY=urgent; fi ;;
+            esac
+          fi
+          { echo "task=$TASK"; echo "episode=$EP"; echo "mode=$MODE"; echo "chain=$CHAIN"; echo "gemini_priority=$GEMINI_PRIORITY"; } >> "$GITHUB_OUTPUT"
           echo "### Plan: task=$TASK episode=${EP:-berikutnya} mode=$MODE chain=$CHAIN event=$EVENT" >> "$GITHUB_STEP_SUMMARY"
           echo "task=$TASK episode=$EP mode=$MODE chain=$CHAIN event=$EVENT"
 
@@ -159,6 +174,7 @@ jobs:
       - name: Naskah + suara per tokoh (bank suara dulu, lalu Gemini, cadangan Edge)
         id: v
         env:
+          DRAMA_GEMINI_PRIORITY: ${{ needs.plan.outputs.gemini_priority }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
@@ -244,6 +260,7 @@ jobs:
       - name: Render seluruh episode sekali jalan (pra-cek audio, fisika, satpam, QA produser, peninjau)
         id: r
         env:
+          DRAMA_GEMINI_PRIORITY: ${{ needs.plan.outputs.gemini_priority }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
@@ -344,6 +361,7 @@ jobs:
           python -m pip install -q pillow numpy requests
       - name: Upload episode yang sudah jatuh tempo ke Pararel Story
         env:
+          DRAMA_GEMINI_PRIORITY: urgent
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
