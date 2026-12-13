@@ -200,7 +200,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2,
+          "dur": 2.0,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "SEMINGGU KEMUDIAN..."
@@ -464,11 +464,11 @@
     },
     {
       "kind": "silent",
-      "set": "jalan",
+      "set": "gang",
       "time": "night",
       "mood": "fun",
-      "card": "SEMENTARA ITU, JAGO & KARDI DI JALAN...",
-      "action": "Ini potongan berbeda. Jago lalu Kardi berjalan ke arah pintu Terminal Kota dari kiri ke kanan dan meninggalkan bingkai satu per satu.",
+      "card": "SEMENTARA ITU, JAGO & KARDI MENYUSURI GANG",
+      "action": "Jago lalu Kardi keluar dari gang menuju area keberangkatan angkot dengan arah kiri ke kanan dan meninggalkan bingkai satu per satu.",
       "cast": [
         "jago",
         "kardi"
@@ -478,7 +478,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2,
+          "dur": 2.0,
           "text": "JAGO & KARDI, DEKAT TERMINAL"
         },
         {
@@ -504,10 +504,10 @@
     },
     {
       "kind": "silent",
-      "set": "stasiun",
+      "set": "jalan_angkot",
       "time": "night",
       "mood": "fun",
-      "card": "JAGO & KARDI MASUK TERMINAL KOTA",
+      "card": "JAGO & KARDI TIBA DI HALTE TERMINAL",
       "cast": [
         "jago",
         "kardi"
@@ -530,7 +530,7 @@
         {
           "do": "caption",
           "dur": 2.2,
-          "text": "JAGO & KARDI SUDAH DI TERMINAL"
+          "text": "JAGO & KARDI DI HALTE TERMINAL"
         },
         {
           "do": "react",
@@ -541,7 +541,7 @@
         }
       ],
       "music": "bgm_comedy_05",
-      "action": "Jago dan Kardi yang baru terlihat berjalan di jalan sekarang masuk ke platform terminal dari kiri dan berhenti di dua tempat terpisah. Kardi mengangkat ponselnya.",
+      "action": "Mereka tiba di area halte terminal angkot dari kiri dan berhenti di dua tempat terpisah. Ada angkot parkir di dekat halte; Kardi mengangkat ponselnya.",
       "pos": {
         "jago": 1300,
         "kardi": 620
@@ -549,7 +549,7 @@
       "review_wide_camera": true
     },
     {
-      "set": "stasiun",
+      "set": "jalan_angkot",
       "time": "night",
       "card": "",
       "cast": [
@@ -654,7 +654,7 @@
         "kardi": 620
       },
       "review_wide_camera": true,
-      "action": "Jago menyuruh Kardi menelepon, dan Kardi benar-benar menekan ponsel di depan dada lalu menempelkannya ke telinga. Nicol dan Sarah tidak hadir di terminal.",
+      "action": "Di halte terminal angkot, Jago menyuruh Kardi menelepon. Kardi menekan ponsel di depan dada lalu menempelkannya ke telinga. Nicol dan Sarah tidak hadir di halte.",
       "acts": {
         "kardi": "main_hp"
       }
@@ -864,7 +864,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2,
+          "dur": 2.0,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "KEESOKAN PAGINYA..."
