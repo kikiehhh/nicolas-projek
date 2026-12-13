@@ -1,0 +1,74 @@
+name: Nicol Eps. 2 Short catch-up
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Verify only, or publish this single reviewed Short to Pararel Story
+        required: true
+        default: verify
+        type: choice
+        options: [verify, publish]
+permissions:
+  contents: write
+jobs:
+  short:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    concurrency:
+      group: nicol-publish
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: kikiehhh/bayu-projek
+          ref: 9dd53b726af6e8167f5ab0770c1dbab8efd49c4c
+          path: _engine
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Prepare fixed media toolchain
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3
+          bash nicol_tools/overlay_engine.sh _engine
+      - name: Download already-public historical source without changing any release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_DIR: ${{ runner.temp }}/nicol02-source
+        run: |
+          set -euo pipefail
+          umask 077
+          gh release download nicol-queue --repo kikiehhh/nicolas-projek --dir "$SOURCE_DIR" \
+            --pattern ep02.mp4 --pattern ep02_marks.json
+      - name: Rebuild and check the exact Short (no raw output, no full upload)
+        env:
+          SOURCE_DIR: ${{ runner.temp }}/nicol02-source
+          MODE: ${{ inputs.mode }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_HORROR_REFRESH_TOKEN: ${{ secrets.YT_HORROR_REFRESH_TOKEN }}
+          PYTHONPATH: .:tools
+        run: |
+          set -euo pipefail
+          umask 077
+          case "$MODE" in
+            verify) python -m nicol_tools.catchup_ep02_short --source-dir "$SOURCE_DIR" ;;
+            publish) python -m nicol_tools.catchup_ep02_short --source-dir "$SOURCE_DIR" --publish ;;
+            *) exit 2 ;;
+          esac
+      - name: Record only the Short's receipt to prevent duplicate uploads
+        if: always() && inputs.mode == 'publish'
+        run: |
+          set -euo pipefail
+          p=drama_auto/published.json
+          if git diff --quiet -- "$p"; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "$p"
+          git commit -qm "Nicol - record requested Eps. 2 Short catch-up"
+          git pull -q --rebase --autostash origin main
+          git push origin HEAD:main
