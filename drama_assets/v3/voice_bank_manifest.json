@@ -1597,7 +1597,7 @@
   },
   "2a64b6651e9e949572cf": {
    "character": "sarah",
-   "duration": 3.98,
+   "duration": 3.9,
    "emotion": "normal",
    "files": [
     "ep04/line_4e431e31d2997536.wav"
@@ -3097,7 +3097,7 @@
   },
   "54f14c5ba000a07182c2": {
    "character": "sarah",
-   "duration": 4.84,
+   "duration": 3.69,
    "emotion": "normal",
    "files": [
     "ep04/line_c8f0a08f17beade7.wav"
@@ -3291,7 +3291,7 @@
   },
   "58e79aca33d4305eaead": {
    "character": "sarah",
-   "duration": 5.3,
+   "duration": 4.14,
    "emotion": "happy",
    "files": [
     "ep04/line_9c3ab6a960adbdb4.wav"
@@ -7186,7 +7186,7 @@
   },
   "c3e790d072cc52642447": {
    "character": "darmi",
-   "duration": 5.08,
+   "duration": 4.57,
    "emotion": "normal",
    "files": [
     "ep04/line_f4fb587630f5c529.wav"
