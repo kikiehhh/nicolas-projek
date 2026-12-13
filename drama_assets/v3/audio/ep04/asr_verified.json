@@ -18,9 +18,9 @@
     "cid": "darmi"
   },
   "line_f4fb587630f5c529.wav": {
-    "sha": "4b19d8f148fb534c",
+    "sha": "579232d7b293d40a",
     "ok": true,
-    "score": 0.91,
+    "score": 0.81,
     "cid": "darmi"
   },
   "line_051c5906092208f5.wav": {
@@ -78,9 +78,9 @@
     "cid": "nicol"
   },
   "line_33909b7d59b17f49.wav": {
-    "sha": "db876d4839623135",
+    "sha": "7c923f3d09f69161",
     "ok": true,
-    "score": 0.85,
+    "score": 0.8,
     "cid": "nicol"
   },
   "line_6db33923b68736e0.wav": {
@@ -240,13 +240,13 @@
     "cid": "udin"
   },
   "line_3b2c88b4f7770314.wav": {
-    "sha": "3187a0f382bb37cf",
+    "sha": "2db7e426f2107a0b",
     "ok": true,
-    "score": 1.0,
+    "score": 0.93,
     "cid": "udin"
   },
   "line_8ad6b1d669e5a595.wav": {
-    "sha": "f226db51d1db05e1",
+    "sha": "b61968f8c47b002d",
     "ok": true,
     "score": 1.0,
     "cid": "udin"
