@@ -68,16 +68,16 @@ jobs:
           import tarfile
           import tempfile
           import wave
-
+          
           SHA1 = re.compile(r"[0-9a-f]{40}\Z")
           RECIPIENT = re.compile(r"age1[023456789acdefghjklmnpqrstuvwxyz]{58}\Z")
-
+          
           def json_bytes(obj):
               return (json.dumps(obj, sort_keys=True, ensure_ascii=False, separators=(",", ":"))+"\n").encode()
-
+          
           def blob_id(data):
               return hashlib.sha1(f"blob {len(data)}\0".encode()+data).hexdigest()
-
+          
           def stage(plan, engine, production, tts, identity, temp):
               raw = plan["script"].read_bytes()
               if not SHA1.fullmatch(plan["script_blob"]) or blob_id(raw) != plan["script_blob"]:
@@ -89,6 +89,14 @@ jobs:
                        for li, line in enumerate(sc.get("lines", []))]
               if not lines or len(lines) != plan["line_count"]:
                   raise ValueError("Subtitle-order dialogue count does not match approval")
+              if plan["series"] == "nicol" and plan["episode"] == "ep05":
+                  acted = episode["scenes"][2]["lines"][7]
+                  if acted["who"] != "nicol" or "Motor udah gue parkir" not in acted["text"]:
+                      raise ValueError("Nicol direction no longer matches its intended dialogue")
+                  before=tts.delivery_class(acted["dir"])
+                  acted["dir"] += " Berhenti dulu sebelum ngomong; nada bertanggung jawab, jelas dan santai. Lafalkan 'batalin order' tanpa terputus."
+                  if tts.delivery_class(acted["dir"]) != before:
+                      raise ValueError("Extra performance note changed locked delivery class")
               original_bank = Path(production.AUDIO)
               bank = temp / "audio-bank"
               if original_bank.is_dir():
@@ -153,7 +161,7 @@ jobs:
                   return {"manifest.json": json_bytes(metadata), **files}, requests
               finally:
                   production.AUDIO, tts.CACHE = old_audio, old_cache
-
+          
           def encrypt(files, recipient, output, age="age"):
               if not RECIPIENT.fullmatch(recipient) or output.suffix != ".age" or output.exists():
                   raise ValueError("Use a native age public recipient and fresh .age output")
@@ -177,10 +185,10 @@ jobs:
                   os.link(name, output)
               finally:
                   os.unlink(name)
-
+          
           def main():
               p=argparse.ArgumentParser()
-              for key in ("script","roster","config","engine","output"):
+              for key in ("script","roster","config","engine","output","bank"):
                   p.add_argument("--"+key, required=True, type=lambda x:Path(x).resolve())
               for key in ("script-blob","engine-commit","episode","recipient"):
                   p.add_argument("--"+key, required=True)
@@ -213,11 +221,14 @@ jobs:
               for module in (production,tts,identity):
                   if not Path(module.__file__).resolve().is_relative_to(a.engine):
                       raise ValueError("Production module resolved outside approved engine")
+              if not a.bank.is_dir():
+                  p.error("Configured series bank is missing")
+              production.AUDIO=a.bank
               with tempfile.TemporaryDirectory(prefix="episode-audio-") as name:
                   files,requests=stage(vars(a),checked,production,tts,identity,Path(name))
                   encrypt(files,a.recipient,a.output)
               print(f"{a.series} {a.episode}: all {a.line_count} dialogue rows encrypted (requests={requests}); no publication")
-
+          
           if __name__=="__main__":
               main()
           PY_PACKAGE
