@@ -1,755 +1,861 @@
 {
   "id": "ep05",
+  "series": "Kisah Nicol",
+  "arc_position": 1,
+  "production_episode": null,
   "status": "script",
   "final": false,
-  "title": "OJOL SANGAR DAN DUA MOTOR HITAM",
-  "yt_title": "Bayu Pesan Ojol, Yang Datang Mantan Preman. Di Warkop Ada Dua Motor Hitam Menunggu",
-  "thumb_text": "BAYU DICULIK PREMAN?!",
-  "description": "Bayu memesan ojol untuk ke warkop, tapi yang menjemput Nicol, ojol bermuka sangar yang baru seminggu narik. Sepanjang jalan Bayu yakin diculik, sementara batin Nicol menjerit takut dapat bintang satu. Di warkop, dua motor hitam sudah menunggu.",
-  "tags": [
-    "bayu",
-    "nicol",
-    "ojol",
-    "preman pensiun",
-    "kartun lucu",
-    "animasi indonesia",
-    "pararel story"
-  ],
-  "end_question": "PERNAH SALAH NILAI ORANG DARI MUKANYA?",
-  "recap": "NICOL DIKENAL SEBAGAI OJOL GARANG TAPI BAIK",
-  "summary": "Bayu memesan ojol dan dijemput Nicol; Bayu kira diculik, Nicol diam-diam panik takut dapat bintang satu. Di warkop pinggir jalan, Jago dan Kardi, dua kawan lama Nicol, sudah menunggu untuk reuni Preman Pensiun; Bayu bersembunyi di balik gerobak sambil merekam.",
-  "cliffhanger": "Bayu merekam dari balik gerobak: dua orang besar memeluk Nicol sambil berkata kangen.",
-  "facts": [
-    "Nicol sudah seminggu narik ojol di Diamond; Bayu tidak tahu.",
-    "Jago dan Kardi menunggu Nicol di warkop pinggir jalan untuk reuni Preman Pensiun.",
-    "Bayu sudah kenal Nicol dari arc rumah sakit (dibonceng ojol Nicol semalam itu), tapi di sini Nicol memakai helm full-face dan masker, dan app hanya menulis Nic, jadi Bayu baru mengenalinya di warkop."
-  ],
-  "memory": [
-    {
-      "who": "bayu",
-      "remembers": "Mengira diculik padahal diantar ojol Nicol."
-    },
-    {
-      "who": "nicol",
-      "remembers": "Diam saja agar tidak menakuti penumpang; dapat bintang tiga."
-    }
-  ],
-  "relations": [
-    {
-      "a": "nicol",
-      "b": "jago",
-      "note": "bekas komandan terminal"
-    },
-    {
-      "a": "nicol",
-      "b": "kardi",
-      "note": "bekas penagih pasar"
-    }
-  ],
-  "events": [
-    "Bayu naik ojol Nicol tanpa mengenalinya (helm + masker).",
-    "Reuni Jago dan Kardi dimulai."
-  ],
-  "short": {
-    "scene": 1,
-    "from_line": 3,
-    "to_line": 6,
-    "hook": "BAYU KIRA DICULIK PREMAN"
-  },
-  "live_viewers": [],
-  "arc": {
-    "id": "arc_nicol2",
-    "title": "Preman Pensiun",
-    "total": 3,
-    "index": 1
-  },
-  "author": "owner arc (t868u, Loki v1 scenario 2026-12-09 00:31 + t2116 Preman Pensiun)",
+  "title": "ORDER MALAM DIALIHKAN",
+  "yt_title": "Order Malam Dialihkan | Kisah Nicol Eps. 5",
+  "thumb_text": "ORDER MALAM DIALIHKAN",
+  "description": "Nicol menerima pesanan, mengendarai motor ke titik jemput dan berhenti ketika dipanggil Bayu. Ia kabari dan batalkan sebelum jemput. Setelah mendengar Udin hilang, mereka menelepon Suzuki yang sudah siap untuk jadwal jemput dan masuk bersama.",
+  "summary": "Nicol menerima pesanan, mengendarai motor ke titik jemput dan berhenti ketika dipanggil Bayu. Ia kabari dan batalkan sebelum jemput. Setelah mendengar Udin hilang, mereka menelepon Suzuki yang sudah siap untuk jadwal jemput dan masuk bersama.",
+  "recap": "",
   "cold_open": true,
+  "end_question": "KAMU BAKAL IKUT MASUK?",
+  "tags": [
+    "nicol",
+    "pararel story",
+    "komedi horor"
+  ],
+  "arc": {
+    "id": "arc_selamatkan_udin",
+    "title": "Pencarian Udin di Rumah Sakit Harapan Kota",
+    "index": 1,
+    "total": 5
+  },
+  "facts": [],
+  "memory": [],
+  "relations": [],
+  "events": [
+    "Empat orang memasuki rumah sakit; Udin belum terlihat."
+  ],
+  "live_viewers": [],
+  "subs_after": 0,
+  "short": {
+    "scene": 2,
+    "from_line": 7,
+    "to_line": 10,
+    "hook": "BANG NICOL BATAL JEMPUT?"
+  },
   "scenes": [
     {
-      "set": "kamar_bayu",
-      "time": "day",
-      "card": "PAGI, KAMAR KOS BAYU...",
+      "set": "pos_perbatasan",
+      "time": "night",
+      "card": "TENGAH MALAM, TEMPAT MANGKAL NICOL",
       "cast": [
-        "bayu",
-        "joko"
+        "nicol"
       ],
       "lines": [
         {
-          "who": "bayu",
-          "text": "Kalian pernah nggak sih, pesan ojol cuma buat konten, terus malah ketemu cerita beneran?",
-          "emo": "talk",
-          "gesture": "phone_r",
-          "dir": "pertanyaan aneh ke penonton, ceria",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "bayu",
-          "text": "Aku pesan dulu. Judul: Naik Ojol Biar Estetik ke Warkop.",
-          "emo": "happy",
-          "gesture": "phone_r",
-          "dir": "bangga",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "joko",
-          "text": "Bay, ojolnya deket. Katanya udah di gang depan.",
-          "emo": "normal",
-          "gesture": "point_r",
-          "dir": "ramah, kalem",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "bayu",
-          "text": "Cepat banget. Aplikasinya bilang drivernya Nic, bintang empat koma sembilan. Pasti Nico yang kecil, kurus, ramah.",
-          "emo": "normal",
-          "gesture": "phone_r",
-          "dir": "",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "joko",
-          "text": "Nic? Gue pernah lihat. Orangnya besar, pakai helm full-face sama masker. Tapi baik, kok.",
+          "who": "nicol",
+          "text": "Biasanya gue belum duduk, orang udah nanya bisa antar ke mana.",
           "emo": "normal",
           "gesture": "explain",
-          "dir": "ramah",
-          "sfx": "",
-          "enter": false,
-          "exit": false
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
         },
         {
-          "who": "bayu",
-          "text": "Pasti baik. Namanya Nic aja, bukan Nicolas Preman.",
-          "emo": "smug",
-          "gesture": "akimbo",
-          "dir": "",
-          "sfx": "",
-          "enter": false,
-          "exit": false,
-          "beat": "joke"
-        },
-        {
-          "who": "joko",
-          "text": "Hati-hati, Bay. Jangan banyak ngomong di jalan.",
+          "who": "nicol",
+          "text": "Malam ini yang paling rajin mampir malah angin. Dia enggak pernah bayar.",
           "emo": "normal",
-          "gesture": "point_r",
-          "dir": "ramah, menasihati",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "bayu",
-          "text": "Tenang, Mas. Banyak ngomong itu keahlian gue.",
-          "emo": "smug",
-          "gesture": "phone_r",
-          "dir": "",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        }
-      ]
-    },
-    {
-      "set": "gang_kos",
-      "time": "day",
-      "card": "GANG KOS, MOTOR DATANG...",
-      "cast": [
-        "bayu",
-        "nicol"
-      ],
-      "lines": [
-        {
-          "who": "nicol",
-          "text": "Itu Bayu yang gue jemput semalam. Kalau dia kenal, gue diajak jadi bintang tamu lagi.",
-          "emo": "worried",
-          "gesture": "think_r",
-          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, panik pelan, lucu",
-          "sfx": "",
-          "enter": false,
-          "exit": false,
-          "inner": true
-        },
-        {
-          "who": "bayu",
-          "text": "Permisi, Bang Nic ya? Wah, helm full-face, masker... Abang ninja?",
-          "emo": "worried",
-          "gesture": "scratch_r",
-          "dir": "sok ramah, gugup",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "nicol",
-          "text": "Iya. Naik, bro.",
-          "emo": "worried",
-          "gesture": "idle",
-          "dir": "tenang, pelan, suara rendah berat, santai, datar, takut menakuti",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "nicol",
-          "text": "Cuma dua kata. Bagus. Jangan kebanyakan senyum, nanti dikira ngancam.",
-          "emo": "worried",
-          "gesture": "clasp",
-          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup",
-          "sfx": "",
-          "enter": false,
-          "exit": false,
-          "inner": true
-        },
-        {
-          "who": "bayu",
-          "text": "Duh, suaranya berat banget. Tangannya segede bantal. Gue diculik nih kayaknya.",
-          "emo": "scared",
-          "gesture": "clasp",
-          "dir": "berbisik ke kamera",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "nicol",
-          "text": "Pegangan, Mas. Santai.",
-          "emo": "normal",
-          "gesture": "idle",
-          "dir": "tenang, pelan, suara rendah berat, santai, datar",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "bayu",
-          "text": "Pegangan ke mana, Bang?! Ke nyawa?!",
-          "emo": "scared",
-          "gesture": "shock",
-          "dir": "berbisik panik",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        }
-      ]
-    },
-    {
-      "kind": "silent",
-      "set": "jalan",
-      "time": "day",
-      "mood": "fun",
-      "card": "BAYU SUDAH NAIK, MENUJU WARKOP...",
-      "cast": [
-        "bayu",
-        "nicol"
-      ],
-      "steps": [
-        {
-          "do": "caption",
-          "text": "BAYU: GUE DICULIK. NICOL: GUE TAKUT BINTANG SATU.",
-          "dur": 2.8,
-          "sfx": "sting"
-        },
-        {
-          "do": "react",
-          "who": "bayu",
-          "emo": "scared",
-          "dur": 1.6,
-          "gesture": "clasp",
-          "sfx": "gulp"
-        },
-        {
-          "do": "caption",
-          "text": "KECEPATAN: LEBIH PELAN DARI SEPEDA",
-          "dur": 2.4,
-          "sfx": "pop"
-        }
-      ],
-      "ride": {
-        "vehicle": "matic_ojol_polos",
-        "riders": {
-          "pengemudi": "nicol",
-          "boncengan": "bayu"
-        }
-      }
-    },
-    {
-      "set": "jalan",
-      "time": "day",
-      "card": "",
-      "cast": [
-        "bayu",
-        "nicol"
-      ],
-      "lines": [
-        {
-          "who": "bayu",
-          "text": "Bang, kok pelan banget? Ini mau lewat jalan sepi ya? Gue nggak punya uang tebusan!",
-          "emo": "scared",
-          "gesture": "shock",
-          "dir": "panik bisik",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "nicol",
-          "text": "Pelan biar nggak goyang, Mas. Kalau goyang, helmnya geser, euy.",
-          "emo": "worried",
-          "gesture": "scratch_r",
-          "dir": "tenang, pelan, suara rendah berat, santai, sopan kaku",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "nicol",
-          "text": "Jawab pelan. Inget Sarah. Sarah tenang. Sarah pegang panci.",
-          "emo": "worried",
-          "gesture": "think_r",
-          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, panik pelan, lucu",
-          "sfx": "",
-          "enter": false,
-          "exit": false,
-          "inner": true
-        },
-        {
-          "who": "nicol",
-          "text": "Tenang, Mas. Gue udah pensiun dari yang serem-serem.",
-          "emo": "worried",
-          "gesture": "idle",
-          "dir": "tenang, pelan, suara rendah berat, santai, ramah, senyum kecil malu",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "bayu",
-          "text": "Gue tahu! Ini taktik. Pelan-pelan, terus tiba-tiba bawa gue ke gudang!",
-          "emo": "scared",
-          "gesture": "shock",
-          "dir": "berbisik tapi heboh",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "nicol",
-          "text": "Gudang? Emangnya Mas mau mampir gudang?",
-          "emo": "shock",
-          "gesture": "shock",
-          "dir": "tenang, pelan, suara rendah berat, santai, bingung",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "bayu",
-          "text": "Nggak, Bang! Warkop aja! Tolong, ke warkop pinggir!",
-          "emo": "scared",
-          "gesture": "clasp",
-          "dir": "",
-          "sfx": "",
-          "enter": false,
-          "exit": false,
-          "beat": "joke"
-        },
-        {
-          "who": "nicol",
-          "text": "Dia gemeter kayak kulkas. Jangan-jangan helm gue bau terasi. Mati gue, bintang satu.",
-          "emo": "worried",
-          "gesture": "scratch_r",
-          "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup",
-          "sfx": "",
-          "enter": false,
-          "exit": false,
-          "inner": true
-        },
-        {
-          "who": "bayu",
-          "text": "Bang, boleh nanya? Kenapa Abang diam terus?",
-          "emo": "worried",
-          "gesture": "explain",
-          "dir": "berbisik, penasaran",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "nicol",
-          "text": "Kalau gue ngomong, penumpang biasanya turun duluan, bro.",
-          "emo": "sad",
           "gesture": "shrug",
-          "dir": "tenang, pelan, suara rendah berat, santai, jujur, pelan",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": "",
-          "enter": false,
-          "exit": false
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "nicol",
+          "text": "Gue tunggu sebentar. Kalau masih sepi, baru gue pindah tempat.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Motor aman. Helm aman. Yang belum aman cuma pemasukan hari ini.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Tadi gue hampir bilang selamat malam ke bayangan gue sendiri.",
+          "emo": "normal",
+          "gesture": "shrug",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "nicol",
+          "text": "Tunggu. Ini ada pesanan masuk. Akhirnya gue bisa kerja beneran.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Nama dan titik jemput jelas. Jalan di dekat rumah sakit.",
+          "emo": "normal",
+          "gesture": "phone_r",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Lokasinya di pinggir jalan. Penumpangnya belum sama gue.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Gue ambil. Nanti lihat tempat yang terang buat berhenti.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Kalau Sarah nanya, ini bukan keluyuran. Ini keluyuran yang dibayar.",
+          "emo": "normal",
+          "gesture": "shrug",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "nicol",
+          "text": "Gue simpan ponselnya. Lihat jalan dulu, lihat peta nanti pas berhenti.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "act": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Moga-moga orangnya udah siap. Tengah malam, gue enggak mau bikin dia nunggu.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
         }
       ],
-      "ride": {
-        "vehicle": "matic_ojol_polos",
-        "riders": {
-          "pengemudi": "nicol",
-          "boncengan": "bayu"
-        }
+      "horror_audio": false,
+      "review_wide_camera": true,
+      "acts": {
+        "nicol": "main_hp"
       }
     },
     {
-      "kind": "silent",
       "set": "jalan",
-      "time": "day",
-      "mood": "fun",
-      "card": "",
+      "time": "night",
+      "card": "NICOL MENUJU TITIK JEMPUT",
       "cast": [
-        "bayu",
         "nicol"
       ],
+      "kind": "silent",
       "steps": [
         {
-          "do": "react",
-          "who": "bayu",
-          "emo": "worried",
-          "dur": 1.6,
-          "gesture": "scratch_r"
-        },
-        {
           "do": "caption",
-          "text": "BAYU MULAI IBA. SEDIKIT.",
-          "dur": 2.2,
-          "sfx": "aww"
+          "text": "PESANAN MASUK, BERANGKAT",
+          "dur": 2.7
         },
         {
           "do": "react",
           "who": "nicol",
-          "emo": "sad",
-          "dur": 1.6,
+          "dur": 3,
+          "emo": "normal",
+          "gesture": "idle"
+        },
+        {
+          "do": "caption",
+          "text": "JALAN DEKAT RUMAH SAKIT",
+          "dur": 3.2
+        }
+      ],
+      "mood": "fun",
+      "horror_audio": false,
+      "review_wide_camera": true,
+      "ride": {
+        "vehicle": "matic_ojol_polos",
+        "riders": {
+          "pengemudi": "nicol"
+        }
+      }
+    },
+    {
+      "set": "jalan",
+      "time": "night",
+      "card": "PINGGIR JALAN, MOTOR SUDAH PARKIR",
+      "cast": [
+        "nicol",
+        "iqbal",
+        "bayu"
+      ],
+      "lines": [
+        {
+          "who": "nicol",
+          "text": "Bayu? Iqbal? Gue lagi narik. Belum jemput orangnya. Ada apa?",
+          "emo": "normal",
+          "gesture": "phone_r",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "bayu",
+          "text": "Bang, tolong temenin kami balik ke rumah sakit. Udin belum keluar.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "iqbal",
+          "text": "Kami di sisi pagar, bukan di tengah jalan. Kami bisa lihat Bang Nicol.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Oke, gue lihat kalian. Tunggu dulu. Gue masih ada pesanan yang belum dijemput.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "bayu",
+          "text": "Bang, ini soal Udin. Aku takut salah ambil langkah lagi.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Gue denger. Tapi penumpang gue juga jangan dibikin nunggu tanpa kabar.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "iqbal",
+          "text": "Kami tunggu di sini, Bang. Motornya aman di pinggir.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Sebentar. Motor udah gue parkir. Gue batalin order dulu, biar penumpangnya nggak nunggu gue.",
+          "emo": "normal",
+          "gesture": "phone_r",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "after": [
+            {
+              "do": "caption",
+              "text": "PESANAN DIBATALKAN SEBELUM JEMPUT",
+              "dur": 3.2
+            }
+          ]
+        },
+        {
+          "who": "nicol",
+          "text": "Selesai. Belum ada penumpang yang naik. Sekarang ceritain dari awal.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "bayu",
+          "text": "Kami berhasil keluar. Udin masih di belakang kami sebelum tikungan terakhir.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Begitu di luar tinggal dua orang. Kami panggil, tapi dia enggak jawab.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Kalian ingat pintu terakhir yang kalian lewatin?",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "bayu",
+          "text": "Pintu darurat belakang. Dari sana langsung parkiran, Bang.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Oke. Gue ikut balik. Tapi jangan ada yang masuk sendiri.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        }
+      ],
+      "horror_audio": false,
+      "review_wide_camera": true,
+      "acts": {
+        "nicol": "main_hp"
+      }
+    },
+    {
+      "set": "jalan",
+      "time": "night",
+      "card": "DARI PINGGIR JALAN KE PARKIR",
+      "cast": [
+        "nicol",
+        "iqbal",
+        "bayu"
+      ],
+      "kind": "silent",
+      "steps": [
+        {
+          "do": "caption",
+          "text": "MOTOR DITINGGAL TERPARKIR",
+          "dur": 2.7
+        },
+        {
+          "do": "walk",
+          "who": "bayu",
+          "to": "off_right",
+          "dur": 3.1,
+          "emo": "normal"
+        },
+        {
+          "do": "walk",
+          "who": "iqbal",
+          "to": "off_right",
+          "dur": 3.0,
+          "emo": "normal"
+        },
+        {
+          "do": "walk",
+          "who": "nicol",
+          "to": "off_right",
+          "dur": 3.0,
+          "emo": "normal"
+        }
+      ],
+      "mood": "fun",
+      "horror_audio": false,
+      "review_wide_camera": true
+    },
+    {
+      "set": "rs_parkir",
+      "time": "night",
+      "card": "DEKAT PINTU DARURAT BELAKANG",
+      "cast": [
+        "nicol",
+        "iqbal",
+        "bayu"
+      ],
+      "lines": [
+        {
+          "who": "iqbal",
+          "text": "Aku baru ingat kata Nenek. Katanya, kalau masuk tempat angker bertiga, suka ada satu yang hilang. Aku takut kejadian lagi.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "bayu",
+          "text": "Itu cerita Nenek kamu, Bal. Tapi aku ngerti kenapa kamu takut. Kita cari satu orang lagi buat bantu.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Itu kepercayaan Nenek, Bang, bukan aturan pasti. Katanya yang ganjil bisa kurang satu.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "nicol",
+          "text": "Kita enggak usah debat soal itu. Kita perlu orang tambahan supaya enggak sendiri.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "bayu",
+          "text": "Gini aja, kita telepon Mas Suzuki. Memang udah janji dia jemput kita jam segini.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Bilang tempatnya jelas. Pintu belakang, bukan depan gedung.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "bayu",
+          "text": "Halo, Mas Suzuki. Ini Bayu. Tolong ke parkir belakang, dekat pintu darurat.",
+          "emo": "worried",
+          "gesture": "phone_r",
+          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "iqbal",
+          "text": "Dia udah siap berangkat, Bang? Kita tetap tunggu di sini dulu.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "bayu",
+          "text": "Iya, Mas. Udin belum keluar. Cari kami di bawah lampu parkir.",
+          "emo": "normal",
+          "gesture": "phone_r",
+          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Lo taruh ponsel dulu. Gue mau kita ingat posisi masing-masing.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "act": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Kalau ada bunyi dari dalam, kita enggak langsung ke sana, kan?",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Enggak. Kita tunggu Mas Suzuki sampai kelihatan di parkir.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "bayu",
+          "text": "Angkotnya dia sudah siap sebelum aku telepon. Tinggal menuju sini.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "sfx": ""
+        }
+      ],
+      "horror_audio": false,
+      "review_wide_camera": true,
+      "acts": {
+        "bayu": "main_hp"
+      }
+    },
+    {
+      "set": "rumah_suzuki",
+      "time": "night",
+      "card": "MAS SUZUKI SUDAH SIAP JEMPUT",
+      "cast": [
+        "suzuki"
+      ],
+      "kind": "silent",
+      "steps": [
+        {
+          "do": "walk",
+          "who": "suzuki",
+          "to": "right",
+          "dur": 3.2,
+          "emo": "normal"
+        },
+        {
+          "do": "react",
+          "who": "suzuki",
+          "dur": 3,
+          "emo": "normal",
+          "gesture": "phone_r"
+        },
+        {
+          "do": "caption",
+          "text": "BAYU MENELEPON SAAT SUZUKI SIAP",
+          "dur": 3.0
+        }
+      ],
+      "mood": "fun",
+      "horror_audio": false,
+      "review_wide_camera": true
+    },
+    {
+      "set": "rs_parkir",
+      "time": "night",
+      "card": "ANGKOT SUZUKI TIBA DI PARKIR",
+      "cast": [
+        "suzuki",
+        "nicol"
+      ],
+      "kind": "silent",
+      "steps": [
+        {
+          "do": "fx",
+          "kind": "angkot_pass",
+          "dur": 3.0,
+          "wait": true
+        },
+        {
+          "do": "walk",
+          "who": "suzuki",
+          "to": "left",
+          "dur": 3.5,
+          "emo": "normal"
+        },
+        {
+          "do": "react",
+          "who": "nicol",
+          "dur": 2.3,
+          "emo": "worried",
           "gesture": "clasp"
         },
         {
           "do": "caption",
-          "text": "MEREKA MELAMBAT MENDEKATI WARKOP",
-          "dur": 2.6,
-          "sfx": "sting"
+          "text": "NICOL SAMBUT MAS SUZUKI",
+          "dur": 2.7
         }
       ],
-      "ride": {
-        "vehicle": "matic_ojol_polos",
-        "riders": {
-          "pengemudi": "nicol",
-          "boncengan": "bayu"
-        }
-      }
-    },
-    {
-      "kind": "silent",
-      "set": "warkop_pinggir",
-      "time": "day",
       "mood": "fun",
-      "card": "WARKOP PINGGIR JALAN...",
-      "cast": [
-        "bayu",
-        "kardi",
-        "nicol"
-      ],
-      "steps": [
-        {
-          "do": "react",
-          "who": "kardi",
-          "emo": "happy",
-          "dur": 1.4,
-          "gesture": "wave_r"
-        },
-        {
-          "do": "caption",
-          "text": "KARDI MELAMBAI DI DEPAN WARKOP",
-          "dur": 2.6,
-          "sfx": "sting"
-        },
-        {
-          "do": "react",
-          "who": "bayu",
-          "emo": "shock",
-          "dur": 1.6,
-          "gesture": "shock",
-          "sfx": "boing"
-        }
-      ]
+      "horror_audio": false,
+      "review_wide_camera": true
     },
     {
-      "set": "warkop_pinggir",
-      "time": "day",
-      "card": "",
+      "set": "rs_lobi",
+      "time": "night",
+      "card": "NICOL DAN SUZUKI LEWATI AMBANG",
       "cast": [
-        "bayu",
         "nicol",
-        "kardi"
+        "suzuki"
       ],
-      "lines": [
-        {
-          "who": "bayu",
-          "text": "Bang! Berhenti! Itu... itu temannya, kan? Gerombolan!",
-          "emo": "scared",
-          "gesture": "shock",
-          "dir": "berbisik panik",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "kardi",
-          "text": "Nic! Nicol! Ini Kardi! Kami kangen setengah mati!",
-          "emo": "happy",
-          "gesture": "both_out",
-          "dir": "ramah, heboh",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "nicol",
-          "text": "Kardi? Kalian beneran dateng?",
-          "emo": "shock",
-          "gesture": "shock",
-          "dir": "tenang, pelan, suara rendah berat, santai, kaget lalu lega",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "bayu",
-          "text": "Tunggu... suara itu... Abang buka helmnya! Bang Nicol?! Yang jemput kami semalam di kamar mayat?!",
-          "emo": "shock",
-          "gesture": "shock",
-          "dir": "kaget",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "nicol",
-          "text": "Iya, Bay. Gue Nicol. Jangan ngajak jadi bintang tamu, ya.",
-          "emo": "worried",
-          "gesture": "scratch_r",
-          "dir": "tenang, pelan, suara rendah berat, santai, pelan, pasrah",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "bayu",
-          "text": "Mereka kenal Abang. Tamat udah riwayat gue. Tapi Abang kan penyelamat gue semalam!",
-          "emo": "scared",
-          "gesture": "clasp",
-          "dir": "bisik ke kamera, bingung",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "kardi",
-          "text": "Kami tadi mampir ke pos. Sekarang Bang Jago nunggu di warkop. Katanya biar lo kaget.",
-          "emo": "happy",
-          "gesture": "point_r",
-          "dir": "ramah, heboh",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "nicol",
-          "text": "Kaget? Gue hampir pingsan, euy.",
-          "emo": "worried",
-          "gesture": "scratch_r",
-          "dir": "tenang, pelan, suara rendah berat, santai, preman tua yang sudah tobat, humor kering",
-          "sfx": "",
-          "enter": false,
-          "exit": false,
-          "beat": "joke"
-        },
-        {
-          "who": "bayu",
-          "text": "Bang, tolong jelasin ke gue pelan-pelan. Gerombolan atau paguyuban?",
-          "emo": "worried",
-          "gesture": "explain",
-          "dir": "berbisik, gugup",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "kardi",
-          "text": "Paguyuban, Mas. Namanya Preman Pensiun. Anggotanya tiga, semuanya sungkan sama istri.",
-          "emo": "happy",
-          "gesture": "both_out",
-          "dir": "ramah, heboh",
-          "sfx": "",
-          "enter": false,
-          "exit": false,
-          "beat": "joke"
-        },
-        {
-          "who": "nicol",
-          "text": "Kardi, jangan dibuka semuanya, atuh.",
-          "emo": "worried",
-          "gesture": "facepalm_r",
-          "dir": "tenang, pelan, suara rendah berat, santai, pelan, malu",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        }
-      ]
-    },
-    {
-      "set": "warkop_pinggir",
-      "time": "day",
-      "card": "",
-      "cast": [
-        "bayu",
-        "nicol",
-        "jago"
-      ],
-      "lines": [
-        {
-          "who": "jago",
-          "text": "Nic. Muka lo masih sama. Sangarnya nggak pensiun.",
-          "emo": "normal",
-          "gesture": "explain",
-          "dir": "berat, pelan, hangat",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "nicol",
-          "text": "Bang Jago. Gue... gue udah tobat, Bang. Serius.",
-          "emo": "sad",
-          "gesture": "clasp",
-          "dir": "tenang, pelan, suara rendah berat, santai, pelan, tulus",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "bayu",
-          "text": "Jadi Bang Jago itu teman lama Abang dari terminal? Gue baru paham kenapa Kardi kenal Abang.",
-          "emo": "scared",
-          "gesture": "clasp",
-          "dir": "bisik ke kamera, sembunyi",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "jago",
-          "text": "Kami cuma mau reuni. Bawa rempeyek.",
-          "emo": "normal",
-          "gesture": "explain",
-          "dir": "berat, datar, lucu",
-          "sfx": "",
-          "enter": false,
-          "exit": false,
-          "beat": "joke"
-        },
-        {
-          "who": "bayu",
-          "text": "Rempeyek? Jangan-jangan isinya kode!",
-          "emo": "scared",
-          "gesture": "shock",
-          "dir": "berbisik",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "jago",
-          "text": "Isinya kacang, Mas. Kalau mau kode, aku kasih nomor rekening nasi uduk.",
-          "emo": "normal",
-          "gesture": "explain",
-          "dir": "berat, pelan, datar",
-          "sfx": "",
-          "enter": false,
-          "exit": false,
-          "beat": "joke"
-        },
-        {
-          "who": "bayu",
-          "text": "Nasi uduk? Abang jual nasi uduk? Terus golok Abang?",
-          "emo": "worried",
-          "gesture": "scratch_r",
-          "dir": "bingung",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "jago",
-          "text": "Dipakai potong tempe, Mas. Itu pun sama istri.",
-          "emo": "normal",
-          "gesture": "idle",
-          "dir": "berat, pelan",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        }
-      ]
-    },
-    {
       "kind": "silent",
-      "set": "warkop_pinggir",
-      "time": "day",
-      "mood": "fun",
-      "card": "",
-      "cast": [
-        "bayu",
-        "nicol",
-        "jago"
-      ],
       "steps": [
         {
           "do": "walk",
-          "who": "bayu",
-          "to": "off_left",
-          "dur": 1.8,
-          "emo": "scared"
+          "who": "suzuki",
+          "to": "right",
+          "dur": 3.1,
+          "emo": "normal"
         },
         {
-          "do": "caption",
-          "text": "BAYU SEMBUNYI DI BALIK GEROBAK",
-          "dur": 2.4,
-          "sfx": "pop"
-        },
-        {
-          "do": "react",
+          "do": "walk",
           "who": "nicol",
-          "emo": "happy",
-          "dur": 1.6,
-          "gesture": "both_out"
-        },
-        {
-          "do": "react",
-          "who": "jago",
-          "emo": "normal",
-          "dur": 1.4,
-          "gesture": "wave_r"
+          "to": "left",
+          "dur": 3.1,
+          "emo": "normal"
         },
         {
           "do": "caption",
-          "text": "BERSAMBUNG: PREMAN PENSIUN",
-          "dur": 2.4,
-          "sfx": "ding"
+          "text": "NICOL DAN SUZUKI MASUK LEBIH DULU",
+          "dur": 2.8
         }
-      ]
+      ],
+      "mood": "fun",
+      "horror_audio": false,
+      "review_wide_camera": true
+    },
+    {
+      "set": "rs_lobi",
+      "time": "night",
+      "card": "BAYU DAN IQBAL MASUK DARI PINTU SAMA",
+      "cast": [
+        "bayu",
+        "iqbal"
+      ],
+      "kind": "silent",
+      "steps": [
+        {
+          "do": "walk",
+          "who": "iqbal",
+          "to": "right",
+          "dur": 3.1,
+          "emo": "normal"
+        },
+        {
+          "do": "walk",
+          "who": "bayu",
+          "to": "left",
+          "dur": 3.1,
+          "emo": "normal"
+        },
+        {
+          "do": "caption",
+          "text": "BAYU DAN IQBAL MENYUSUL",
+          "dur": 2.8
+        }
+      ],
+      "mood": "fun",
+      "horror_audio": false,
+      "review_wide_camera": true
+    },
+    {
+      "set": "rs_lobi",
+      "time": "night",
+      "card": "MASUK BERSAMA LEWAT PINTU BELAKANG",
+      "cast": [
+        "nicol",
+        "iqbal",
+        "suzuki"
+      ],
+      "lines": [
+        {
+          "who": "nicol",
+          "text": "Mas Suzuki udah di belakang gue. Iqbal, lo kelihatan dari sini?",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Kelihatan, Bang. Bang Bayu baru lewat pintu, dia di sisi sebelah.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "nicol",
+          "text": "Bagus. Tetap satu jalur sampai lobi, baru kita berhenti.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Di depan ada meja pendaftaran. Itu patokan kalau kita perlu balik.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Gue mau meja itu selalu ada di kepala kita. Jangan cuma inget tempat yang gelap.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Saya baru kepikiran, Bang. Udin bisa saja dengar kita tapi takut jawab.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Bisa. Jadi kita kasih jeda tiap habis panggil. Jangan sahut-sahutan sendiri.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "iqbal",
+          "text": "Mas Suzuki masih ikut di sini. Berarti jalan balik masih bisa kita awasi.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Bagus. Kita punya orang tambahan, bukan alasan tambahan buat nyasar.",
+          "emo": "normal",
+          "gesture": "shrug",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Bang, saya siap, tapi saya enggak mau di barisan paling belakang.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Di tengah aja. Gue tetap dekat lo. Bayu enggak usah jauh-jauh.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "iqbal",
+          "text": "Kita panggil dari tempat terang ini dulu. Enggak perlu berteriak.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Din, ini Nicol. Gue balik sama yang lain. Kalau bisa, jawab pendek aja.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        }
+      ],
+      "horror_audio": true,
+      "review_wide_camera": true,
+      "mood": "spooky"
     }
   ],
-  "subs_after": 0,
-  "written_wita": "2026-12-09 22:30",
-  "source_id": "nc05"
+  "story_revision": "rescue-crossover-v1-nicol-1"
 }

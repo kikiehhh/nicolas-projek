@@ -1,0 +1,672 @@
+{
+ "id": "ep06",
+ "status": "script",
+ "final": false,
+ "title": "KONTEN PREMAN PENSIUN",
+ "yt_title": "Bayu Bikin Konten Preman Pensiun, Warga Lapor Markas Begal. Lalu Sarah Datang Bawa Panci",
+ "thumb_text": "PREMAN PENSIUN VS PANCI",
+ "description": "Jago dan Kardi ternyata preman pensiun yang insaf: yang satu jual nasi uduk, yang lain tukang jamu. Bayu tetap bikin konten tanpa izin. Bu Sumi mengira Kos Darmi disewa markas begal, dan Sarah datang membawa panci.",
+ "tags": [
+  "bayu",
+  "nicol",
+  "preman pensiun",
+  "sarah",
+  "bu sumi",
+  "pak gondo",
+  "kartun lucu",
+  "animasi indonesia",
+  "pararel story"
+ ],
+ "end_question": "SIAPA YANG PALING KAMU TAKUTI DI RUMAH?",
+ "recap": "BAYU MENGINTIP REUNI PREMAN PENSIUN",
+ "summary": "Bayu mengedit video Naik Ojol Preman dan mengunggah reuni tanpa izin. Bu Sumi dan Pak Gondo melapor ke pos ronda bahwa Kos Darmi jadi markas begal. Jago dan Kardi, preman pensiun yang kini jual nasi uduk dan jamu, menjelaskan; lalu Sarah datang membawa panci menagih uang belanja.",
+ "cliffhanger": "Sarah mengangkat panci tinggi-tinggi di depan muka Bayu dan Nicol.",
+ "facts": [
+  "Jago kini jual nasi uduk; Kardi tukang jamu keliling.",
+  "Sarah galak soal uang belanja; Nicol takut panci."
+ ],
+ "memory": [
+  {
+   "who": "sarah",
+   "remembers": "Menagih uang belanja karena Nicol keluyuran di pos ronda."
+  },
+  {
+   "who": "gondo",
+   "remembers": "Salah sangka Kos Darmi markas begal."
+  }
+ ],
+ "relations": [
+  {
+   "a": "bayu",
+   "b": "nicol",
+   "note": "vlogger dan ojol yang dijadikan objek konten"
+  }
+ ],
+ "events": [
+  "Konten Preman Pensiun diunggah.",
+  "Sarah menggerebek pos ronda."
+ ],
+ "short": {
+  "scene": 3,
+  "from_line": 0,
+  "to_line": 5,
+  "hook": "PREMAN PENSIUN TAKUT PANCI"
+ },
+ "live_viewers": [],
+ "arc": {
+  "id": "arc_nicol2",
+  "title": "Preman Pensiun",
+  "total": 3,
+  "index": 2
+ },
+ "author": "owner arc (t868u, Loki v1 scenario 2026-12-09 00:31 + t2116 Preman Pensiun)",
+ "cold_open": true,
+ "scenes": [
+  {
+   "set": "kos_teras",
+   "time": "day",
+   "card": "SIANG, TERAS KOS DARMI...",
+   "cast": [
+    "bayu",
+    "nicol"
+   ],
+   "lines": [
+    {
+     "who": "bayu",
+     "text": "Laporan langsung dari teras kos, saudara-saudara: editan paling gila abad ini selesai!",
+     "emo": "happy",
+     "gesture": "both_out",
+     "dir": "reporter TV lebay",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Judulnya: Reuni Preman Pensiun. Ojol Paling Garang dan dua temannya.",
+     "emo": "smug",
+     "gesture": "phone_r",
+     "dir": "bangga",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "nicol",
+     "text": "Bay, lo udah izin belum ke kita?",
+     "emo": "worried",
+     "gesture": "scratch_r",
+     "dir": "tenang, pelan, suara rendah berat, santai, pelan, gugup",
+     "sfx": "",
+     "enter": true,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Izin itu urusan nanti, Bang. Konten dulu, tobat belakangan.",
+     "emo": "smug",
+     "gesture": "phone_r",
+     "dir": "",
+     "sfx": "",
+     "enter": false,
+     "exit": false,
+     "beat": "joke"
+    },
+    {
+     "who": "nicol",
+     "text": "Jangan upload dulu. Bu Sumi bisa salah paham, euy.",
+     "emo": "worried",
+     "gesture": "explain",
+     "dir": "tenang, pelan, suara rendah berat, santai, pelan",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Tenang, Bang. Bu Sumi itu nonton orangnya, bukan videonya.",
+     "emo": "normal",
+     "gesture": "explain",
+     "dir": "",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "nicol",
+     "text": "Sebentar lagi dia muncul. Bawa Pak Gondo juga.",
+     "emo": "worried",
+     "gesture": "think_r",
+     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, pelan, firasat buruk",
+     "sfx": "",
+     "enter": false,
+     "exit": false,
+     "inner": true
+    },
+    {
+     "who": "bayu",
+     "text": "Bang, rating Abang naik kalau videonya viral. Percaya sama gue.",
+     "emo": "smug",
+     "gesture": "phone_r",
+     "dir": "",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    }
+   ]
+  },
+  {
+   "set": "warung",
+   "time": "day",
+   "card": "WARUNG BU SUMI...",
+   "cast": [
+    "sumi",
+    "gondo",
+    "bayu"
+   ],
+   "lines": [
+    {
+     "who": "sumi",
+     "text": "Bayu! Kos Darmi disewa buat markas begal! Dua motor hitam kemarin, aku lihat sendiri!",
+     "emo": "shock",
+     "gesture": "point_r",
+     "dir": "biang gosip, cepat",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Bu Sumi, itu bukan begal! Itu reuni! Konten!",
+     "emo": "worried",
+     "gesture": "point_r",
+     "dir": "buru-buru menjelaskan",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "sumi",
+     "text": "Konten apaan? Preman bawa rempeyek! Ayo lapor ke pos ronda!",
+     "emo": "angry",
+     "gesture": "point_r",
+     "dir": "",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Tolong, ini salah paham! Ayo kita ke sana, aku buktiin.",
+     "emo": "worried",
+     "gesture": "explain",
+     "dir": "panik",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "sumi",
+     "text": "Pak Gondo! Ikut! Kita bubarkan markas itu!",
+     "emo": "angry",
+     "gesture": "point_r",
+     "dir": "teriak",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Pak Gondo, tolong bilang ke Bu Sumi, kos ini cuma kos!",
+     "emo": "worried",
+     "gesture": "point_r",
+     "dir": "panik",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "sumi",
+     "text": "Kos kok motornya gede-gede? Itu bukan motor kos! Itu motor gerombolan!",
+     "emo": "angry",
+     "gesture": "akimbo",
+     "dir": "ngotot",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    }
+   ]
+  },
+  {
+   "kind": "silent",
+   "set": "pos_ronda",
+   "time": "day",
+   "mood": "fun",
+   "card": "SORE, POS RONDA...",
+   "cast": [
+    "gondo",
+    "sumi",
+    "bayu"
+   ],
+   "steps": [
+    {
+     "do": "react",
+     "who": "gondo",
+     "emo": "worried",
+     "dur": 1.4,
+     "gesture": "scratch_r"
+    },
+    {
+     "do": "react",
+     "who": "sumi",
+     "emo": "angry",
+     "dur": 1.4,
+     "gesture": "point_r"
+    },
+    {
+     "do": "caption",
+     "text": "PERSIDANGAN DI POS RONDA",
+     "dur": 2.2,
+     "sfx": "gavel"
+    },
+    {
+     "do": "react",
+     "who": "bayu",
+     "emo": "worried",
+     "dur": 1.4,
+     "gesture": "clasp"
+    }
+   ]
+  },
+  {
+   "set": "pos_ronda",
+   "time": "day",
+   "card": "",
+   "cast": [
+    "jago",
+    "sumi",
+    "bayu"
+   ],
+   "lines": [
+    {
+     "who": "jago",
+     "text": "Kang, Teh, aku Jago. Dulu komandan terminal. Sekarang jual nasi uduk. Murah, euy.",
+     "emo": "normal",
+     "gesture": "explain",
+     "dir": "berat, pelan, wibawa",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Nah, kan! Pak Jago ini pensiunan, bukan begal!",
+     "emo": "happy",
+     "gesture": "fist_up",
+     "dir": "heboh, bangga",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "sumi",
+     "text": "Pensiun dari apa? Jangan-jangan pensiun dari penjara?",
+     "emo": "worried",
+     "gesture": "scratch_r",
+     "dir": "curiga",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "jago",
+     "text": "Pensiun dari bikin masalah, Bu. Sekarang cuma bikin nasi.",
+     "emo": "normal",
+     "gesture": "idle",
+     "dir": "pelan, canggung",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "sumi",
+     "text": "Nasi uduk, ya. Ada rempeyeknya?",
+     "emo": "normal",
+     "gesture": "explain",
+     "dir": "mulai penasaran",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "jago",
+     "text": "Ada, Bu. Rempeyek kacang. Bukan kode.",
+     "emo": "normal",
+     "gesture": "idle",
+     "dir": "pelan, datar",
+     "sfx": "",
+     "enter": false,
+     "exit": false,
+     "beat": "joke"
+    },
+    {
+     "who": "bayu",
+     "text": "Pak Jago, tolong tambahin: Aku udah insaf. Kameraku masih nyala.",
+     "emo": "worried",
+     "gesture": "phone_r",
+     "dir": "heboh",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    }
+   ]
+  },
+  {
+   "set": "pos_ronda",
+   "time": "day",
+   "card": "",
+   "cast": [
+    "kardi",
+    "sumi",
+    "bayu"
+   ],
+   "lines": [
+    {
+     "who": "kardi",
+     "text": "Aku Kardi. Dulu penagih pasar. Sekarang tukang jamu. Yang aku pegang botol, bukan golok.",
+     "emo": "happy",
+     "gesture": "both_out",
+     "dir": "ramah, heboh",
+     "sfx": "",
+     "enter": false,
+     "exit": false,
+     "beat": "joke"
+    },
+    {
+     "who": "bayu",
+     "text": "Kardi, kasih contoh jamunya, dong! Biar warga percaya!",
+     "emo": "happy",
+     "gesture": "point_r",
+     "dir": "heboh",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "kardi",
+     "text": "Ini, Bu Sumi. Jamu kunyit asam. Gratis buat yang gosipnya berhenti.",
+     "emo": "happy",
+     "gesture": "explain",
+     "dir": "ramah, lucu",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "sumi",
+     "text": "Hm. Enak juga. Tapi aku masih curiga.",
+     "emo": "normal",
+     "gesture": "explain",
+     "dir": "gengsi",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "kardi",
+     "text": "Kalau curiga, tambah satu gelas. Gratis, Bu.",
+     "emo": "happy",
+     "gesture": "both_out",
+     "dir": "ramah, heboh",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Kardi pinter dagang. Tapi gue yang bikin konten, ingat itu.",
+     "emo": "smug",
+     "gesture": "phone_r",
+     "dir": "",
+     "sfx": "",
+     "enter": false,
+     "exit": false,
+     "beat": "joke"
+    },
+    {
+     "who": "kardi",
+     "text": "Kontennya laris, jamunya laris. Kita untung dua-duanya, Mas.",
+     "emo": "happy",
+     "gesture": "both_out",
+     "dir": "ramah, heboh",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "sumi",
+     "text": "Eh, kalau gitu aku pesan jamu sepuluh gelas. Buat arisan.",
+     "emo": "happy",
+     "gesture": "explain",
+     "dir": "gengsi tapi senang",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Bu Sumi mulai luluh. Sayangnya ada yang lebih menakutkan dari gosip.",
+     "emo": "smug",
+     "gesture": "phone_r",
+     "dir": "narasi bisik ke kamera",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    }
+   ]
+  },
+  {
+   "kind": "silent",
+   "set": "pos_ronda",
+   "time": "day",
+   "mood": "fun",
+   "card": "",
+   "cast": [
+    "sumi",
+    "kardi",
+    "bayu"
+   ],
+   "steps": [
+    {
+     "do": "react",
+     "who": "sumi",
+     "emo": "happy",
+     "dur": 1.4,
+     "gesture": "both_out"
+    },
+    {
+     "do": "caption",
+     "text": "BU SUMI MULAI LUMAYAN. JAMU HABIS SEGELAS.",
+     "dur": 2.6,
+     "sfx": "pop"
+    },
+    {
+     "do": "react",
+     "who": "kardi",
+     "emo": "happy",
+     "dur": 1.4,
+     "gesture": "both_out"
+    },
+    {
+     "do": "caption",
+     "text": "TIBA-TIBA: SUARA LANGKAH CEPAT DARI JALAN",
+     "dur": 2.6,
+     "sfx": "thump"
+    }
+   ]
+  },
+  {
+   "set": "pos_ronda",
+   "time": "day",
+   "card": "",
+   "cast": [
+    "sarah",
+    "nicol",
+    "bayu"
+   ],
+   "lines": [
+    {
+     "who": "sarah",
+     "text": "MAS NICOL!",
+     "emo": "angry",
+     "gesture": "point_r",
+     "dir": "teriak galak",
+     "sfx": "",
+     "enter": true,
+     "exit": false
+    },
+    {
+     "who": "nicol",
+     "text": "Sar?! Kok kamu bisa tau gue di sini?",
+     "emo": "shock",
+     "gesture": "shock",
+     "dir": "tenang, pelan, suara rendah berat, santai, panik, suara naik",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "sarah",
+     "text": "Jam begini harusnya narik! Kok malah nongkrong sama preman?! Mana uang belanja?!",
+     "emo": "angry",
+     "gesture": "point_r",
+     "dir": "galak, megang panci",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Kak Sarah, itu konten, aku yang minta! Panci jangan diangkat!",
+     "emo": "scared",
+     "gesture": "clasp",
+     "dir": "panik",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "nicol",
+     "text": "Komandan terminal gemeter lihat panci. Dunia emang adil.",
+     "emo": "worried",
+     "gesture": "think_r",
+     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, lucu datar",
+     "sfx": "",
+     "enter": false,
+     "exit": false,
+     "inner": true
+    },
+    {
+     "who": "sarah",
+     "text": "Bayu, kamu rekam, ya? Hapus!",
+     "emo": "angry",
+     "gesture": "point_r",
+     "dir": "galak",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "bayu",
+     "text": "Hapus? Ini satu juta tayangan, Kak! Eh, maksudnya... hapus, Kak!",
+     "emo": "scared",
+     "gesture": "shock",
+     "dir": "gugup, lucu",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "sarah",
+     "text": "Mas, kamu bilang narik, tapi kok di pos ronda?",
+     "emo": "angry",
+     "gesture": "point_r",
+     "dir": "galak, menahan",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "nicol",
+     "text": "Sar, gue cuma bantu jelasin. Mereka temen gue dari terminal.",
+     "emo": "worried",
+     "gesture": "clasp",
+     "dir": "tenang, pelan, suara rendah berat, santai, pelan, memelas",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    },
+    {
+     "who": "sarah",
+     "text": "Teman terminal? Teman yang dulu bikin kamu pulang malam?!",
+     "emo": "angry",
+     "gesture": "akimbo",
+     "dir": "galak",
+     "sfx": "",
+     "enter": false,
+     "exit": false
+    }
+   ]
+  },
+  {
+   "kind": "silent",
+   "set": "pos_ronda",
+   "time": "day",
+   "mood": "fun",
+   "card": "",
+   "cast": [
+    "sarah",
+    "bayu",
+    "nicol"
+   ],
+   "steps": [
+    {
+     "do": "react",
+     "who": "sarah",
+     "emo": "angry",
+     "dur": 1.6,
+     "gesture": "point_r"
+    },
+    {
+     "do": "caption",
+     "text": "SARAH ANGKAT PANCI TINGGI-TINGGI",
+     "dur": 2.6,
+     "sfx": "sting"
+    },
+    {
+     "do": "react",
+     "who": "bayu",
+     "emo": "scared",
+     "dur": 1.4,
+     "gesture": "clasp"
+    },
+    {
+     "do": "react",
+     "who": "nicol",
+     "emo": "scared",
+     "dur": 1.4,
+     "gesture": "clasp"
+    },
+    {
+     "do": "caption",
+     "text": "BERSAMBUNG...",
+     "dur": 2.0,
+     "sfx": "ding"
+    }
+   ]
+  }
+ ],
+ "subs_after": 0,
+ "written_wita": "2026-12-09 22:30",
+ "source_id": "nc06"
+}

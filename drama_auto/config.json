@@ -54,7 +54,9 @@
     "ucil",
     "ucup",
     "ujang",
-    "wiryo"
+    "wiryo",
+    "iqbal",
+    "ara_hantu"
   ],
   "max_new_backup_per_episode": 2,
   "sets_enabled": [
@@ -117,7 +119,14 @@
     "cuci_mobil",
     "peta_kota",
     "pos_perbatasan",
-    "polres_skck"
+    "polres_skck",
+    "rs_lobi",
+    "rs_lorong",
+    "rs_parkir",
+    "rs_bangsal",
+    "rs_kamar_mayat",
+    "loker_rs",
+    "loker_rs_open"
   ],
   "tts_keys": [
     "GEMINI_API_KEY_7",
@@ -200,5 +209,12 @@
   },
   "_start_after_help": "Kisah Nicol Eps. 1 tayang setelah episode rumah sakit Bayu ep21 tayang (satu timeline). Gerbang ini hilang sendiri setelah Nicol pernah tayang.",
   "max_short_backlog": 10,
-  "episode_min_seconds": 300
+  "episode_min_seconds": 300,
+  "crossover_release_after": {
+    "ep05": "ep22",
+    "ep06": "ep23",
+    "ep07": "ep24",
+    "ep08": "ep25",
+    "ep09": "ep26"
+  }
 }

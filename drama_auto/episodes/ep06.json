@@ -1,672 +1,850 @@
 {
- "id": "ep06",
- "status": "script",
- "final": false,
- "title": "KONTEN PREMAN PENSIUN",
- "yt_title": "Bayu Bikin Konten Preman Pensiun, Warga Lapor Markas Begal. Lalu Sarah Datang Bawa Panci",
- "thumb_text": "PREMAN PENSIUN VS PANCI",
- "description": "Jago dan Kardi ternyata preman pensiun yang insaf: yang satu jual nasi uduk, yang lain tukang jamu. Bayu tetap bikin konten tanpa izin. Bu Sumi mengira Kos Darmi disewa markas begal, dan Sarah datang membawa panci.",
- "tags": [
-  "bayu",
-  "nicol",
-  "preman pensiun",
-  "sarah",
-  "bu sumi",
-  "pak gondo",
-  "kartun lucu",
-  "animasi indonesia",
-  "pararel story"
- ],
- "end_question": "SIAPA YANG PALING KAMU TAKUTI DI RUMAH?",
- "recap": "BAYU MENGINTIP REUNI PREMAN PENSIUN",
- "summary": "Bayu mengedit video Naik Ojol Preman dan mengunggah reuni tanpa izin. Bu Sumi dan Pak Gondo melapor ke pos ronda bahwa Kos Darmi jadi markas begal. Jago dan Kardi, preman pensiun yang kini jual nasi uduk dan jamu, menjelaskan; lalu Sarah datang membawa panci menagih uang belanja.",
- "cliffhanger": "Sarah mengangkat panci tinggi-tinggi di depan muka Bayu dan Nicol.",
- "facts": [
-  "Jago kini jual nasi uduk; Kardi tukang jamu keliling.",
-  "Sarah galak soal uang belanja; Nicol takut panci."
- ],
- "memory": [
-  {
-   "who": "sarah",
-   "remembers": "Menagih uang belanja karena Nicol keluyuran di pos ronda."
-  },
-  {
-   "who": "gondo",
-   "remembers": "Salah sangka Kos Darmi markas begal."
-  }
- ],
- "relations": [
-  {
-   "a": "bayu",
-   "b": "nicol",
-   "note": "vlogger dan ojol yang dijadikan objek konten"
-  }
- ],
- "events": [
-  "Konten Preman Pensiun diunggah.",
-  "Sarah menggerebek pos ronda."
- ],
- "short": {
-  "scene": 3,
-  "from_line": 0,
-  "to_line": 5,
-  "hook": "PREMAN PENSIUN TAKUT PANCI"
- },
- "live_viewers": [],
- "arc": {
-  "id": "arc_nicol2",
-  "title": "Preman Pensiun",
-  "total": 3,
-  "index": 2
- },
- "author": "owner arc (t868u, Loki v1 scenario 2026-12-09 00:31 + t2116 Preman Pensiun)",
- "cold_open": true,
- "scenes": [
-  {
-   "set": "kos_teras",
-   "time": "day",
-   "card": "SIANG, TERAS KOS DARMI...",
-   "cast": [
-    "bayu",
-    "nicol"
-   ],
-   "lines": [
-    {
-     "who": "bayu",
-     "text": "Laporan langsung dari teras kos, saudara-saudara: editan paling gila abad ini selesai!",
-     "emo": "happy",
-     "gesture": "both_out",
-     "dir": "reporter TV lebay",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "bayu",
-     "text": "Judulnya: Reuni Preman Pensiun. Ojol Paling Garang dan dua temannya.",
-     "emo": "smug",
-     "gesture": "phone_r",
-     "dir": "bangga",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Bay, lo udah izin belum ke kita?",
-     "emo": "worried",
-     "gesture": "scratch_r",
-     "dir": "tenang, pelan, suara rendah berat, santai, pelan, gugup",
-     "sfx": "",
-     "enter": true,
-     "exit": false
-    },
-    {
-     "who": "bayu",
-     "text": "Izin itu urusan nanti, Bang. Konten dulu, tobat belakangan.",
-     "emo": "smug",
-     "gesture": "phone_r",
-     "dir": "",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "beat": "joke"
-    },
-    {
-     "who": "nicol",
-     "text": "Jangan upload dulu. Bu Sumi bisa salah paham, euy.",
-     "emo": "worried",
-     "gesture": "explain",
-     "dir": "tenang, pelan, suara rendah berat, santai, pelan",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "bayu",
-     "text": "Tenang, Bang. Bu Sumi itu nonton orangnya, bukan videonya.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Sebentar lagi dia muncul. Bawa Pak Gondo juga.",
-     "emo": "worried",
-     "gesture": "think_r",
-     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, pelan, firasat buruk",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "inner": true
-    },
-    {
-     "who": "bayu",
-     "text": "Bang, rating Abang naik kalau videonya viral. Percaya sama gue.",
-     "emo": "smug",
-     "gesture": "phone_r",
-     "dir": "",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    }
-   ]
-  },
-  {
-   "set": "warung",
-   "time": "day",
-   "card": "WARUNG BU SUMI...",
-   "cast": [
-    "sumi",
-    "gondo",
-    "bayu"
-   ],
-   "lines": [
-    {
-     "who": "sumi",
-     "text": "Bayu! Kos Darmi disewa buat markas begal! Dua motor hitam kemarin, aku lihat sendiri!",
-     "emo": "shock",
-     "gesture": "point_r",
-     "dir": "biang gosip, cepat",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "bayu",
-     "text": "Bu Sumi, itu bukan begal! Itu reuni! Konten!",
-     "emo": "worried",
-     "gesture": "point_r",
-     "dir": "buru-buru menjelaskan",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sumi",
-     "text": "Konten apaan? Preman bawa rempeyek! Ayo lapor ke pos ronda!",
-     "emo": "angry",
-     "gesture": "point_r",
-     "dir": "",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "bayu",
-     "text": "Tolong, ini salah paham! Ayo kita ke sana, aku buktiin.",
-     "emo": "worried",
-     "gesture": "explain",
-     "dir": "panik",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sumi",
-     "text": "Pak Gondo! Ikut! Kita bubarkan markas itu!",
-     "emo": "angry",
-     "gesture": "point_r",
-     "dir": "teriak",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "bayu",
-     "text": "Pak Gondo, tolong bilang ke Bu Sumi, kos ini cuma kos!",
-     "emo": "worried",
-     "gesture": "point_r",
-     "dir": "panik",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sumi",
-     "text": "Kos kok motornya gede-gede? Itu bukan motor kos! Itu motor gerombolan!",
-     "emo": "angry",
-     "gesture": "akimbo",
-     "dir": "ngotot",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    }
-   ]
-  },
-  {
-   "kind": "silent",
-   "set": "pos_ronda",
-   "time": "day",
-   "mood": "fun",
-   "card": "SORE, POS RONDA...",
-   "cast": [
-    "gondo",
-    "sumi",
-    "bayu"
-   ],
-   "steps": [
-    {
-     "do": "react",
-     "who": "gondo",
-     "emo": "worried",
-     "dur": 1.4,
-     "gesture": "scratch_r"
-    },
-    {
-     "do": "react",
-     "who": "sumi",
-     "emo": "angry",
-     "dur": 1.4,
-     "gesture": "point_r"
-    },
-    {
-     "do": "caption",
-     "text": "PERSIDANGAN DI POS RONDA",
-     "dur": 2.2,
-     "sfx": "gavel"
-    },
-    {
-     "do": "react",
-     "who": "bayu",
-     "emo": "worried",
-     "dur": 1.4,
-     "gesture": "clasp"
-    }
-   ]
-  },
-  {
-   "set": "pos_ronda",
-   "time": "day",
-   "card": "",
-   "cast": [
-    "jago",
-    "sumi",
-    "bayu"
-   ],
-   "lines": [
-    {
-     "who": "jago",
-     "text": "Kang, Teh, aku Jago. Dulu komandan terminal. Sekarang jual nasi uduk. Murah, euy.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "berat, pelan, wibawa",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "bayu",
-     "text": "Nah, kan! Pak Jago ini pensiunan, bukan begal!",
-     "emo": "happy",
-     "gesture": "fist_up",
-     "dir": "heboh, bangga",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sumi",
-     "text": "Pensiun dari apa? Jangan-jangan pensiun dari penjara?",
-     "emo": "worried",
-     "gesture": "scratch_r",
-     "dir": "curiga",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "jago",
-     "text": "Pensiun dari bikin masalah, Bu. Sekarang cuma bikin nasi.",
-     "emo": "normal",
-     "gesture": "idle",
-     "dir": "pelan, canggung",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sumi",
-     "text": "Nasi uduk, ya. Ada rempeyeknya?",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "mulai penasaran",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "jago",
-     "text": "Ada, Bu. Rempeyek kacang. Bukan kode.",
-     "emo": "normal",
-     "gesture": "idle",
-     "dir": "pelan, datar",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "beat": "joke"
-    },
-    {
-     "who": "bayu",
-     "text": "Pak Jago, tolong tambahin: Aku udah insaf. Kameraku masih nyala.",
-     "emo": "worried",
-     "gesture": "phone_r",
-     "dir": "heboh",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    }
-   ]
-  },
-  {
-   "set": "pos_ronda",
-   "time": "day",
-   "card": "",
-   "cast": [
-    "kardi",
-    "sumi",
-    "bayu"
-   ],
-   "lines": [
-    {
-     "who": "kardi",
-     "text": "Aku Kardi. Dulu penagih pasar. Sekarang tukang jamu. Yang aku pegang botol, bukan golok.",
-     "emo": "happy",
-     "gesture": "both_out",
-     "dir": "ramah, heboh",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "beat": "joke"
-    },
-    {
-     "who": "bayu",
-     "text": "Kardi, kasih contoh jamunya, dong! Biar warga percaya!",
-     "emo": "happy",
-     "gesture": "point_r",
-     "dir": "heboh",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "kardi",
-     "text": "Ini, Bu Sumi. Jamu kunyit asam. Gratis buat yang gosipnya berhenti.",
-     "emo": "happy",
-     "gesture": "explain",
-     "dir": "ramah, lucu",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sumi",
-     "text": "Hm. Enak juga. Tapi aku masih curiga.",
-     "emo": "normal",
-     "gesture": "explain",
-     "dir": "gengsi",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "kardi",
-     "text": "Kalau curiga, tambah satu gelas. Gratis, Bu.",
-     "emo": "happy",
-     "gesture": "both_out",
-     "dir": "ramah, heboh",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "bayu",
-     "text": "Kardi pinter dagang. Tapi gue yang bikin konten, ingat itu.",
-     "emo": "smug",
-     "gesture": "phone_r",
-     "dir": "",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "beat": "joke"
-    },
-    {
-     "who": "kardi",
-     "text": "Kontennya laris, jamunya laris. Kita untung dua-duanya, Mas.",
-     "emo": "happy",
-     "gesture": "both_out",
-     "dir": "ramah, heboh",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sumi",
-     "text": "Eh, kalau gitu aku pesan jamu sepuluh gelas. Buat arisan.",
-     "emo": "happy",
-     "gesture": "explain",
-     "dir": "gengsi tapi senang",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "bayu",
-     "text": "Bu Sumi mulai luluh. Sayangnya ada yang lebih menakutkan dari gosip.",
-     "emo": "smug",
-     "gesture": "phone_r",
-     "dir": "narasi bisik ke kamera",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    }
-   ]
-  },
-  {
-   "kind": "silent",
-   "set": "pos_ronda",
-   "time": "day",
-   "mood": "fun",
-   "card": "",
-   "cast": [
-    "sumi",
-    "kardi",
-    "bayu"
-   ],
-   "steps": [
-    {
-     "do": "react",
-     "who": "sumi",
-     "emo": "happy",
-     "dur": 1.4,
-     "gesture": "both_out"
-    },
-    {
-     "do": "caption",
-     "text": "BU SUMI MULAI LUMAYAN. JAMU HABIS SEGELAS.",
-     "dur": 2.6,
-     "sfx": "pop"
-    },
-    {
-     "do": "react",
-     "who": "kardi",
-     "emo": "happy",
-     "dur": 1.4,
-     "gesture": "both_out"
-    },
-    {
-     "do": "caption",
-     "text": "TIBA-TIBA: SUARA LANGKAH CEPAT DARI JALAN",
-     "dur": 2.6,
-     "sfx": "thump"
-    }
-   ]
-  },
-  {
-   "set": "pos_ronda",
-   "time": "day",
-   "card": "",
-   "cast": [
-    "sarah",
+  "id": "ep06",
+  "series": "Kisah Nicol",
+  "arc_position": 2,
+  "production_episode": null,
+  "status": "script",
+  "final": false,
+  "title": "SIMPANG LORONG SERVIS",
+  "yt_title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
+  "thumb_text": "SIMPANG LORONG SERVIS",
+  "description": "Pocong Merah mengejar rombongan. Di simpang Bayu bersama Suzuki mengambil kiri menuju tangga darurat, Nicol bersama Iqbal memilih kanan. Tidak ada yang menemukan Udin.",
+  "summary": "Pocong Merah mengejar rombongan. Di simpang Bayu bersama Suzuki mengambil kiri menuju tangga darurat, Nicol bersama Iqbal memilih kanan. Tidak ada yang menemukan Udin.",
+  "recap": "",
+  "cold_open": true,
+  "end_question": "KAMU BAKAL IKUT MASUK?",
+  "tags": [
     "nicol",
-    "bayu"
-   ],
-   "lines": [
-    {
-     "who": "sarah",
-     "text": "MAS NICOL!",
-     "emo": "angry",
-     "gesture": "point_r",
-     "dir": "teriak galak",
-     "sfx": "",
-     "enter": true,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Sar?! Kok kamu bisa tau gue di sini?",
-     "emo": "shock",
-     "gesture": "shock",
-     "dir": "tenang, pelan, suara rendah berat, santai, panik, suara naik",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sarah",
-     "text": "Jam begini harusnya narik! Kok malah nongkrong sama preman?! Mana uang belanja?!",
-     "emo": "angry",
-     "gesture": "point_r",
-     "dir": "galak, megang panci",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "bayu",
-     "text": "Kak Sarah, itu konten, aku yang minta! Panci jangan diangkat!",
-     "emo": "scared",
-     "gesture": "clasp",
-     "dir": "panik",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Komandan terminal gemeter lihat panci. Dunia emang adil.",
-     "emo": "worried",
-     "gesture": "think_r",
-     "dir": "suara hati, pelan dan dekat mikrofon, curhat jujur ke penonton, bibir tertutup, lucu datar",
-     "sfx": "",
-     "enter": false,
-     "exit": false,
-     "inner": true
-    },
-    {
-     "who": "sarah",
-     "text": "Bayu, kamu rekam, ya? Hapus!",
-     "emo": "angry",
-     "gesture": "point_r",
-     "dir": "galak",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "bayu",
-     "text": "Hapus? Ini satu juta tayangan, Kak! Eh, maksudnya... hapus, Kak!",
-     "emo": "scared",
-     "gesture": "shock",
-     "dir": "gugup, lucu",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sarah",
-     "text": "Mas, kamu bilang narik, tapi kok di pos ronda?",
-     "emo": "angry",
-     "gesture": "point_r",
-     "dir": "galak, menahan",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "nicol",
-     "text": "Sar, gue cuma bantu jelasin. Mereka temen gue dari terminal.",
-     "emo": "worried",
-     "gesture": "clasp",
-     "dir": "tenang, pelan, suara rendah berat, santai, pelan, memelas",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    },
-    {
-     "who": "sarah",
-     "text": "Teman terminal? Teman yang dulu bikin kamu pulang malam?!",
-     "emo": "angry",
-     "gesture": "akimbo",
-     "dir": "galak",
-     "sfx": "",
-     "enter": false,
-     "exit": false
-    }
-   ]
+    "pararel story",
+    "komedi horor"
+  ],
+  "arc": {
+    "id": "arc_selamatkan_udin",
+    "title": "Pencarian Udin di Rumah Sakit Harapan Kota",
+    "index": 2,
+    "total": 5
   },
-  {
-   "kind": "silent",
-   "set": "pos_ronda",
-   "time": "day",
-   "mood": "fun",
-   "card": "",
-   "cast": [
-    "sarah",
-    "bayu",
-    "nicol"
-   ],
-   "steps": [
+  "facts": [],
+  "memory": [],
+  "relations": [],
+  "events": [
+    "Nicol dan Iqbal berakhir di kanan dan tidak melihat pasangan kiri lagi."
+  ],
+  "live_viewers": [],
+  "subs_after": 0,
+  "short": {
+    "scene": 5,
+    "from_line": 0,
+    "to_line": 4,
+    "hook": "JALAN MANA YANG AMAN?"
+  },
+  "scenes": [
     {
-     "do": "react",
-     "who": "sarah",
-     "emo": "angry",
-     "dur": 1.6,
-     "gesture": "point_r"
+      "set": "rs_lobi",
+      "time": "night",
+      "card": "LANTAI MASUK, LOBI LAMA",
+      "cast": [
+        "nicol",
+        "iqbal",
+        "suzuki"
+      ],
+      "lines": [
+        {
+          "who": "iqbal",
+          "text": "Bang Nicol, saya enggak dengar jawaban Udin sama sekali.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Gue juga belum. Tapi jangan anggap dia udah jauh cuma karena enggak jawab.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "iqbal",
+          "text": "Tadi Bang Bayu di sisi seberang meja. Saya masih lihat dia dari sini.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Mas Suzuki tetap dekat, ya. Kita baru masuk, jangan pecah ke ruangan lain.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Saya bisa ingat jalur balik kalau lampunya tetap begini.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Kalau lampunya aneh, inget meja. Meja enggak ikut panik kayak kita.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Ada satu koridor dari lobi. Di situ kita bisa panggil lagi.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "nicol",
+          "text": "Gue yang panggil. Lo perhatiin dari arah mana ada jawaban.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Kalau bunyinya bukan orang, kita berhenti dulu.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Betul. Orang hidup biasanya enggak jawab pakai dua benturan yang sama.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Saya kasih tahu Bang Bayu dari sini supaya dia ikut ke lorong.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "nicol",
+          "text": "Kita pindah setelah semua siap. Gue enggak mau ada yang kehilangan arah lagi.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Ternyata nyari teman lebih ribet daripada cari nomor rumah di gang gelap.",
+          "emo": "normal",
+          "gesture": "shrug",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        }
+      ],
+      "horror_audio": true,
+      "review_wide_camera": true,
+      "mood": "spooky"
     },
     {
-     "do": "caption",
-     "text": "SARAH ANGKAT PANCI TINGGI-TINGGI",
-     "dur": 2.6,
-     "sfx": "sting"
+      "set": "rs_lobi",
+      "time": "night",
+      "card": "DARI MEJA DAFTAR KE JALUR LORONG",
+      "cast": [
+        "nicol",
+        "iqbal",
+        "suzuki"
+      ],
+      "kind": "silent",
+      "steps": [
+        {
+          "do": "caption",
+          "text": "JANGAN PISAH DI LOBI",
+          "dur": 2.7
+        },
+        {
+          "do": "walk",
+          "who": "suzuki",
+          "to": "off_right",
+          "dur": 3.1,
+          "emo": "normal"
+        },
+        {
+          "do": "walk",
+          "who": "iqbal",
+          "to": "off_right",
+          "dur": 3.0,
+          "emo": "normal"
+        },
+        {
+          "do": "walk",
+          "who": "nicol",
+          "to": "off_right",
+          "dur": 3.0,
+          "emo": "normal"
+        }
+      ],
+      "mood": "spooky",
+      "horror_audio": true,
+      "review_wide_camera": true
     },
     {
-     "do": "react",
-     "who": "bayu",
-     "emo": "scared",
-     "dur": 1.4,
-     "gesture": "clasp"
+      "set": "rs_lorong",
+      "time": "night",
+      "card": "SEMUA BERGERAK KE LORONG",
+      "cast": [
+        "nicol",
+        "iqbal",
+        "bayu"
+      ],
+      "lines": [
+        {
+          "who": "bayu",
+          "text": "Bang, dari depan meja aku bisa lihat pintu belakang. Sekarang sudah ketutup sudut.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Enggak apa. Lo tandai jalurnya. Jangan balik dari jalur yang belum kita kenal.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "iqbal",
+          "text": "Saya dengar berat dari belakang kita. Bukan dari arah yang lagi kita lihat.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Enggak usah nengok semua. Gue perhatiin belakang, lo tandai arah di depan.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "bayu",
+          "text": "Mas Suzuki dekat aku. Dia masih bisa lihat kita dari sisi tembok.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Bagus. Sebelum maju lagi, kita tunggu bunyinya berhenti.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "after": [
+            {
+              "do": "fx",
+              "kind": "shake",
+              "dur": 0.65,
+              "wait": true,
+              "sfx": "thump"
+            },
+            {
+              "do": "react",
+              "who": "iqbal",
+              "dur": 1.5,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "iqbal",
+          "text": "Itu ada lagi, Bang. Dua bunyi, berat semua, makin dekat.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": "",
+          "after": [
+            {
+              "do": "fx",
+              "kind": "shake",
+              "dur": 0.55,
+              "wait": true,
+              "sfx": "thump"
+            },
+            {
+              "do": "react",
+              "who": "bayu",
+              "dur": 1.4,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "bayu",
+          "text": "Itu yang merah, Bang. Di ujung belakang, bukan di depan kita.",
+          "emo": "scared",
+          "gesture": "clasp",
+          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Gue lihat geraknya. Cari jalan keluar yang enggak bikin kita balik ke dia.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Jalur lurus di depan ada simpang. Saya bisa lihat dua arahnya.",
+          "emo": "scared",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "nicol",
+          "text": "Kalau kita pindah, sebut nama teman yang lo bawa. Jangan putus tanpa kabar.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "bayu",
+          "text": "Aku dengar. Mas Suzuki masih di sini, dia siap ikut.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Dekat aja. Satu tikungan lagi kita bisa tentukan arahnya.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        }
+      ],
+      "horror_audio": true,
+      "review_wide_camera": true,
+      "mood": "spooky"
     },
     {
-     "do": "react",
-     "who": "nicol",
-     "emo": "scared",
-     "dur": 1.4,
-     "gesture": "clasp"
+      "kind": "silent",
+      "time": "night",
+      "cast": [],
+      "set": "rs_lorong",
+      "card": "SATU LOMPATAN LAGI",
+      "horror_audio": true,
+      "mood": "tense",
+      "steps": [
+        {
+          "do": "ghost",
+          "variant": "pocong_merah",
+          "at": "right",
+          "dur": 1.0,
+          "size": 0.65,
+          "reactors": []
+        },
+        {
+          "do": "wait",
+          "dur": 2.4
+        },
+        {
+          "do": "wait",
+          "dur": 1.8
+        }
+      ]
     },
     {
-     "do": "caption",
-     "text": "BERSAMBUNG...",
-     "dur": 2.0,
-     "sfx": "ding"
+      "set": "rs_lorong",
+      "time": "night",
+      "card": "HENTAKAN MENDEKAT DI BELAKANG",
+      "cast": [
+        "nicol",
+        "iqbal",
+        "bayu"
+      ],
+      "kind": "silent",
+      "steps": [
+        {
+          "do": "fx",
+          "kind": "flicker",
+          "dur": 1.8,
+          "wait": true,
+          "sfx": "creak"
+        },
+        {
+          "do": "fx",
+          "kind": "shake",
+          "dur": 1.0,
+          "wait": true,
+          "sfx": "thump"
+        },
+        {
+          "do": "react",
+          "who": "iqbal",
+          "dur": 2.6,
+          "emo": "worried",
+          "gesture": "clasp"
+        },
+        {
+          "do": "caption",
+          "text": "SIMPANG ADA DI DEPAN",
+          "dur": 3.0
+        }
+      ],
+      "mood": "spooky",
+      "horror_audio": true,
+      "review_wide_camera": true
+    },
+    {
+      "set": "rs_lorong",
+      "time": "night",
+      "card": "POCONG MERAH MENDEKAT, SIMPANG LORONG",
+      "cast": [
+        "nicol",
+        "iqbal",
+        "bayu"
+      ],
+      "lines": [
+        {
+          "who": "nicol",
+          "text": "Dia nutup jalur balik. Bal, lo masih bisa lihat tanda di depan?",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "after": [
+            {
+              "do": "fx",
+              "kind": "chase",
+              "dur": 1.7,
+              "wait": true,
+              "sfx": "run_steps"
+            }
+          ]
+        },
+        {
+          "who": "iqbal",
+          "text": "Pakai jalur depan, Bang. Yang berat itu masih di belakang rombongan.",
+          "emo": "scared",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "bayu",
+          "text": "Mas Suzuki sudah dekat sisiku. Aku bisa lihat pijakannya.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Jangan rebutan di mulut simpang. Kasih tempat buat yang paling dekat kiri.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Kiri tangga, kanan lorong servis!",
+          "emo": "scared",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "bayu",
+          "text": "Mas Suzuki, kiri sama aku!",
+          "emo": "scared",
+          "gesture": "clasp",
+          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Bal, ke kanan sama gue!",
+          "emo": "scared",
+          "gesture": "clasp",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "after": [
+            {
+              "do": "caption",
+              "text": "KIRI: TANGGA • KANAN: LORONG SERVIS",
+              "dur": 3.5
+            }
+          ]
+        },
+        {
+          "who": "iqbal",
+          "text": "Aku ikut Bang Nicol. Bang Bayu, aku dengar arahmu.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Gue di sisi kanan lo, Bal. Ambil jalan yang bisa kita lihat.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "bayu",
+          "text": "Aku bareng Mas Suzuki. Kita enggak balik ke arah suara tadi.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Oke, lo ke kiri. Gue sama Iqbal lanjut kanan.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Ada ruang cukup di sisi kanan. Masuk dari sini, Bang.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "nicol",
+          "text": "Gue ikut. Jangan cari yang lain dengan nyebrang balik.",
+          "emo": "scared",
+          "gesture": "clasp",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        }
+      ],
+      "horror_audio": true,
+      "review_wide_camera": true,
+      "mood": "spooky"
+    },
+    {
+      "set": "rs_lorong",
+      "time": "night",
+      "card": "PISAH KE DUA JALUR",
+      "cast": [
+        "bayu",
+        "suzuki"
+      ],
+      "kind": "silent",
+      "steps": [
+        {
+          "do": "caption",
+          "text": "BAYU DAN SUZUKI KE KIRI",
+          "dur": 2.7
+        },
+        {
+          "do": "run",
+          "who": "bayu",
+          "with": [
+            "suzuki"
+          ],
+          "direction": "left",
+          "distance": 700,
+          "dur": 1.8,
+          "emo": "scared",
+          "pursuit": "pocong_merah"
+        }
+      ],
+      "mood": "spooky",
+      "horror_audio": true,
+      "review_wide_camera": true
+    },
+    {
+      "set": "rs_lorong",
+      "time": "night",
+      "card": "IQBAL DAN NICOL AMBIL JALUR KANAN",
+      "cast": [
+        "nicol",
+        "iqbal"
+      ],
+      "kind": "silent",
+      "steps": [
+        {
+          "do": "caption",
+          "text": "NICOL DAN IQBAL KE KANAN",
+          "dur": 2.7
+        },
+        {
+          "do": "walk",
+          "who": "iqbal",
+          "to": "off_right",
+          "dur": 3.0,
+          "emo": "normal"
+        },
+        {
+          "do": "walk",
+          "who": "nicol",
+          "to": "off_right",
+          "dur": 3.1,
+          "emo": "normal"
+        }
+      ],
+      "mood": "spooky",
+      "horror_audio": true,
+      "review_wide_camera": true
+    },
+    {
+      "set": "rs_lorong",
+      "time": "night",
+      "card": "KANAN, LORONG SERVIS",
+      "cast": [
+        "nicol",
+        "iqbal"
+      ],
+      "lines": [
+        {
+          "who": "iqbal",
+          "text": "Sekarang tinggal kita berdua di sisi ini, Bang. Bayu sama Mas Suzuki ke kiri.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Gue denger mereka ambil kiri tadi. Kita jangan putar balik ke simpang.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "iqbal",
+          "text": "Kalau mereka perlu kita, kita enggak bisa lihat dari sini.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Kita juga enggak boleh bikin Iqbal dan Nicol ikut hilang. Tetap saling lihat.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Ada tanda lorong servis. Itu arah yang kita pilih tadi.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": "",
+          "after": [
+            {
+              "do": "caption",
+              "text": "LORONG SERVIS",
+              "dur": 3
+            }
+          ]
+        },
+        {
+          "who": "nicol",
+          "text": "Baik. Hafalin tanda itu, terus cari pintu yang bisa kita kenali.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "iqbal",
+          "text": "Suara beratnya jauh sebentar. Saya enggak tahu dia ikut siapa.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Jangan nebak. Kalau terdengar dekat lagi, kita jaga jarak dari simpang.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Bang, kita masih nyari Udin, kan? Bukan sekadar cari jalan keluar.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Masih. Kita cuma cari lewat jalur kanan, bukan lewat semua pintu sekaligus.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Saya mau panggil nama dia lagi, tapi di sini gema banget.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 2.7,
+              "emo": "worried",
+              "gesture": "clasp"
+            }
+          ]
+        },
+        {
+          "who": "nicol",
+          "text": "Nanti pas berhenti. Sekarang tetap di dekat gue dulu.",
+          "emo": "normal",
+          "gesture": "explain",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Udin bisa di mana aja. Yang jelas, kita belum ketemu dia.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        }
+      ],
+      "horror_audio": true,
+      "review_wide_camera": true,
+      "mood": "spooky"
     }
-   ]
-  }
- ],
- "subs_after": 0,
- "written_wita": "2026-12-09 22:30",
- "source_id": "nc06"
+  ],
+  "story_revision": "rescue-crossover-v1-nicol-2"
 }

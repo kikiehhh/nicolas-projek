@@ -45,7 +45,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: kikiehhh/bayu-projek
-          ref: 31d5e9b8a5ebed76a38dd0ee13efa5dd9415d968
+          ref: 20991980bf7bb7ff2840d53c16b974564e15e1a1
           path: _engine
           persist-credentials: false
       - name: Overlay engine without changing Nicol ledger or existing voices
