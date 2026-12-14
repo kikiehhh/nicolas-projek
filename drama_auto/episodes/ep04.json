@@ -200,7 +200,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "SEMINGGU KEMUDIAN..."
@@ -421,38 +421,23 @@
       "steps": [
         {
           "do": "react",
-          "dur": 1.6,
+          "dur": 4.6,
           "who": "nicol",
           "emo": "happy",
           "gesture": "both_out"
         },
         {
-          "do": "caption",
-          "dur": 2.6,
-          "emo": "normal",
-          "sfx": "ding",
-          "text": "KESIMPULAN OBROLAN: TABUNGAN SUDAH CUKUP"
-        },
-        {
           "do": "react",
-          "dur": 1.4,
+          "dur": 4.6,
           "who": "sarah",
           "emo": "happy",
           "gesture": "clasp"
         },
         {
           "do": "caption",
-          "dur": 2.4,
+          "dur": 2.5,
           "emo": "normal",
-          "sfx": "pop",
-          "text": "RENCANA BESOK: GANTI RANTAI REVO"
-        },
-        {
-          "do": "caption",
-          "dur": 2.8,
-          "emo": "normal",
-          "sfx": "pop",
-          "text": "SARAH DAN NICOL TETAP DI KONTRAKAN"
+          "text": "TABUNGAN CUKUP · BESOK GANTI RANTAI REVO"
         }
       ],
       "pos": {
@@ -460,7 +445,7 @@
         "nicol": 960
       },
       "music": "bgm_comedy_05",
-      "action": "Nicol dan Sarah tetap di ruang tamu. Nicol membuka kedua tangan dengan senang, lalu Sarah merapatkan kedua tangan sambil tersenyum. Kartu di layar merangkum hasil obrolan sebelumnya."
+      "action": "Di ruang tamu kontrakan A-7, Nicol membuka kedua tangan dengan lega. Setelah itu Sarah merapatkan tangan dan tersenyum. Ringkasan muncul setelah kedua gestur."
     },
     {
       "kind": "silent",
@@ -468,7 +453,7 @@
       "time": "night",
       "mood": "fun",
       "card": "SEMENTARA ITU, JAGO & KARDI MENYUSURI GANG",
-      "action": "Jago lalu Kardi keluar dari gang menuju area keberangkatan angkot dengan arah kiri ke kanan dan meninggalkan bingkai satu per satu.",
+      "action": "Di gang menuju terminal, Jago melangkah ke kanan lebih dulu. Setelah Jago lewat, Kardi menyusul ke arah kanan. Potong ke halte saat Kardi masih di tengah gang.",
       "cast": [
         "jago",
         "kardi"
@@ -477,33 +462,29 @@
       "music": "bgm_night_01",
       "steps": [
         {
-          "do": "caption",
-          "dur": 2.0,
-          "emo": "normal",
-          "sfx": "whoosh",
-          "text": "JAGO & KARDI, DEKAT TERMINAL"
-        },
-        {
           "do": "walk",
-          "dur": 3.6,
+          "dur": 5.8,
           "who": "jago",
           "emo": "normal",
           "to": "off_right"
         },
         {
           "do": "walk",
-          "dur": 3.6,
+          "dur": 4.5,
           "who": "kardi",
           "emo": "normal",
-          "to": "off_right"
+          "to": "mid"
         },
         {
-          "do": "caption",
-          "dur": 2.1,
-          "emo": "normal",
-          "text": "MEREKA MENUJU PINTU TERMINAL"
+          "do": "wait",
+          "dur": 1.6,
+          "emo": "normal"
         }
-      ]
+      ],
+      "pos": {
+        "jago": 1070,
+        "kardi": 480
+      }
     },
     {
       "kind": "silent",
@@ -517,36 +498,13 @@
       ],
       "steps": [
         {
-          "do": "walk",
-          "dur": 3.4,
-          "who": "jago",
-          "emo": "normal",
-          "sfx": "whoosh",
-          "to": "right"
-        },
-        {
-          "do": "walk",
-          "dur": 2.7,
-          "who": "kardi",
-          "emo": "normal",
-          "to": "left"
-        },
-        {
-          "do": "caption",
-          "dur": 2.2,
-          "emo": "normal",
-          "text": "JAGO & KARDI DI HALTE TERMINAL"
-        },
-        {
-          "do": "react",
-          "dur": 1.8,
-          "who": "kardi",
-          "emo": "normal",
-          "gesture": "phone_low"
+          "do": "wait",
+          "dur": 8,
+          "emo": "normal"
         }
       ],
       "music": "bgm_comedy_05",
-      "action": "Mereka tiba di area halte terminal angkot dari kiri dan berhenti di dua tempat terpisah. Ada angkot parkir di dekat halte; Kardi mengangkat ponselnya.",
+      "action": "Jago dan Kardi sudah tiba di halte terminal. Keduanya berdiri terpisah di depan halte dan angkot yang parkir. Panggilan telepon baru dimulai di adegan berikutnya.",
       "pos": {
         "jago": 1300,
         "kardi": 620
@@ -869,7 +827,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "KEESOKAN PAGINYA..."
