@@ -913,10 +913,7 @@
   "voice_missing": 0,
   "voice_low_asr": [],
   "held_reasons": [
-    "sc3 teleport: Udin suddenly appears/teleports outside in an exterior street setting at 187.4s and 202.0s, contradicting the scene brief and action direction stating 'Nicol dan Sara",
-    "sc4 action_mismatch: Action direction states Jago and Kardi walk out of the alley toward the angkot departure area from left to right and leave the frame one by one, but the frames",
-    "sc5 action_mismatch: Action/prop direction states Kardi is lifting his phone and both arrive at the terminal, but only Jago is visible in all frames and Kardi is completely missing",
-    "sc6 action_mismatch: Action/prop direction specifies: Kardi menekan ponsel di depan dada lalu menempelkannya ke telinga. Dialogue includes phone conversation ('Telepon dulu', 'Halo"
+    "sc3 teleport: Udin appears in the exterior street scene at 190.5s and 205.1s, contradicting the card and action description stating 'Sarah dan Nicol tetap di kontrakan' and the pre"
   ],
   "thumb_layout": 2
 }

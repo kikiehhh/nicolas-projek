@@ -1,26 +1,26 @@
 {
   "line_ecab33e10e16dbbf.wav": {
-    "sha": "23aa3e47631057a1",
+    "sha": "cc7af88d6d6c2445",
+    "ok": true,
+    "score": 0.82,
+    "cid": "darmi"
+  },
+  "line_8f0f909a0bea0f18.wav": {
+    "sha": "99307da64a6a3bf3",
+    "ok": true,
+    "score": 1.0,
+    "cid": "darmi"
+  },
+  "line_c641d4e52b7b65e9.wav": {
+    "sha": "5d1688ac210ba277",
     "ok": true,
     "score": 0.81,
     "cid": "darmi"
   },
-  "line_8f0f909a0bea0f18.wav": {
-    "sha": "ae18d3c6181ef58e",
-    "ok": true,
-    "score": 0.88,
-    "cid": "darmi"
-  },
-  "line_c641d4e52b7b65e9.wav": {
-    "sha": "a330dbb1308dfa5c",
+  "line_f4fb587630f5c529.wav": {
+    "sha": "5e6337a96008e877",
     "ok": true,
     "score": 0.83,
-    "cid": "darmi"
-  },
-  "line_f4fb587630f5c529.wav": {
-    "sha": "16c77e4f34f6e44c",
-    "ok": true,
-    "score": 0.78,
     "cid": "darmi"
   },
   "line_051c5906092208f5.wav": {
