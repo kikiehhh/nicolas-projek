@@ -1,6 +1,6 @@
 {
   "id": "ep04",
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "PANGGILAN DARI TERMINAL",
   "yt_title": "Ojol Garang Tapi Baik: Nicol Diakui Warga, Lalu Telepon Misterius dari Terminal Masuk",
@@ -200,7 +200,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2,
+          "dur": 2.0,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "SEMINGGU KEMUDIAN..."
@@ -424,7 +424,8 @@
           "dur": 4.6,
           "who": "nicol",
           "emo": "happy",
-          "gesture": "both_out"
+          "gesture": "both_out",
+          "sfx": "whoosh"
         },
         {
           "do": "react",
@@ -462,8 +463,15 @@
       "music": "bgm_night_01",
       "steps": [
         {
+          "do": "caption",
+          "dur": 2.4,
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "SEMENTARA ITU, JAGO & KARDI MENYUS"
+        },
+        {
           "do": "walk",
-          "dur": 5.8,
+          "dur": 5.0,
           "who": "jago",
           "emo": "normal",
           "to": "off_right"
@@ -473,12 +481,7 @@
           "dur": 4.5,
           "who": "kardi",
           "emo": "normal",
-          "to": "mid"
-        },
-        {
-          "do": "wait",
-          "dur": 1.6,
-          "emo": "normal"
+          "to": "center"
         }
       ],
       "pos": {
@@ -498,8 +501,15 @@
       ],
       "steps": [
         {
+          "do": "caption",
+          "dur": 2.4,
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "JAGO & KARDI TIBA DI HALTE TERMINA"
+        },
+        {
           "do": "wait",
-          "dur": 8,
+          "dur": 7.0,
           "emo": "normal"
         }
       ],
@@ -827,7 +837,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2,
+          "dur": 2.0,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "KEESOKAN PAGINYA..."
@@ -871,9 +881,7 @@
   "voice_missing": 0,
   "voice_low_asr": [],
   "held_reasons": [
-    "sc3 action_mismatch: Action direction specifies that Nicol opens both hands happily and Sarah puts her hands together smiling, but both characters remain static with their arms dow",
-    "sc4 action_mismatch: Action direction states Jago lalu Kardi keluar dari gang menuju area keberangkatan angkot dengan arah kiri ke kanan dan meninggalkan bingkai satu per satu, but",
-    "sc5 action_mismatch: Action direction states: Kardi mengangkat ponselnya, but Kardi is not holding or lifting any phone in any of the frames."
+    "sc4 action_mismatch: Action direction states Jago steps to the right first, followed by Kardi, but across the frames the characters appear sequentially or change positions without "
   ],
   "thumb_layout": 2
 }

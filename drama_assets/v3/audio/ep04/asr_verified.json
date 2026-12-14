@@ -108,15 +108,15 @@
     "cid": "nicol"
   },
   "line_e28a2f43d200dd6a.wav": {
-    "sha": "d628787bbb4fb749",
+    "sha": "c5489d277e69d62b",
     "ok": true,
-    "score": 0.74,
+    "score": 1.0,
     "cid": "nicol"
   },
   "line_ce5a74b0fd3382f4.wav": {
-    "sha": "943aac205f50d09b",
+    "sha": "3a23b99323647503",
     "ok": true,
-    "score": 0.76,
+    "score": 0.88,
     "cid": "nicol"
   },
   "line_b40bce1d2b00744f.wav": {
@@ -198,9 +198,9 @@
     "cid": "sarah"
   },
   "line_28ea985b471a188a.wav": {
-    "sha": "e5bf38dd492c9c75",
+    "sha": "583c5c06d41b2568",
     "ok": true,
-    "score": 0.85,
+    "score": 1.0,
     "cid": "sarah"
   },
   "line_c6a5dec85306af6c.wav": {
