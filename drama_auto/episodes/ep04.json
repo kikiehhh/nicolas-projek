@@ -1,6 +1,6 @@
 {
   "id": "ep04",
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "PANGGILAN DARI TERMINAL",
   "yt_title": "Ojol Garang Tapi Baik: Nicol Diakui Warga, Lalu Telepon Misterius dari Terminal Masuk",
@@ -200,7 +200,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2,
+          "dur": 2.0,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "SEMINGGU KEMUDIAN..."
@@ -463,6 +463,13 @@
       "music": "bgm_night_01",
       "steps": [
         {
+          "do": "caption",
+          "dur": 2.4,
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "JAGO & KARDI MENUJU HALTE"
+        },
+        {
           "do": "react",
           "dur": 0.75,
           "who": "jago",
@@ -478,7 +485,7 @@
         },
         {
           "do": "walk",
-          "dur": 3,
+          "dur": 3.0,
           "who": "jago",
           "emo": "normal",
           "to": "off_right"
@@ -521,7 +528,7 @@
         },
         {
           "do": "wait",
-          "dur": 7,
+          "dur": 7.0,
           "emo": "normal"
         }
       ],
@@ -849,7 +856,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2,
+          "dur": 2.0,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "KEESOKAN PAGINYA..."
@@ -893,7 +900,7 @@
   "voice_missing": 0,
   "voice_low_asr": [],
   "held_reasons": [
-    "sc4 action_mismatch: Action direction states Jago steps to the right first, followed by Kardi, but across the frames the characters appear sequentially or change positions without "
+    "(g) scene 5 steps: caption 'JAGO & KARDI TIBA DI HALTE TERMINA' has no on-screen action next to it"
   ],
   "thumb_layout": 2
 }
