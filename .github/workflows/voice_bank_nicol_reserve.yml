@@ -47,7 +47,7 @@ jobs:
           GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
           GEMINI_API_KEY_11: ${{ secrets.GEMINI_API_KEY_11 }}
           VOICE_RECIPIENT: 'age1wdjews0slptlw68tu99crgvkz6axey2tgjh4f8ylqpvslh736fcskfdz6j'
-          VOICE_OUTPUT: ${{ runner.temp }}/nicol-ep05-voice-shard-part1-1.age
+          VOICE_OUTPUT: ${{ runner.temp }}/nicol-ep05-voice-shard-part1-2.age
         run: |
           set -euo pipefail
           cat > "${RUNNER_TEMP}/package_episode.py" <<'PY_PACKAGE'
@@ -97,7 +97,7 @@ jobs:
                   acted["dir"] += " Berhenti dulu sebelum ngomong; nada bertanggung jawab, jelas dan santai. Lafalkan 'batalin order' tanpa terputus."
                   if tts.delivery_class(acted["dir"]) != before:
                       raise ValueError("Extra performance note changed locked delivery class")
-              chosen=set(['s0l0', 's0l1', 's0l2', 's0l3'])
+              chosen=set(['s0l4', 's0l5', 's0l6', 's0l7'])
               if len(chosen) != len([row for row in lines if row[0] in chosen]):
                   raise ValueError("Invalid exact dialogue subset")
               lines = [row for row in lines if row[0] in chosen]
@@ -160,7 +160,7 @@ jobs:
                   unique_records = {(l["who"], l["text"], l["dir"]) for _, l in lines}
                   if proof.get("voice_identity_lines") != len(unique_records):
                       raise ValueError("Production identity count inconsistent")
-                  metadata = dict(type="episode-voice-shard-v1", shard="part1-1", full_line_count=52, series=plan["series"], episode=plan["episode"],
+                  metadata = dict(type="episode-voice-shard-v1", shard="part1-2", full_line_count=52, series=plan["series"], episode=plan["episode"],
                                   script_blob=plan["script_blob"], engine_commit=engine,
                                   line_count=len(lines), production_proof=proof, takes=entries,
                                   scope="tts_and_asr_only_not_mix_or_full_video_qa")
@@ -233,7 +233,7 @@ jobs:
               with tempfile.TemporaryDirectory(prefix="episode-audio-") as name:
                   files,requests=stage(vars(a),checked,production,tts,identity,Path(name))
                   encrypt(files,a.recipient,a.output)
-              print(f"{a.series} {a.episode}: part1-1 4 dialogue rows encrypted (requests={requests}); no publication")
+              print(f"{a.series} {a.episode}: part1-2 4 dialogue rows encrypted (requests={requests}); no publication")
           
           if __name__=="__main__":
               main()
@@ -246,7 +246,7 @@ jobs:
           test -s "$VOICE_OUTPUT"
       - uses: actions/upload-artifact@v4
         with:
-          name: nicol-ep05-voice-shard-part1-1-encrypted
-          path: ${{ runner.temp }}/nicol-ep05-voice-shard-part1-1.age
+          name: nicol-ep05-voice-shard-part1-2-encrypted
+          path: ${{ runner.temp }}/nicol-ep05-voice-shard-part1-2.age
           if-no-files-found: error
           retention-days: 3
