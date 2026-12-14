@@ -42,9 +42,9 @@
     "cid": "nicol"
   },
   "line_74e985c39bfb0a4e.wav": {
-    "sha": "025172537c6b12df",
+    "sha": "e958fe99ee552218",
     "ok": true,
-    "score": 1.0,
+    "score": 0.79,
     "cid": "nicol"
   },
   "line_9406c5919f829039.wav": {
@@ -108,9 +108,9 @@
     "cid": "nicol"
   },
   "line_e28a2f43d200dd6a.wav": {
-    "sha": "1a8af503f8e01a45",
+    "sha": "d628787bbb4fb749",
     "ok": true,
-    "score": 0.84,
+    "score": 0.74,
     "cid": "nicol"
   },
   "line_ce5a74b0fd3382f4.wav": {
@@ -126,169 +126,169 @@
     "cid": "nicol"
   },
   "line_1d1b947418f52790.wav": {
-    "sha": "03b37beea757b42c",
+    "sha": "f2a2909631fc4b43",
     "ok": true,
-    "score": 0.79,
+    "score": 1.0,
     "cid": "burhan"
   },
   "line_06d65192ebf809b0.wav": {
-    "sha": "e50a006320977df6",
+    "sha": "b1791f464d51dc4b",
     "ok": true,
     "score": 1.0,
     "cid": "burhan"
   },
   "line_9c3ab6a960adbdb4.wav": {
-    "sha": "5d5e8789de19f3d7",
+    "sha": "8a5a1e287860374e",
     "ok": true,
     "score": 1.0,
     "cid": "sarah"
   },
   "line_c8f0a08f17beade7.wav": {
-    "sha": "0222ab04b81642e9",
+    "sha": "3a491fb37956df08",
     "ok": true,
     "score": 1.0,
     "cid": "sarah"
   },
   "line_4e431e31d2997536.wav": {
-    "sha": "53ecf685d0855f33",
+    "sha": "f683e4733af170cf",
     "ok": true,
-    "score": 0.82,
+    "score": 0.84,
     "cid": "sarah"
   },
   "line_cb79a4ec58fe8dbf.wav": {
-    "sha": "d439684adaafe491",
+    "sha": "fa30e02af2587581",
     "ok": true,
     "score": 1.0,
     "cid": "sarah"
   },
   "line_a378c1155444988c.wav": {
-    "sha": "1273ba934224d123",
+    "sha": "330a299741a3ba95",
+    "ok": true,
+    "score": 0.8,
+    "cid": "sarah"
+  },
+  "line_8bc283328addf0a6.wav": {
+    "sha": "28bfbd716b49dedb",
     "ok": true,
     "score": 1.0,
     "cid": "sarah"
   },
-  "line_8bc283328addf0a6.wav": {
-    "sha": "e71d82b3275d9850",
-    "ok": true,
-    "score": 0.82,
-    "cid": "sarah"
-  },
   "line_b1cf4657717a0feb.wav": {
-    "sha": "a018cd4f05b9b70a",
+    "sha": "0a7737ada33a2f59",
     "ok": true,
-    "score": 0.93,
+    "score": 0.86,
     "cid": "sarah"
   },
   "line_d715e3614176b62b.wav": {
-    "sha": "36b458c7ec231814",
+    "sha": "bca541ea34e9fa94",
     "ok": true,
     "score": 0.9,
     "cid": "sarah"
   },
   "line_d5e5a4ddcbdfae31.wav": {
-    "sha": "df7f391cb75e3171",
+    "sha": "6c8d8f6b35978b10",
     "ok": true,
     "score": 0.8,
     "cid": "sarah"
   },
   "line_f9d6987c86ba785d.wav": {
-    "sha": "27c7ce22aeab78dd",
+    "sha": "5c9f5f1690e89f5d",
     "ok": true,
     "score": 0.83,
     "cid": "sarah"
   },
   "line_28ea985b471a188a.wav": {
-    "sha": "9dd0abef6336da7d",
+    "sha": "e5bf38dd492c9c75",
     "ok": true,
     "score": 0.85,
     "cid": "sarah"
   },
   "line_c6a5dec85306af6c.wav": {
-    "sha": "d9512789856f3f6c",
+    "sha": "a9b7d19d2904d2f7",
     "ok": true,
     "score": 1.0,
     "cid": "sarah"
   },
   "line_2884775a2b56824d.wav": {
-    "sha": "ca9f31b454e5e155",
+    "sha": "09ddab13e13f59fa",
     "ok": true,
     "score": 1.0,
     "cid": "sarah"
   },
   "line_5d3254094176380c.wav": {
-    "sha": "359f378c989450fc",
+    "sha": "e3bcfe80e782ffad",
     "ok": true,
     "score": 1.0,
     "cid": "sarah"
   },
   "line_c7857f6e551128a4.wav": {
-    "sha": "33a5d3559b38c0e8",
+    "sha": "3c565f5783f4cc21",
     "ok": true,
     "score": 0.93,
     "cid": "sarah"
   },
   "line_f784caa612ed8146.wav": {
-    "sha": "963e5efe960eed08",
+    "sha": "b480e88824dbae4a",
     "ok": true,
-    "score": 1.0,
+    "score": 0.86,
     "cid": "udin"
   },
   "line_67bfcabe9ae25f16.wav": {
-    "sha": "680b8828b2bda0b4",
+    "sha": "ee316cabf4fb2e2e",
     "ok": true,
     "score": 0.92,
     "cid": "udin"
   },
   "line_3b2c88b4f7770314.wav": {
-    "sha": "a2fe55427f5b583f",
+    "sha": "29229f7efdc20aa5",
     "ok": true,
-    "score": 0.81,
+    "score": 0.93,
     "cid": "udin"
   },
   "line_8ad6b1d669e5a595.wav": {
-    "sha": "b61968f8c47b002d",
+    "sha": "4bd7d4b6cb087ecc",
     "ok": true,
     "score": 1.0,
     "cid": "udin"
   },
   "line_583b3385702d55ef.wav": {
-    "sha": "4062e343964909b6",
+    "sha": "d9bd99863da5d347",
     "ok": true,
-    "score": 0.83,
+    "score": 1.0,
     "cid": "jago"
   },
   "line_876ad899fe4929dc.wav": {
-    "sha": "0fb5514c1514c90d",
+    "sha": "07915cba61a947f2",
     "ok": true,
     "score": 0.82,
     "cid": "jago"
   },
   "line_644bb9fa81f62ab3.wav": {
-    "sha": "4d316bcaeb405ce8",
+    "sha": "3ae20ddc52db613b",
     "ok": true,
     "score": 0.85,
     "cid": "jago"
   },
   "line_e3b9c726963e0b07.wav": {
-    "sha": "6f70131b6e8996be",
+    "sha": "49a5c738716783a0",
     "ok": true,
-    "score": 0.8,
+    "score": 0.79,
     "cid": "kardi"
   },
   "line_f2a934951d854010.wav": {
-    "sha": "6a9120d586eb211a",
+    "sha": "135b9d567d76daee",
     "ok": true,
-    "score": 0.84,
+    "score": 0.89,
     "cid": "kardi"
   },
   "line_a18a3595f0d54b81.wav": {
-    "sha": "765669aaa7988295",
+    "sha": "bc5a4da9835403d7",
     "ok": true,
     "score": 0.82,
     "cid": "kardi"
   },
   "line_28ce004856d5f15c.wav": {
-    "sha": "e414d7abc13ba739",
+    "sha": "f8c52141c306ce89",
     "ok": true,
     "score": 0.83,
     "cid": "kardi"
