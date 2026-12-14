@@ -200,7 +200,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "SEMINGGU KEMUDIAN..."
@@ -453,8 +453,8 @@
       "set": "gang",
       "time": "night",
       "mood": "fun",
-      "card": "SEMENTARA ITU, JAGO & KARDI MENYUSURI GANG",
-      "action": "Di gang menuju terminal, Jago melangkah ke kanan lebih dulu. Setelah Jago lewat, Kardi menyusul ke arah kanan. Potong ke halte saat Kardi masih di tengah gang.",
+      "card": "JAGO & KARDI MENUJU HALTE",
+      "action": "Jago dan Kardi sudah sama-sama terlihat di gang. Jago menunjuk ke kanan, sementara Kardi menunggu di belakangnya. Jago berjalan keluar ke kanan; lalu Kardi berjalan ke tengah sebelum potong ke halte.",
       "cast": [
         "jago",
         "kardi"
@@ -463,25 +463,37 @@
       "music": "bgm_night_01",
       "steps": [
         {
-          "do": "caption",
-          "dur": 2.4,
+          "do": "react",
+          "dur": 0.75,
+          "who": "jago",
           "emo": "normal",
-          "sfx": "whoosh",
-          "text": "SEMENTARA ITU, JAGO & KARDI MENYUS"
+          "gesture": "point_r"
+        },
+        {
+          "do": "react",
+          "dur": 0.75,
+          "who": "kardi",
+          "emo": "normal",
+          "gesture": "idle"
         },
         {
           "do": "walk",
-          "dur": 5.0,
+          "dur": 3,
           "who": "jago",
           "emo": "normal",
           "to": "off_right"
         },
         {
           "do": "walk",
-          "dur": 4.5,
+          "dur": 3.2,
           "who": "kardi",
           "emo": "normal",
           "to": "center"
+        },
+        {
+          "do": "wait",
+          "dur": 0.6,
+          "emo": "normal"
         }
       ],
       "pos": {
@@ -509,7 +521,7 @@
         },
         {
           "do": "wait",
-          "dur": 7.0,
+          "dur": 7,
           "emo": "normal"
         }
       ],
@@ -837,7 +849,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "KEESOKAN PAGINYA..."
