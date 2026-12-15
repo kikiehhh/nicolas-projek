@@ -200,7 +200,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "SEMINGGU KEMUDIAN..."
@@ -485,7 +485,7 @@
         },
         {
           "do": "walk",
-          "dur": 3.0,
+          "dur": 3,
           "who": "jago",
           "emo": "normal",
           "to": "off_right"
@@ -513,7 +513,7 @@
       "set": "jalan_angkot",
       "time": "night",
       "mood": "fun",
-      "card": "JAGO & KARDI TIBA DI HALTE TERMINAL",
+      "card": "DI HALTE TERMINAL",
       "cast": [
         "jago",
         "kardi"
@@ -524,16 +524,37 @@
           "dur": 2.4,
           "emo": "normal",
           "sfx": "whoosh",
-          "text": "JAGO & KARDI TIBA DI HALTE TERMINA"
+          "text": "DI HALTE TERMINAL"
+        },
+        {
+          "do": "react",
+          "dur": 0.75,
+          "who": "jago",
+          "emo": "normal",
+          "gesture": "point_r"
+        },
+        {
+          "do": "react",
+          "who": "kardi",
+          "emo": "normal",
+          "gesture": "point_l",
+          "dur": 0.6
+        },
+        {
+          "do": "walk",
+          "dur": 2.8,
+          "who": "kardi",
+          "emo": "normal",
+          "to": "center"
         },
         {
           "do": "wait",
-          "dur": 7.0,
+          "dur": 2.85,
           "emo": "normal"
         }
       ],
       "music": "bgm_comedy_05",
-      "action": "Jago dan Kardi sudah tiba di halte terminal. Keduanya berdiri terpisah di depan halte dan angkot yang parkir. Panggilan telepon baru dimulai di adegan berikutnya.",
+      "action": "Jago menunjuk halte. Kardi melihat ke arah yang ditunjuk, berjalan beberapa langkah mendekat, lalu berhenti di depan angkot. Telepon baru dimulai di adegan berikutnya.",
       "pos": {
         "jago": 1300,
         "kardi": 620
@@ -856,7 +877,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "KEESOKAN PAGINYA..."
