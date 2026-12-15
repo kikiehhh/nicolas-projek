@@ -556,7 +556,8 @@
   },
   "nicol": {
    "memory": [
-    "Order pertama Udin, penumpang pertama Bu Ningsih, bintang empat."
+    "Order pertama Udin, penumpang pertama Bu Ningsih, bintang empat.",
+    "Bang Jago komandan terminal dulu; Kardi tukang tagih pasar; keduanya sudah pensiun."
    ],
    "wants": "",
    "fears": "",
@@ -660,7 +661,9 @@
   "sastro|bayu": "Mbah Sastro salah dengar tiap Bayu pamer subscriber",
   "nicol|ningsih": "penumpang pertama",
   "nicol|sumi": "sumber gosip tentang Nicol",
-  "darmi|nicol": "awalnya curiga, mulai percaya"
+  "darmi|nicol": "awalnya curiga, mulai percaya",
+  "jago|nicol": "bekas komandan terminal, kini pensiun",
+  "kardi|nicol": "bekas penagih pasar, kini pensiun"
  },
  "timeline": [
   {
@@ -770,6 +773,14 @@
   {
    "ep": "ep03",
    "event": "Warga resmi mengizinkan Nicol mangkal."
+  },
+  {
+   "ep": "ep04",
+   "event": "Warga mengakui Nicol."
+  },
+  {
+   "ep": "ep04",
+   "event": "Jago dan Kardi akan reuni."
   }
  ],
  "running_gags": [
@@ -794,7 +805,7 @@
    2,
    3
   ],
-  "last_ep": "ep03"
+  "last_ep": "ep04"
  },
  "komplek": {
   "name": "Komplek Gang Kenari",

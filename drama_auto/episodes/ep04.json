@@ -1,6 +1,6 @@
 {
   "id": "ep04",
-  "status": "voiced",
+  "status": "ready",
   "final": false,
   "title": "PANGGILAN DARI TERMINAL",
   "yt_title": "Ojol Garang Tapi Baik: Nicol Diakui Warga, Lalu Telepon Misterius dari Terminal Masuk",
@@ -200,7 +200,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2,
+          "dur": 2.0,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "SEMINGGU KEMUDIAN..."
@@ -485,7 +485,7 @@
         },
         {
           "do": "walk",
-          "dur": 3,
+          "dur": 3.0,
           "who": "jago",
           "emo": "normal",
           "to": "off_right"
@@ -535,10 +535,10 @@
         },
         {
           "do": "react",
+          "dur": 0.6,
           "who": "kardi",
           "emo": "normal",
-          "gesture": "point_l",
-          "dur": 0.6
+          "gesture": "point_l"
         },
         {
           "do": "walk",
@@ -877,7 +877,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2,
+          "dur": 2.0,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "KEESOKAN PAGINYA..."
@@ -920,8 +920,5 @@
   "source_id": "nc04",
   "voice_missing": 0,
   "voice_low_asr": [],
-  "held_reasons": [
-    "(g) scene 5 steps: caption 'JAGO & KARDI TIBA DI HALTE TERMINA' has no on-screen action next to it"
-  ],
   "thumb_layout": 2
 }

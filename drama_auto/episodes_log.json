@@ -117,6 +117,43 @@
       },
       "public_episode": 3,
       "url": "https://youtu.be/QkH-YZjXqOs"
+    },
+    {
+      "id": "ep04",
+      "title": "Ojol Garang Tapi Baik: Nicol Diakui Warga, Lalu Telepon Misterius dari Terminal Masuk",
+      "status": "ready",
+      "cast": [
+        "darmi",
+        "nicol",
+        "burhan",
+        "sarah",
+        "udin",
+        "jago",
+        "kardi"
+      ],
+      "sets": [
+        "pos_perbatasan",
+        "jalan",
+        "ruang_tamu",
+        "ruang_tamu",
+        "gang",
+        "jalan_angkot",
+        "jalan_angkot",
+        "ruang_tamu",
+        "pos_perbatasan"
+      ],
+      "summary": "Nicol diakui warga sebagai Ojol Garang tapi Baik; Bu Darmi memberi bintang lima. Sarah dan Nicol menghitung rating di rumah kecil. Malam itu Bang Jago dan Bang Kardi dari terminal menelepon: mereka datang besok untuk reuni Preman Pensiun.",
+      "cliffhanger": "Dua motor hitam masuk gerbang pagi-pagi.",
+      "facts": [
+        "Nicol dikenal warga sebagai Ojol Garang tapi Baik.",
+        "Bang Jago dan Bang Kardi, kawan lama Nicol dari terminal, datang besok."
+      ],
+      "arc": {
+        "id": "arc_nicol1",
+        "title": "Jalan Baru Nicol",
+        "total": 4,
+        "index": 4
+      }
     }
   ]
 }

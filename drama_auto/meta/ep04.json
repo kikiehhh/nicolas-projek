@@ -1,0 +1,27 @@
+{
+  "episode_id": "ep04",
+  "duration_s": 366.298,
+  "title": "Ojol Garang Tapi Baik: Nicol Diakui Warga, Lalu Telepon Misterius dari | Kisah Nicol Eps. 4",
+  "description": "Seminggu narik, Nicol dipanggil 'Ojol Garang tapi Baik'. Sarah bangga, rumah kecil terasa tenang. Lalu telepon dari nomor tak dikenal: Bang Jago dan Kardi dari terminal, kawan lama yang datang besok untuk reuni. Preman Pensiun mau masuk komplek.\n\nAda kawan lama yang tiba-tiba menelepon? Tulis di kolom komentar!\n\nKisah Nicol adalah serial kartun komedi orisinal tentang Nicol, mantan preman botak bertato yang tobat dan jadi driver ojol motor di Komplek Diamond, bersama istrinya Sarah, Udin, Om Dedi dan warga sekitar. Episode baru tiap hari jam 19:00 WITA di Pararel Story.\n\nCerita, karakter dan gambar orisinal. Suara karakter dibuat dengan AI text-to-speech (suara bawaan, bukan tiruan suara orang).\n\n#KisahNicol #OjolSangar #kartunlucu #komediindonesia #animasiindonesia",
+  "tags": [
+    "Kisah Nicol",
+    "Ojol Sangar",
+    "kartun lucu",
+    "animasi indonesia",
+    "komedi indonesia",
+    "Pararel Story",
+    "nicol",
+    "komplek diamond",
+    "ojol garang tapi baik",
+    "preman pensiun",
+    "sarah",
+    "pararel story"
+  ],
+  "playlist": "Kisah Nicol",
+  "voice_identity_policy": "bayu-nicol-voice-lock-v1",
+  "voice_contract_sha256": "9a21f0a0fcb190942d7fa390c995dbbd522ff87eca6627def096977a11954049",
+  "voice_takes_sha256": "3b45cb1b4879d3bca87fe58974954d92216c5d3cd434494cfb83bf82e16f176a",
+  "voice_identity_lines": 49,
+  "score_policy": "lorong-nada-gesek-horror-only-v3",
+  "score_media_sha256": "fc123daf3086b72002d311836af1681acc9f9e3c5b3c346e6dfcbe0312415fcc"
+}
