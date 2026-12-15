@@ -41,5 +41,18 @@
       "playlist": "PLBwkqb6wH67I"
     }
   ],
-  "_note": "Sinkron dengan YouTube Studio Pararel Story. Tanggal tanpa jam untuk rilis manual. Video Udin ep02 yang ditarik tidak dihitung."
+  "_note": "Sinkron dengan YouTube Studio Pararel Story. Tanggal tanpa jam untuk rilis manual. Video Udin ep02 yang ditarik tidak dihitung.",
+  "scheduled": [
+    {
+      "episode_id": "ep04",
+      "video_id": "wzhHNObf5rM",
+      "url": "https://youtu.be/wzhHNObf5rM",
+      "title": "Ojol Garang Tapi Baik: Nicol Diakui Warga, Lalu Telepon Misterius dari | Kisah Nicol Eps. 4",
+      "published_wita": "2026-12-15 19:00",
+      "thumbnail": "ok",
+      "playlist": "PLPKNKzYTglAs",
+      "publish_at": "2026-12-15T19:00:00+08:00",
+      "target_playlist": "PLPKNKzYTglAs"
+    }
+  ]
 }
