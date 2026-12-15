@@ -199,33 +199,55 @@
         {
           "do": "caption",
           "text": "JANGAN PISAH DI LOBI",
-          "dur": 2.7
+          "dur": 2.4
+        },
+        {
+          "do": "react",
+          "who": "suzuki",
+          "dur": 0.65,
+          "gesture": "idle",
+          "emo": "worried"
+        },
+        {
+          "do": "react",
+          "who": "iqbal",
+          "dur": 0.65,
+          "gesture": "idle",
+          "emo": "worried"
+        },
+        {
+          "do": "react",
+          "who": "nicol",
+          "dur": 0.65,
+          "gesture": "idle",
+          "emo": "worried"
         },
         {
           "do": "walk",
           "who": "suzuki",
           "to": "off_right",
-          "dur": 3.1,
+          "dur": 2.25,
           "emo": "normal"
         },
         {
           "do": "walk",
           "who": "iqbal",
           "to": "off_right",
-          "dur": 3.0,
+          "dur": 2.4,
           "emo": "normal"
         },
         {
           "do": "walk",
           "who": "nicol",
           "to": "off_right",
-          "dur": 3.0,
+          "dur": 2.5,
           "emo": "normal"
         }
       ],
       "mood": "spooky",
       "horror_audio": true,
-      "review_wide_camera": true
+      "review_wide_camera": true,
+      "action": "Bayu sudah berada di seberang meja, di luar bingkai ini. Suzuki, Iqbal dan Nicol terlihat bersama sejak awal. Suzuki berjalan keluar ke kanan lebih dulu; Iqbal menyusul, lalu Nicol. Ketiganya menuju mulut lorong yang sama."
     },
     {
       "set": "rs_lorong",
@@ -394,7 +416,8 @@
       ],
       "horror_audio": true,
       "review_wide_camera": true,
-      "mood": "spooky"
+      "mood": "spooky",
+      "action": "Potong ke mulut lorong dari arah meja daftar: Bayu sudah menunggu di sisi depan. Iqbal dan Nicol menyusul dari lobi; Suzuki berjaga tepat di sisi luar bingkai, bukan berpindah ke jalur lain."
     },
     {
       "kind": "silent",
@@ -409,7 +432,7 @@
           "do": "ghost",
           "variant": "pocong_merah",
           "at": "right",
-          "dur": 1.0,
+          "dur": 1,
           "size": 0.65,
           "reactors": []
         },
@@ -444,7 +467,7 @@
         {
           "do": "fx",
           "kind": "shake",
-          "dur": 1.0,
+          "dur": 1,
           "wait": true,
           "sfx": "thump"
         },
@@ -458,7 +481,7 @@
         {
           "do": "caption",
           "text": "SIMPANG ADA DI DEPAN",
-          "dur": 3.0
+          "dur": 3
         }
       ],
       "mood": "spooky",
@@ -679,7 +702,7 @@
           "do": "walk",
           "who": "iqbal",
           "to": "off_right",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "worried"
         },
         {

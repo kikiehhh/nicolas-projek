@@ -249,7 +249,7 @@
           "exit": false
         }
       ],
-      "action": "Di balik ranjang terdengar isak pelan, tanpa suara pancingan horror keras. Iqbal berhenti di ambang, Nicol menengok."
+      "action": "Iqbal dan Nicol mencapai sisi luar ambang bangsal anak dari lorong servis. Terdengar isak pendek dari balik ranjang; Iqbal berhenti di ambang dan Nicol menengok. Ara baru terlihat di shot berikutnya."
     },
     {
       "set": "rs_bangsal",
@@ -644,7 +644,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Satu dua, terus ada jeda. Gue nggak mau balas tiga sama rata.",
+          "text": "Satu, dua, terus ada jeda. Gue nggak mau balas tiga sama rata.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "normal",

@@ -111,7 +111,7 @@
         },
         {
           "who": "nicol",
-          "text": "Biar gue yang depan. Lo jaga lampu. Rara, pegang boneka, jangan taruh buat jadi tanda.",
+          "text": "Biar gue yang depan. Lo jaga lampu. Ara, pegang boneka, jangan taruh buat jadi tanda.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
           "emo": "normal",
@@ -131,7 +131,7 @@
         },
         {
           "who": "nicol",
-          "text": "Ibumu sudah tahu suara kamu walau bonekanya nggak kelihatan. Nanti kalau mau cerita, kita denger.",
+          "text": "Ibumu udah tahu suara kamu walau bonekanya nggak kelihatan. Nanti kalau mau cerita, kita denger.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
           "emo": "normal",
@@ -198,7 +198,7 @@
         },
         {
           "who": "nicol",
-          "text": "Iya. Yang satunya melompat. Yang ini geraknya pelan, kayak sudah tahu dia mau jaga pintu yang mana.",
+          "text": "Iya. Yang satunya melompat. Yang ini geraknya pelan, kayak udah tahu dia mau jaga pintu yang mana.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
           "emo": "normal",
@@ -338,7 +338,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Kalau ada hitungan, bilang satu dua lalu jalan. Jangan bilang sekarang pas gue baru ngebayangin.",
+          "text": "Kalau ada hitungan, bilang satu, dua, lalu jalan. Jangan bilang sekarang pas gue baru ngebayangin.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "normal",
@@ -633,7 +633,7 @@
       "lines": [
         {
           "who": "iqbal",
-          "text": "Iya, gue di sini. Bang Nicol ikut gue. Ada Rara juga. Dia yang nunjukin tanda birunya.",
+          "text": "Iya, gue di sini. Bang Nicol ikut gue. Ada Ara juga. Dia yang nunjukin tanda birunya.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "normal",
@@ -659,7 +659,7 @@
         },
         {
           "who": "ara_hantu",
-          "text": "Dia berhenti napas sebentar, habis itu bunyi lagi. Kak Nicol jangan panggil keras.",
+          "text": "Ara, nggak perlu maju lagi. Dari sini kita udah bisa lihat jalur yang kosong.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
           "emo": "normal",
@@ -718,7 +718,7 @@
           "exit": false
         }
       ],
-      "action": "Bayu dan Suzuki baru mencapai sisi barat. Ini pertama kalinya kedua pasangan bertemu lagi sejak berpisah. Tepat satu sepatu kiri Udin tampak di lantai dekat loker. Udin sendiri belum terlihat."
+      "action": "Dari sisi utara lemari tua, Iqbal dan Nicol merespons dua ketuk cepat lalu satu terlambat. Ara berada bersama mereka dekat stiker bintang. Bayu dan Suzuki baru tiba di sisi barat, di luar bingkai shot ini; lihat pasangan satunya setelah potongan. Udin belum terlihat."
     },
     {
       "kind": "silent",

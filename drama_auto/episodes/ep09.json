@@ -213,7 +213,7 @@
         },
         {
           "who": "nicol",
-          "text": "Bal, sekarang. Rara, tunggu di sisi bintang. Gue tetap kelihatan dari situ.",
+          "text": "Bal, sekarang. Ara, tunggu di sisi bintang. Gue tetap kelihatan dari situ.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
           "emo": "normal",
@@ -497,7 +497,7 @@
       "lines": [
         {
           "who": "nicol",
-          "text": "Din, injak yang rata. Kita sudah di lobi. Lampu luar kelihatan dari sana.",
+          "text": "Din, injak yang rata. Kita udah di lobi. Lampu luar kelihatan dari sini.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
           "emo": "normal",
@@ -523,7 +523,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Rara persis di belakang. Mas Suzuki, tahan pintunya dulu.",
+          "text": "Ara persis di belakang. Mas Suzuki, tahan pintunya dulu.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "normal",
@@ -577,8 +577,8 @@
       "udin_missing_left_shoe": true
     },
     {
-      "set": "rs_lobi",
-      "card": "",
+      "set": "rs_parkir",
+      "card": "DI LUAR PINTU DARURAT",
       "time": "night",
       "cast": [
         "bayu",
@@ -655,7 +655,7 @@
           "exit": false
         }
       ],
-      "action": "Dari luar ambang yang sama: Suzuki menahan pintu. Bayu sudah menunggu di sebelahnya dan menyambut Rara saat ia melewati ambang, setelah Nicol, Udin, dan Iqbal keluar. Ini titik kedua tim benar-benar bertemu kembali."
+      "action": "Reverse cut dari sisi luar pintu darurat yang sama. Suzuki menahan pintu dan Bayu menunggu bersamanya; Ara mengikuti Nicol, Udin dan Iqbal ke luar. Bayu tidak berjalan dari bangsal. Sesudah ini semua sudah di luar."
     },
     {
       "set": "rs_parkir",
