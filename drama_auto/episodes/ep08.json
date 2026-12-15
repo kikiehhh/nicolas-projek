@@ -718,7 +718,7 @@
           "exit": false
         }
       ],
-      "action": "Reverse-shot: Bayu dan Suzuki baru mencapai sisi barat. Kedua pasangan bertemu di balik lemari; satu sepatu kiri di lantai, Udin belum terlihat."
+      "action": "Bayu dan Suzuki baru mencapai sisi barat. Ini pertama kalinya kedua pasangan bertemu lagi sejak berpisah. Tepat satu sepatu kiri Udin tampak di lantai dekat loker. Udin sendiri belum terlihat."
     },
     {
       "kind": "silent",
@@ -837,7 +837,8 @@
           "exit": false
         }
       ],
-      "rescue_shoe_outside": true
+      "rescue_shoe_outside": true,
+      "action": "Tepat satu sepatu kiri Udin masih di lantai dekat loker. Sundel Bolong Merah menjaga loker. Iqbal membagi tugas: Bayu dan Suzuki ke jalur kiri menuju lobi, Nicol dan Iqbal membuka loker; semuanya bertemu kembali di luar."
     }
   ],
   "short": {

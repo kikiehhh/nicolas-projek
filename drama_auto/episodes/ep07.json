@@ -265,7 +265,7 @@
       "lines": [
         {
           "who": "ara_hantu",
-          "text": "Kak... Kakak mau main sama Ara? Kak, main yuk sama Ara.",
+          "text": "Kak, kakak mau main sama Ara? Kak, main yuk sama Ara.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
           "emo": "normal",
@@ -364,7 +364,7 @@
           "exit": false
         }
       ],
-      "action": "Rara duduk dekat ranjang, satu mata tertutup, menangis pelan sambil mendekap boneka. Nicol merendahkan badan; cahaya tetap di lantai."
+      "action": "Rara, yang menyebut dirinya Ara, duduk dekat ranjang, satu mata tertutup, menangis pelan sambil mendekap boneka. Nicol merendahkan badan; cahaya tetap di lantai."
     },
     {
       "set": "rs_lorong",
@@ -487,7 +487,7 @@
     },
     {
       "set": "rs_bangsal",
-      "card": "SEMENTARA ITU, DI AMBANG BANGSAL",
+      "card": "KEMBALI KE AMBANG BANGSAL",
       "time": "night",
       "cast": [
         "iqbal",
@@ -723,7 +723,7 @@
           "exit": false
         }
       ],
-      "action": "Sebuah pipa bergetar dua kali cepat dan sekali tertunda; bunyinya berbeda dari lompatan kain berat. Rara menunjukkan arah dengan boneka yang masih ia pegang."
+      "action": "Sebuah pipa bergetar dua kali cepat dan sekali tertunda. Bunyinya bukan lompatan Pocong Merah. Rara menunjukkan arah dengan boneka yang masih ia pegang."
     },
     {
       "set": "rs_lorong",

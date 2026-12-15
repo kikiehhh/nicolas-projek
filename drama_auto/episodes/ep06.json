@@ -657,7 +657,8 @@
       ],
       "mood": "spooky",
       "horror_audio": true,
-      "review_wide_camera": true
+      "review_wide_camera": true,
+      "action": "Bayu dan Mas Suzuki keluar ke kiri menuju tangga darurat. Hanya satu Pocong Merah mengejar; jangan gunakan potongan reaksi sebagai kemunculan kedua."
     },
     {
       "set": "rs_lorong",
@@ -691,7 +692,8 @@
       ],
       "mood": "spooky",
       "horror_audio": true,
-      "review_wide_camera": true
+      "review_wide_camera": true,
+      "action": "Potong ke sisi lain dari persimpangan yang sama. Iqbal dan Nicol keluar ke kanan menuju lorong servis, terpisah dari pasangan yang mengambil jalur kiri."
     },
     {
       "set": "rs_lorong",
@@ -843,7 +845,8 @@
       ],
       "horror_audio": true,
       "review_wide_camera": true,
-      "mood": "spooky"
+      "mood": "spooky",
+      "action": "Iqbal dan Nicol tetap bersama di lorong servis. Bayu, Mas Suzuki, dan Pocong Merah tidak terlihat di jalur ini."
     }
   ],
   "story_revision": "rescue-crossover-v1-nicol-2"
