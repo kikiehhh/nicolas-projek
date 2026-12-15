@@ -680,20 +680,31 @@
           "who": "iqbal",
           "to": "off_right",
           "dur": 3.0,
-          "emo": "normal"
+          "emo": "worried"
         },
         {
           "do": "walk",
           "who": "nicol",
           "to": "off_right",
           "dur": 3.1,
+          "emo": "worried"
+        },
+        {
+          "do": "board_card",
+          "text": "LORONG SERVIS",
+          "dur": 2.2,
           "emo": "normal"
         }
       ],
       "mood": "spooky",
       "horror_audio": true,
       "review_wide_camera": true,
-      "action": "Potong ke sisi lain dari persimpangan yang sama. Iqbal dan Nicol keluar ke kanan menuju lorong servis, terpisah dari pasangan yang mengambil jalur kiri."
+      "action": "Satu shot 2D sejajar: Iqbal dan Nicol tetap di sisi kanan simpang yang sama, berjalan ke kanan menuju pintu lorong servis. Tidak ada Pocong Merah atau tim kiri pada shot ini. Setelah keduanya melewati pintu, potong ke kartu gelap sebelum shot di dalam.",
+      "rail_camera": {
+        "follow": "iqbal",
+        "zoom": 1.2
+      },
+      "face_rest": "worried"
     },
     {
       "set": "rs_lorong",
