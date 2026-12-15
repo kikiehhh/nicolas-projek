@@ -121,7 +121,7 @@
     {
       "id": "ep04",
       "title": "Ojol Garang Tapi Baik: Nicol Diakui Warga, Lalu Telepon Misterius dari Terminal Masuk",
-      "status": "ready",
+      "status": "published",
       "cast": [
         "darmi",
         "nicol",
@@ -153,7 +153,9 @@
         "title": "Jalan Baru Nicol",
         "total": 4,
         "index": 4
-      }
+      },
+      "public_episode": 4,
+      "url": "https://youtu.be/wzhHNObf5rM"
     }
   ]
 }
