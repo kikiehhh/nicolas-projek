@@ -376,7 +376,8 @@
       "review_wide_camera": true,
       "acts": {
         "nicol": "main_hp"
-      }
+      },
+      "action": "Motor sudah parkir di tepi jalan sebelum Nicol menyentuh ponsel. Ia membatalkan pesanan sebelum menjemput siapa pun, lalu baru mendengarkan Bayu dan Iqbal."
     },
     {
       "set": "jalan",
