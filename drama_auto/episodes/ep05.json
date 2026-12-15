@@ -176,8 +176,7 @@
       "review_wide_camera": true,
       "acts": {
         "nicol": "main_hp"
-      },
-      "storm_weather": true
+      }
     },
     {
       "set": "jalan",
@@ -217,8 +216,7 @@
         "riders": {
           "pengemudi": "nicol"
         }
-      },
-      "storm_weather": true
+      }
     },
     {
       "set": "jalan",
@@ -381,8 +379,7 @@
       "review_wide_camera": true,
       "acts": {
         "nicol": "main_hp"
-      },
-      "storm_weather": true
+      }
     },
     {
       "set": "jalan",
@@ -426,8 +423,7 @@
       ],
       "mood": "fun",
       "horror_audio": false,
-      "review_wide_camera": true,
-      "storm_weather": true
+      "review_wide_camera": true
     },
     {
       "set": "rs_parkir",
@@ -577,8 +573,7 @@
       "acts": {
         "bayu": "main_hp"
       },
-      "face_rest": "worried",
-      "storm_weather": true
+      "face_rest": "worried"
     },
     {
       "set": "rumah_suzuki",
@@ -657,8 +652,7 @@
       "mood": "fun",
       "horror_audio": false,
       "review_wide_camera": true,
-      "face_rest": "worried",
-      "storm_weather": true
+      "face_rest": "worried"
     },
     {
       "set": "rs_lobi",
