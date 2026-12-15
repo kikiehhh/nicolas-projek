@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 1,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "ORDER MALAM DIALIHKAN",
   "yt_title": "Order Malam Dialihkan | Kisah Nicol Eps. 5",
@@ -189,20 +189,23 @@
       "steps": [
         {
           "do": "caption",
-          "text": "PESANAN MASUK, BERANGKAT",
-          "dur": 2.7
+          "dur": 2.7,
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "PESANAN MASUK, BERANGKAT"
         },
         {
           "do": "react",
+          "dur": 3.0,
           "who": "nicol",
-          "dur": 3,
           "emo": "normal",
           "gesture": "idle"
         },
         {
           "do": "caption",
-          "text": "JALAN DEKAT RUMAH SAKIT",
-          "dur": 3.2
+          "dur": 3.2,
+          "emo": "normal",
+          "text": "JALAN DEKAT RUMAH SAKIT"
         }
       ],
       "mood": "fun",
@@ -238,7 +241,7 @@
           "text": "Bang, tolong temenin kami balik ke rumah sakit. Udin belum keluar.",
           "emo": "worried",
           "gesture": "clasp",
-          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cepat natural, logat Jakarta, gugup tertahan",
           "sfx": "",
           "after": [
             {
@@ -271,7 +274,7 @@
           "text": "Bang, ini soal Udin. Aku takut salah ambil langkah lagi.",
           "emo": "worried",
           "gesture": "clasp",
-          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cepat natural, logat Jakarta, gugup tertahan",
           "sfx": ""
         },
         {
@@ -391,29 +394,31 @@
       "steps": [
         {
           "do": "caption",
-          "text": "MOTOR DITINGGAL TERPARKIR",
-          "dur": 2.7
+          "dur": 2.7,
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "MOTOR DITINGGAL TERPARKIR"
         },
         {
           "do": "walk",
-          "who": "bayu",
-          "to": "off_right",
           "dur": 3.1,
-          "emo": "normal"
+          "who": "bayu",
+          "emo": "normal",
+          "to": "off_right"
         },
         {
           "do": "walk",
+          "dur": 3.0,
           "who": "iqbal",
-          "to": "off_right",
-          "dur": 3.0,
-          "emo": "normal"
+          "emo": "normal",
+          "to": "off_right"
         },
         {
           "do": "walk",
-          "who": "nicol",
-          "to": "off_right",
           "dur": 3.0,
-          "emo": "normal"
+          "who": "nicol",
+          "emo": "normal",
+          "to": "off_right"
         }
       ],
       "mood": "fun",
@@ -435,7 +440,7 @@
           "text": "Aku baru ingat kata Nenek. Katanya, kalau masuk tempat angker bertiga, suka ada satu yang hilang. Aku takut kejadian lagi.",
           "emo": "worried",
           "gesture": "clasp",
-          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cermat, jelas, tegang tapi tanpa teriak",
           "sfx": ""
         },
         {
@@ -443,7 +448,7 @@
           "text": "Itu cerita Nenek kamu, Bal. Tapi aku ngerti kenapa kamu takut. Kita cari satu orang lagi buat bantu.",
           "emo": "worried",
           "gesture": "clasp",
-          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cepat natural, logat Jakarta, gugup tertahan",
           "sfx": ""
         },
         {
@@ -492,7 +497,7 @@
           "text": "Halo, Mas Suzuki. Ini Bayu. Tolong ke parkir belakang, dekat pintu darurat.",
           "emo": "worried",
           "gesture": "phone_r",
-          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cepat natural, logat Jakarta, gugup tertahan",
           "sfx": "",
           "after": [
             {
@@ -581,22 +586,24 @@
       "steps": [
         {
           "do": "walk",
-          "who": "suzuki",
-          "to": "right",
           "dur": 3.2,
-          "emo": "normal"
+          "who": "suzuki",
+          "emo": "normal",
+          "sfx": "whoosh",
+          "to": "right"
         },
         {
           "do": "react",
+          "dur": 3.0,
           "who": "suzuki",
-          "dur": 3,
           "emo": "normal",
           "gesture": "phone_r"
         },
         {
           "do": "caption",
-          "text": "BAYU MENELEPON SAAT SUZUKI SIAP",
-          "dur": 3.0
+          "dur": 3.0,
+          "emo": "normal",
+          "text": "BAYU MENELEPON SAAT SUZUKI SIAP"
         }
       ],
       "mood": "fun",
@@ -615,28 +622,31 @@
       "steps": [
         {
           "do": "fx",
-          "kind": "angkot_pass",
           "dur": 3.0,
+          "emo": "normal",
+          "sfx": "whoosh",
+          "kind": "angkot_pass",
           "wait": true
         },
         {
           "do": "walk",
-          "who": "suzuki",
-          "to": "left",
           "dur": 3.5,
-          "emo": "worried"
+          "who": "suzuki",
+          "emo": "worried",
+          "to": "left"
         },
         {
           "do": "react",
-          "who": "nicol",
           "dur": 2.3,
+          "who": "nicol",
           "emo": "worried",
           "gesture": "clasp"
         },
         {
           "do": "caption",
-          "text": "NICOL SAMBUT MAS SUZUKI",
-          "dur": 2.7
+          "dur": 2.7,
+          "emo": "normal",
+          "text": "NICOL SAMBUT MAS SUZUKI"
         }
       ],
       "mood": "fun",
@@ -656,22 +666,24 @@
       "steps": [
         {
           "do": "walk",
-          "who": "suzuki",
-          "to": "right",
           "dur": 3.1,
-          "emo": "worried"
+          "who": "suzuki",
+          "emo": "worried",
+          "sfx": "whoosh",
+          "to": "right"
         },
         {
           "do": "walk",
-          "who": "nicol",
-          "to": "left",
           "dur": 3.1,
-          "emo": "worried"
+          "who": "nicol",
+          "emo": "worried",
+          "to": "left"
         },
         {
           "do": "caption",
-          "text": "NICOL DAN SUZUKI MASUK LEBIH DULU",
-          "dur": 2.8
+          "dur": 2.8,
+          "emo": "normal",
+          "text": "NICOL DAN SUZUKI MASUK LEBIH DULU"
         }
       ],
       "mood": "fun",
@@ -691,22 +703,24 @@
       "steps": [
         {
           "do": "walk",
-          "who": "iqbal",
-          "to": "right",
           "dur": 3.1,
-          "emo": "worried"
+          "who": "iqbal",
+          "emo": "worried",
+          "sfx": "whoosh",
+          "to": "right"
         },
         {
           "do": "walk",
-          "who": "bayu",
-          "to": "left",
           "dur": 3.1,
-          "emo": "worried"
+          "who": "bayu",
+          "emo": "worried",
+          "to": "left"
         },
         {
           "do": "caption",
-          "text": "BAYU DAN IQBAL MENYUSUL",
-          "dur": 2.8
+          "dur": 2.8,
+          "emo": "normal",
+          "text": "BAYU DAN IQBAL MENYUSUL"
         }
       ],
       "mood": "fun",
@@ -778,7 +792,7 @@
           "text": "Saya baru kepikiran, Bang. Udin bisa saja dengar kita tapi takut jawab.",
           "emo": "worried",
           "gesture": "clasp",
-          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cermat, jelas, tegang tapi tanpa teriak",
           "sfx": ""
         },
         {
@@ -864,5 +878,11 @@
   ],
   "story_revision": "rescue-crossover-v1-nicol-1",
   "voice_missing": 0,
-  "voice_low_asr": []
+  "voice_low_asr": [],
+  "thumb_layout": 0,
+  "held_reasons": [
+    "sc3 vanish: Character at 158.1s completely disappears by 162.2s without walking off screen or any transition, and another character pops in.",
+    "sc3 teleport: A new character suddenly appears out of nowhere at 162.2s.",
+    "sc5 floating: Suzuki is standing and talking in front of the vehicle but his feet are completely off the ground floating in mid-air."
+  ]
 }

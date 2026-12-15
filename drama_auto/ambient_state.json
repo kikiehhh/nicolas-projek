@@ -335,6 +335,47 @@
             "semak"
           ]
         ]
+      },
+      {
+        "epid": "ep05",
+        "used": [
+          [
+            "rumput",
+            "rumput"
+          ],
+          [
+            "rumput",
+            "semak"
+          ],
+          [
+            "rumput",
+            "rumput"
+          ],
+          [
+            "tanaman_pot",
+            "monstera"
+          ],
+          [
+            "rumput",
+            "semak"
+          ],
+          [
+            "rumput",
+            "rumput"
+          ],
+          [
+            "rumput",
+            "rumput"
+          ],
+          [
+            "pohon",
+            "cemara"
+          ],
+          [
+            "kucing",
+            "oren"
+          ]
+        ]
       }
     ]
   }
