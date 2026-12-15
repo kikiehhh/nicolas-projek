@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 1,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "ORDER MALAM DIALIHKAN",
   "yt_title": "Order Malam Dialihkan | Kisah Nicol Eps. 5",
@@ -881,8 +881,6 @@
   "voice_low_asr": [],
   "thumb_layout": 0,
   "held_reasons": [
-    "sc3 vanish: Character at 158.1s completely disappears by 162.2s without walking off screen or any transition, and another character pops in.",
-    "sc3 teleport: A new character suddenly appears out of nowhere at 162.2s.",
-    "sc5 floating: Suzuki is standing and talking in front of the vehicle but his feet are completely off the ground floating in mid-air."
+    "(produser) 4 baris suara masih kayak robot/bermasalah setelah diperbaiki"
   ]
 }
