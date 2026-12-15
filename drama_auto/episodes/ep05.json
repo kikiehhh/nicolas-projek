@@ -176,7 +176,8 @@
       "review_wide_camera": true,
       "acts": {
         "nicol": "main_hp"
-      }
+      },
+      "storm_weather": true
     },
     {
       "set": "jalan",
@@ -196,7 +197,7 @@
         },
         {
           "do": "react",
-          "dur": 3.0,
+          "dur": 3,
           "who": "nicol",
           "emo": "normal",
           "gesture": "idle"
@@ -216,7 +217,8 @@
         "riders": {
           "pengemudi": "nicol"
         }
-      }
+      },
+      "storm_weather": true
     },
     {
       "set": "jalan",
@@ -379,7 +381,8 @@
       "review_wide_camera": true,
       "acts": {
         "nicol": "main_hp"
-      }
+      },
+      "storm_weather": true
     },
     {
       "set": "jalan",
@@ -408,14 +411,14 @@
         },
         {
           "do": "walk",
-          "dur": 3.0,
+          "dur": 3,
           "who": "iqbal",
           "emo": "normal",
           "to": "off_right"
         },
         {
           "do": "walk",
-          "dur": 3.0,
+          "dur": 3,
           "who": "nicol",
           "emo": "normal",
           "to": "off_right"
@@ -423,7 +426,8 @@
       ],
       "mood": "fun",
       "horror_audio": false,
-      "review_wide_camera": true
+      "review_wide_camera": true,
+      "storm_weather": true
     },
     {
       "set": "rs_parkir",
@@ -573,7 +577,8 @@
       "acts": {
         "bayu": "main_hp"
       },
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "storm_weather": true
     },
     {
       "set": "rumah_suzuki",
@@ -594,14 +599,14 @@
         },
         {
           "do": "react",
-          "dur": 3.0,
+          "dur": 3,
           "who": "suzuki",
           "emo": "normal",
           "gesture": "phone_r"
         },
         {
           "do": "caption",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "normal",
           "text": "BAYU MENELEPON SAAT SUZUKI SIAP"
         }
@@ -622,7 +627,7 @@
       "steps": [
         {
           "do": "fx",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "normal",
           "sfx": "whoosh",
           "kind": "angkot_pass",
@@ -652,7 +657,8 @@
       "mood": "fun",
       "horror_audio": false,
       "review_wide_camera": true,
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "storm_weather": true
     },
     {
       "set": "rs_lobi",
