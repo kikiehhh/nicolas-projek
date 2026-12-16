@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 1,
   "production_episode": null,
-  "status": "voiced",
+  "status": "ready",
   "final": false,
   "title": "ORDER MALAM DIALIHKAN",
   "yt_title": "Order Malam Dialihkan | Kisah Nicol Eps. 5",
@@ -879,8 +879,5 @@
   "story_revision": "rescue-crossover-v1-nicol-1",
   "voice_missing": 0,
   "voice_low_asr": [],
-  "thumb_layout": 0,
-  "held_reasons": [
-    "sc8 teleport: Iqbal suddenly pops into the scene at t=285.4s without entering from the door as specified in card 'BAYU DAN IQBAL MASUK DARI PINTU SAMA'."
-  ]
+  "thumb_layout": 0
 }

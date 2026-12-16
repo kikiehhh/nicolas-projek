@@ -781,6 +781,10 @@
   {
    "ep": "ep04",
    "event": "Jago dan Kardi akan reuni."
+  },
+  {
+   "ep": "ep05",
+   "event": "Empat orang memasuki rumah sakit; Udin belum terlihat."
   }
  ],
  "running_gags": [
@@ -805,7 +809,7 @@
    2,
    3
   ],
-  "last_ep": "ep04"
+  "last_ep": "ep05"
  },
  "komplek": {
   "name": "Komplek Gang Kenari",

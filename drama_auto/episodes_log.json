@@ -156,6 +156,37 @@
       },
       "public_episode": 4,
       "url": "https://youtu.be/wzhHNObf5rM"
+    },
+    {
+      "id": "ep05",
+      "title": "Order Malam Dialihkan | Kisah Nicol Eps. 5",
+      "status": "ready",
+      "cast": [
+        "nicol",
+        "bayu",
+        "iqbal"
+      ],
+      "sets": [
+        "pos_perbatasan",
+        "jalan",
+        "jalan",
+        "jalan",
+        "rs_parkir",
+        "rumah_suzuki",
+        "rs_parkir",
+        "rs_lobi",
+        "rs_lobi",
+        "rs_lobi"
+      ],
+      "summary": "Nicol menerima pesanan, mengendarai motor ke titik jemput dan berhenti ketika dipanggil Bayu. Ia kabari dan batalkan sebelum jemput. Setelah mendengar Udin hilang, mereka menelepon Suzuki yang sudah siap untuk jadwal jemput dan masuk bersama.",
+      "cliffhanger": "",
+      "facts": [],
+      "arc": {
+        "id": "arc_selamatkan_udin",
+        "title": "Pencarian Udin di Rumah Sakit Harapan Kota",
+        "index": 1,
+        "total": 5
+      }
     }
   ]
 }

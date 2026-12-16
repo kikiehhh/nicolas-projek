@@ -1,0 +1,30 @@
+{
+  "episode_id": "short_ep05",
+  "source_episode": "ep05",
+  "kind": "short",
+  "title": "Bang Nicol Batal Jemput? | Kisah Nicol Eps. 5 #Shorts",
+  "description": "Nicol menerima pesanan, mengendarai motor ke titik jemput dan berhenti ketika dipanggil Bayu. Ia kabari dan batalkan sebelum jemput. Setelah mendengar Udin hilang, mereka menelepon Suzuki yang sudah siap untuk jadwal jemput dan masuk bersama.\n\nEpisode lengkap: {FULL_URL}\n\nKisah Nicol: serial kartun komedi orisinal di Pararel Story. Episode baru tiap hari 19:00 WITA!\n#Shorts #KisahNicol #OjolSangar #kartunlucu",
+  "tags": [
+    "Shorts",
+    "Kisah Nicol",
+    "kartun lucu",
+    "komedi indonesia",
+    "nicol",
+    "pararel story",
+    "komedi horor"
+  ],
+  "playlist": "Kisah Nicol Shorts",
+  "window": {
+    "start": 78.0,
+    "end": 137.03,
+    "duration": 59.0,
+    "hook": "BANG NICOL BATAL JEMPUT?"
+  },
+  "voice_identity_policy": "bayu-nicol-voice-lock-v1",
+  "voice_contract_sha256": "9a21f0a0fcb190942d7fa390c995dbbd522ff87eca6627def096977a11954049",
+  "voice_takes_sha256": "e9a8de6c113b45e4758856a690f4a8916c7e4feb7df7283ac315c0ec85807013",
+  "voice_identity_lines": 52,
+  "story_revision": "rescue-crossover-v1-nicol-1",
+  "score_policy": "lorong-nada-gesek-horror-only-v3",
+  "score_media_sha256": "8061a66e2989923b3d659fa5e8f1804d5f036bbe9f81131d564ed2ddec5781d9"
+}
