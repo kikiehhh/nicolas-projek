@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 1,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "ORDER MALAM DIALIHKAN",
   "yt_title": "Order Malam Dialihkan | Kisah Nicol Eps. 5",
@@ -196,7 +196,7 @@
         },
         {
           "do": "react",
-          "dur": 3,
+          "dur": 3.0,
           "who": "nicol",
           "emo": "normal",
           "gesture": "idle"
@@ -408,14 +408,14 @@
         },
         {
           "do": "walk",
-          "dur": 3,
+          "dur": 3.0,
           "who": "iqbal",
           "emo": "normal",
           "to": "off_right"
         },
         {
           "do": "walk",
-          "dur": 3,
+          "dur": 3.0,
           "who": "nicol",
           "emo": "normal",
           "to": "off_right"
@@ -594,14 +594,14 @@
         },
         {
           "do": "react",
-          "dur": 3,
+          "dur": 3.0,
           "who": "suzuki",
           "emo": "normal",
           "gesture": "phone_r"
         },
         {
           "do": "caption",
-          "dur": 3,
+          "dur": 3.0,
           "emo": "normal",
           "text": "BAYU MENELEPON SAAT SUZUKI SIAP"
         }
@@ -622,7 +622,7 @@
       "steps": [
         {
           "do": "fx",
-          "dur": 3,
+          "dur": 3.0,
           "emo": "normal",
           "sfx": "whoosh",
           "kind": "angkot_pass",
@@ -881,6 +881,7 @@
   "voice_low_asr": [],
   "thumb_layout": 0,
   "held_reasons": [
-    "sc5 floating: Suzuki is hanging or floating in mid-air above the ground in front of the vehicle without any support or standing on the floor."
+    "sc8 teleport: Bayu and Iqbal are specified in the card to enter from the same door, but they appear already inside standing still without any walking animation showing them enterin",
+    "sc9 action_mismatch: Iqbal's dialogue states 'Bang Bayu baru lewat pintu, dia di sisi sebelah', but Bayu is not in the cast list for this scene and no Bayu character is visible in "
   ]
 }
