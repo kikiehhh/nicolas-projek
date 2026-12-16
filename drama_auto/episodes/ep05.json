@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 1,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "ORDER MALAM DIALIHKAN",
   "yt_title": "Order Malam Dialihkan | Kisah Nicol Eps. 5",
@@ -881,7 +881,6 @@
   "voice_low_asr": [],
   "thumb_layout": 0,
   "held_reasons": [
-    "sc4 action_mismatch: Bayu says 'Halo, Mas Suzuki. Ini Bayu. Tolong ke parkir belakang...' while holding a phone, but the contact sheet does not show Bayu making or holding a phone ",
-    "sc8 teleport: Iqbal appears instantly at the counter without walking in from the door as stated in the card (BAYU DAN IQBAL MASUK DARI PINTU SAMA)."
+    "sc5 floating: Suzuki is hanging or floating in mid-air above the ground in front of the vehicle without any support or standing on the floor."
   ]
 }
