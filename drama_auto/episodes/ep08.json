@@ -658,9 +658,9 @@
           "exit": false
         },
         {
-          "who": "ara_hantu",
-          "text": "Ara, nggak perlu maju lagi. Dari sini kita udah bisa lihat jalur yang kosong.",
-          "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
+          "who": "nicol",
+          "text": "Ara, di situ aja, ya. Biar aku yang intip.",
+          "dir": "Nicol pelan dan menenangkan Ara, logat tetap, ajakan pendek sampai kata terakhir.",
           "gesture": "clasp",
           "emo": "normal",
           "sfx": "",

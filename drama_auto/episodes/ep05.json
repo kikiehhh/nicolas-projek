@@ -196,7 +196,7 @@
         },
         {
           "do": "react",
-          "dur": 3.0,
+          "dur": 3,
           "who": "nicol",
           "emo": "normal",
           "gesture": "idle"
@@ -327,7 +327,7 @@
         },
         {
           "who": "bayu",
-          "text": "Kami berhasil keluar. Udin masih di belakang kami sebelum tikungan terakhir.",
+          "text": "Akhirnya kami sampai parkiran belakang, Bang. Sempat lega. Pas gue nengok, Udin udah nggak ada. Terakhir gue lihat dia sebelum belokan.",
           "emo": "worried",
           "gesture": "clasp",
           "dir": "cepat natural, logat Jakarta, gugup tertahan",
@@ -335,7 +335,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Begitu di luar tinggal dua orang. Kami panggil, tapi dia enggak jawab.",
+          "text": "Aku udah panggil berkali-kali, Bang. Nggak ada jawaban.",
           "emo": "worried",
           "gesture": "clasp",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
@@ -408,14 +408,14 @@
         },
         {
           "do": "walk",
-          "dur": 3.0,
+          "dur": 3,
           "who": "iqbal",
           "emo": "normal",
           "to": "off_right"
         },
         {
           "do": "walk",
-          "dur": 3.0,
+          "dur": 3,
           "who": "nicol",
           "emo": "normal",
           "to": "off_right"
@@ -594,14 +594,14 @@
         },
         {
           "do": "react",
-          "dur": 3.0,
+          "dur": 3,
           "who": "suzuki",
           "emo": "normal",
           "gesture": "phone_r"
         },
         {
           "do": "caption",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "normal",
           "text": "BAYU MENELEPON SAAT SUZUKI SIAP"
         }
@@ -622,7 +622,7 @@
       "steps": [
         {
           "do": "fx",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "normal",
           "sfx": "whoosh",
           "kind": "angkot_pass",
