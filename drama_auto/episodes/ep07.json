@@ -44,8 +44,8 @@
       "lines": [
         {
           "who": "iqbal",
-          "text": "Bang, tadi Mas Suzuki larinya ke kiri. Bayu ikut dia. Kita beneran kepisah.",
-          "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
+          "text": "Bang, Mas Suzuki sama Bayu belok kiri. Kita kepisah.",
+          "dir": "Iqbal cemas dan pelan, napas sebelum bicara; jangan tarik vokal akhir. Logat biasanya, bukan teriak.",
           "gesture": "think_r",
           "emo": "normal",
           "sfx": "",
@@ -61,7 +61,7 @@
         {
           "who": "nicol",
           "text": "Iya. Lo sama gue dulu. Kalau kita buka pintu lagi sekarang, yang masuk belum tentu Bayu.",
-          "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
+          "dir": "Nicol serius, berat agak serak seperti biasa. Jawab pendek, jeda setelah 'dulu', turunkan nada tanpa menelan 'Bayu'.",
           "gesture": "explain",
           "emo": "normal",
           "sfx": "",
@@ -164,8 +164,8 @@
       "lines": [
         {
           "who": "iqbal",
-          "text": "Dengar nggak? Yang ini kayak anak kecil. Pendek-pendek, ada napasnya.",
-          "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
+          "text": "Bang, denger? Kayak ada anak nangis.",
+          "dir": "Iqbal fokus mendengar; pertanyaan pelan, lalu jeda alami. Jangan mengubah aksen atau memotong 'nangis'.",
           "gesture": "think_r",
           "emo": "normal",
           "sfx": "",
@@ -266,7 +266,7 @@
         {
           "who": "ara_hantu",
           "text": "Kak, kakak mau main sama Ara? Kak, main yuk sama Ara.",
-          "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
+          "dir": "Ara hampir habis nangis, polos dan mengajak; ambil napas sebelum 'Kak'. Ucapkan 'Ara' utuh tanpa menangis di tengah kata.",
           "gesture": "clasp",
           "emo": "normal",
           "sfx": "",
@@ -276,7 +276,7 @@
         {
           "who": "nicol",
           "text": "Kamu kenapa sendiri di sini, Dek?",
-          "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
+          "dir": "Nicol lembut dan rendah ke anak kecil. Gunakan 'kamu' dengan wajar; nada bertanya tipis dan ucapkan 'Dek' jelas.",
           "gesture": "explain",
           "emo": "normal",
           "sfx": "",
@@ -395,8 +395,8 @@
         },
         {
           "who": "nicol",
-          "text": "Kamu bisa tunjuk dari sini aja. Gue nggak akan suruh Dek Ara deketin dia.",
-          "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
+          "text": "Kamu tunjuk dari sini aja. Aku nggak bakal nyuruh kamu deketin dia.",
+          "dir": "Nicol menenangkan Ara, bukan gaya ngobrol sesama teman. Logat tetap, ucapkan kata akhir pelan tapi jelas.",
           "gesture": "explain",
           "emo": "normal",
           "sfx": "",
@@ -515,7 +515,7 @@
         {
           "who": "iqbal",
           "text": "Nggak usah. Gue dulu kalau takut megang penghapus sampai penghapusnya anget.",
-          "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
+          "dir": "Iqbal mencoba melucu supaya Ara tenang. Datar, ringan, selesai di 'anget'; beri jeda, jangan tertawa duluan.",
           "gesture": "think_r",
           "emo": "normal",
           "sfx": "",
@@ -635,7 +635,7 @@
         {
           "who": "nicol",
           "text": "Jangan jawab dulu. Kita pastiin mana suara benda dan mana orang.",
-          "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
+          "dir": "Nicol serius, pendek dan yakin. Turunkan volume, bukan ubah aksen; kata 'orang' tetap terbaca.",
           "gesture": "explain",
           "emo": "normal",
           "sfx": "",
