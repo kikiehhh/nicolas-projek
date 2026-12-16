@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 1,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "ORDER MALAM DIALIHKAN",
   "yt_title": "Order Malam Dialihkan | Kisah Nicol Eps. 5",
@@ -881,8 +881,8 @@
   "voice_low_asr": [],
   "thumb_layout": 0,
   "held_reasons": [
-    "sc3 teleport: Iqbal appears out of nowhere at 158.1s without walking in from offscreen or being established in the previous frame at 154.1s.",
-    "sc3 teleport: Nicol teleports in to replace Iqbal at 162.2s instantly without a walk-in or proper transition.",
-    "sc5 floating: Character Suzuki is floating in the air without standing on the ground or vehicle."
+    "sc3 teleport: Nicol appears from nowhere (pops in) at t=158.5s without walking into frame from the edge.",
+    "sc3 teleport: Iqbal suddenly pops in at t=162.6s while Nicol has vanished, instead of continuous walking or transition.",
+    "sc5 floating: Character Suzuki is floating in the air next to the vehicle without touching the ground or any standing surface."
   ]
 }
