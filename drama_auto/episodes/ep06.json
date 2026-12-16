@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 2,
   "production_episode": null,
-  "status": "script",
+  "status": "voiced",
   "final": false,
   "title": "SIMPANG LORONG SERVIS",
   "yt_title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
@@ -60,7 +60,7 @@
         {
           "who": "nicol",
           "text": "Gue juga belum. Tapi jangan anggap dia udah jauh cuma karena enggak jawab.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": "",
@@ -77,7 +77,7 @@
         {
           "who": "iqbal",
           "text": "Tadi Bang Bayu di sisi seberang meja. Saya masih lihat dia dari sini.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
           "sfx": ""
@@ -85,7 +85,7 @@
         {
           "who": "nicol",
           "text": "Mas Suzuki tetap dekat, ya. Kita baru masuk, jangan pecah ke ruangan lain.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
@@ -109,7 +109,7 @@
         {
           "who": "iqbal",
           "text": "Ada satu koridor dari lobi. Di situ kita bisa panggil lagi.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
           "sfx": "",
@@ -126,7 +126,7 @@
         {
           "who": "nicol",
           "text": "Gue yang panggil. Lo perhatiin dari arah mana ada jawaban.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
@@ -142,7 +142,7 @@
         {
           "who": "nicol",
           "text": "Betul. Orang hidup biasanya enggak jawab pakai dua benturan yang sama.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
@@ -150,7 +150,7 @@
         {
           "who": "iqbal",
           "text": "Saya kasih tahu Bang Bayu dari sini supaya dia ikut ke lorong.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
           "sfx": "",
@@ -167,7 +167,7 @@
         {
           "who": "nicol",
           "text": "Kita pindah setelah semua siap. Gue enggak mau ada yang kehilangan arah lagi.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
@@ -175,7 +175,7 @@
         {
           "who": "nicol",
           "text": "Ternyata nyari teman lebih ribet daripada cari nomor rumah di gang gelap.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "shrug",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
@@ -183,7 +183,8 @@
       ],
       "horror_audio": true,
       "review_wide_camera": true,
-      "mood": "spooky"
+      "mood": "spooky",
+      "face_rest": "worried"
     },
     {
       "set": "rs_lobi",
@@ -227,27 +228,28 @@
           "who": "suzuki",
           "to": "off_right",
           "dur": 2.25,
-          "emo": "normal"
+          "emo": "worried"
         },
         {
           "do": "walk",
           "who": "iqbal",
           "to": "off_right",
           "dur": 2.4,
-          "emo": "normal"
+          "emo": "worried"
         },
         {
           "do": "walk",
           "who": "nicol",
           "to": "off_right",
           "dur": 2.5,
-          "emo": "normal"
+          "emo": "worried"
         }
       ],
       "mood": "spooky",
       "horror_audio": true,
       "review_wide_camera": true,
-      "action": "Bayu sudah berada di seberang meja, di luar bingkai ini. Suzuki, Iqbal dan Nicol terlihat bersama sejak awal. Suzuki berjalan keluar ke kanan lebih dulu; Iqbal menyusul, lalu Nicol. Ketiganya menuju mulut lorong yang sama."
+      "action": "Bayu sudah berada di seberang meja, di luar bingkai ini. Suzuki, Iqbal dan Nicol terlihat bersama sejak awal. Suzuki berjalan keluar ke kanan lebih dulu; Iqbal menyusul, lalu Nicol. Ketiganya menuju mulut lorong yang sama.",
+      "face_rest": "worried"
     },
     {
       "set": "rs_lorong",
@@ -270,7 +272,7 @@
         {
           "who": "nicol",
           "text": "Enggak apa. Lo tandai jalurnya. Jangan balik dari jalur yang belum kita kenal.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": "",
@@ -287,7 +289,7 @@
         {
           "who": "iqbal",
           "text": "Saya dengar berat dari belakang kita. Bukan dari arah yang lagi kita lihat.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
           "sfx": ""
@@ -295,7 +297,7 @@
         {
           "who": "nicol",
           "text": "Enggak usah nengok semua. Gue perhatiin belakang, lo tandai arah di depan.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
@@ -311,7 +313,7 @@
         {
           "who": "nicol",
           "text": "Bagus. Sebelum maju lagi, kita tunggu bunyinya berhenti.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": "",
@@ -367,7 +369,7 @@
         {
           "who": "nicol",
           "text": "Gue lihat geraknya. Cari jalan keluar yang enggak bikin kita balik ke dia.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
@@ -392,7 +394,7 @@
         {
           "who": "nicol",
           "text": "Kalau kita pindah, sebut nama teman yang lo bawa. Jangan putus tanpa kabar.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
@@ -408,7 +410,7 @@
         {
           "who": "nicol",
           "text": "Dekat aja. Satu tikungan lagi kita bisa tentukan arahnya.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
@@ -417,7 +419,8 @@
       "horror_audio": true,
       "review_wide_camera": true,
       "mood": "spooky",
-      "action": "Potong ke mulut lorong dari arah meja daftar: Bayu sudah menunggu di sisi depan. Iqbal dan Nicol menyusul dari lobi; Suzuki berjaga tepat di sisi luar bingkai, bukan berpindah ke jalur lain."
+      "action": "Potong ke mulut lorong dari arah meja daftar: Bayu sudah menunggu di sisi depan. Iqbal dan Nicol menyusul dari lobi; Suzuki berjaga tepat di sisi luar bingkai, bukan berpindah ke jalur lain.",
+      "face_rest": "worried"
     },
     {
       "kind": "silent",
@@ -444,7 +447,8 @@
           "do": "wait",
           "dur": 1.8
         }
-      ]
+      ],
+      "face_rest": "scared"
     },
     {
       "set": "rs_lorong",
@@ -486,7 +490,8 @@
       ],
       "mood": "spooky",
       "horror_audio": true,
-      "review_wide_camera": true
+      "review_wide_camera": true,
+      "face_rest": "worried"
     },
     {
       "set": "rs_lorong",
@@ -648,7 +653,8 @@
       ],
       "horror_audio": true,
       "review_wide_camera": true,
-      "mood": "spooky"
+      "mood": "spooky",
+      "face_rest": "scared"
     },
     {
       "set": "rs_lorong",
@@ -681,7 +687,8 @@
       "mood": "spooky",
       "horror_audio": true,
       "review_wide_camera": true,
-      "action": "Bayu dan Mas Suzuki keluar ke kiri menuju tangga darurat. Hanya satu Pocong Merah mengejar; jangan gunakan potongan reaksi sebagai kemunculan kedua."
+      "action": "Bayu dan Mas Suzuki keluar ke kiri menuju tangga darurat. Hanya satu Pocong Merah mengejar; jangan gunakan potongan reaksi sebagai kemunculan kedua.",
+      "face_rest": "worried"
     },
     {
       "set": "rs_lorong",
@@ -749,7 +756,7 @@
         {
           "who": "nicol",
           "text": "Gue denger mereka ambil kiri tadi. Kita jangan putar balik ke simpang.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": "",
@@ -774,7 +781,7 @@
         {
           "who": "nicol",
           "text": "Jangan sampai kita ikut kepisah, Bal. Tetap saling lihat.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
@@ -782,7 +789,7 @@
         {
           "who": "iqbal",
           "text": "Ada tanda lorong servis. Itu arah yang kita pilih tadi.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
           "sfx": "",
@@ -797,7 +804,7 @@
         {
           "who": "nicol",
           "text": "Baik. Hafalin tanda itu, terus cari pintu yang bisa kita kenali.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": "",
@@ -822,7 +829,7 @@
         {
           "who": "nicol",
           "text": "Jangan nebak. Kalau terdengar dekat lagi, kita jaga jarak dari simpang.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
@@ -830,7 +837,7 @@
         {
           "who": "iqbal",
           "text": "Bang, kita masih nyari Udin, kan? Bukan sekadar cari jalan keluar.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
           "sfx": ""
@@ -838,7 +845,7 @@
         {
           "who": "nicol",
           "text": "Masih. Kita cuma cari lewat jalur kanan, bukan lewat semua pintu sekaligus.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
@@ -863,7 +870,7 @@
         {
           "who": "nicol",
           "text": "Nanti pas berhenti. Sekarang tetap di dekat gue dulu.",
-          "emo": "normal",
+          "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
@@ -880,8 +887,11 @@
       "horror_audio": true,
       "review_wide_camera": true,
       "mood": "spooky",
-      "action": "Iqbal dan Nicol tetap bersama di lorong servis. Bayu, Mas Suzuki, dan Pocong Merah tidak terlihat di jalur ini."
+      "action": "Iqbal dan Nicol tetap bersama di lorong servis. Bayu, Mas Suzuki, dan Pocong Merah tidak terlihat di jalur ini.",
+      "face_rest": "worried"
     }
   ],
-  "story_revision": "rescue-crossover-v1-nicol-2"
+  "story_revision": "rescue-crossover-v1-nicol-2",
+  "voice_missing": 0,
+  "voice_low_asr": []
 }

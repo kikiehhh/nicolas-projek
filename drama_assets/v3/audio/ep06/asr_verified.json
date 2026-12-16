@@ -1,0 +1,314 @@
+{
+  "line_8d79ca81726564ad.wav": {
+    "sha": "bdd388e91527163b",
+    "ok": true,
+    "score": 0.82,
+    "cid": "iqbal"
+  },
+  "line_1f2c10c8fd3d6216.wav": {
+    "sha": "ab9609b985752562",
+    "ok": true,
+    "score": 0.85,
+    "cid": "iqbal"
+  },
+  "line_0c9eb3f16d205823.wav": {
+    "sha": "549918451097552d",
+    "ok": true,
+    "score": 0.89,
+    "cid": "iqbal"
+  },
+  "line_9d5d4a950a5fdc50.wav": {
+    "sha": "6b881edeecca6b21",
+    "ok": true,
+    "score": 0.83,
+    "cid": "iqbal"
+  },
+  "line_b282df8a29802f65.wav": {
+    "sha": "5ecf4e4f450f1834",
+    "ok": true,
+    "score": 1.0,
+    "cid": "iqbal"
+  },
+  "line_d0b2e0c189dee592.wav": {
+    "sha": "d730fcf90f7a153f",
+    "ok": true,
+    "score": 0.84,
+    "cid": "iqbal"
+  },
+  "line_8345d3f6c4ba5322.wav": {
+    "sha": "9db48f94b3355360",
+    "ok": true,
+    "score": 1.0,
+    "cid": "iqbal"
+  },
+  "line_12050225e89c52cf.wav": {
+    "sha": "4ab124fe1f5aa7e9",
+    "ok": true,
+    "score": 1.0,
+    "cid": "iqbal"
+  },
+  "line_774457cd3761000d.wav": {
+    "sha": "9cf97e37be00a456",
+    "ok": true,
+    "score": 0.8,
+    "cid": "iqbal"
+  },
+  "line_cc2b2940ff789b35.wav": {
+    "sha": "c418f598af272fa2",
+    "ok": true,
+    "score": 0.82,
+    "cid": "iqbal"
+  },
+  "line_48795b585ebcbb80.wav": {
+    "sha": "bfdd6e65563dd421",
+    "ok": true,
+    "score": 0.76,
+    "cid": "iqbal"
+  },
+  "line_2470d50c5ee5799e.wav": {
+    "sha": "b9cce168f06dc041",
+    "ok": true,
+    "score": 0.81,
+    "cid": "iqbal"
+  },
+  "line_402097fcf9357068.wav": {
+    "sha": "2622b20ef2cb67ec",
+    "ok": true,
+    "score": 0.9,
+    "cid": "iqbal"
+  },
+  "line_d9a85177539d7748.wav": {
+    "sha": "6ad743304222b0ea",
+    "ok": true,
+    "score": 0.89,
+    "cid": "iqbal"
+  },
+  "line_e28f4e561d138049.wav": {
+    "sha": "b8e588fb043bf9dc",
+    "ok": true,
+    "score": 0.9,
+    "cid": "iqbal"
+  },
+  "line_4fa81c9482b2b84d.wav": {
+    "sha": "75ff772ea1a28ab2",
+    "ok": true,
+    "score": 0.9,
+    "cid": "iqbal"
+  },
+  "line_b7a7d861cd4d27fa.wav": {
+    "sha": "52757d766b4872e5",
+    "ok": true,
+    "score": 0.9,
+    "cid": "iqbal"
+  },
+  "line_af8fc4ccbb331679.wav": {
+    "sha": "cf71df5c7c66257f",
+    "ok": true,
+    "score": 0.83,
+    "cid": "iqbal"
+  },
+  "line_ceaeea4c5be5d309.wav": {
+    "sha": "a2f5043bfad4cc27",
+    "ok": true,
+    "score": 0.91,
+    "cid": "iqbal"
+  },
+  "line_b02c6086f0243f33.wav": {
+    "sha": "3436f44a26de40fd",
+    "ok": true,
+    "score": 0.92,
+    "cid": "nicol"
+  },
+  "line_504d4ab4e38291b4.wav": {
+    "sha": "5a418e9d15f1df88",
+    "ok": true,
+    "score": 0.88,
+    "cid": "nicol"
+  },
+  "line_55ba41967e64b4dc.wav": {
+    "sha": "53a6ad4d6546c3c9",
+    "ok": true,
+    "score": 0.91,
+    "cid": "nicol"
+  },
+  "line_8f84cbb9ce008d3f.wav": {
+    "sha": "9bb82de3e229c8e8",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_b0d778e927826ee5.wav": {
+    "sha": "edeb62df3ddb9b5b",
+    "ok": true,
+    "score": 0.91,
+    "cid": "nicol"
+  },
+  "line_9286cf0586de83dc.wav": {
+    "sha": "313da104e5dfd2e1",
+    "ok": true,
+    "score": 0.92,
+    "cid": "nicol"
+  },
+  "line_d807e76d24d05675.wav": {
+    "sha": "01db824beda0bb6d",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_7887f07fa85dd42b.wav": {
+    "sha": "d3a086f91b5f2df5",
+    "ok": true,
+    "score": 0.81,
+    "cid": "nicol"
+  },
+  "line_54eef472965dcba3.wav": {
+    "sha": "8a43e756dee96bf1",
+    "ok": true,
+    "score": 0.84,
+    "cid": "nicol"
+  },
+  "line_daf5d68a58c7f95a.wav": {
+    "sha": "2ef0338032b4d745",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_8a544887fd169cab.wav": {
+    "sha": "e15dacadf6ffc3d6",
+    "ok": true,
+    "score": 0.85,
+    "cid": "nicol"
+  },
+  "line_08e04209b78c4da1.wav": {
+    "sha": "3346bf6cef8d3f95",
+    "ok": true,
+    "score": 0.92,
+    "cid": "nicol"
+  },
+  "line_f1481d56f2f74517.wav": {
+    "sha": "e10667e258d77cc1",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_0e4294851ba44acd.wav": {
+    "sha": "dea999f6df40f55c",
+    "ok": true,
+    "score": 0.83,
+    "cid": "nicol"
+  },
+  "line_260bdfe1ef5b1720.wav": {
+    "sha": "ed98b8c22101c078",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_4e4f2055a2079a16.wav": {
+    "sha": "58bb9adbff23e5de",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_cf4f5c841c677378.wav": {
+    "sha": "9aa3b562ac8f72cd",
+    "ok": true,
+    "score": 0.85,
+    "cid": "nicol"
+  },
+  "line_8c202b3e169242c2.wav": {
+    "sha": "9b94fa058a09c408",
+    "ok": true,
+    "score": 0.82,
+    "cid": "nicol"
+  },
+  "line_95dd844eb1603282.wav": {
+    "sha": "9b691f5304c324e9",
+    "ok": true,
+    "score": 0.89,
+    "cid": "nicol"
+  },
+  "line_9b0c9a89a70bf72b.wav": {
+    "sha": "e60144e140937339",
+    "ok": true,
+    "score": 0.87,
+    "cid": "nicol"
+  },
+  "line_ea65b855c9553dd5.wav": {
+    "sha": "7bb796765c0ffb5a",
+    "ok": true,
+    "score": 0.82,
+    "cid": "nicol"
+  },
+  "line_eaba237e52f84257.wav": {
+    "sha": "e474e18f9c804e2b",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_65018ee1203f978f.wav": {
+    "sha": "158a4d11ed0fdb00",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_243c54bbbe1e447d.wav": {
+    "sha": "554bf4b97a592c6a",
+    "ok": true,
+    "score": 0.92,
+    "cid": "nicol"
+  },
+  "line_4669114bfdf68c9f.wav": {
+    "sha": "2d114df4942d5558",
+    "ok": true,
+    "score": 0.89,
+    "cid": "nicol"
+  },
+  "line_1bb1e7a066529d4e.wav": {
+    "sha": "c5657d4f2351a357",
+    "ok": true,
+    "score": 0.86,
+    "cid": "nicol"
+  },
+  "line_fbe7f7f3acf399e1.wav": {
+    "sha": "36514d128bd30e26",
+    "ok": true,
+    "score": 0.77,
+    "cid": "bayu"
+  },
+  "line_63e5124c6c7beebf.wav": {
+    "sha": "8c60d239973bacab",
+    "ok": true,
+    "score": 0.79,
+    "cid": "bayu"
+  },
+  "line_1e13d4a6f4375aa5.wav": {
+    "sha": "f643433b047555c7",
+    "ok": true,
+    "score": 1.0,
+    "cid": "bayu"
+  },
+  "line_a1d9132d0ac8df40.wav": {
+    "sha": "c886e9b3e3a894fd",
+    "ok": true,
+    "score": 0.83,
+    "cid": "bayu"
+  },
+  "line_1a4797d58eb4c386.wav": {
+    "sha": "10eba39c3768a294",
+    "ok": true,
+    "score": 0.79,
+    "cid": "bayu"
+  },
+  "line_123bf0878a1c3a06.wav": {
+    "sha": "5a171e3cbde03919",
+    "ok": true,
+    "score": 0.7,
+    "cid": "bayu"
+  },
+  "line_1fbf75f5d820d778.wav": {
+    "sha": "f350748ce92176a2",
+    "ok": true,
+    "score": 0.77,
+    "cid": "bayu"
+  }
+}
