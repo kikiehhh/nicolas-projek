@@ -881,9 +881,7 @@
   "voice_low_asr": [],
   "thumb_layout": 0,
   "held_reasons": [
-    "sc3 teleport: Characters appear and disappear abruptly between frames without walking on or off screen properly.",
-    "sc5 floating: Character Suzuki is floating in the air above the ground next to the vehicle without any support.",
-    "sc5 floating: Character Suzuki is still floating in the air above the ground in the final frame.",
-    "sc8 teleport: Iqbal appears instantly at 284.0s without walking in from the door as stated in the card ('BAYU DAN IQBAL MASUK DARI PINTU SAMA')."
+    "sc4 action_mismatch: Bayu says 'Halo, Mas Suzuki. Ini Bayu. Tolong ke parkir belakang...' while holding a phone, but the contact sheet does not show Bayu making or holding a phone ",
+    "sc8 teleport: Iqbal appears instantly at the counter without walking in from the door as stated in the card (BAYU DAN IQBAL MASUK DARI PINTU SAMA)."
   ]
 }
