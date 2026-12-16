@@ -310,5 +310,23 @@
     "ok": true,
     "score": 0.9,
     "cid": "iqbal"
+  },
+  "line_33daf0d7342abb9b.wav": {
+    "sha": "5284cf74cdd4cfec",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_70ba63e88f8a6928.wav": {
+    "sha": "b613b81022828649",
+    "ok": true,
+    "score": 0.95,
+    "cid": "bayu"
+  },
+  "line_ec994cd4ee74fbd7.wav": {
+    "sha": "09c50cbb6bc54595",
+    "ok": true,
+    "score": 0.89,
+    "cid": "iqbal"
   }
 }
