@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 1,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "ORDER MALAM DIALIHKAN",
   "yt_title": "Order Malam Dialihkan | Kisah Nicol Eps. 5",
@@ -881,7 +881,6 @@
   "voice_low_asr": [],
   "thumb_layout": 0,
   "held_reasons": [
-    "sc8 teleport: Bayu and Iqbal are specified in the card to enter from the same door, but they appear already inside standing still without any walking animation showing them enterin",
-    "sc9 action_mismatch: Iqbal's dialogue states 'Bang Bayu baru lewat pintu, dia di sisi sebelah', but Bayu is not in the cast list for this scene and no Bayu character is visible in "
+    "sc8 teleport: Iqbal suddenly pops into the scene at t=285.4s without entering from the door as specified in card 'BAYU DAN IQBAL MASUK DARI PINTU SAMA'."
   ]
 }
