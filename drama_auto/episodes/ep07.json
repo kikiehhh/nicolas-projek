@@ -80,7 +80,7 @@
         },
         {
           "who": "nicol",
-          "text": "Baik. Posisinya sebaris sama gue aja. Kalau kita mundur, gue dulu yang pegang pintu.",
+          "text": "Di samping gue aja, Bal. Kalau harus mundur, gue yang buka pintu.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
           "emo": "normal",
@@ -90,7 +90,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Ini yang nenekku maksud, Bang. Awalnya empat, sekarang semua kepotong jadi dua.",
+          "text": "Padahal tadi kita berempat, Bang. Kok rasanya gue malah makin takut?",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "normal",
@@ -714,7 +714,7 @@
         },
         {
           "who": "nicol",
-          "text": "Maka kita jalan sampai sisi lemari. Begitu Ara bilang stop, semua stop.",
+          "text": "Kita sampai lemari aja. Begitu Ara bilang stop, kita berhenti.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
           "emo": "normal",
