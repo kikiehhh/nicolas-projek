@@ -35,7 +35,7 @@
   "short": {
     "scene": 5,
     "from_line": 0,
-    "to_line": 4,
+    "to_line": 5,
     "hook": "JALAN MANA YANG AMAN?"
   },
   "scenes": [
@@ -499,28 +499,11 @@
       ],
       "lines": [
         {
-          "who": "nicol",
-          "text": "Dia nutup jalur balik. Bal, lo masih bisa lihat tanda di depan?",
-          "emo": "worried",
-          "gesture": "clasp",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
-          "sfx": "",
-          "after": [
-            {
-              "do": "fx",
-              "kind": "chase",
-              "dur": 1.7,
-              "wait": true,
-              "sfx": "run_steps"
-            }
-          ]
-        },
-        {
           "who": "iqbal",
-          "text": "Pakai jalur depan, Bang. Yang berat itu masih di belakang rombongan.",
+          "text": "Bang. Denger?",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "dir": "Logat Iqbal seperti biasa dari kata pertama sampai terakhir. Gugup tertahan, jelas; beri jeda antarucapan, jangan putus kata.",
           "sfx": "",
           "after": [
             {
@@ -530,30 +513,52 @@
               "emo": "worried",
               "gesture": "clasp"
             }
+          ],
+          "before": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "dur": 3,
+              "emo": "scared",
+              "gesture": "clasp",
+              "wait": true
+            }
           ]
         },
         {
           "who": "bayu",
-          "text": "Mas Suzuki sudah dekat sisiku. Aku bisa lihat pijakannya.",
+          "text": "Mas Suzuki, mepet ke gue.",
           "emo": "worried",
           "gesture": "clasp",
-          "dir": "cepat natural, logat Jakarta, gugup tertahan",
-          "sfx": ""
+          "dir": "Logat Jakarta konsisten hingga akhir kata. Pelan, tahan gugup.",
+          "sfx": "",
+          "after": [
+            {
+              "do": "wait",
+              "dur": 3
+            }
+          ]
         },
         {
           "who": "nicol",
-          "text": "Jangan rebutan di mulut simpang. Kasih tempat buat yang paling dekat kiri.",
+          "text": "Jangan ke belakang.",
           "emo": "worried",
           "gesture": "clasp",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
-          "sfx": ""
+          "dir": "Logat Nicol tetap sama sampai suku kata terakhir. Pelan, singkat, tegas.",
+          "sfx": "",
+          "after": [
+            {
+              "do": "wait",
+              "dur": 2.5
+            }
+          ]
         },
         {
           "who": "iqbal",
           "text": "Kiri tangga, kanan lorong servis!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "dir": "Logat Iqbal seperti biasa dari kata pertama sampai terakhir. Gugup tertahan, jelas; beri jeda antarucapan, jangan putus kata.",
           "sfx": ""
         },
         {
@@ -561,7 +566,7 @@
           "text": "Mas Suzuki, kiri sama aku!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "dir": "Logat Jakarta Bayu tetap sama sampai kata terakhir. Waspada, suara rendah, ucapkan utuh; jangan mendadak ganti aksen atau naik nada.",
           "sfx": ""
         },
         {
@@ -569,7 +574,7 @@
           "text": "Bal, ke kanan sama gue!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "Pertahankan logat Nicol dari awal sampai bunyi kata terakhir. Berat sedikit serak, sigap, pelan tapi jelas; tanpa ganti aksen.",
           "sfx": "",
           "after": [
             {
@@ -578,77 +583,24 @@
               "dur": 3.5
             }
           ]
-        },
-        {
-          "who": "iqbal",
-          "text": "Aku ikut Bang Nicol. Bang Bayu, aku dengar arahmu.",
-          "emo": "worried",
-          "gesture": "clasp",
-          "dir": "cermat, jelas, tegang tapi tanpa teriak",
-          "sfx": ""
-        },
-        {
-          "who": "nicol",
-          "text": "Gue di sisi kanan lo, Bal. Ambil jalan yang bisa kita lihat.",
-          "emo": "worried",
-          "gesture": "clasp",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
-          "sfx": "",
-          "after": [
-            {
-              "do": "react",
-              "who": "nicol",
-              "dur": 2.7,
-              "emo": "worried",
-              "gesture": "clasp"
-            }
-          ]
-        },
-        {
-          "who": "bayu",
-          "text": "Aku bareng Mas Suzuki. Kita enggak balik ke arah suara tadi.",
-          "emo": "worried",
-          "gesture": "clasp",
-          "dir": "cepat natural, logat Jakarta, gugup tertahan",
-          "sfx": ""
-        },
-        {
-          "who": "nicol",
-          "text": "Oke, lo ke kiri. Gue sama Iqbal lanjut kanan.",
-          "emo": "worried",
-          "gesture": "clasp",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
-          "sfx": ""
-        },
-        {
-          "who": "iqbal",
-          "text": "Ada ruang cukup di sisi kanan. Masuk dari sini, Bang.",
-          "emo": "worried",
-          "gesture": "clasp",
-          "dir": "cermat, jelas, tegang tapi tanpa teriak",
-          "sfx": "",
-          "after": [
-            {
-              "do": "react",
-              "who": "nicol",
-              "dur": 2.7,
-              "emo": "worried",
-              "gesture": "clasp"
-            }
-          ]
-        },
-        {
-          "who": "nicol",
-          "text": "Gue ikut. Jangan cari yang lain dengan nyebrang balik.",
-          "emo": "scared",
-          "gesture": "clasp",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
-          "sfx": ""
         }
       ],
       "horror_audio": true,
       "review_wide_camera": true,
-      "mood": "spooky"
+      "mood": "spooky",
+      "intro": [
+        {
+          "do": "react",
+          "who": "iqbal",
+          "dur": 3,
+          "emo": "scared",
+          "gesture": "clasp"
+        },
+        {
+          "do": "wait",
+          "dur": 2
+        }
+      ]
     },
     {
       "set": "rs_lorong",
@@ -883,5 +835,6 @@
       "action": "Iqbal dan Nicol tetap bersama di lorong servis. Bayu, Mas Suzuki, dan Pocong Merah tidak terlihat di jalur ini."
     }
   ],
-  "story_revision": "rescue-crossover-v1-nicol-2"
+  "story_revision": "rescue-crossover-v1-nicol-2-ruang-senyap-v1",
+  "horror_mix": "ruang-senyap-v1"
 }
