@@ -13,6 +13,7 @@ on:
     - cron: "30 11 * * *"   # 19:30 WITA  slot Short Nicol (dipotong dari episode hari ini, link ke episode penuh)
     - cron: "50 11 * * *"   # 19:50 WITA  catch-up slot malam
     - cron: "30 13 * * *"   # 21:30 WITA  catch-up Short (jendela sampai 23:30)
+    - cron: "0 2 * * *"    # 10:00 WITA: mulai produksi 9 jam sebelum episode tayang
     - cron: "30 9 * * *"    # 17:30 WITA  produksi utama (kuota suara reset 16:00 WITA)
     - cron: "30 15 * * *"   # 23:30 WITA  produksi lanjutan
   push:
@@ -102,7 +103,9 @@ jobs:
           elif [ "$EVENT" = "repository_dispatch" ]; then
             TASK=produce
           elif [ "$EVENT" = "schedule" ]; then
-            if [ "$SCHEDULE" = "30 9 * * *" ] || [ "$SCHEDULE" = "30 15 * * *" ]; then TASK=both; else TASK=publish; fi
+            if [ "$SCHEDULE" = "0 2 * * *" ]; then TASK=produce
+            elif [ "$SCHEDULE" = "30 9 * * *" ] || [ "$SCHEDULE" = "30 15 * * *" ]; then TASK=both
+            else TASK=publish; fi
           else
             # push of drama_auto/requests/*.json : {"task": "publish"|"produce"|"both", "episode": "ep01"}
             F=$(git diff --name-only HEAD~1 HEAD -- drama_auto/requests | head -1 || true)
