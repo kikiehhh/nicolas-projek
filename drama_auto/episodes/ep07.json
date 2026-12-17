@@ -186,7 +186,44 @@
           "emo": "normal",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "fx",
+              "kind": "inspection_door",
+              "dur": 7.2,
+              "wait": false,
+              "x0": 1080,
+              "y": 878,
+              "scale": 1.22,
+              "sfx": "creak"
+            },
+            {
+              "do": "walk",
+              "who": "nicol",
+              "to": "center",
+              "dur": 1.6,
+              "emo": "worried"
+            },
+            {
+              "do": "react",
+              "who": "nicol",
+              "gesture": "point_r",
+              "dur": 2.1,
+              "emo": "worried"
+            },
+            {
+              "do": "walk",
+              "who": "nicol",
+              "to": "left",
+              "dur": 1.65,
+              "emo": "worried"
+            },
+            {
+              "do": "wait",
+              "dur": 1.85
+            }
+          ]
         },
         {
           "who": "iqbal",
@@ -246,10 +283,24 @@
           "emo": "normal",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "react",
+              "who": "nicol",
+              "gesture": "idle",
+              "dur": 0.7,
+              "emo": "worried"
+            }
+          ]
         }
       ],
-      "action": "Iqbal dan Nicol mencapai sisi luar ambang bangsal anak dari lorong servis. Terdengar isak pendek dari balik ranjang; Iqbal berhenti di ambang dan Nicol menengok. Ara baru terlihat di shot berikutnya."
+      "action": "Dari lorong servis, Iqbal tetap di luar. Nicol berjalan mendekat; daun pintu dibuka perlahan. Nicol menengok melewati ambang dari luar, mundur ke Iqbal, lalu pintu menutup. Ara belum terlihat sampai shot berikutnya.",
+      "review_wide_camera": true,
+      "pos": {
+        "nicol": 590,
+        "iqbal": 1500
+      }
     },
     {
       "set": "rs_bangsal",
@@ -441,7 +492,23 @@
           "emo": "normal",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "walk",
+              "who": "nicol",
+              "to": "center",
+              "dur": 1.4,
+              "emo": "worried"
+            },
+            {
+              "do": "react",
+              "who": "nicol",
+              "gesture": "think_r",
+              "dur": 1.25,
+              "emo": "worried"
+            }
+          ]
         },
         {
           "who": "ara_hantu",

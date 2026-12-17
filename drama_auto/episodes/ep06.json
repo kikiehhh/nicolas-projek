@@ -491,7 +491,11 @@
       "mood": "spooky",
       "horror_audio": true,
       "review_wide_camera": true,
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "pov_insert": {
+        "actor": "iqbal",
+        "seconds": 2.6
+      }
     },
     {
       "set": "rs_lorong",
@@ -667,28 +671,48 @@
       "kind": "silent",
       "steps": [
         {
-          "do": "caption",
-          "text": "BAYU DAN SUZUKI KE KIRI",
-          "dur": 2.7
+          "do": "react",
+          "who": "suzuki",
+          "dur": 0.6,
+          "emo": "scared",
+          "gesture": "shock"
         },
         {
           "do": "run",
+          "dur": 2.7,
           "who": "bayu",
+          "emo": "scared",
+          "sfx": "whoosh",
+          "direction": "left",
+          "distance": 1920,
+          "pursuit": "pocong_merah",
           "with": [
             "suzuki"
-          ],
-          "direction": "left",
-          "distance": 700,
-          "dur": 1.8,
-          "emo": "scared",
-          "pursuit": "pocong_merah"
+          ]
+        },
+        {
+          "do": "caption",
+          "dur": 3.0,
+          "emo": "normal",
+          "text": "BAYU DAN SUZUKI KE TANGGA DARURAT"
+        },
+        {
+          "do": "walk",
+          "who": "suzuki",
+          "to": "off_left",
+          "dur": 1.6,
+          "emo": "worried"
         }
       ],
       "mood": "spooky",
       "horror_audio": true,
       "review_wide_camera": true,
       "action": "Bayu dan Mas Suzuki keluar ke kiri menuju tangga darurat. Hanya satu Pocong Merah mengejar; jangan gunakan potongan reaksi sebagai kemunculan kedua.",
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "pos": {
+        "bayu": 650,
+        "suzuki": 1100
+      }
     },
     {
       "set": "rs_lorong",
@@ -751,7 +775,23 @@
           "emo": "worried",
           "gesture": "clasp",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
-          "sfx": ""
+          "sfx": "",
+          "after": [
+            {
+              "do": "walk",
+              "who": "nicol",
+              "to": "center",
+              "dur": 1.4,
+              "emo": "worried"
+            },
+            {
+              "do": "react",
+              "who": "nicol",
+              "gesture": "think_r",
+              "dur": 1.25,
+              "emo": "worried"
+            }
+          ]
         },
         {
           "who": "nicol",
