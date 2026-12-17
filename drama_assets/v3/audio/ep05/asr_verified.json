@@ -328,5 +328,29 @@
     "ok": true,
     "score": 0.89,
     "cid": "iqbal"
+  },
+  "line_8b602d3663813dca.wav": {
+    "sha": "e5d83ae00d26ab38",
+    "ok": true,
+    "score": 0.82,
+    "cid": "nicol"
+  },
+  "line_ed3b66da1547f99e.wav": {
+    "sha": "676512abac8c15cf",
+    "ok": true,
+    "score": 0.82,
+    "cid": "nicol"
+  },
+  "line_d78b133210f8f23e.wav": {
+    "sha": "1cf96856a7d6dd3b",
+    "ok": true,
+    "score": 0.71,
+    "cid": "bayu"
+  },
+  "line_4f98cead893e2ec3.wav": {
+    "sha": "ceb92ce9eb4953f4",
+    "ok": true,
+    "score": 1.0,
+    "cid": "iqbal"
   }
 }
