@@ -79,7 +79,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: kikiehhh/bayu-projek
-          ref: 1b3a08d16d3ac766e16cd860371e2790610486ef
+          ref: 8dd55923cd6d20bb1c37504cf5c40d87a4bc3706
           path: _engine
           persist-credentials: false
       - name: Mesin bayu-projek -> Kisah Nicol
@@ -155,7 +155,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: kikiehhh/bayu-projek
-          ref: 1b3a08d16d3ac766e16cd860371e2790610486ef
+          ref: 8dd55923cd6d20bb1c37504cf5c40d87a4bc3706
           path: _engine
           persist-credentials: false
       - name: Mesin bayu-projek -> Kisah Nicol
@@ -243,7 +243,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: kikiehhh/bayu-projek
-          ref: 1b3a08d16d3ac766e16cd860371e2790610486ef
+          ref: 8dd55923cd6d20bb1c37504cf5c40d87a4bc3706
           path: _engine
           persist-credentials: false
       - name: Mesin bayu-projek -> Kisah Nicol
@@ -322,7 +322,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: kikiehhh/bayu-projek
-          ref: 1b3a08d16d3ac766e16cd860371e2790610486ef
+          ref: 8dd55923cd6d20bb1c37504cf5c40d87a4bc3706
           sparse-checkout: tools
           persist-credentials: false
       - uses: actions/download-artifact@v4
@@ -357,7 +357,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: kikiehhh/bayu-projek
-          ref: 1b3a08d16d3ac766e16cd860371e2790610486ef
+          ref: 8dd55923cd6d20bb1c37504cf5c40d87a4bc3706
           path: _engine
           persist-credentials: false
       - name: Mesin bayu-projek -> Kisah Nicol

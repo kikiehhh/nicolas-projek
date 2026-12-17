@@ -703,38 +703,41 @@
       "steps": [
         {
           "do": "walk",
-          "dur": 3.1,
           "who": "iqbal",
-          "emo": "worried",
-          "sfx": "whoosh",
-          "to": "right"
+          "to": "right",
+          "dur": 3.5,
+          "emo": "worried"
         },
         {
           "do": "walk",
-          "dur": 3.1,
           "who": "bayu",
-          "emo": "worried",
-          "to": "left"
+          "to": "left",
+          "dur": 3.5,
+          "emo": "worried"
         },
         {
-          "do": "caption",
-          "dur": 2.8,
-          "emo": "normal",
-          "text": "BAYU DAN IQBAL MENYUSUL"
+          "do": "wait",
+          "dur": 2.5
         }
       ],
       "mood": "fun",
       "horror_audio": false,
       "review_wide_camera": true,
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "pos": {
+        "bayu": 620,
+        "iqbal": 1250
+      },
+      "action": "Iqbal masuk dahulu dari sisi kiri layar dan maju ke kanan. Bayu masuk kemudian dari sisi kiri yang sama, berhenti di kiri Iqbal. Tidak ada dialog sebelum keduanya terlihat masuk."
     },
     {
       "set": "rs_lobi",
       "time": "night",
       "card": "MASUK BERSAMA LEWAT PINTU BELAKANG",
       "cast": [
-        "nicol",
+        "bayu",
         "iqbal",
+        "nicol",
         "suzuki"
       ],
       "lines": [
@@ -873,7 +876,9 @@
       "horror_audio": true,
       "review_wide_camera": true,
       "mood": "spooky",
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "rescue_quartet": true,
+      "action": "Keempatnya terlihat bersama di lobi sejak awal. Bayu berada di sisi kiri Iqbal, sesuai dengan ucapan Iqbal. Meja pendaftaran di depan tetap terlihat sebagai penanda."
     }
   ],
   "story_revision": "rescue-crossover-v1-nicol-1",

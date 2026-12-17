@@ -354,7 +354,23 @@
           "emo": "normal",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "walk",
+              "who": "iqbal",
+              "to": "center",
+              "dur": 1.4,
+              "emo": "worried"
+            },
+            {
+              "do": "react",
+              "who": "iqbal",
+              "gesture": "think_r",
+              "dur": 1.25,
+              "emo": "worried"
+            }
+          ]
         },
         {
           "who": "iqbal",
@@ -543,6 +559,17 @@
             {
               "do": "wait",
               "dur": 1.8
+            },
+            {
+              "do": "react",
+              "who": "iqbal",
+              "gesture": "point_r",
+              "dur": 1.25,
+              "emo": "worried"
+            },
+            {
+              "do": "wait",
+              "dur": 0.7
             }
           ]
         },
