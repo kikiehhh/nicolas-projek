@@ -196,7 +196,7 @@
         },
         {
           "do": "react",
-          "dur": 3.0,
+          "dur": 3,
           "who": "nicol",
           "emo": "normal",
           "gesture": "idle"
@@ -408,14 +408,14 @@
         },
         {
           "do": "walk",
-          "dur": 3.0,
+          "dur": 3,
           "who": "iqbal",
           "emo": "normal",
           "to": "off_right"
         },
         {
           "do": "walk",
-          "dur": 3.0,
+          "dur": 3,
           "who": "nicol",
           "emo": "normal",
           "to": "off_right"
@@ -578,37 +578,42 @@
     {
       "set": "rumah_suzuki",
       "time": "night",
-      "card": "MAS SUZUKI SUDAH SIAP JEMPUT",
+      "card": "DI TEMPAT MAS SUZUKI",
       "cast": [
         "suzuki"
       ],
       "kind": "silent",
       "steps": [
         {
-          "do": "walk",
-          "dur": 3.2,
+          "do": "react",
           "who": "suzuki",
+          "gesture": "phone_low",
+          "dur": 1.8,
           "emo": "normal",
-          "sfx": "whoosh",
-          "to": "right"
+          "sfx": "phone_on"
         },
         {
           "do": "react",
-          "dur": 3.0,
           "who": "suzuki",
-          "emo": "normal",
-          "gesture": "phone_r"
+          "gesture": "phone_r",
+          "dur": 4.2,
+          "emo": "worried"
         },
         {
-          "do": "caption",
-          "dur": 3.0,
-          "emo": "normal",
-          "text": "BAYU MENELEPON SAAT SUZUKI SIAP"
+          "do": "react",
+          "who": "suzuki",
+          "gesture": "phone_low",
+          "dur": 2.2,
+          "emo": "worried"
         }
       ],
-      "mood": "fun",
+      "mood": "chill",
       "horror_audio": false,
-      "review_wide_camera": true
+      "review_wide_camera": true,
+      "face_rest": "worried",
+      "pos": {
+        "suzuki": 450
+      }
     },
     {
       "set": "rs_parkir",
@@ -622,7 +627,7 @@
       "steps": [
         {
           "do": "fx",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "normal",
           "sfx": "whoosh",
           "kind": "angkot_pass",
@@ -655,87 +660,104 @@
       "face_rest": "worried"
     },
     {
-      "set": "rs_lobi",
+      "set": "rs_parkir",
       "time": "night",
-      "card": "NICOL DAN SUZUKI LEWATI AMBANG",
+      "card": "BEREMPAT DI PINTU BELAKANG",
       "cast": [
-        "nicol",
-        "suzuki"
-      ],
-      "kind": "silent",
-      "steps": [
-        {
-          "do": "walk",
-          "dur": 3.1,
-          "who": "suzuki",
-          "emo": "worried",
-          "sfx": "whoosh",
-          "to": "right"
-        },
-        {
-          "do": "walk",
-          "dur": 3.1,
-          "who": "nicol",
-          "emo": "worried",
-          "to": "left"
-        },
-        {
-          "do": "caption",
-          "dur": 2.8,
-          "emo": "normal",
-          "text": "NICOL DAN SUZUKI MASUK LEBIH DULU"
-        }
-      ],
-      "mood": "fun",
-      "horror_audio": false,
-      "review_wide_camera": true,
-      "face_rest": "worried"
-    },
-    {
-      "set": "rs_lobi",
-      "time": "night",
-      "card": "BAYU DAN IQBAL MASUK DARI PINTU SAMA",
-      "cast": [
-        "bayu",
-        "iqbal"
-      ],
-      "kind": "silent",
-      "steps": [
-        {
-          "do": "walk",
-          "dur": 3.1,
-          "who": "iqbal",
-          "emo": "worried",
-          "sfx": "whoosh",
-          "to": "right"
-        },
-        {
-          "do": "walk",
-          "dur": 3.1,
-          "who": "bayu",
-          "emo": "worried",
-          "to": "left"
-        },
-        {
-          "do": "caption",
-          "dur": 2.8,
-          "emo": "normal",
-          "text": "BAYU DAN IQBAL MENYUSUL"
-        }
-      ],
-      "mood": "fun",
-      "horror_audio": false,
-      "review_wide_camera": true,
-      "face_rest": "worried"
-    },
-    {
-      "set": "rs_lobi",
-      "time": "night",
-      "card": "MASUK BERSAMA LEWAT PINTU BELAKANG",
-      "cast": [
+        "suzuki",
         "nicol",
         "iqbal",
-        "suzuki"
+        "bayu"
+      ],
+      "kind": "silent",
+      "steps": [
+        {
+          "do": "react",
+          "who": "nicol",
+          "gesture": "explain",
+          "dur": 1.6,
+          "emo": "worried"
+        },
+        {
+          "do": "react",
+          "who": "iqbal",
+          "gesture": "clasp",
+          "dur": 1.2,
+          "emo": "worried"
+        },
+        {
+          "do": "react",
+          "who": "suzuki",
+          "gesture": "explain",
+          "dur": 1.7,
+          "emo": "worried"
+        },
+        {
+          "do": "board_card",
+          "dur": 3,
+          "text": "Lewat pintu belakang..."
+        }
+      ],
+      "rescue_quartet": true,
+      "mood": "chill",
+      "horror_audio": false,
+      "review_wide_camera": true,
+      "face_rest": "worried",
+      "long": true
+    },
+    {
+      "set": "rs_lobi",
+      "time": "night",
+      "cast": [
+        "suzuki",
+        "nicol",
+        "iqbal",
+        "bayu"
+      ],
+      "kind": "silent",
+      "steps": [
+        {
+          "do": "react",
+          "who": "bayu",
+          "gesture": "phone_low",
+          "dur": 2.4,
+          "emo": "worried"
+        },
+        {
+          "do": "react",
+          "who": "nicol",
+          "gesture": "explain",
+          "dur": 2,
+          "emo": "worried"
+        },
+        {
+          "do": "react",
+          "who": "iqbal",
+          "gesture": "clasp",
+          "dur": 2.2,
+          "emo": "worried"
+        },
+        {
+          "do": "wait",
+          "dur": 1.2
+        }
+      ],
+      "rescue_quartet": true,
+      "mood": "spooky",
+      "horror_audio": true,
+      "review_wide_camera": true,
+      "face_rest": "worried",
+      "card": "LOBI RUMAH SAKIT",
+      "run_continuation": true
+    },
+    {
+      "set": "rs_lobi",
+      "time": "night",
+      "cast": [
+        "suzuki",
+        "nicol",
+        "iqbal",
+        "bayu"
       ],
       "lines": [
         {
@@ -873,7 +895,8 @@
       "horror_audio": true,
       "review_wide_camera": true,
       "mood": "spooky",
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "rescue_quartet": true
     }
   ],
   "story_revision": "rescue-crossover-v1-nicol-1",
