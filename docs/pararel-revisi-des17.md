@@ -20,3 +20,9 @@ Cabang review ini untuk membaca dan memeriksa revisi. Bukan sumber rilis aktif. 
 - Status bank `cocok naskah` berbeda dari `lolos cek performa`; jangan buat ulang satu episode hanya karena beberapa baris ditahan.
 - Bank dialog: pertahankan take jika karakter, teks, dan bukti suara cocok. Buat ulang hanya baris kosong/berubah. Arsip audio dan daftar dialog yang belum ada tetap di Drive privat, bukan di GitHub.
 - Naskah komedi setelah arc rumah sakit masih draf untuk review penulis. Naskah lengkap, master video dan data akses tidak ada di cabang publik ini.
+
+### Jeda dialog mengikuti aksi
+- Susun adegan sebagai **ucapan niat → aksi terlihat (dan terdengar bila perlu) → reaksi/hasil → dialog berikutnya**. Jangan membuat tokoh tahu hasil sebelum penonton melihat atau mendengarnya. Dialog biasa yang tidak menunggu aksi tetap mengalir.
+- Contoh telepon: tokoh bilang mau menelepon, ambil dan tekan HP, beri waktu sambungan berbunyi. Setelah nada gagal selesai dan ada satu reaksi singkat, baru bilang “Nggak nyambung.” Kalau panggilan berdering tapi tidak diangkat, pakai reaksi “Nggak diangkat”; jangan pakai nada gagal untuk adegan chat.
+- Contoh pintu: perlihatkan tangan meraih gagang, pintu bergerak, tokoh mengintip, baru mendeskripsikan apa yang dilihat. Di lorong rumah sakit, sisakan ruang untuk tetes air pipa yang dekat dan jarang, tanpa hujan/guntur atau dialog yang menimpanya. Tahan reaksi seperlunya, bukan dead air atau transisi baru untuk memenuhi durasi.
+- Sebelum QA, putar bagian aksi beserta satu kalimat sebelum dan sesudahnya; cek urutan pemicu, visual, bunyi, reaksi, subtitle, serta keterbacaan dialog di speaker HP. Gunakan take yang sama bila tidak ada perubahan ucapan. Berlaku untuk episode berikutnya; tidak mengganti episode yang sudah tayang.
