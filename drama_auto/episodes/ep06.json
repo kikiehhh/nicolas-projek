@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 2,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "SIMPANG LORONG SERVIS",
   "yt_title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
@@ -103,7 +103,7 @@
           "text": "Kalau lampunya aneh, inget meja. Meja enggak ikut panik kayak kita.",
           "emo": "worried",
           "gesture": "clasp",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
         },
         {
@@ -199,50 +199,52 @@
       "steps": [
         {
           "do": "caption",
-          "text": "JANGAN PISAH DI LOBI",
-          "dur": 2.4
-        },
-        {
-          "do": "react",
-          "who": "suzuki",
-          "dur": 0.65,
-          "gesture": "idle",
-          "emo": "worried"
-        },
-        {
-          "do": "react",
-          "who": "iqbal",
-          "dur": 0.65,
-          "gesture": "idle",
-          "emo": "worried"
-        },
-        {
-          "do": "react",
-          "who": "nicol",
-          "dur": 0.65,
-          "gesture": "idle",
-          "emo": "worried"
-        },
-        {
-          "do": "walk",
-          "who": "suzuki",
-          "to": "off_right",
-          "dur": 2.25,
-          "emo": "worried"
-        },
-        {
-          "do": "walk",
-          "who": "iqbal",
-          "to": "off_right",
           "dur": 2.4,
-          "emo": "worried"
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "JANGAN PISAH DI LOBI"
+        },
+        {
+          "do": "react",
+          "dur": 0.65,
+          "who": "suzuki",
+          "emo": "worried",
+          "gesture": "idle"
+        },
+        {
+          "do": "react",
+          "dur": 0.65,
+          "who": "iqbal",
+          "emo": "worried",
+          "gesture": "idle"
+        },
+        {
+          "do": "react",
+          "dur": 0.65,
+          "who": "nicol",
+          "emo": "worried",
+          "gesture": "idle"
         },
         {
           "do": "walk",
-          "who": "nicol",
-          "to": "off_right",
+          "dur": 2.25,
+          "who": "suzuki",
+          "emo": "worried",
+          "to": "off_right"
+        },
+        {
+          "do": "walk",
+          "dur": 2.4,
+          "who": "iqbal",
+          "emo": "worried",
+          "to": "off_right"
+        },
+        {
+          "do": "walk",
           "dur": 2.5,
-          "emo": "worried"
+          "who": "nicol",
+          "emo": "worried",
+          "to": "off_right"
         }
       ],
       "mood": "spooky",
@@ -432,20 +434,31 @@
       "mood": "tense",
       "steps": [
         {
+          "do": "caption",
+          "dur": 2.4,
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "SATU LOMPATAN LAGI"
+        },
+        {
           "do": "ghost",
+          "dur": 1.0,
+          "emo": "normal",
           "variant": "pocong_merah",
           "at": "right",
-          "dur": 1,
+          "mood": "spooky",
           "size": 0.65,
           "reactors": []
         },
         {
           "do": "wait",
-          "dur": 2.4
+          "dur": 2.4,
+          "emo": "normal"
         },
         {
           "do": "wait",
-          "dur": 1.8
+          "dur": 1.8,
+          "emo": "normal"
         }
       ],
       "face_rest": "scared"
@@ -463,29 +476,32 @@
       "steps": [
         {
           "do": "fx",
-          "kind": "flicker",
           "dur": 1.8,
-          "wait": true,
-          "sfx": "creak"
+          "emo": "normal",
+          "sfx": "creak",
+          "kind": "flicker",
+          "wait": true
         },
         {
           "do": "fx",
+          "dur": 1.0,
+          "emo": "normal",
+          "sfx": "thump",
           "kind": "shake",
-          "dur": 1,
-          "wait": true,
-          "sfx": "thump"
+          "wait": true
         },
         {
           "do": "react",
-          "who": "iqbal",
           "dur": 2.6,
+          "who": "iqbal",
           "emo": "worried",
           "gesture": "clasp"
         },
         {
           "do": "caption",
-          "text": "SIMPANG ADA DI DEPAN",
-          "dur": 3
+          "dur": 3.0,
+          "emo": "normal",
+          "text": "SIMPANG ADA DI DEPAN"
         }
       ],
       "mood": "spooky",
@@ -510,9 +526,9 @@
         {
           "who": "nicol",
           "text": "Dia nutup jalur balik. Bal, lo masih bisa lihat tanda di depan?",
-          "emo": "worried",
+          "emo": "scared",
           "gesture": "clasp",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": "",
           "after": [
             {
@@ -529,7 +545,7 @@
           "text": "Pakai jalur depan, Bang. Yang berat itu masih di belakang rombongan.",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cermat, jelas, tegang tapi tanpa teriak",
           "sfx": "",
           "after": [
             {
@@ -544,17 +560,17 @@
         {
           "who": "bayu",
           "text": "Mas Suzuki sudah dekat sisiku. Aku bisa lihat pijakannya.",
-          "emo": "worried",
+          "emo": "scared",
           "gesture": "clasp",
-          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cepat natural, logat Jakarta, gugup tertahan",
           "sfx": ""
         },
         {
           "who": "nicol",
           "text": "Jangan rebutan di mulut simpang. Kasih tempat buat yang paling dekat kiri.",
-          "emo": "worried",
+          "emo": "scared",
           "gesture": "clasp",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
         },
         {
@@ -562,7 +578,7 @@
           "text": "Kiri tangga, kanan lorong servis!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cermat, jelas, tegang tapi tanpa teriak",
           "sfx": ""
         },
         {
@@ -570,7 +586,7 @@
           "text": "Mas Suzuki, kiri sama aku!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cepat natural, logat Jakarta, gugup tertahan",
           "sfx": ""
         },
         {
@@ -578,7 +594,7 @@
           "text": "Bal, ke kanan sama gue!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": "",
           "after": [
             {
@@ -591,17 +607,17 @@
         {
           "who": "iqbal",
           "text": "Aku ikut Bang Nicol. Bang Bayu, aku dengar arahmu.",
-          "emo": "worried",
+          "emo": "scared",
           "gesture": "clasp",
-          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cermat, jelas, tegang tapi tanpa teriak",
           "sfx": ""
         },
         {
           "who": "nicol",
           "text": "Gue di sisi kanan lo, Bal. Ambil jalan yang bisa kita lihat.",
-          "emo": "worried",
+          "emo": "scared",
           "gesture": "clasp",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": "",
           "after": [
             {
@@ -616,25 +632,25 @@
         {
           "who": "bayu",
           "text": "Aku bareng Mas Suzuki. Kita enggak balik ke arah suara tadi.",
-          "emo": "worried",
+          "emo": "scared",
           "gesture": "clasp",
-          "dir": "cepat natural, logat Jakarta, gugup tertahan",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cepat natural, logat Jakarta, gugup tertahan",
           "sfx": ""
         },
         {
           "who": "nicol",
           "text": "Oke, lo ke kiri. Gue sama Iqbal lanjut kanan.",
-          "emo": "worried",
+          "emo": "scared",
           "gesture": "clasp",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
         },
         {
           "who": "iqbal",
           "text": "Ada ruang cukup di sisi kanan. Masuk dari sini, Bang.",
-          "emo": "worried",
+          "emo": "scared",
           "gesture": "clasp",
-          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cermat, jelas, tegang tapi tanpa teriak",
           "sfx": "",
           "after": [
             {
@@ -651,7 +667,7 @@
           "text": "Gue ikut. Jangan cari yang lain dengan nyebrang balik.",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
         }
       ],
@@ -672,8 +688,8 @@
       "steps": [
         {
           "do": "react",
-          "who": "suzuki",
           "dur": 0.6,
+          "who": "suzuki",
           "emo": "scared",
           "gesture": "shock"
         },
@@ -698,10 +714,10 @@
         },
         {
           "do": "walk",
-          "who": "suzuki",
-          "to": "off_left",
           "dur": 1.6,
-          "emo": "worried"
+          "who": "suzuki",
+          "emo": "worried",
+          "to": "off_left"
         }
       ],
       "mood": "spooky",
@@ -726,28 +742,31 @@
       "steps": [
         {
           "do": "caption",
-          "text": "NICOL DAN IQBAL KE KANAN",
-          "dur": 2.7
+          "dur": 2.7,
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "NICOL DAN IQBAL KE KANAN"
         },
         {
           "do": "walk",
+          "dur": 3.0,
           "who": "iqbal",
-          "to": "off_right",
-          "dur": 3,
-          "emo": "worried"
+          "emo": "worried",
+          "to": "off_right"
         },
         {
           "do": "walk",
-          "who": "nicol",
-          "to": "off_right",
           "dur": 3.1,
-          "emo": "worried"
+          "who": "nicol",
+          "emo": "worried",
+          "to": "off_right"
         },
         {
           "do": "board_card",
+          "dur": 2.4,
+          "emo": "normal",
           "text": "LORONG SERVIS",
-          "dur": 2.2,
-          "emo": "normal"
+          "who": null
         }
       ],
       "mood": "spooky",
@@ -933,5 +952,8 @@
   ],
   "story_revision": "rescue-crossover-v1-nicol-2",
   "voice_missing": 0,
-  "voice_low_asr": []
+  "voice_low_asr": [],
+  "held_reasons": [
+    "(produser) 7 baris suara masih kayak robot/bermasalah setelah diperbaiki"
+  ]
 }
