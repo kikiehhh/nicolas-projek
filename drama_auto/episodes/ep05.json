@@ -122,7 +122,8 @@
         }
       ],
       "action": "Nicol lewat jalan di samping rumah sakit, kedua tangan di setang.",
-      "card": "DI JALAN RAYA DEPAN GANG..."
+      "card": "DI JALAN RAYA DEPAN GANG...",
+      "run_continuation": true
     },
     {
       "set": "jalan",
@@ -371,14 +372,14 @@
         },
         {
           "do": "walk",
-          "dur": 3.0,
+          "dur": 3,
           "who": "iqbal",
           "emo": "normal",
           "to": "off_right"
         },
         {
           "do": "walk",
-          "dur": 3.0,
+          "dur": 3,
           "who": "nicol",
           "emo": "normal",
           "to": "off_right"
@@ -710,14 +711,14 @@
         },
         {
           "do": "react",
-          "dur": 3.0,
+          "dur": 3,
           "who": "suzuki",
           "emo": "normal",
           "gesture": "phone_r"
         },
         {
           "do": "caption",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "normal",
           "text": "BAYU MENELEPON SAAT SUZUKI SIAP"
         }
@@ -738,7 +739,7 @@
       "steps": [
         {
           "do": "fx",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "normal",
           "sfx": "whoosh",
           "kind": "angkot_pass",
@@ -853,7 +854,7 @@
       "steps": [
         {
           "do": "react",
-          "dur": 2.0,
+          "dur": 2,
           "who": "nicol",
           "emo": "worried",
           "gesture": "point_r",
@@ -1021,7 +1022,7 @@
       "iqbal_wide_torch": true
     }
   ],
-  "story_revision": "rescue-crossover-v1-nicol-4",
+  "story_revision": "rescue-crossover-v1-nicol-5",
   "thumb_layout": 0,
   "voice_missing": 0,
   "voice_low_asr": []
