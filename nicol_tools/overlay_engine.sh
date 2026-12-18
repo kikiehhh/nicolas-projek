@@ -25,7 +25,18 @@ old = 'sc["set"] not in ("rs_lorong", "rs_kamar_mayat") or flashes or sc.get("ri
 new = 'sc["set"] not in ("rs_lorong", "rs_kamar_mayat", "rs_lobi") or flashes or sc.get("ride")'
 if source.count(old) != 1 or new in source:
     raise SystemExit("Engine pin changed; recheck the lobby blackout compatibility patch.")
-path.write_text(source.replace(old, new), encoding="utf-8")
+# The pinned compiler otherwise ignores group_entry in Nicol's rescue scenes.
+source = source.replace(old, new)
+entry_anchor = "        occ = {c: a[\"x\"]"
+walk_anchor = "        _fl = {"
+if source.count(entry_anchor) != 1 or source.count(walk_anchor) != 1:
+    raise SystemExit("Engine pin changed; recheck Nicol's rescue quartet entrance.")
+entry_block = "        if sc.get(\"group_entry\"):\n            if not (silent and quartet and sc[\"set\"] == \"rs_lobi\" and sc.get(\"outage_lights\")):\n                raise ValueError(\"Group entry requires the original rescue quartet in the dark lobby\")\n            for c in cast:\n                actors[c][\"x\"] -= 90.0\n"
+walk_block = "        if sc.get(\"group_entry\"):\n            beats += [(\"walk\", c, pos[c], 1.0, False) for c in reversed(cast)]\n"
+source = source.replace(entry_anchor, entry_block + entry_anchor, 1)
+source = source.replace(walk_anchor, walk_block + walk_anchor, 1)
+compile(source, str(path), "exec")
+path.write_text(source, encoding="utf-8")
 
 # Some established roster entries (including Ara and Dedi) omit age.
 # Keep the character in the writer prompt without inventing an age.
