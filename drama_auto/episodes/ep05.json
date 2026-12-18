@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 1,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "ORDER MALAM DIALIHKAN",
   "yt_title": "Order Malam Dialihkan | Kisah Nicol Eps. 5",
@@ -371,14 +371,14 @@
         },
         {
           "do": "walk",
-          "dur": 3,
+          "dur": 3.0,
           "who": "iqbal",
           "emo": "normal",
           "to": "off_right"
         },
         {
           "do": "walk",
-          "dur": 3,
+          "dur": 3.0,
           "who": "nicol",
           "emo": "normal",
           "to": "off_right"
@@ -710,14 +710,14 @@
         },
         {
           "do": "react",
-          "dur": 3,
+          "dur": 3.0,
           "who": "suzuki",
           "emo": "normal",
           "gesture": "phone_r"
         },
         {
           "do": "caption",
-          "dur": 3,
+          "dur": 3.0,
           "emo": "normal",
           "text": "BAYU MENELEPON SAAT SUZUKI SIAP"
         }
@@ -738,7 +738,7 @@
       "steps": [
         {
           "do": "fx",
-          "dur": 3,
+          "dur": 3.0,
           "emo": "normal",
           "sfx": "whoosh",
           "kind": "angkot_pass",
@@ -853,14 +853,16 @@
       "steps": [
         {
           "do": "react",
+          "dur": 2.0,
           "who": "nicol",
-          "gesture": "point_r",
           "emo": "worried",
-          "dur": 2
+          "gesture": "point_r",
+          "sfx": "whoosh"
         },
         {
           "do": "caption",
           "dur": 2.4,
+          "emo": "normal",
           "text": "MASUK DARI PINTU BELAKANG"
         }
       ],
@@ -1024,6 +1026,8 @@
   "voice_missing": 0,
   "voice_low_asr": [],
   "held_reasons": [
-    "(g) scene 12 steps: caption 'BEREMPAT MASUK DARI PINTU BELAKANG' has no on-screen action next to it"
+    "sc1 unclear: Frame 18.4s shows an empty street in front of 'GANG KENARI' with no characters present, failing to depict Nicol passing by the hospital/street as directed.",
+    "sc2 action_mismatch: Bayu sedang memegang dan mengarahkan smartphone untuk merekam/vlog, padahal deskripsi aksi mengharuskan Bayu mengangkat tangan memanggil motor.",
+    "sc2 action_mismatch: Iqbal menunjuk ke samping dengan tangan lurus alih-alih mengangkat tangan memanggil seperti pada deskripsi aksi."
   ]
 }
