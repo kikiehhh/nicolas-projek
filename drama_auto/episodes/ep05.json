@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 1,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "ORDER MALAM DIALIHKAN",
   "yt_title": "Order Malam Dialihkan | Kisah Nicol Eps. 5",
@@ -545,8 +545,16 @@
       "kind": "silent",
       "steps": [
         {
+          "do": "caption",
+          "dur": 2.4,
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "BEREMPAT MASUK DARI PINTU BELAKANG"
+        },
+        {
           "do": "wait",
-          "dur": 2.0
+          "dur": 2.0,
+          "emo": "normal"
         }
       ],
       "mood": "spooky",
@@ -707,5 +715,8 @@
   "story_revision": "rescue-crossover-v1-nicol-1",
   "voice_missing": 0,
   "voice_low_asr": [],
-  "thumb_layout": 0
+  "thumb_layout": 0,
+  "held_reasons": [
+    "Episode 270.7s kurang dari 300s. Tambah bagian cerita sebelum rilis."
+  ]
 }
