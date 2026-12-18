@@ -1,6 +1,6 @@
 {
   "id": "ep07",
-  "status": "script",
+  "status": "voiced",
   "author": "Naskah produksi",
   "title": "ARA MAU MAIN",
   "yt_title": "Ara Mau Main | Kisah Nicol Eps. 7",
@@ -47,7 +47,7 @@
           "text": "Bang, Mas Suzuki sama Bayu belok kiri. Kita kepisah.",
           "dir": "Iqbal cemas dan pelan, napas sebelum bicara; jangan tarik vokal akhir. Logat biasanya, bukan teriak.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false,
@@ -63,7 +63,7 @@
           "text": "Iya. Lo sama gue dulu. Kalau kita buka pintu lagi sekarang, yang masuk belum tentu Bayu.",
           "dir": "Nicol serius, berat agak serak seperti biasa. Jawab pendek, jeda setelah 'dulu', turunkan nada tanpa menelan 'Bayu'.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -73,7 +73,7 @@
           "text": "Yang di bawah kaki ini kertas, bukan kain. Gue masuk agak jauh dari pintu.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -83,7 +83,7 @@
           "text": "Di samping gue aja, Bal. Kalau harus mundur, gue yang buka pintu.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -91,9 +91,9 @@
         {
           "who": "iqbal",
           "text": "Padahal tadi kita berempat, Bang. Kok rasanya gue malah makin takut?",
-          "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
+          "dir": "panik ketakutan, napas terengah-engah, suara gemetar, Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "scared",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -103,7 +103,7 @@
           "text": "Pocongnya yang motong jalan. Bukan angka. Sekarang kita bisa lihat satu sama lain, itu yang penting.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -113,7 +113,7 @@
           "text": "Gue punya dua pesan belum kekirim. Sinyalnya satu garis dan itu juga kelap-kelip.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -123,7 +123,7 @@
           "text": "Jangan kirim terus. Simpan baterai. Kalau Bayu lewat jalur lain, kita masih bisa pakai lampu buat kasih tanda.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -133,7 +133,7 @@
           "text": "Bang, jangan tinggalin gue di depan sendirian, ya. Gue bisa ngawur kalau disuruh nebak arah.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -143,13 +143,14 @@
           "text": "Gue jalan sebelah kiri lo. Kalau pandangan lo ke kanan, jangan pindah tanpa bilang.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
         }
       ],
-      "action": "Dua lompatan berat dari Pocong Merah menjauh. Nicol menahan pintu servis sampai Iqbal lewat, kemudian menutupnya perlahan."
+      "action": "Dua lompatan berat dari Pocong Merah menjauh. Nicol menahan pintu servis sampai Iqbal lewat, kemudian menutupnya perlahan.",
+      "face_rest": "worried"
     },
     {
       "set": "rs_bangsal",
@@ -167,7 +168,7 @@
           "text": "Bang, denger? Kayak ada anak nangis.",
           "dir": "Iqbal fokus mendengar; pertanyaan pelan, lalu jeda alami. Jangan mengubah aksen atau memotong 'nangis'.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false,
@@ -183,7 +184,7 @@
           "text": "Iya. Bukan kaki berat. Gue tengok dari ambang; lo masih kelihatan dari situ.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false,
@@ -230,7 +231,7 @@
           "text": "Kita nggak perlu nanya keras. Gue bisa denger dia dari sini.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -238,9 +239,9 @@
         {
           "who": "nicol",
           "text": "Gue nggak masuk dulu. Jangan sampai dia tambah takut.",
-          "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
+          "dir": "panik ketakutan, napas terengah-engah, suara gemetar, Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "scared",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -248,9 +249,9 @@
         {
           "who": "iqbal",
           "text": "Kalau ada yang minta tolong, kita jawab yang jelas. Bukan teriak.",
-          "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
+          "dir": "panik ketakutan, napas terengah-engah, suara gemetar, Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "scared",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -258,9 +259,9 @@
         {
           "who": "nicol",
           "text": "Bener. Tapi kalau ternyata dia takut orang dewasa, badan gue jangan nutup semua cahaya.",
-          "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
+          "dir": "panik ketakutan, napas terengah-engah, suara gemetar, Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "scared",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -270,7 +271,7 @@
           "text": "Gue di sini aja. Lampunya ke ubin. Lo nggak tiba-tiba kelihatan kayak orang mau nyita ranjang.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -280,7 +281,7 @@
           "text": "Pinter. Pertahanin lampunya di bawah.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false,
@@ -300,7 +301,8 @@
       "pos": {
         "nicol": 590,
         "iqbal": 1500
-      }
+      },
+      "face_rest": "worried"
     },
     {
       "set": "rs_bangsal",
@@ -319,7 +321,7 @@
           "text": "Kak, kakak mau main sama Ara? Kak, main yuk sama Ara.",
           "dir": "Ara hampir habis nangis, polos dan mengajak; ambil napas sebelum 'Kak'. Ucapkan 'Ara' utuh tanpa menangis di tengah kata.",
           "gesture": "clasp",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -329,7 +331,7 @@
           "text": "Kamu kenapa sendiri di sini, Dek?",
           "dir": "Nicol lembut dan rendah ke anak kecil. Gunakan 'kamu' dengan wajar; nada bertanya tipis dan ucapkan 'Dek' jelas.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -339,7 +341,7 @@
           "text": "Ara nggak ada teman, Kak. Ayo temenin Ara.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -349,7 +351,7 @@
           "text": "Belum bisa, Dek. Kami lagi cari teman kami. Namanya Udin.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -359,7 +361,7 @@
           "text": "Badannya bulat. Kalau dia gugup, biasanya dia malah nanya ada makanan apa.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -369,7 +371,7 @@
           "text": "Yang suaranya berat? Tadi dia duduk di kursi, terus bilang kursinya keras.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -379,7 +381,7 @@
           "text": "Iya. Itu dia. Kamu lihat dia pergi ke mana?",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -389,7 +391,7 @@
           "text": "Ara bisa bantuin. Tapi kalau Ara bantuin, kakak-kakak nanti temenin Ara bentar, ya?",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -399,7 +401,7 @@
           "text": "Gue ikut main kalau dia sudah aman. Pilih yang Ara suka. Nggak harus lama.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -409,13 +411,14 @@
           "text": "Aku janji. Kamu nggak perlu jalan di depan kami sendirian.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
         }
       ],
-      "action": "Rara, yang menyebut dirinya Ara, duduk dekat ranjang, satu mata tertutup, menangis pelan sambil mendekap boneka. Nicol merendahkan badan; cahaya tetap di lantai."
+      "action": "Rara, yang menyebut dirinya Ara, duduk dekat ranjang, satu mata tertutup, menangis pelan sambil mendekap boneka. Nicol merendahkan badan; cahaya tetap di lantai.",
+      "face_rest": "worried"
     },
     {
       "set": "rs_lorong",
@@ -433,7 +436,7 @@
           "text": "Yang bawa Kak Udin bajunya merah. Dia lewat pintu yang bunyinya beda kalau lantainya diinjak.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false,
@@ -449,7 +452,7 @@
           "text": "Kamu tunjuk dari sini aja. Aku nggak bakal nyuruh kamu deketin dia.",
           "dir": "Nicol menenangkan Ara, bukan gaya ngobrol sesama teman. Logat tetap, ucapkan kata akhir pelan tapi jelas.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -459,7 +462,7 @@
           "text": "Kalau jarinya masih pegang boneka, tunjuk pakai dagu juga boleh.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -469,7 +472,7 @@
           "text": "Yang dekat pintu itu. Dulu Ibu datangnya lewat sisi yang nggak bunyi.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -479,7 +482,7 @@
           "text": "Di sini bunyinya duk. Kalau belok, ting. Dulu Ara punya stiker bintang biru di pintunya.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -489,7 +492,7 @@
           "text": "Bunyi besi. Itu bagus, Dek. Gue cari pintunya dari samping, enggak asal masuk.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false,
@@ -515,7 +518,7 @@
           "text": "Kak Nicol kok suaranya jadi pelan?",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -523,9 +526,9 @@
         {
           "who": "nicol",
           "text": "Puluhan orang dulu takut sama muka gue, Dek. Gue lagi belajar muka boleh galak, suara jangan ikut galak.",
-          "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
+          "dir": "panik ketakutan, napas terengah-engah, suara gemetar, Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "scared",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -533,9 +536,9 @@
         {
           "who": "ara_hantu",
           "text": "Ara nggak takut Kakak. Ara takut kalau semua orang lupa balik.",
-          "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
+          "dir": "panik ketakutan, napas terengah-engah, suara gemetar, Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
-          "emo": "normal",
+          "emo": "scared",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -545,12 +548,13 @@
           "text": "Kalau kaki gue maju, gue bilang. Kalau mundur, gue bilang juga.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
         }
-      ]
+      ],
+      "face_rest": "worried"
     },
     {
       "set": "rs_bangsal",
@@ -568,7 +572,7 @@
           "text": "Kak Iqbal, apa boneka Ara perlu ditaruh dulu?",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false,
@@ -582,9 +586,9 @@
         {
           "who": "iqbal",
           "text": "Nggak usah. Gue dulu kalau takut megang penghapus sampai penghapusnya anget.",
-          "dir": "Iqbal mencoba melucu supaya Ara tenang. Datar, ringan, selesai di 'anget'; beri jeda, jangan tertawa duluan.",
+          "dir": "panik ketakutan, napas terengah-engah, suara gemetar, Iqbal mencoba melucu supaya Ara tenang. Datar, ringan, selesai di 'anget'; beri jeda, jangan tertawa dulua",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "scared",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -594,7 +598,7 @@
           "text": "Juri bonekanya jangan curang. Gue lagi latih jari biar bisa bikin sayap.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -604,7 +608,7 @@
           "text": "Ara nggak ngasih hadiah. Cuma pengin ada yang main sampai selesai.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -612,9 +616,9 @@
         {
           "who": "ara_hantu",
           "text": "Kakak takut pocong yang merah itu juga?",
-          "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
+          "dir": "panik ketakutan, napas terengah-engah, suara gemetar, Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
-          "emo": "normal",
+          "emo": "scared",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -622,9 +626,9 @@
         {
           "who": "iqbal",
           "text": "Iya. Gue takut banget. Tapi sekarang ada yang lebih penting daripada ngebuktiin gue berani.",
-          "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
+          "dir": "panik ketakutan, napas terengah-engah, suara gemetar, Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "scared",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -634,7 +638,7 @@
           "text": "Kalau Udin sudah ketemu, Kakak bisa pilih main sama Ara yang nggak bikin ribut.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -644,7 +648,7 @@
           "text": "Ada main bayangan. Bisa pakai satu lampu dan dinding. Boneka boleh jadi juri.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -654,7 +658,7 @@
           "text": "Ara mau. Ibu Ara bisa bikin burung pakai dua tangan.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -664,12 +668,13 @@
           "text": "Kalau begitu lo yang ngajarin gue nanti. Burung gue biasanya mirip sendal.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
         }
-      ]
+      ],
+      "face_rest": "worried"
     },
     {
       "set": "rs_lorong",
@@ -688,7 +693,7 @@
           "text": "Dua ketuk cepat, yang satu telat. Tadi di cabang belakang ada gema yang mirip itu.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false,
@@ -704,7 +709,7 @@
           "text": "Jangan jawab dulu. Kita pastiin mana suara benda dan mana orang.",
           "dir": "Nicol serius, pendek dan yakin. Turunkan volume, bukan ubah aksen; kata 'orang' tetap terbaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -714,7 +719,7 @@
           "text": "Satu, dua, terus ada jeda. Gue nggak mau balas tiga sama rata.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -724,7 +729,7 @@
           "text": "Bener, Bal. Kalau dia nggak jawab, kita cari tempat asalnya. Bukan ngulang sampai baterai habis.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -734,7 +739,7 @@
           "text": "Kak Udin tadi ketuk kursi pakai tumit. Satu kakinya suka nyangkut bawah kursi.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -744,7 +749,7 @@
           "text": "Kita bikin tanda itu dari sini, dengan volume kecil. Kalau Bayu dekat, dia bisa denger.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -754,7 +759,7 @@
           "text": "Lo siap dengernya dari samping? Gue nggak mau ada yang berdiri di tengah jalur.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -764,7 +769,7 @@
           "text": "Siap. Baterai tinggal sedikit. Gue matiin layar, lampu doang satu.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -774,7 +779,7 @@
           "text": "Bintangnya ada di depan. Yang merah belum tentu udah pergi.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -784,13 +789,14 @@
           "text": "Kita sampai lemari aja. Begitu Ara bilang stop, kita berhenti.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
         }
       ],
-      "action": "Sebuah pipa bergetar dua kali cepat dan sekali tertunda. Bunyinya bukan lompatan Pocong Merah. Rara menunjukkan arah dengan boneka yang masih ia pegang."
+      "action": "Sebuah pipa bergetar dua kali cepat dan sekali tertunda. Bunyinya bukan lompatan Pocong Merah. Rara menunjukkan arah dengan boneka yang masih ia pegang.",
+      "face_rest": "worried"
     },
     {
       "set": "rs_lorong",
@@ -808,7 +814,7 @@
           "text": "Kalau Bayu denger tanda ini, dia bakal tahu itu manusia nggak?",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false,
@@ -824,7 +830,7 @@
           "text": "Kalau enggak, gue panggil dia pelan dari samping. Dia kenal suara gue.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -832,9 +838,9 @@
         {
           "who": "iqbal",
           "text": "Tadi gue bilang takut kehilangan satu orang lagi. Sekarang gue takut kita malah nggak sempat nyari yang pertama.",
-          "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
+          "dir": "panik ketakutan, napas terengah-engah, suara gemetar, Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "scared",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -842,9 +848,9 @@
         {
           "who": "nicol",
           "text": "Kita masih nyari. Ngomong takut nggak bikin lo kurang berani.",
-          "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
+          "dir": "panik ketakutan, napas terengah-engah, suara gemetar, Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "scared",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -854,7 +860,7 @@
           "text": "Bang, katanya lo lagi ada order pas dipanggil. Nggak nyesel berhenti?",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -864,7 +870,7 @@
           "text": "Rezeki bisa gue cari lagi. Gue nggak bakal bisa pura-pura nggak dengar mereka nyebut Udin.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -874,12 +880,13 @@
           "text": "Oke. Gue kasih ketuknya sekali. Habisan itu dengerin beneran.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
         }
-      ]
+      ],
+      "face_rest": "worried"
     }
   ],
   "short": {
@@ -887,5 +894,7 @@
     "from_line": 0,
     "to_line": 9,
     "hook": "KAK, MAIN YUK SAMA ARA"
-  }
+  },
+  "voice_missing": 0,
+  "voice_low_asr": []
 }
