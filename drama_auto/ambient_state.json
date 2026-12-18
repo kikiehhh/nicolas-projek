@@ -349,6 +349,10 @@
           ],
           [
             "rumput",
+            "rumput"
+          ],
+          [
+            "rumput",
             "semak"
           ],
           [
@@ -365,23 +369,27 @@
           ],
           [
             "tanaman_pot",
-            "lidah_mertua"
+            "pucuk_merah"
           ],
           [
-            "rumput",
-            "semak"
+            "tanaman_pot",
+            "lidah_mertua"
           ],
           [
             "rumput",
             "rumput"
           ],
           [
+            "rumput",
+            "semak"
+          ],
+          [
             "pohon",
-            "mangga"
+            "kelapa"
           ],
           [
             "kucing",
-            "tuxedo"
+            "putih"
           ]
         ]
       }
