@@ -36,5 +36,15 @@ def apply(root=Path(".")):
     compile(body,str(act),"exec")
     act.write_text(body,encoding="utf-8")
 
+    # Authored plain waves need an open hand, not Bayu's default recording phone.
+    # Explicit phone_wave still uses its existing phone prop.
+    producer = root / "drama_auto_produce.py"
+    src = producer.read_text(encoding="utf-8")
+    fn = "def _prop_for(cid, gesture):\n"
+    assert src.count(fn) == 1, "Check pinned producer prop resolver"
+    src = src.replace(fn, fn + '    if gesture == "wave_r":\n        return None\n', 1)
+    compile(src, str(producer), "exec")
+    producer.write_text(src, encoding="utf-8")
+
 if __name__=="__main__":
     apply()
