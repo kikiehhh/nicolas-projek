@@ -1,6 +1,6 @@
 {
   "episode_id": "ep05",
-  "duration_s": 368.767,
+  "duration_s": 335.767,
   "title": "Order Malam Dialihkan | Kisah Nicol Eps. 5 | Kisah Nicol Eps. 5",
   "description": "Nicol menerima pesanan, mengendarai motor ke titik jemput dan berhenti ketika dipanggil Bayu. Ia kabari dan batalkan sebelum jemput. Setelah mendengar Udin hilang, mereka menelepon Suzuki yang sudah siap untuk jadwal jemput dan masuk bersama.\n\nKamu bakal ikut masuk? Tulis di kolom komentar!\n\nKisah Nicol adalah serial kartun komedi orisinal tentang Nicol, mantan preman botak bertato yang tobat dan jadi driver ojol motor di Komplek Diamond, bersama istrinya Sarah, Udin, Om Dedi dan warga sekitar. Episode baru tiap hari jam 19:00 WITA di Pararel Story.\n\nCerita, karakter dan gambar orisinal. Suara karakter dibuat dengan AI text-to-speech (suara bawaan, bukan tiruan suara orang).\n\n#KisahNicol #OjolSangar #kartunlucu #komediindonesia #animasiindonesia",
   "tags": [
@@ -17,9 +17,9 @@
   "playlist": "Kisah Nicol",
   "voice_identity_policy": "bayu-nicol-voice-lock-v1",
   "voice_contract_sha256": "9a21f0a0fcb190942d7fa390c995dbbd522ff87eca6627def096977a11954049",
-  "voice_takes_sha256": "e9a8de6c113b45e4758856a690f4a8916c7e4feb7df7283ac315c0ec85807013",
-  "voice_identity_lines": 52,
-  "story_revision": "rescue-crossover-v1-nicol-1",
+  "voice_takes_sha256": "1a69a5fe79acf56a7ec89e8d60dbd64a373604384b2a27ae794255e432ecfd31",
+  "voice_identity_lines": 40,
+  "story_revision": "rescue-crossover-v1-nicol-3",
   "score_policy": "lorong-nada-gesek-horror-only-v3",
-  "score_media_sha256": "422469eb6e275e63014c51b58b4649476cc3cc5709dd6c509ed41aea2d37281f"
+  "score_media_sha256": "e6afa9cbf41f9b1b99d3b978c74d07598a19dc377f682794efe53236099728b5"
 }

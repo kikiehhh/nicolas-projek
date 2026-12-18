@@ -15,16 +15,17 @@
   ],
   "playlist": "Kisah Nicol Shorts",
   "window": {
-    "start": 78.0,
-    "end": 137.03,
-    "duration": 59.0,
-    "hook": "BANG NICOL BATAL JEMPUT?"
+    "start": 29.37,
+    "end": 89.67,
+    "duration": 60.3,
+    "hook": "BANG NICOL BATAL JEMPUT?",
+    "layout": "safe-rows-v1"
   },
   "voice_identity_policy": "bayu-nicol-voice-lock-v1",
   "voice_contract_sha256": "9a21f0a0fcb190942d7fa390c995dbbd522ff87eca6627def096977a11954049",
-  "voice_takes_sha256": "e9a8de6c113b45e4758856a690f4a8916c7e4feb7df7283ac315c0ec85807013",
-  "voice_identity_lines": 52,
-  "story_revision": "rescue-crossover-v1-nicol-1",
+  "voice_takes_sha256": "1a69a5fe79acf56a7ec89e8d60dbd64a373604384b2a27ae794255e432ecfd31",
+  "voice_identity_lines": 40,
+  "story_revision": "rescue-crossover-v1-nicol-3",
   "score_policy": "lorong-nada-gesek-horror-only-v3",
-  "score_media_sha256": "8061a66e2989923b3d659fa5e8f1804d5f036bbe9f81131d564ed2ddec5781d9"
+  "score_media_sha256": "9bb44b5d228eabe7d3546c10437a5d7a2078a329b015b2c93013a2ffca701edd"
 }
