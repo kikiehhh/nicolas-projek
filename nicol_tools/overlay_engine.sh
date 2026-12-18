@@ -26,6 +26,16 @@ new = 'sc["set"] not in ("rs_lorong", "rs_kamar_mayat", "rs_lobi") or flashes or
 if source.count(old) != 1 or new in source:
     raise SystemExit("Engine pin changed; recheck the lobby blackout compatibility patch.")
 path.write_text(source.replace(old, new), encoding="utf-8")
+
+# Keep the hand/phone anchored between deliberate gestures on Nicol.
+# Do not change walk swings, gesture easing, or other characters.
+rig = Path("drama_yt.py")
+source = rig.read_text(encoding="utf-8")
+old = '    else:\n        hands = ((rx + 0.6 * noise1(t * 0.7, seed + 5), ry + 0.6 * noise1(t * 0.8, seed + 6)),'
+new = '    elif not (cid == "nicol" and not isw and gname in ("idle", "phone_low", "phone_r")):\n        hands = ((rx + 0.6 * noise1(t * 0.7, seed + 5), ry + 0.6 * noise1(t * 0.8, seed + 6)),'
+if source.count(old) != 1 or new in source:
+    raise SystemExit("Engine pin changed; recheck Nicol idle-hand stabilization.")
+rig.write_text(source.replace(old, new), encoding="utf-8")
 PY
 # world: engine copy only where this series has none yet (sync_shared then refreshes the shared parts)
 mkdir -p drama_auto/world drama_auto/episodes drama_auto/meta drama_assets/v3/audio
