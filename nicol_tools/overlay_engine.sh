@@ -27,6 +27,16 @@ if source.count(old) != 1 or new in source:
     raise SystemExit("Engine pin changed; recheck the lobby blackout compatibility patch.")
 path.write_text(source.replace(old, new), encoding="utf-8")
 
+# Some established roster entries (including Ara and Dedi) omit age.
+# Keep the character in the writer prompt without inventing an age.
+path = Path("drama_auto_writer.py")
+source = path.read_text(encoding="utf-8")
+old = "({c['age']} th)"
+new = "({str(c['age']) + ' th' if c.get('age') is not None else 'usia tidak disebut'})"
+if source.count(old) == 1:
+    path.write_text(source.replace(old, new), encoding="utf-8")
+elif source.count(new) != 1:
+    raise SystemExit("Engine pin changed; recheck the writer's optional roster ages.")
 PY
 python3 nicol_tools/steady_hands.py
 # world: engine copy only where this series has none yet (sync_shared then refreshes the shared parts)
