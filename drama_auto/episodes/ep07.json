@@ -1,6 +1,6 @@
 {
   "id": "ep07",
-  "status": "voiced",
+  "status": "held",
   "author": "Naskah produksi",
   "title": "ARA MAU MAIN",
   "yt_title": "Ara Mau Main | Kisah Nicol Eps. 7",
@@ -64,7 +64,7 @@
           "dir": "Nicol serius, berat agak serak seperti biasa. Jawab pendek, jeda setelah 'dulu', turunkan nada tanpa menelan 'Bayu'.",
           "gesture": "explain",
           "emo": "worried",
-          "sfx": "",
+          "sfx": "creak",
           "enter": false,
           "exit": false
         },
@@ -732,7 +732,15 @@
           "emo": "worried",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "fx",
+              "kind": "phone_dead",
+              "dur": 1.8,
+              "sfx": "phone_off"
+            }
+          ]
         },
         {
           "who": "ara_hantu",
@@ -896,5 +904,8 @@
     "hook": "KAK, MAIN YUK SAMA ARA"
   },
   "voice_missing": 0,
-  "voice_low_asr": []
+  "voice_low_asr": [],
+  "held_reasons": [
+    "(produser) 7 baris suara masih kayak robot/bermasalah setelah diperbaiki"
+  ]
 }
