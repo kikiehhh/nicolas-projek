@@ -371,14 +371,14 @@
         },
         {
           "do": "walk",
-          "dur": 3.0,
+          "dur": 3,
           "who": "iqbal",
           "emo": "normal",
           "to": "off_right"
         },
         {
           "do": "walk",
-          "dur": 3.0,
+          "dur": 3,
           "who": "nicol",
           "emo": "normal",
           "to": "off_right"
@@ -710,14 +710,14 @@
         },
         {
           "do": "react",
-          "dur": 3.0,
+          "dur": 3,
           "who": "suzuki",
           "emo": "normal",
           "gesture": "phone_r"
         },
         {
           "do": "caption",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "normal",
           "text": "BAYU MENELEPON SAAT SUZUKI SIAP"
         }
@@ -738,7 +738,7 @@
       "steps": [
         {
           "do": "fx",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "normal",
           "sfx": "whoosh",
           "kind": "angkot_pass",
@@ -775,20 +775,15 @@
       "time": "night",
       "card": "",
       "cast": [
-        "nicol",
+        "bayu",
         "iqbal",
-        "bayu"
+        "nicol",
+        "suzuki"
       ],
       "horror_audio": true,
       "mood": "spooky",
       "review_wide_camera": true,
       "action": "Sesudah angkot berhenti, sekarang keempatnya terlihat bersama. Mereka mendekati ambang belakang; cahaya dari luar berhenti di ambang. Mereka belum masuk sampai bidikan berikutnya.",
-      "pos": {
-        "bayu": 390,
-        "nicol": 730,
-        "iqbal": 1070,
-        "suzuki": 1410
-      },
       "lines": [
         {
           "who": "nicol",
@@ -841,12 +836,13 @@
           ]
         }
       ],
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "rescue_quartet": true
     },
     {
       "set": "rs_lobi",
       "time": "night",
-      "card": "BEREMPAT MASUK DARI PINTU BELAKANG",
+      "card": "LOBI RUMAH SAKIT",
       "cast": [
         "bayu",
         "iqbal",
@@ -856,16 +852,16 @@
       "kind": "silent",
       "steps": [
         {
-          "do": "caption",
-          "dur": 2.4,
-          "emo": "normal",
-          "sfx": "whoosh",
-          "text": "BEREMPAT MASUK DARI PINTU BELAKANG"
+          "do": "react",
+          "who": "nicol",
+          "gesture": "point_r",
+          "emo": "worried",
+          "dur": 2
         },
         {
-          "do": "wait",
-          "dur": 2.0,
-          "emo": "normal"
+          "do": "caption",
+          "dur": 2.4,
+          "text": "MASUK DARI PINTU BELAKANG"
         }
       ],
       "mood": "spooky",
@@ -1023,7 +1019,7 @@
       "iqbal_wide_torch": true
     }
   ],
-  "story_revision": "rescue-crossover-v1-nicol-2",
+  "story_revision": "rescue-crossover-v1-nicol-3",
   "thumb_layout": 0,
   "voice_missing": 0,
   "voice_low_asr": [],
