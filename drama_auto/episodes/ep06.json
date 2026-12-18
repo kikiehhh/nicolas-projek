@@ -442,7 +442,7 @@
         },
         {
           "do": "ghost",
-          "dur": 1.0,
+          "dur": 1,
           "emo": "normal",
           "variant": "pocong_merah",
           "at": "right",
@@ -484,7 +484,7 @@
         },
         {
           "do": "fx",
-          "dur": 1.0,
+          "dur": 1,
           "emo": "normal",
           "sfx": "thump",
           "kind": "shake",
@@ -499,7 +499,7 @@
         },
         {
           "do": "caption",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "normal",
           "text": "SIMPANG ADA DI DEPAN"
         }
@@ -614,10 +614,10 @@
         },
         {
           "who": "nicol",
-          "text": "Gue di sisi kanan lo, Bal. Ambil jalan yang bisa kita lihat.",
+          "text": "Gue di kanan lo, Bal. Lewat sini, jalannya kelihatan!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "Nicol, suara khas berat tetap. Panggil Iqbal dengan mendesak, satu tarikan napas pendek; kalimat kedua tegas dan buru-buru, bukan santai, bukan bergumam.",
           "sfx": "",
           "after": [
             {
@@ -708,7 +708,7 @@
         },
         {
           "do": "caption",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "normal",
           "text": "BAYU DAN SUZUKI KE TANGGA DARURAT"
         },
@@ -749,7 +749,7 @@
         },
         {
           "do": "walk",
-          "dur": 3.0,
+          "dur": 3,
           "who": "iqbal",
           "emo": "worried",
           "to": "off_right"
@@ -903,10 +903,10 @@
         },
         {
           "who": "nicol",
-          "text": "Masih. Kita cuma cari lewat jalur kanan, bukan lewat semua pintu sekaligus.",
+          "text": "Masih, Bal. Kita sisir jalur kanan dulu. Jangan semua pintu sekaligus.",
           "emo": "worried",
           "gesture": "explain",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "Nicol, tahan napas sebentar sebelum jawab. Nada khawatir tapi jelas, tekanan pada kanan, jangan dibaca rata.",
           "sfx": ""
         },
         {
@@ -928,10 +928,10 @@
         },
         {
           "who": "nicol",
-          "text": "Nanti pas berhenti. Sekarang tetap di dekat gue dulu.",
+          "text": "Nanti kalau udah berhenti. Sekarang deket gue dulu, Bal.",
           "emo": "worried",
           "gesture": "explain",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "Nicol, khawatir dan sigap. Bagian pertama pelan tapi jelas, lalu bagian kedua lebih tegas, bukan berbisik.",
           "sfx": ""
         },
         {
