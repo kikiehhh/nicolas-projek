@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 2,
   "production_episode": null,
-  "status": "held",
+  "status": "voiced",
   "final": false,
   "title": "SIMPANG LORONG SERVIS",
   "yt_title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
@@ -442,7 +442,7 @@
         },
         {
           "do": "ghost",
-          "dur": 1.0,
+          "dur": 1,
           "emo": "normal",
           "variant": "pocong_merah",
           "at": "right",
@@ -484,7 +484,7 @@
         },
         {
           "do": "fx",
-          "dur": 1.0,
+          "dur": 1,
           "emo": "normal",
           "sfx": "thump",
           "kind": "shake",
@@ -499,7 +499,7 @@
         },
         {
           "do": "caption",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "normal",
           "text": "SIMPANG ADA DI DEPAN"
         }
@@ -708,7 +708,7 @@
         },
         {
           "do": "caption",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "normal",
           "text": "BAYU DAN SUZUKI KE TANGGA DARURAT"
         },
@@ -741,43 +741,53 @@
       "kind": "silent",
       "steps": [
         {
-          "do": "caption",
-          "dur": 2.7,
-          "emo": "normal",
-          "sfx": "whoosh",
-          "text": "NICOL DAN IQBAL KE KANAN"
-        },
-        {
-          "do": "walk",
-          "dur": 3.0,
-          "who": "iqbal",
-          "emo": "worried",
-          "to": "off_right"
-        },
-        {
-          "do": "walk",
-          "dur": 3.1,
+          "do": "react",
           "who": "nicol",
+          "dur": 1.1,
           "emo": "worried",
-          "to": "off_right"
+          "gesture": "point_r"
         },
         {
-          "do": "board_card",
+          "do": "react",
+          "who": "iqbal",
+          "dur": 1,
+          "emo": "worried",
+          "gesture": "clasp"
+        },
+        {
+          "do": "walk",
+          "who": "nicol",
+          "to": "right",
+          "dur": 2.6,
+          "emo": "worried"
+        },
+        {
+          "do": "walk",
+          "who": "iqbal",
+          "to": "center",
+          "dur": 2.5,
+          "emo": "worried"
+        },
+        {
+          "do": "caption",
           "dur": 2.4,
           "emo": "normal",
-          "text": "LORONG SERVIS",
-          "who": null
+          "text": "KANAN: LORONG SERVIS"
         }
       ],
       "mood": "spooky",
       "horror_audio": true,
       "review_wide_camera": true,
-      "action": "Satu shot 2D sejajar: Iqbal dan Nicol tetap di sisi kanan simpang yang sama, berjalan ke kanan menuju pintu lorong servis. Tidak ada Pocong Merah atau tim kiri pada shot ini. Setelah keduanya melewati pintu, potong ke kartu gelap sebelum shot di dalam.",
+      "action": "Awali dengan Nicol di kanan Iqbal, keduanya sudah ada di satu shot lebar. Nicol memberi isyarat ke kanan lalu berjalan lebih dulu; Iqbal menyusul ke kanan. Keduanya masih terlihat menjelang potongan ke bagian dalam lorong servis. Tidak ada Pocong Merah atau tim kiri pada shot ini.",
       "rail_camera": {
         "follow": "iqbal",
         "zoom": 1.2
       },
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "pos": {
+        "nicol": 1110,
+        "iqbal": 660
+      }
     },
     {
       "set": "rs_lorong",
@@ -953,8 +963,5 @@
   "story_revision": "rescue-crossover-v1-nicol-2",
   "voice_missing": 0,
   "voice_low_asr": [],
-  "held_reasons": [
-    "sc7 action_mismatch: Direction states Iqbal and Nicol take the right path and walk to the right toward the service hallway door. Nicol is completely missing from both frames, and n"
-  ],
   "thumb_layout": 2
 }
