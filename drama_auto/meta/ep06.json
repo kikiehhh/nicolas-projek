@@ -1,0 +1,25 @@
+{
+  "episode_id": "ep06",
+  "duration_s": 325.923,
+  "title": "Simpang Lorong Servis | Kisah Nicol Eps. 6 | Kisah Nicol Eps. 6",
+  "description": "Pocong Merah mengejar rombongan. Di simpang Bayu bersama Suzuki mengambil kiri menuju tangga darurat, Nicol bersama Iqbal memilih kanan. Tidak ada yang menemukan Udin.\n\nKamu bakal ikut masuk? Tulis di kolom komentar!\n\nKisah Nicol adalah serial kartun komedi orisinal tentang Nicol, mantan preman botak bertato yang tobat dan jadi driver ojol motor di Komplek Diamond, bersama istrinya Sarah, Udin, Om Dedi dan warga sekitar. Episode baru tiap hari jam 19:00 WITA di Pararel Story.\n\nCerita, karakter dan gambar orisinal. Suara karakter dibuat dengan AI text-to-speech (suara bawaan, bukan tiruan suara orang).\n\n#KisahNicol #OjolSangar #kartunlucu #komediindonesia #animasiindonesia",
+  "tags": [
+    "Kisah Nicol",
+    "Ojol Sangar",
+    "kartun lucu",
+    "animasi indonesia",
+    "komedi indonesia",
+    "Pararel Story",
+    "nicol",
+    "pararel story",
+    "komedi horor"
+  ],
+  "playlist": "Kisah Nicol",
+  "voice_identity_policy": "bayu-nicol-voice-lock-v1",
+  "voice_contract_sha256": "9a21f0a0fcb190942d7fa390c995dbbd522ff87eca6627def096977a11954049",
+  "voice_takes_sha256": "12f94e7ca8f6cef01043ddacbdfdbc0088890482cb740a6e6e5690fc75433f78",
+  "voice_identity_lines": 52,
+  "story_revision": "rescue-crossover-v1-nicol-2",
+  "score_policy": "lorong-nada-gesek-horror-only-v3",
+  "score_media_sha256": "47941daffc58ed9c5d9aa254519504e77536e3e91e9f5f3dfeb849739673c3ec"
+}

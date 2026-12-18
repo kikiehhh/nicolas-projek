@@ -191,6 +191,36 @@
         "index": 1,
         "total": 5
       }
+    },
+    {
+      "id": "ep06",
+      "title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
+      "status": "ready",
+      "cast": [
+        "iqbal",
+        "nicol",
+        "bayu"
+      ],
+      "sets": [
+        "rs_lobi",
+        "rs_lobi",
+        "rs_lorong",
+        "rs_lorong",
+        "rs_lorong",
+        "rs_lorong",
+        "rs_lorong",
+        "rs_lorong",
+        "rs_lorong"
+      ],
+      "summary": "Pocong Merah mengejar rombongan. Di simpang Bayu bersama Suzuki mengambil kiri menuju tangga darurat, Nicol bersama Iqbal memilih kanan. Tidak ada yang menemukan Udin.",
+      "cliffhanger": "",
+      "facts": [],
+      "arc": {
+        "id": "arc_selamatkan_udin",
+        "title": "Pencarian Udin di Rumah Sakit Harapan Kota",
+        "index": 2,
+        "total": 5
+      }
     }
   ]
 }

@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 2,
   "production_episode": null,
-  "status": "voiced",
+  "status": "ready",
   "final": false,
   "title": "SIMPANG LORONG SERVIS",
   "yt_title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
@@ -442,7 +442,7 @@
         },
         {
           "do": "ghost",
-          "dur": 1,
+          "dur": 1.0,
           "emo": "normal",
           "variant": "pocong_merah",
           "at": "right",
@@ -484,7 +484,7 @@
         },
         {
           "do": "fx",
-          "dur": 1,
+          "dur": 1.0,
           "emo": "normal",
           "sfx": "thump",
           "kind": "shake",
@@ -499,7 +499,7 @@
         },
         {
           "do": "caption",
-          "dur": 3,
+          "dur": 3.0,
           "emo": "normal",
           "text": "SIMPANG ADA DI DEPAN"
         }
@@ -708,7 +708,7 @@
         },
         {
           "do": "caption",
-          "dur": 3,
+          "dur": 3.0,
           "emo": "normal",
           "text": "BAYU DAN SUZUKI KE TANGGA DARURAT"
         },
@@ -742,31 +742,32 @@
       "steps": [
         {
           "do": "react",
-          "who": "nicol",
           "dur": 1.1,
+          "who": "nicol",
           "emo": "worried",
-          "gesture": "point_r"
+          "gesture": "point_r",
+          "sfx": "whoosh"
         },
         {
           "do": "react",
+          "dur": 1.0,
           "who": "iqbal",
-          "dur": 1,
           "emo": "worried",
           "gesture": "clasp"
         },
         {
           "do": "walk",
-          "who": "nicol",
-          "to": "right",
           "dur": 2.6,
-          "emo": "worried"
+          "who": "nicol",
+          "emo": "worried",
+          "to": "right"
         },
         {
           "do": "walk",
-          "who": "iqbal",
-          "to": "center",
           "dur": 2.5,
-          "emo": "worried"
+          "who": "iqbal",
+          "emo": "worried",
+          "to": "center"
         },
         {
           "do": "caption",

@@ -793,6 +793,10 @@
   {
    "ep": "ep05",
    "event": "Empat orang memasuki rumah sakit; Udin belum terlihat."
+  },
+  {
+   "ep": "ep06",
+   "event": "Nicol dan Iqbal berakhir di kanan dan tidak melihat pasangan kiri lagi."
   }
  ],
  "running_gags": [
@@ -817,7 +821,7 @@
    2,
    3
   ],
-  "last_ep": "ep05"
+  "last_ep": "ep06"
  },
  "komplek": {
   "name": "Komplek Gang Kenari",
