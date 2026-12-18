@@ -1,3 +1,5 @@
 {
- "gemini-3.5-flash|GEMINI_API_KEY_2": 1797580800
+ "gemini-2.5-flash-preview-tts|GEMINI_API_KEY_2": 1797580800,
+ "gemini-3.5-flash|GEMINI_API_KEY_2": 1797580800,
+ "gemini-3.5-flash|GEMINI_API_KEY_3": 1797580800
 }
