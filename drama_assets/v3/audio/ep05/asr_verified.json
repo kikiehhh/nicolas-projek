@@ -352,5 +352,101 @@
     "ok": true,
     "score": 1.0,
     "cid": "iqbal"
+  },
+  "line_f00bcc94462f3bde.wav": {
+    "sha": "7e6ba64c246babfd",
+    "ok": true,
+    "score": 0.81,
+    "cid": "nicol"
+  },
+  "line_fa9da3819b208de5.wav": {
+    "sha": "2cf9d5b2fd66335d",
+    "ok": true,
+    "score": 0.86,
+    "cid": "nicol"
+  },
+  "line_738e6f34a40f1ae9.wav": {
+    "sha": "86475344360dc7fd",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_31b0ec86a7708567.wav": {
+    "sha": "13801aa4226beaaf",
+    "ok": true,
+    "score": 0.8,
+    "cid": "nicol"
+  },
+  "line_317367b5468ab600.wav": {
+    "sha": "faa79daa3271bba2",
+    "ok": true,
+    "score": 0.82,
+    "cid": "nicol"
+  },
+  "line_89a17696595566e4.wav": {
+    "sha": "bb1b7ed90e0b3be4",
+    "ok": true,
+    "score": 0.81,
+    "cid": "bayu"
+  },
+  "line_3cc925016301bdc4.wav": {
+    "sha": "d6cb2608b1f8c36a",
+    "ok": true,
+    "score": 0.87,
+    "cid": "bayu"
+  },
+  "line_b66517ca690995ce.wav": {
+    "sha": "f2613fc48450e328",
+    "ok": true,
+    "score": 0.88,
+    "cid": "bayu"
+  },
+  "line_082613b49979b39b.wav": {
+    "sha": "ea549f6746bdc0c7",
+    "ok": true,
+    "score": 0.84,
+    "cid": "bayu"
+  },
+  "line_4b3985256d3f20ae.wav": {
+    "sha": "36581f2e7eaef3b7",
+    "ok": true,
+    "score": 0.84,
+    "cid": "bayu"
+  },
+  "line_25475365d85538d9.wav": {
+    "sha": "193f91a83099e483",
+    "ok": true,
+    "score": 0.79,
+    "cid": "bayu"
+  },
+  "line_17b88727d66a8903.wav": {
+    "sha": "579987da86de7d32",
+    "ok": true,
+    "score": 0.78,
+    "cid": "bayu"
+  },
+  "line_dd21be282e969e7f.wav": {
+    "sha": "29f42f9a9f6eddc6",
+    "ok": true,
+    "score": 1.0,
+    "cid": "iqbal"
+  },
+  "line_c55267d52177e866.wav": {
+    "sha": "b3afba73b980e14e",
+    "ok": true,
+    "score": 0.8,
+    "cid": "iqbal"
+  },
+  "line_0e4d67d074f07ce3.wav": {
+    "sha": "d106516505a46256",
+    "ok": true,
+    "score": 0.83,
+    "cid": "iqbal"
+  },
+  "line_568b9e498dfa6706.wav": {
+    "sha": "3773e4a53f81ab4d",
+    "ok": true,
+    "score": 0.91,
+    "cid": "iqbal"
   }
 }

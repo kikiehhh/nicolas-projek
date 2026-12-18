@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 1,
   "production_episode": null,
-  "status": "written",
+  "status": "voiced",
   "final": false,
   "title": "ORDER MALAM DIALIHKAN",
   "yt_title": "Order Malam Dialihkan | Kisah Nicol Eps. 5",
@@ -430,7 +430,7 @@
               "do": "react",
               "who": "iqbal",
               "gesture": "point_r",
-              "emo": "normal",
+              "emo": "worried",
               "dur": 2.8
             }
           ],
@@ -444,7 +444,7 @@
         {
           "who": "nicol",
           "text": "Lo cek sebelah situ, Bal. Jangan masuk dulu.",
-          "emo": "normal",
+          "emo": "worried",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": "",
           "gesture": "point_r",
@@ -453,7 +453,7 @@
               "do": "react",
               "who": "iqbal",
               "gesture": "point_r",
-              "emo": "normal",
+              "emo": "worried",
               "dur": 2.2
             },
             {
@@ -475,7 +475,7 @@
               "who": "bayu",
               "gesture": "phone_low",
               "dur": 2.5,
-              "emo": "normal",
+              "emo": "worried",
               "sfx": "ding"
             },
             {
@@ -535,7 +535,7 @@
           "do": "react",
           "who": "iqbal",
           "gesture": "point_r",
-          "emo": "normal",
+          "emo": "worried",
           "dur": 3.6
         },
         {
@@ -562,7 +562,7 @@
               "do": "react",
               "who": "iqbal",
               "gesture": "point_r",
-              "emo": "normal",
+              "emo": "worried",
               "dur": 2.5
             },
             {
@@ -573,11 +573,13 @@
               "do": "walk",
               "who": "iqbal",
               "to": "off_right",
-              "dur": 3.3
+              "dur": 3.3,
+              "emo": "worried"
             }
           ]
         }
-      ]
+      ],
+      "face_rest": "worried"
     },
     {
       "set": "rs_parkir",
@@ -802,7 +804,7 @@
               "do": "react",
               "who": "nicol",
               "gesture": "point_r",
-              "emo": "normal",
+              "emo": "worried",
               "dur": 2.8
             },
             {
@@ -830,7 +832,7 @@
               "do": "react",
               "who": "suzuki",
               "gesture": "point_r",
-              "emo": "normal",
+              "emo": "worried",
               "dur": 2.5
             },
             {
@@ -839,7 +841,8 @@
             }
           ]
         }
-      ]
+      ],
+      "face_rest": "worried"
     },
     {
       "set": "rs_lobi",
@@ -1022,5 +1025,7 @@
     }
   ],
   "story_revision": "rescue-crossover-v1-nicol-2",
-  "thumb_layout": 0
+  "thumb_layout": 0,
+  "voice_missing": 0,
+  "voice_low_asr": []
 }
