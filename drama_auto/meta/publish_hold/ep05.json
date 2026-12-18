@@ -1,4 +1,1 @@
-{
-  "episode": "ep05",
-  "cleared": true
-}
+{"episode": "ep05", "scenes": [{"si": 1, "issues": [{"kind": "action_mismatch", "severity": "block", "fix": "none"}]}]}
