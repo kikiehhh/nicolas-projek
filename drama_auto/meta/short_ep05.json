@@ -25,7 +25,7 @@
   "voice_contract_sha256": "9a21f0a0fcb190942d7fa390c995dbbd522ff87eca6627def096977a11954049",
   "voice_takes_sha256": "1a69a5fe79acf56a7ec89e8d60dbd64a373604384b2a27ae794255e432ecfd31",
   "voice_identity_lines": 40,
-  "story_revision": "rescue-crossover-v1-nicol-3",
+  "story_revision": "rescue-crossover-v1-nicol-4",
   "score_policy": "lorong-nada-gesek-horror-only-v3",
-  "score_media_sha256": "9bb44b5d228eabe7d3546c10437a5d7a2078a329b015b2c93013a2ffca701edd"
+  "score_media_sha256": "dd92399b7cb0fed425678270d22d99b82d0a36e15b4ee1239a8d9df42316bb99"
 }
