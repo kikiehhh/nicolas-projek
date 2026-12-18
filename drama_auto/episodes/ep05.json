@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 1,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "ORDER MALAM DIALIHKAN",
   "yt_title": "Order Malam Dialihkan | Kisah Nicol Eps. 5",
@@ -100,7 +100,7 @@
     {
       "set": "jalan",
       "time": "night",
-      "card": "",
+      "card": "DI JALAN RAYA DEPAN GANG...",
       "cast": [
         "nicol"
       ],
@@ -371,14 +371,14 @@
         },
         {
           "do": "walk",
-          "dur": 3,
+          "dur": 3.0,
           "who": "iqbal",
           "emo": "normal",
           "to": "off_right"
         },
         {
           "do": "walk",
-          "dur": 3,
+          "dur": 3.0,
           "who": "nicol",
           "emo": "normal",
           "to": "off_right"
@@ -391,7 +391,7 @@
     {
       "set": "rs_parkir",
       "time": "night",
-      "card": "",
+      "card": "DI PARKIRAN BELAKANG RS HARAPAN KOTA...",
       "cast": [
         "bayu",
         "nicol",
@@ -710,14 +710,14 @@
         },
         {
           "do": "react",
-          "dur": 3,
+          "dur": 3.0,
           "who": "suzuki",
           "emo": "normal",
           "gesture": "phone_r"
         },
         {
           "do": "caption",
-          "dur": 3,
+          "dur": 3.0,
           "emo": "normal",
           "text": "BAYU MENELEPON SAAT SUZUKI SIAP"
         }
@@ -738,7 +738,7 @@
       "steps": [
         {
           "do": "fx",
-          "dur": 3,
+          "dur": 3.0,
           "emo": "normal",
           "sfx": "whoosh",
           "kind": "angkot_pass",
@@ -775,10 +775,9 @@
       "time": "night",
       "card": "",
       "cast": [
-        "bayu",
         "nicol",
         "iqbal",
-        "suzuki"
+        "bayu"
       ],
       "horror_audio": true,
       "mood": "spooky",
@@ -865,7 +864,7 @@
         },
         {
           "do": "wait",
-          "dur": 2,
+          "dur": 2.0,
           "emo": "normal"
         }
       ],
@@ -1027,5 +1026,8 @@
   "story_revision": "rescue-crossover-v1-nicol-2",
   "thumb_layout": 0,
   "voice_missing": 0,
-  "voice_low_asr": []
+  "voice_low_asr": [],
+  "held_reasons": [
+    "(g) scene 12 steps: caption 'BEREMPAT MASUK DARI PINTU BELAKANG' has no on-screen action next to it"
+  ]
 }
