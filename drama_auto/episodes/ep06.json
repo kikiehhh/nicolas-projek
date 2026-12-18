@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 2,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "SIMPANG LORONG SERVIS",
   "yt_title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
@@ -442,7 +442,7 @@
         },
         {
           "do": "ghost",
-          "dur": 1,
+          "dur": 1.0,
           "emo": "normal",
           "variant": "pocong_merah",
           "at": "right",
@@ -484,7 +484,7 @@
         },
         {
           "do": "fx",
-          "dur": 1,
+          "dur": 1.0,
           "emo": "normal",
           "sfx": "thump",
           "kind": "shake",
@@ -499,7 +499,7 @@
         },
         {
           "do": "caption",
-          "dur": 3,
+          "dur": 3.0,
           "emo": "normal",
           "text": "SIMPANG ADA DI DEPAN"
         }
@@ -617,7 +617,7 @@
           "text": "Gue di kanan lo, Bal. Lewat sini, jalannya kelihatan!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "Nicol, suara khas berat tetap. Panggil Iqbal dengan mendesak, satu tarikan napas pendek; kalimat kedua tegas dan buru-buru, bukan santai, bukan bergumam.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Nicol, suara khas berat tetap. Panggil Iqbal dengan mendesak, satu tarikan napas pendek; kalimat kedua t",
           "sfx": "",
           "after": [
             {
@@ -708,7 +708,7 @@
         },
         {
           "do": "caption",
-          "dur": 3,
+          "dur": 3.0,
           "emo": "normal",
           "text": "BAYU DAN SUZUKI KE TANGGA DARURAT"
         },
@@ -749,7 +749,7 @@
         },
         {
           "do": "walk",
-          "dur": 3,
+          "dur": 3.0,
           "who": "iqbal",
           "emo": "worried",
           "to": "off_right"
@@ -954,6 +954,7 @@
   "voice_missing": 0,
   "voice_low_asr": [],
   "held_reasons": [
-    "(produser) 3 baris suara masih kayak robot/bermasalah setelah diperbaiki"
-  ]
+    "sc7 action_mismatch: Direction states Iqbal and Nicol take the right path and walk to the right toward the service hallway door. Nicol is completely missing from both frames, and n"
+  ],
+  "thumb_layout": 2
 }
