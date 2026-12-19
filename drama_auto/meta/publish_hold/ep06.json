@@ -1,4 +1,1 @@
-{
-  "episode": "ep06",
-  "cleared": true
-}
+{"episode": "ep06", "scenes": [{"si": 1, "issues": [{"kind": "action_mismatch", "severity": "block", "fix": "none"}]}, {"si": 4, "issues": [{"kind": "action_mismatch", "severity": "warn", "fix": "none"}]}, {"si": 6, "issues": [{"kind": "action_mismatch", "severity": "warn", "fix": "none"}]}, {"si": 7, "issues": [{"kind": "action_mismatch", "severity": "warn", "fix": "none"}]}]}
