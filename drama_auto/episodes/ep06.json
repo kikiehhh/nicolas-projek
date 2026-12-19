@@ -492,10 +492,24 @@
         },
         {
           "do": "react",
-          "dur": 2.6,
+          "dur": 1.4,
           "who": "iqbal",
           "emo": "scared",
-          "gesture": "shock"
+          "gesture": "point_r"
+        },
+        {
+          "do": "react",
+          "dur": 1.2,
+          "who": "nicol",
+          "emo": "scared",
+          "gesture": "clasp"
+        },
+        {
+          "do": "react",
+          "dur": 1.2,
+          "who": "bayu",
+          "emo": "scared",
+          "gesture": "clasp"
         },
         {
           "do": "caption",
@@ -508,7 +522,7 @@
       "horror_audio": true,
       "review_wide_camera": true,
       "face_rest": "worried",
-      "action": "Shot lebar lorong: Nicol, Iqbal, dan Bayu tetap terlihat. Bunyi hentakan membuat Iqbal kaget dan menunjuk simpang; tidak ada sisipan POV atau pergantian ruang."
+      "action": "Shot lebar lorong rs_lorong: Nicol, Iqbal, dan Bayu terlihat bersama sejak awal sampai akhir shot, tidak ada yang hilang. Lampu berkedip dan hentakan terdengar dari belakang; Iqbal kaget lalu menunjuk ke kanan arah simpang di depan, Nicol dan Bayu ikut menoleh ke arah tunjukan itu. Tidak ada sisipan POV atau pergantian ruang."
     },
     {
       "set": "rs_lorong",
@@ -678,10 +692,17 @@
       "time": "night",
       "card": "PISAH KE DUA JALUR",
       "cast": [
-        "bayu"
+        "bayu",
+        "suzuki"
       ],
       "kind": "silent",
       "steps": [
+        {
+          "do": "caption",
+          "dur": 2.4,
+          "emo": "normal",
+          "text": "BAYU DAN SUZUKI KE TANGGA DARURAT"
+        },
         {
           "do": "run",
           "dur": 2.7,
@@ -689,21 +710,25 @@
           "emo": "scared",
           "sfx": "whoosh",
           "direction": "left",
-          "distance": 1920,
-          "pursuit": "pocong_merah",
+          "distance": 2400,
           "with": []
         },
         {
-          "do": "caption",
-          "dur": 3.0,
-          "emo": "normal",
-          "text": "BAYU DAN SUZUKI KE TANGGA DARURAT"
+          "do": "run",
+          "dur": 2.7,
+          "who": "suzuki",
+          "emo": "scared",
+          "sfx": "whoosh",
+          "direction": "left",
+          "distance": 2400,
+          "pursuit": "pocong_merah",
+          "with": []
         }
       ],
       "mood": "spooky",
       "horror_audio": true,
       "review_wide_camera": true,
-      "action": "Bayu dan Suzuki bergerak bersama ke kiri menuju tangga darurat. Pocong yang tadi mengejar dari belakang terlihat sebentar; kedua tokoh masih tampak di shot lebar saat potong ke jalur kanan.",
+      "action": "Bayu dan Mas Suzuki terlihat bersama sejak awal shot di simpang rs_lorong. Bayu lari ke kiri keluar frame menuju tangga darurat, Mas Suzuki menyusul lari ke kiri keluar frame di jalur yang sama; satu Pocong Merah mengejar dari belakang. Keduanya tidak muncul lagi di shot jalur kanan berikutnya.",
       "face_rest": "worried",
       "pos": {
         "bayu": 650,
@@ -736,27 +761,36 @@
           "gesture": "clasp"
         },
         {
-          "do": "run",
-          "dur": 2.7,
-          "who": "nicol",
-          "emo": "scared",
-          "direction": "right",
-          "distance": 1920,
-          "with": [
-            "iqbal"
-          ]
-        },
-        {
           "do": "caption",
           "dur": 2.4,
           "emo": "normal",
           "text": "KANAN: LORONG SERVIS"
+        },
+        {
+          "do": "run",
+          "dur": 2.7,
+          "who": "iqbal",
+          "emo": "scared",
+          "sfx": "whoosh",
+          "direction": "right",
+          "distance": 2400,
+          "with": []
+        },
+        {
+          "do": "run",
+          "dur": 2.7,
+          "who": "nicol",
+          "emo": "scared",
+          "sfx": "whoosh",
+          "direction": "right",
+          "distance": 2400,
+          "with": []
         }
       ],
       "mood": "spooky",
       "horror_audio": true,
       "review_wide_camera": true,
-      "action": "Iqbal dan Nicol sudah terlihat saat shot mulai. Nicol menunjuk kanan; keduanya bergerak ke kanan tanpa keluar bingkai. Tahan shot lebar di kedua tokoh sampai pindah ke lorong servis. Tidak ada Pocong atau tim kiri di shot ini.",
+      "action": "Iqbal dan Nicol terlihat bersama sejak awal shot di sisi kanan simpang rs_lorong. Nicol menunjuk kanan, lalu Iqbal lari ke kanan keluar frame dan Nicol menyusul lari ke kanan keluar frame, masuk pintu lorong servis. Shot berikutnya pindah set ke loker_rs. Tidak ada Pocong Merah atau tim kiri di shot ini.",
       "face_rest": "worried",
       "pos": {
         "nicol": 1110,
@@ -764,9 +798,9 @@
       }
     },
     {
-      "set": "rs_lorong",
+      "set": "loker_rs",
       "time": "night",
-      "card": "KANAN, LORONG SERVIS",
+      "card": "MASUK LOKER LORONG SERVIS",
       "cast": [
         "nicol",
         "iqbal"
@@ -930,8 +964,9 @@
       "horror_audio": true,
       "review_wide_camera": true,
       "mood": "spooky",
-      "action": "Iqbal dan Nicol tetap bersama di lorong servis. Bayu, Mas Suzuki, dan Pocong Merah tidak terlihat di jalur ini.",
-      "face_rest": "worried"
+      "action": "Potong ke set baru loker_rs di dalam lorong servis: Iqbal dan Nicol masuk berlari dari tepi kiri lalu berhenti bersama di area loker, masih saling terlihat. Bayu, Mas Suzuki, dan Pocong Merah tidak terlihat di jalur ini. Tanda lorong servis dan pintu-pintu loker jadi penanda arah yang mereka pilih.",
+      "face_rest": "worried",
+      "run_continuation": true
     }
   ],
   "story_revision": "rescue-crossover-v1-nicol-2",

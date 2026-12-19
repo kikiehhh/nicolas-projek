@@ -1,0 +1,7 @@
+{
+  "task": "both",
+  "episode": "ep06",
+  "mode": "full",
+  "chain": false,
+  "note": "Fix Nicol6 scene7 (si7) kontinuitas 19 Des 18.05 WITA: Iqbal+Nicol step lari terpisah keluar frame kanan, scene berikut pindah set rs_lorong->loker_rs; si6 Suzuki tampil+lari keluar kiri bersama Bayu; si4 Iqbal menunjuk simpang, semua cast terlihat. Dialog/suara tidak diubah. Rerender + QA penuh satpam/produser/peninjau; publish_hold ep06 hanya cleared oleh pipeline bila QA lulus, lalu publish + Short. Tanpa dobel, tanpa loncat QA."
+}
