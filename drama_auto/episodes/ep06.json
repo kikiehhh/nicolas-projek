@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 2,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "SIMPANG LORONG SERVIS",
   "yt_title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
@@ -442,7 +442,7 @@
         },
         {
           "do": "ghost",
-          "dur": 1,
+          "dur": 1.0,
           "emo": "normal",
           "variant": "pocong_merah",
           "at": "right",
@@ -484,7 +484,7 @@
         },
         {
           "do": "fx",
-          "dur": 1,
+          "dur": 1.0,
           "emo": "normal",
           "sfx": "thump",
           "kind": "shake",
@@ -499,7 +499,7 @@
         },
         {
           "do": "caption",
-          "dur": 3,
+          "dur": 3.0,
           "emo": "normal",
           "text": "SIMPANG ADA DI DEPAN"
         }
@@ -591,7 +591,7 @@
           "text": "Bal! Ikut gue ke kanan, cepet!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "Panggil Bal mendesak, ada tarikan napas pendek; tekan kanan dan cepet.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Panggil Bal mendesak, ada tarikan napas pendek; tekan kanan dan cepet.",
           "sfx": "",
           "after": [
             {
@@ -606,7 +606,7 @@
           "text": "Aku ikut Bang Nicol! Bang Bayu, aku masih dengar!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "Jawab cepat sambil kehabisan napas; panggilan kedua agak lebih keras.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Jawab cepat sambil kehabisan napas; panggilan kedua agak lebih keras.",
           "sfx": ""
         },
         {
@@ -614,7 +614,7 @@
           "text": "Bal, gue di kanan lo! Sini, jalannya kelihatan!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "Nicol tetap berat. Panggil Bal, ambil napas pendek, lalu tunjuk jalan.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Nicol tetap berat. Panggil Bal, ambil napas pendek, lalu tunjuk jalan.",
           "sfx": "",
           "after": [
             {
@@ -639,7 +639,7 @@
           "text": "Oke, lo ke kiri! Gue sama Iqbal ke kanan!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "Patahkan ritme setelah kiri; bagian kedua cepat dan mendesak.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Patahkan ritme setelah kiri; bagian kedua cepat dan mendesak.",
           "sfx": ""
         },
         {
@@ -647,7 +647,7 @@
           "text": "Sebelah kanan masih muat! Masuk sini, Bang!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "Tarik napas pendek lalu panggil Bang, jangan membaca datar.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Tarik napas pendek lalu panggil Bang, jangan membaca datar.",
           "sfx": "",
           "after": [
             {
@@ -664,7 +664,7 @@
           "text": "Gue ikut! Jangan nyebrang balik dulu!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "Nicol rendah dan mendesak. Jeda singkat sebelum peringatan.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Nicol rendah dan mendesak. Jeda singkat sebelum peringatan.",
           "sfx": ""
         }
       ],
@@ -678,18 +678,10 @@
       "time": "night",
       "card": "PISAH KE DUA JALUR",
       "cast": [
-        "bayu",
-        "suzuki"
+        "bayu"
       ],
       "kind": "silent",
       "steps": [
-        {
-          "do": "react",
-          "dur": 0.6,
-          "who": "suzuki",
-          "emo": "scared",
-          "gesture": "shock"
-        },
         {
           "do": "run",
           "dur": 2.7,
@@ -697,15 +689,13 @@
           "emo": "scared",
           "sfx": "whoosh",
           "direction": "left",
-          "distance": 410,
+          "distance": 1920,
           "pursuit": "pocong_merah",
-          "with": [
-            "suzuki"
-          ]
+          "with": []
         },
         {
           "do": "caption",
-          "dur": 3,
+          "dur": 3.0,
           "emo": "normal",
           "text": "BAYU DAN SUZUKI KE TANGGA DARURAT"
         }
@@ -740,21 +730,21 @@
         },
         {
           "do": "react",
-          "dur": 1,
+          "dur": 1.0,
           "who": "iqbal",
           "emo": "worried",
           "gesture": "clasp"
         },
         {
           "do": "run",
+          "dur": 2.7,
           "who": "nicol",
+          "emo": "scared",
+          "direction": "right",
+          "distance": 1920,
           "with": [
             "iqbal"
-          ],
-          "direction": "right",
-          "distance": 355,
-          "dur": 2.7,
-          "emo": "scared"
+          ]
         },
         {
           "do": "caption",
@@ -787,7 +777,7 @@
           "text": "Tinggal kita berdua, Bang. Bayu sama Mas Suzuki tadi ke kiri.",
           "emo": "worried",
           "gesture": "clasp",
-          "dir": "Iqbal masih gemetar habis lari, pendek di kalimat pertama, tekan kiri.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Iqbal masih gemetar habis lari, pendek di kalimat pertama, tekan kiri.",
           "sfx": "",
           "after": [
             {
@@ -949,6 +939,7 @@
   "voice_low_asr": [],
   "thumb_layout": 2,
   "held_reasons": [
-    "(produser) 8 baris suara masih kayak robot/bermasalah setelah diperbaiki"
+    "(lari) scene 7 (rs_lorong): nicol lari keluar tapi adegan berikut di set yang sama - harus pindah ke ruangan/set lain",
+    "(lari) scene 7 (rs_lorong): iqbal lari di tempat (mulai & berhenti di set yang sama, tidak keluar frame / pindah set)"
   ]
 }
