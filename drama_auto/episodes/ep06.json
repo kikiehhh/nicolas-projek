@@ -442,7 +442,7 @@
         },
         {
           "do": "ghost",
-          "dur": 1.0,
+          "dur": 1,
           "emo": "normal",
           "variant": "pocong_merah",
           "at": "right",
@@ -484,7 +484,7 @@
         },
         {
           "do": "fx",
-          "dur": 1.0,
+          "dur": 1,
           "emo": "normal",
           "sfx": "thump",
           "kind": "shake",
@@ -513,7 +513,7 @@
         },
         {
           "do": "caption",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "normal",
           "text": "SIMPANG ADA DI DEPAN"
         }
@@ -692,7 +692,8 @@
       "time": "night",
       "card": "PISAH KE DUA JALUR",
       "cast": [
-        "bayu"
+        "bayu",
+        "suzuki"
       ],
       "kind": "silent",
       "steps": [
@@ -710,7 +711,10 @@
           "sfx": "whoosh",
           "direction": "left",
           "distance": 1920,
-          "with": []
+          "with": [
+            "suzuki"
+          ],
+          "pursuit": "pocong_merah"
         }
       ],
       "mood": "spooky",
@@ -743,7 +747,7 @@
         },
         {
           "do": "react",
-          "dur": 1.0,
+          "dur": 1,
           "who": "iqbal",
           "emo": "worried",
           "gesture": "clasp"
@@ -757,28 +761,20 @@
         {
           "do": "run",
           "dur": 2.7,
-          "who": "iqbal",
-          "emo": "scared",
-          "sfx": "whoosh",
-          "direction": "right",
-          "distance": 1920,
-          "with": []
-        },
-        {
-          "do": "run",
-          "dur": 2.7,
           "who": "nicol",
           "emo": "scared",
           "sfx": "whoosh",
           "direction": "right",
           "distance": 1920,
-          "with": []
+          "with": [
+            "iqbal"
+          ]
         }
       ],
       "mood": "spooky",
       "horror_audio": true,
       "review_wide_camera": true,
-      "action": "Iqbal dan Nicol terlihat bersama sejak awal shot di sisi kanan simpang rs_lorong. Nicol menunjuk kanan, lalu Iqbal lari ke kanan keluar frame dan Nicol menyusul lari ke kanan keluar frame, masuk pintu lorong servis. Shot berikutnya pindah set ke loker_rs. Tidak ada Pocong Merah atau tim kiri di shot ini.",
+      "action": "Iqbal dan Nicol terlihat bersama sejak awal shot di simpang rs_lorong. Nicol menunjuk lorong servis, lalu berlari ke kanan lebih dulu dengan Iqbal menyusul di belakang. Keduanya keluar ke kanan menuju lorong servis. Shot berikutnya pindah set ke loker_rs; tidak ada Pocong Merah atau tim kiri di jalur kanan.",
       "face_rest": "worried",
       "pos": {
         "nicol": 1110,

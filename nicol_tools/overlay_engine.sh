@@ -49,6 +49,7 @@ if source.count(old) == 1:
 elif source.count(new) != 1:
     raise SystemExit("Engine pin changed; recheck the writer's optional roster ages.")
 PY
+python3 nicol_tools/exact_scene_review.py
 python3 nicol_tools/steady_hands.py
 # world: engine copy only where this series has none yet (sync_shared then refreshes the shared parts)
 mkdir -p drama_auto/world drama_auto/episodes drama_auto/meta drama_assets/v3/audio
