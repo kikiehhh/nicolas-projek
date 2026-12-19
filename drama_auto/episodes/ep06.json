@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 2,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "SIMPANG LORONG SERVIS",
   "yt_title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
@@ -692,8 +692,7 @@
       "time": "night",
       "card": "PISAH KE DUA JALUR",
       "cast": [
-        "bayu",
-        "suzuki"
+        "bayu"
       ],
       "kind": "silent",
       "steps": [
@@ -710,18 +709,7 @@
           "emo": "scared",
           "sfx": "whoosh",
           "direction": "left",
-          "distance": 2400,
-          "with": []
-        },
-        {
-          "do": "run",
-          "dur": 2.7,
-          "who": "suzuki",
-          "emo": "scared",
-          "sfx": "whoosh",
-          "direction": "left",
-          "distance": 2400,
-          "pursuit": "pocong_merah",
+          "distance": 1920,
           "with": []
         }
       ],
@@ -773,7 +761,7 @@
           "emo": "scared",
           "sfx": "whoosh",
           "direction": "right",
-          "distance": 2400,
+          "distance": 1920,
           "with": []
         },
         {
@@ -783,7 +771,7 @@
           "emo": "scared",
           "sfx": "whoosh",
           "direction": "right",
-          "distance": 2400,
+          "distance": 1920,
           "with": []
         }
       ],
@@ -974,7 +962,6 @@
   "voice_low_asr": [],
   "thumb_layout": 2,
   "held_reasons": [
-    "(lari) scene 7 (rs_lorong): nicol lari keluar tapi adegan berikut di set yang sama - harus pindah ke ruangan/set lain",
-    "(lari) scene 7 (rs_lorong): iqbal lari di tempat (mulai & berhenti di set yang sama, tidak keluar frame / pindah set)"
+    "sc4 action_mismatch: Action/prop direction states Nicol, Iqbal, and Bayu are visible together from start to finish in a wide shot, but only Nicol is visible in the frames."
   ]
 }
