@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 2,
   "production_episode": null,
-  "status": "voices_pending",
+  "status": "voiced",
   "final": false,
   "title": "SIMPANG LORONG SERVIS",
   "yt_title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
@@ -945,7 +945,7 @@
     }
   ],
   "story_revision": "rescue-crossover-v1-nicol-2",
-  "voice_missing": 8,
+  "voice_missing": 0,
   "voice_low_asr": [],
   "thumb_layout": 2,
   "held_reasons": [
