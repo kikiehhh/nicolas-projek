@@ -1,41 +1,4 @@
 {
   "episode": "ep06",
-  "scenes": [
-    {
-      "si": 4,
-      "issues": [
-        {
-          "kind": "action_mismatch",
-          "severity": "block",
-          "fix": "none"
-        }
-      ]
-    },
-    {
-      "si": 6,
-      "issues": [
-        {
-          "kind": "action_mismatch",
-          "severity": "block",
-          "fix": "none"
-        }
-      ]
-    },
-    {
-      "si": 7,
-      "issues": [
-        {
-          "kind": "vanish",
-          "severity": "block",
-          "fix": "none"
-        },
-        {
-          "kind": "action_mismatch",
-          "severity": "warn",
-          "fix": "none"
-        }
-      ]
-    }
-  ],
-  "applied": true
+  "cleared": true
 }

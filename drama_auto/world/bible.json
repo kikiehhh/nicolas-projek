@@ -801,6 +801,10 @@
   {
    "ep": "ep07",
    "event": "Nicol dan Iqbal menemukan Rara yang menangis sambil memeluk boneka."
+  },
+  {
+   "ep": "ep06",
+   "event": "Nicol dan Iqbal berakhir di kanan dan tidak melihat pasangan kiri lagi."
   }
  ],
  "running_gags": [
@@ -825,7 +829,7 @@
    2,
    3
   ],
-  "last_ep": "ep07"
+  "last_ep": "ep06"
  },
  "komplek": {
   "name": "Komplek Gang Kenari",

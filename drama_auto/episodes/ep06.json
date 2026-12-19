@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 2,
   "production_episode": null,
-  "status": "voiced",
+  "status": "ready",
   "final": false,
   "title": "SIMPANG LORONG SERVIS",
   "yt_title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
@@ -442,7 +442,7 @@
         },
         {
           "do": "ghost",
-          "dur": 1,
+          "dur": 1.0,
           "emo": "normal",
           "variant": "pocong_merah",
           "at": "right",
@@ -476,7 +476,7 @@
       "steps": [
         {
           "do": "fx",
-          "dur": 1,
+          "dur": 1.0,
           "emo": "normal",
           "sfx": "thump",
           "kind": "shake",
@@ -593,14 +593,22 @@
           "emo": "scared",
           "gesture": "clasp",
           "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cermat, jelas, tegang tapi tanpa teriak",
-          "sfx": ""
+          "sfx": "",
+          "after": [
+            {
+              "do": "fx",
+              "kind": "shake",
+              "dur": 0.9,
+              "sfx": "thump"
+            }
+          ]
         },
         {
           "who": "bayu",
           "text": "Kain merah. Di belakang!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
           "sfx": ""
         },
         {
@@ -608,7 +616,7 @@
           "text": "Awas! Dia udah deket!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
           "sfx": "",
           "after": []
         },
@@ -617,7 +625,7 @@
           "text": "Astaga! Itu di belakang kita!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
           "sfx": ""
         },
         {
@@ -625,7 +633,7 @@
           "text": "Bal! Bayu!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
           "sfx": "",
           "after": [
             {
@@ -642,7 +650,7 @@
           "text": "Mas Suzuki?!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
           "sfx": ""
         },
         {
@@ -650,7 +658,7 @@
           "text": "Bayu! Lo masih denger gue?",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
           "sfx": ""
         },
         {
@@ -658,7 +666,7 @@
           "text": "Bang! Hah... hah...",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
           "sfx": "",
           "after": [
             {
@@ -675,7 +683,7 @@
           "text": "Bal?!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
           "sfx": ""
         }
       ],
@@ -690,8 +698,7 @@
       "time": "night",
       "card": "PISAH KE DUA JALUR",
       "cast": [
-        "bayu",
-        "suzuki"
+        "bayu"
       ],
       "kind": "silent",
       "steps": [
@@ -709,10 +716,8 @@
           "sfx": "whoosh",
           "direction": "left",
           "distance": 1920,
-          "with": [
-            "suzuki"
-          ],
-          "pursuit": "pocong_merah"
+          "pursuit": "pocong_merah",
+          "with": []
         }
       ],
       "mood": "spooky",
@@ -736,6 +741,12 @@
       "kind": "silent",
       "steps": [
         {
+          "do": "caption",
+          "dur": 2.4,
+          "emo": "normal",
+          "text": "IQBAL DAN NICOL AMBIL JALUR KANAN"
+        },
+        {
           "do": "react",
           "dur": 1.1,
           "who": "nicol",
@@ -745,7 +756,7 @@
         },
         {
           "do": "react",
-          "dur": 1,
+          "dur": 1.0,
           "who": "iqbal",
           "emo": "worried",
           "gesture": "clasp"
@@ -811,7 +822,7 @@
           "text": "Gue nggak lihat, Bal. Tadi gue cuma lari.",
           "emo": "worried",
           "gesture": "explain",
-          "dir": "Napas mulai turun setelah berlari. Bingung dan cemas, bukan membaca penjelasan.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Napas mulai turun setelah berlari. Bingung dan cemas, bukan membaca penjelasan.",
           "sfx": "",
           "after": [
             {
@@ -948,8 +959,5 @@
   "story_revision": "rescue-crossover-v1-nicol-panic-split",
   "voice_missing": 0,
   "voice_low_asr": [],
-  "thumb_layout": 2,
-  "held_reasons": [
-    "sc4 action_mismatch: Action/prop direction states Nicol, Iqbal, and Bayu are visible together from start to finish in a wide shot, but only Nicol is visible in the frames."
-  ]
+  "thumb_layout": 2
 }

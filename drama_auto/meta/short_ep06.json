@@ -1,0 +1,31 @@
+{
+  "episode_id": "short_ep06",
+  "source_episode": "ep06",
+  "kind": "short",
+  "title": "Jalan Mana Yang Aman? | Kisah Nicol Eps. 6 #Shorts",
+  "description": "Pocong Merah mengejar rombongan. Di simpang Bayu bersama Suzuki mengambil kiri menuju tangga darurat, Nicol bersama Iqbal memilih kanan. Tidak ada yang menemukan Udin.\n\nEpisode lengkap: {FULL_URL}\n\nKisah Nicol: serial kartun komedi orisinal di Pararel Story. Episode baru tiap hari 19:00 WITA!\n#Shorts #KisahNicol #OjolSangar #kartunlucu",
+  "tags": [
+    "Shorts",
+    "Kisah Nicol",
+    "kartun lucu",
+    "komedi indonesia",
+    "nicol",
+    "pararel story",
+    "komedi horor"
+  ],
+  "playlist": "Kisah Nicol Shorts",
+  "window": {
+    "start": 131.2,
+    "end": 191.34,
+    "duration": 60.1,
+    "hook": "JALAN MANA YANG AMAN?",
+    "layout": "safe-rows-v1"
+  },
+  "voice_identity_policy": "bayu-nicol-voice-lock-v1",
+  "voice_contract_sha256": "9a21f0a0fcb190942d7fa390c995dbbd522ff87eca6627def096977a11954049",
+  "voice_takes_sha256": "8116184c022c8e0db9d70fcb9234a9dfefd7685c5b84866d5c8e2a1d8004b70a",
+  "voice_identity_lines": 52,
+  "story_revision": "rescue-crossover-v1-nicol-panic-split",
+  "score_policy": "lorong-nada-gesek-horror-only-v3",
+  "score_media_sha256": "81d61741a460fd57a224c9fa7fc4705e4ad187d0252a2818824ca6485c168a2b"
+}
