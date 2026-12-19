@@ -49,6 +49,22 @@ if source.count(old) == 1:
 elif source.count(new) != 1:
     raise SystemExit("Engine pin changed; recheck the writer's optional roster ages.")
 PY
+# The original Bayu 21 was deleted by its owner; its ledger row is historical,
+# not evidence that the required replacement is public. Keep the engine's
+# existing channel/release workflow and all normal QA unchanged.
+python3 - <<'PY'
+from pathlib import Path
+path = Path("drama_auto_publish.py")
+source = path.read_text(encoding="utf-8")
+anchor = '        rows = fetch().get("videos", [])\n        for row in rows:\n'
+patch = ('            if episode == "ep06" and row.get("video_id") == "NTg7xzqUY2o":\n'
+         '                continue  # removed original Bayu 21, never a release signal\n')
+if source.count(anchor) != 1:
+    raise SystemExit("Engine pin changed; recheck the Nicol 6 release order.")
+source = source.replace(anchor, anchor + patch, 1)
+compile(source, str(path), "exec")
+path.write_text(source, encoding="utf-8")
+PY
 python3 nicol_tools/exact_scene_review.py
 python3 nicol_tools/steady_hands.py
 # world: engine copy only where this series has none yet (sync_shared then refreshes the shared parts)
