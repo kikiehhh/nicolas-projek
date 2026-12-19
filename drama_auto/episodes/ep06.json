@@ -476,14 +476,6 @@
       "steps": [
         {
           "do": "fx",
-          "dur": 1.8,
-          "emo": "normal",
-          "sfx": "creak",
-          "kind": "flicker",
-          "wait": true
-        },
-        {
-          "do": "fx",
           "dur": 1,
           "emo": "normal",
           "sfx": "thump",
@@ -492,28 +484,28 @@
         },
         {
           "do": "react",
-          "dur": 1.4,
+          "dur": 1.6,
           "who": "iqbal",
           "emo": "scared",
           "gesture": "shock"
         },
         {
           "do": "react",
-          "dur": 1.2,
+          "dur": 1.4,
           "who": "nicol",
           "emo": "scared",
           "gesture": "clasp"
         },
         {
           "do": "react",
-          "dur": 1.2,
+          "dur": 1.4,
           "who": "bayu",
           "emo": "scared",
           "gesture": "clasp"
         },
         {
           "do": "caption",
-          "dur": 3,
+          "dur": 2.2,
           "emo": "normal",
           "text": "SIMPANG ADA DI DEPAN"
         }
@@ -522,7 +514,18 @@
       "horror_audio": true,
       "review_wide_camera": true,
       "face_rest": "worried",
-      "action": "Shot lebar lorong rs_lorong: Nicol, Iqbal, dan Bayu terlihat bersama sejak awal. Lampu berkedip dan hentakan terdengar dari belakang. Iqbal kaget, Nicol dan Bayu spontan menoleh ke sumber bunyi. Tidak ada isyarat untuk membagi jalur dan tidak ada sisipan POV."
+      "action": "Shot lebar rs_lorong, kamera wide diam: Iqbal di kiri menyorot senter, Nicol di tengah, Bayu di kanan menyalakan lampu HP; ketiganya berjajar menyebar dan terlihat jelas bersama sejak awal sampai akhir frame. Hentakan terdengar dari belakang; Iqbal kaget, Nicol dan Bayu spontan menoleh ke sumber bunyi. Tidak ada flicker gelap, isyarat membagi jalur, sisipan POV, atau pergantian ruang.",
+      "pos": {
+        "iqbal": 520,
+        "nicol": 960,
+        "bayu": 1400
+      },
+      "outage_lights": {
+        "iqbal": "torch",
+        "bayu": "phone"
+      },
+      "iqbal_wide_torch": true,
+      "arc_blackout": true
     },
     {
       "set": "rs_lorong",

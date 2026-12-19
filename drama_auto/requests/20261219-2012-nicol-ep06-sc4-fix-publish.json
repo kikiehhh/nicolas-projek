@@ -1,0 +1,6 @@
+{
+  "task": "both",
+  "episode": "ep06",
+  "mode": "full",
+  "note": "Fix Nicol6 sc4 sesudah review 19.05 WITA (scene6/7 lolos, sisa sc4 action_mismatch hanya Nicol terlihat), di-rebase ke head b8a21853 (split accidental v0, dialog/suara baru dipertahankan): pos Iqbal/Nicol/Bayu menyebar 520/960/1400, senter lebar Iqbal + HP Bayu, flicker gelap dihapus, kamera wide, gesture shock/menoleh tanpa isyarat bagi jalur. Rerender QA penuh; publish_hold hanya cleared pipeline bila lulus, lalu publish+Short. Tanpa dobel/loncat QA."
+}
