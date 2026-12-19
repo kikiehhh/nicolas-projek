@@ -442,7 +442,7 @@
         },
         {
           "do": "ghost",
-          "dur": 1.0,
+          "dur": 1,
           "emo": "normal",
           "variant": "pocong_merah",
           "at": "right",
@@ -484,7 +484,7 @@
         },
         {
           "do": "fx",
-          "dur": 1.0,
+          "dur": 1,
           "emo": "normal",
           "sfx": "thump",
           "kind": "shake",
@@ -494,12 +494,12 @@
           "do": "react",
           "dur": 2.6,
           "who": "iqbal",
-          "emo": "worried",
-          "gesture": "clasp"
+          "emo": "scared",
+          "gesture": "shock"
         },
         {
           "do": "caption",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "normal",
           "text": "SIMPANG ADA DI DEPAN"
         }
@@ -508,10 +508,7 @@
       "horror_audio": true,
       "review_wide_camera": true,
       "face_rest": "worried",
-      "pov_insert": {
-        "actor": "iqbal",
-        "seconds": 2.6
-      }
+      "action": "Shot lebar lorong: Nicol, Iqbal, dan Bayu tetap terlihat. Bunyi hentakan membuat Iqbal kaget dan menunjuk simpang; tidak ada sisipan POV atau pergantian ruang."
     },
     {
       "set": "rs_lorong",
@@ -591,10 +588,10 @@
         },
         {
           "who": "nicol",
-          "text": "Bal, ke kanan sama gue!",
+          "text": "Bal! Ikut gue ke kanan, cepet!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "Panggil Bal mendesak, ada tarikan napas pendek; tekan kanan dan cepet.",
           "sfx": "",
           "after": [
             {
@@ -606,18 +603,18 @@
         },
         {
           "who": "iqbal",
-          "text": "Aku ikut Bang Nicol. Bang Bayu, aku dengar arahmu.",
+          "text": "Aku ikut Bang Nicol! Bang Bayu, aku masih dengar!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cermat, jelas, tegang tapi tanpa teriak",
+          "dir": "Jawab cepat sambil kehabisan napas; panggilan kedua agak lebih keras.",
           "sfx": ""
         },
         {
           "who": "nicol",
-          "text": "Gue di kanan lo, Bal. Lewat sini, jalannya kelihatan!",
+          "text": "Bal, gue di kanan lo! Sini, jalannya kelihatan!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Nicol, suara khas berat tetap. Panggil Iqbal dengan mendesak, satu tarikan napas pendek; kalimat kedua t",
+          "dir": "Nicol tetap berat. Panggil Bal, ambil napas pendek, lalu tunjuk jalan.",
           "sfx": "",
           "after": [
             {
@@ -631,26 +628,26 @@
         },
         {
           "who": "bayu",
-          "text": "Aku bareng Mas Suzuki. Kita enggak balik ke arah suara tadi.",
+          "text": "Aku sama Mas Suzuki! Kita nggak balik ke arah suara itu!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cepat natural, logat Jakarta, gugup tertahan",
+          "dir": "Dua seruan pendek, suara Bayu tegang dan sedikit terengah.",
           "sfx": ""
         },
         {
           "who": "nicol",
-          "text": "Oke, lo ke kiri. Gue sama Iqbal lanjut kanan.",
+          "text": "Oke, lo ke kiri! Gue sama Iqbal ke kanan!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "Patahkan ritme setelah kiri; bagian kedua cepat dan mendesak.",
           "sfx": ""
         },
         {
           "who": "iqbal",
-          "text": "Ada ruang cukup di sisi kanan. Masuk dari sini, Bang.",
+          "text": "Sebelah kanan masih muat! Masuk sini, Bang!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cermat, jelas, tegang tapi tanpa teriak",
+          "dir": "Tarik napas pendek lalu panggil Bang, jangan membaca datar.",
           "sfx": "",
           "after": [
             {
@@ -664,10 +661,10 @@
         },
         {
           "who": "nicol",
-          "text": "Gue ikut. Jangan cari yang lain dengan nyebrang balik.",
+          "text": "Gue ikut! Jangan nyebrang balik dulu!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "Nicol rendah dan mendesak. Jeda singkat sebelum peringatan.",
           "sfx": ""
         }
       ],
@@ -700,7 +697,7 @@
           "emo": "scared",
           "sfx": "whoosh",
           "direction": "left",
-          "distance": 1920,
+          "distance": 410,
           "pursuit": "pocong_merah",
           "with": [
             "suzuki"
@@ -708,22 +705,15 @@
         },
         {
           "do": "caption",
-          "dur": 3.0,
+          "dur": 3,
           "emo": "normal",
           "text": "BAYU DAN SUZUKI KE TANGGA DARURAT"
-        },
-        {
-          "do": "walk",
-          "dur": 1.6,
-          "who": "suzuki",
-          "emo": "worried",
-          "to": "off_left"
         }
       ],
       "mood": "spooky",
       "horror_audio": true,
       "review_wide_camera": true,
-      "action": "Bayu dan Mas Suzuki keluar ke kiri menuju tangga darurat. Hanya satu Pocong Merah mengejar; jangan gunakan potongan reaksi sebagai kemunculan kedua.",
+      "action": "Bayu dan Suzuki bergerak bersama ke kiri menuju tangga darurat. Pocong yang tadi mengejar dari belakang terlihat sebentar; kedua tokoh masih tampak di shot lebar saat potong ke jalur kanan.",
       "face_rest": "worried",
       "pos": {
         "bayu": 650,
@@ -750,24 +740,21 @@
         },
         {
           "do": "react",
-          "dur": 1.0,
+          "dur": 1,
           "who": "iqbal",
           "emo": "worried",
           "gesture": "clasp"
         },
         {
-          "do": "walk",
-          "dur": 2.6,
+          "do": "run",
           "who": "nicol",
-          "emo": "worried",
-          "to": "right"
-        },
-        {
-          "do": "walk",
-          "dur": 2.5,
-          "who": "iqbal",
-          "emo": "worried",
-          "to": "center"
+          "with": [
+            "iqbal"
+          ],
+          "direction": "right",
+          "distance": 355,
+          "dur": 2.7,
+          "emo": "scared"
         },
         {
           "do": "caption",
@@ -779,11 +766,7 @@
       "mood": "spooky",
       "horror_audio": true,
       "review_wide_camera": true,
-      "action": "Awali dengan Nicol di kanan Iqbal, keduanya sudah ada di satu shot lebar. Nicol memberi isyarat ke kanan lalu berjalan lebih dulu; Iqbal menyusul ke kanan. Keduanya masih terlihat menjelang potongan ke bagian dalam lorong servis. Tidak ada Pocong Merah atau tim kiri pada shot ini.",
-      "rail_camera": {
-        "follow": "iqbal",
-        "zoom": 1.2
-      },
+      "action": "Iqbal dan Nicol sudah terlihat saat shot mulai. Nicol menunjuk kanan; keduanya bergerak ke kanan tanpa keluar bingkai. Tahan shot lebar di kedua tokoh sampai pindah ke lorong servis. Tidak ada Pocong atau tim kiri di shot ini.",
       "face_rest": "worried",
       "pos": {
         "nicol": 1110,
@@ -801,10 +784,10 @@
       "lines": [
         {
           "who": "iqbal",
-          "text": "Sekarang tinggal kita berdua di sisi ini, Bang. Bayu sama Mas Suzuki ke kiri.",
+          "text": "Tinggal kita berdua, Bang. Bayu sama Mas Suzuki tadi ke kiri.",
           "emo": "worried",
           "gesture": "clasp",
-          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "dir": "Iqbal masih gemetar habis lari, pendek di kalimat pertama, tekan kiri.",
           "sfx": "",
           "after": [
             {
