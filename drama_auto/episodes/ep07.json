@@ -1,6 +1,6 @@
 {
   "id": "ep07",
-  "status": "voiced",
+  "status": "held",
   "author": "Naskah produksi",
   "title": "ARA MAU MAIN",
   "yt_title": "Ara Mau Main | Kisah Nicol Eps. 7",
@@ -906,6 +906,6 @@
   "voice_missing": 0,
   "voice_low_asr": [],
   "held_reasons": [
-    "(produser) 11 baris suara masih kayak robot/bermasalah setelah diperbaiki"
+    "(produser) 13 baris suara masih kayak robot/bermasalah setelah diperbaiki"
   ]
 }
