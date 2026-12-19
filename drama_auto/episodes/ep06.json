@@ -199,35 +199,35 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.4,
+          "dur": 2.0,
           "emo": "normal",
           "sfx": "whoosh",
-          "text": "JANGAN PISAH DI LOBI"
+          "text": "MENUJU MULUT LORONG"
         },
         {
           "do": "react",
-          "dur": 0.65,
+          "dur": 0.8,
           "who": "suzuki",
           "emo": "worried",
-          "gesture": "idle"
+          "gesture": "point_r"
         },
         {
           "do": "react",
-          "dur": 0.65,
+          "dur": 0.8,
           "who": "iqbal",
           "emo": "worried",
-          "gesture": "idle"
+          "gesture": "clasp"
         },
         {
           "do": "react",
-          "dur": 0.65,
+          "dur": 0.8,
           "who": "nicol",
           "emo": "worried",
-          "gesture": "idle"
+          "gesture": "explain"
         },
         {
           "do": "walk",
-          "dur": 2.25,
+          "dur": 2.5,
           "who": "suzuki",
           "emo": "worried",
           "to": "off_right"
@@ -237,21 +237,26 @@
           "dur": 2.4,
           "who": "iqbal",
           "emo": "worried",
-          "to": "off_right"
+          "to": "right"
         },
         {
           "do": "walk",
           "dur": 2.5,
           "who": "nicol",
           "emo": "worried",
-          "to": "off_right"
+          "to": "center"
         }
       ],
       "mood": "spooky",
       "horror_audio": true,
       "review_wide_camera": true,
-      "action": "Bayu sudah berada di seberang meja, di luar bingkai ini. Suzuki, Iqbal dan Nicol terlihat bersama sejak awal. Suzuki berjalan keluar ke kanan lebih dulu; Iqbal menyusul, lalu Nicol. Ketiganya menuju mulut lorong yang sama.",
-      "face_rest": "worried"
+      "action": "Shot lebar lobi RS malam, kamera wide diam: Nicol di kiri, Iqbal di tengah, Suzuki di kanan, ketiganya terlihat bersama dan menyebar. Suzuki menunjuk ke kanan, lalu berjalan keluar frame kanan menuju mulut lorong. Iqbal menyusul berjalan ke kanan sampai posisi kanan. Nicol menyusul berjalan ke kanan sampai tengah. Di akhir scene Iqbal di kanan dan Nicol di tengah masih terlihat di frame, keduanya sudah bergeser ke kanan mengikuti Suzuki ke lorong yang sama.",
+      "face_rest": "worried",
+      "pos": {
+        "nicol": 520,
+        "iqbal": 960,
+        "suzuki": 1400
+      }
     },
     {
       "set": "rs_lorong",

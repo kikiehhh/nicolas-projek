@@ -1,0 +1,6 @@
+{
+  "task": "both",
+  "episode": "ep06",
+  "mode": "full",
+  "note": "Fix Nicol6 si1 sesudah review 22.10 WITA (publish_hold si1 action_mismatch block, si4/6/7 warn saja): silent lobi pos menyebar Nicol/Iqbal/Suzuki 520/960/1400, caption MENUJU MULUT LORONG, Suzuki point_r lalu jalan keluar kanan, Iqbal menyusul jalan ke kanan, Nicol menyusul jalan ke tengah; akhir Iqbal+Nicol tetap terlihat bergeser kanan, action persis tanpa menyebut tokoh di luar frame. Tanpa outage_lights (engine pinned menolak rs_lobi). Rerender QA penuh; publish_hold hanya cleared pipeline bila lulus, lalu publish+Short. Tanpa dobel/loncat QA."
+}
