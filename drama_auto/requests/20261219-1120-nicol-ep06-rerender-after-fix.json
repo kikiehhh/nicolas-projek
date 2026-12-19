@@ -1,0 +1,6 @@
+{
+  "task": "produce",
+  "episode": "ep06",
+  "mode": "full",
+  "note": "Rerender Nicol 6 sesudah fix 43aad69 (10.46 WITA): re-voice 8 baris voices_pending, render, QA satpam+produser+peninjau penuh. Publish hanya bila QA lulus dan publish_hold ep06 cleared. Tanpa dobel, tanpa loncat QA."
+}
