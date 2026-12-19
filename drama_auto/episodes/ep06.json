@@ -495,7 +495,7 @@
           "dur": 1.4,
           "who": "iqbal",
           "emo": "scared",
-          "gesture": "point_r"
+          "gesture": "shock"
         },
         {
           "do": "react",
@@ -522,7 +522,7 @@
       "horror_audio": true,
       "review_wide_camera": true,
       "face_rest": "worried",
-      "action": "Shot lebar lorong rs_lorong: Nicol, Iqbal, dan Bayu terlihat bersama sejak awal sampai akhir shot, tidak ada yang hilang. Lampu berkedip dan hentakan terdengar dari belakang; Iqbal kaget lalu menunjuk ke kanan arah simpang di depan, Nicol dan Bayu ikut menoleh ke arah tunjukan itu. Tidak ada sisipan POV atau pergantian ruang."
+      "action": "Shot lebar lorong rs_lorong: Nicol, Iqbal, dan Bayu terlihat bersama sejak awal. Lampu berkedip dan hentakan terdengar dari belakang. Iqbal kaget, Nicol dan Bayu spontan menoleh ke sumber bunyi. Tidak ada isyarat untuk membagi jalur dan tidak ada sisipan POV."
     },
     {
       "set": "rs_lorong",
@@ -536,7 +536,7 @@
       "lines": [
         {
           "who": "nicol",
-          "text": "Dia nutup jalur balik. Bal, lo masih bisa lihat tanda di depan?",
+          "text": "Dia nutup jalan balik. Bal, lo masih bisa lihat apa-apa?",
           "emo": "scared",
           "gesture": "clasp",
           "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, suara berat sedikit serak, santai, humor kering, jelas",
@@ -553,7 +553,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Pakai jalur depan, Bang. Yang berat itu masih di belakang rombongan.",
+          "text": "Aku lihat bayangannya, Bang. Tadi masih jauh, sekarang udah deket.",
           "emo": "scared",
           "gesture": "clasp",
           "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cermat, jelas, tegang tapi tanpa teriak",
@@ -570,7 +570,7 @@
         },
         {
           "who": "bayu",
-          "text": "Mas Suzuki sudah dekat sisiku. Aku bisa lihat pijakannya.",
+          "text": "Mas Suzuki? Tadi di samping aku. Mas, kedengeran nggak?",
           "emo": "scared",
           "gesture": "clasp",
           "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cepat natural, logat Jakarta, gugup tertahan",
@@ -578,7 +578,7 @@
         },
         {
           "who": "nicol",
-          "text": "Jangan rebutan di mulut simpang. Kasih tempat buat yang paling dekat kiri.",
+          "text": "Sst. Itu suaranya makin deket. Lo denger juga nggak?",
           "emo": "scared",
           "gesture": "clasp",
           "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, suara berat sedikit serak, santai, humor kering, jelas",
@@ -586,7 +586,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Kiri tangga, kanan lorong servis!",
+          "text": "Tunggu. Ada yang jatuh di belakang kita.",
           "emo": "scared",
           "gesture": "clasp",
           "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cermat, jelas, tegang tapi tanpa teriak",
@@ -594,41 +594,35 @@
         },
         {
           "who": "bayu",
-          "text": "Mas Suzuki, kiri sama aku!",
+          "text": "Kain merah. Di belakang!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, cepat natural, logat Jakarta, gugup tertahan",
+          "dir": "Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
           "sfx": ""
         },
         {
           "who": "nicol",
-          "text": "Bal! Ikut gue ke kanan, cepet!",
+          "text": "Awas! Dia udah deket!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Panggil Bal mendesak, ada tarikan napas pendek; tekan kanan dan cepet.",
+          "dir": "Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
           "sfx": "",
-          "after": [
-            {
-              "do": "caption",
-              "text": "KIRI: TANGGA • KANAN: LORONG SERVIS",
-              "dur": 3.5
-            }
-          ]
+          "after": []
         },
         {
           "who": "iqbal",
-          "text": "Aku ikut Bang Nicol! Bang Bayu, aku masih dengar!",
+          "text": "Astaga! Itu di belakang kita!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Jawab cepat sambil kehabisan napas; panggilan kedua agak lebih keras.",
+          "dir": "Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
           "sfx": ""
         },
         {
           "who": "nicol",
-          "text": "Bal, gue di kanan lo! Sini, jalannya kelihatan!",
+          "text": "Bal! Bayu!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Nicol tetap berat. Panggil Bal, ambil napas pendek, lalu tunjuk jalan.",
+          "dir": "Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
           "sfx": "",
           "after": [
             {
@@ -642,26 +636,26 @@
         },
         {
           "who": "bayu",
-          "text": "Aku sama Mas Suzuki! Kita nggak balik ke arah suara itu!",
+          "text": "Mas Suzuki?!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "Dua seruan pendek, suara Bayu tegang dan sedikit terengah.",
+          "dir": "Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
           "sfx": ""
         },
         {
           "who": "nicol",
-          "text": "Oke, lo ke kiri! Gue sama Iqbal ke kanan!",
+          "text": "Bayu! Lo masih denger gue?",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Patahkan ritme setelah kiri; bagian kedua cepat dan mendesak.",
+          "dir": "Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
           "sfx": ""
         },
         {
           "who": "iqbal",
-          "text": "Sebelah kanan masih muat! Masuk sini, Bang!",
+          "text": "Bang! Hah... hah...",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Tarik napas pendek lalu panggil Bang, jangan membaca datar.",
+          "dir": "Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
           "sfx": "",
           "after": [
             {
@@ -675,17 +669,18 @@
         },
         {
           "who": "nicol",
-          "text": "Gue ikut! Jangan nyebrang balik dulu!",
+          "text": "Bal?!",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Nicol rendah dan mendesak. Jeda singkat sebelum peringatan.",
+          "dir": "Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
           "sfx": ""
         }
       ],
       "horror_audio": true,
       "review_wide_camera": true,
       "mood": "spooky",
-      "face_rest": "scared"
+      "face_rest": "scared",
+      "action": "Tanda arah ada di simpang, tetapi tak ada yang membagi jalur atau menyuruh temannya belok. Pocong makin dekat, reaksi saling tumpang tindih secara visual, lalu mereka lari panik. Dua pasangan terpisah karena posisi mereka pada saat kabur, bukan rencana."
     },
     {
       "set": "rs_lorong",
@@ -720,7 +715,7 @@
       "mood": "spooky",
       "horror_audio": true,
       "review_wide_camera": true,
-      "action": "Bayu dan Mas Suzuki terlihat bersama sejak awal shot di simpang rs_lorong. Bayu lari ke kiri keluar frame menuju tangga darurat, Mas Suzuki menyusul lari ke kiri keluar frame di jalur yang sama; satu Pocong Merah mengejar dari belakang. Keduanya tidak muncul lagi di shot jalur kanan berikutnya.",
+      "action": "Bayu dan Suzuki sudah sama-sama panik di simpang. Karena posisi awal mereka, keduanya kebetulan lari ke kiri ke tangga darurat. Tidak ada isyarat atau aba-aba memilih arah. Satu Pocong Merah mengejar dari belakang.",
       "face_rest": "worried",
       "pos": {
         "bayu": 650,
@@ -742,7 +737,7 @@
           "dur": 1.1,
           "who": "nicol",
           "emo": "worried",
-          "gesture": "point_r",
+          "gesture": "shock",
           "sfx": "whoosh"
         },
         {
@@ -751,12 +746,6 @@
           "who": "iqbal",
           "emo": "worried",
           "gesture": "clasp"
-        },
-        {
-          "do": "caption",
-          "dur": 2.4,
-          "emo": "normal",
-          "text": "KANAN: LORONG SERVIS"
         },
         {
           "do": "run",
@@ -774,7 +763,7 @@
       "mood": "spooky",
       "horror_audio": true,
       "review_wide_camera": true,
-      "action": "Iqbal dan Nicol terlihat bersama sejak awal shot di simpang rs_lorong. Nicol menunjuk lorong servis, lalu berlari ke kanan lebih dulu dengan Iqbal menyusul di belakang. Keduanya keluar ke kanan menuju lorong servis. Shot berikutnya pindah set ke loker_rs; tidak ada Pocong Merah atau tim kiri di jalur kanan.",
+      "action": "Di sisi lain pada momen yang sama, Nicol dan Iqbal spontan lari ke kanan karena panik, bukan karena memilih jalur bersama. Nicol paling dekat ke sisi itu sehingga keluar lebih dulu, Iqbal di belakang. Lanjut ke set loker_rs, tanpa Pocong di jalur kanan.",
       "face_rest": "worried",
       "pos": {
         "nicol": 1110,
@@ -792,10 +781,10 @@
       "lines": [
         {
           "who": "iqbal",
-          "text": "Tinggal kita berdua, Bang. Bayu sama Mas Suzuki tadi ke kiri.",
+          "text": "Bang, Bayu mana? Mas Suzuki juga nggak ada.",
           "emo": "worried",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Iqbal masih gemetar habis lari, pendek di kalimat pertama, tekan kiri.",
+          "dir": "Napas mulai turun setelah berlari. Bingung dan cemas, bukan membaca penjelasan.",
           "sfx": "",
           "after": [
             {
@@ -816,10 +805,10 @@
         },
         {
           "who": "nicol",
-          "text": "Gue denger mereka ambil kiri tadi. Kita jangan putar balik ke simpang.",
+          "text": "Gue nggak lihat, Bal. Tadi gue cuma lari.",
           "emo": "worried",
           "gesture": "explain",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "Napas mulai turun setelah berlari. Bingung dan cemas, bukan membaca penjelasan.",
           "sfx": "",
           "after": [
             {
@@ -849,10 +838,10 @@
         },
         {
           "who": "iqbal",
-          "text": "Ada tanda lorong servis. Itu arah yang kita pilih tadi.",
+          "text": "Ada tanda lorong servis. Pantes tempatnya beda.",
           "emo": "worried",
           "gesture": "explain",
-          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "dir": "Napas mulai turun setelah berlari. Bingung dan cemas, bukan membaca penjelasan.",
           "sfx": "",
           "after": [
             {
@@ -948,12 +937,12 @@
       "horror_audio": true,
       "review_wide_camera": true,
       "mood": "spooky",
-      "action": "Potong ke set baru loker_rs di dalam lorong servis: Iqbal dan Nicol masuk berlari dari tepi kiri lalu berhenti bersama di area loker, masih saling terlihat. Bayu, Mas Suzuki, dan Pocong Merah tidak terlihat di jalur ini. Tanda lorong servis dan pintu-pintu loker jadi penanda arah yang mereka pilih.",
+      "action": "Potong ke set baru loker_rs di dalam lorong servis: Iqbal dan Nicol masuk berlari dari tepi kiri lalu berhenti bersama di area loker, masih saling terlihat. Bayu, Mas Suzuki, dan Pocong Merah tidak terlihat di jalur ini. Tanda lorong servis dan pintu-pintu loker jadi tanda mereka sudah masuk ke lorong servis tanpa sadar.",
       "face_rest": "worried",
       "run_continuation": true
     }
   ],
-  "story_revision": "rescue-crossover-v1-nicol-2",
+  "story_revision": "rescue-crossover-v1-nicol-panic-split",
   "voice_missing": 0,
   "voice_low_asr": [],
   "thumb_layout": 2,
