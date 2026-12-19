@@ -174,10 +174,10 @@
         },
         {
           "who": "nicol",
-          "text": "Ternyata nyari teman lebih ribet daripada cari nomor rumah di gang gelap.",
+          "text": "Cari alamat di gang gelap aja lebih gampang daripada nyari temen di sini.",
           "emo": "worried",
           "gesture": "shrug",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "Nicol bicara ke temannya dengan humor kering, bukan narasi. Tekankan ‘alamat’ dan ‘temen’. Tempo ngobrol; akhir ‘di sini’ terdengar utuh.",
           "sfx": ""
         }
       ],
@@ -685,10 +685,10 @@
         },
         {
           "who": "nicol",
-          "text": "Bal?!",
+          "text": "Iqbal! Lo di mana?",
           "emo": "scared",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Napas putus-putus, kaget dan spontan. Ucapkan singkat, tanpa kesan memberi aba-aba.",
+          "dir": "Panggilan refleks saat panik, bukan aba-aba. Nama Iqbal diucapkan utuh, lalu pertanyaan cepat tapi jelas. Jangan potong ujung ‘mana’.",
           "sfx": ""
         }
       ],
@@ -824,10 +824,10 @@
         },
         {
           "who": "nicol",
-          "text": "Gue nggak lihat, Bal. Tadi gue cuma lari.",
+          "text": "Gue nggak lihat, Bal. Tadi gue asal lari.",
           "emo": "worried",
           "gesture": "explain",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Napas mulai turun setelah berlari. Bingung dan cemas, bukan membaca penjelasan.",
+          "dir": "Jawab langsung setelah lari dengan satu napas pendek. Awal masih terengah, akhir sedikit lebih pelan. Ucapkan ‘lari’ utuh.",
           "sfx": "",
           "after": [
             {
@@ -913,18 +913,18 @@
         },
         {
           "who": "nicol",
-          "text": "Masih, Bal. Kita sisir jalur kanan dulu. Jangan semua pintu sekaligus.",
+          "text": "Masih, Bal. Kita cek lorong ini dulu. Pintunya satu-satu aja.",
           "emo": "worried",
           "gesture": "explain",
-          "dir": "Nicol, tahan napas sebentar sebelum jawab. Nada khawatir tapi jelas, tekanan pada kanan, jangan dibaca rata.",
+          "dir": "Nicol menenangkan Iqbal, tapi masih cemas. Sambungkan kalimat kedua secara alami, tekan ‘satu-satu’ pelan. Jangan baca seperti memberi instruksi formal.",
           "sfx": ""
         },
         {
           "who": "iqbal",
-          "text": "Saya mau panggil nama dia lagi, tapi di sini gema banget.",
+          "text": "Gue mau manggil lagi, tapi suaranya mantul ke mana-mana.",
           "emo": "worried",
           "gesture": "clasp",
-          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "dir": "Iqbal menanggapi Nicol. Awalnya nyaris berbisik, lalu kecepatannya naik sedikit di ‘mantul ke mana-mana’. Jeda kecil sebelum ‘tapi’, akhir utuh.",
           "sfx": "",
           "after": [
             {
@@ -961,7 +961,7 @@
       "run_continuation": true
     }
   ],
-  "story_revision": "rescue-crossover-v1-nicol-panic-split",
+  "story_revision": "rescue-crossover-v1-nicol-panic-split-voice-five",
   "voice_missing": 0,
   "voice_low_asr": [],
   "thumb_layout": 2,
