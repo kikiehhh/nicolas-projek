@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 2,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "SIMPANG LORONG SERVIS",
   "yt_title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
@@ -199,7 +199,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2,
+          "dur": 2.0,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "MENUJU MULUT LORONG"
@@ -447,7 +447,7 @@
         },
         {
           "do": "ghost",
-          "dur": 1,
+          "dur": 1.0,
           "emo": "normal",
           "variant": "pocong_merah",
           "at": "right",
@@ -481,7 +481,7 @@
       "steps": [
         {
           "do": "fx",
-          "dur": 1,
+          "dur": 1.0,
           "emo": "normal",
           "sfx": "thump",
           "kind": "shake",
@@ -503,17 +503,16 @@
         },
         {
           "do": "walk",
+          "dur": 1.0,
           "who": "nicol",
-          "to": "center",
-          "dur": 1,
-          "emo": "scared"
+          "emo": "scared",
+          "to": "center"
         },
         {
           "do": "react",
           "dur": 1.4,
           "who": "bayu",
-          "emo": "scared",
-          "gesture": "phone_shrug"
+          "emo": "scared"
         },
         {
           "do": "caption",
@@ -722,7 +721,7 @@
           "emo": "scared",
           "sfx": "whoosh",
           "direction": "left",
-          "distance": 460,
+          "distance": 460.0,
           "pursuit": "pocong_merah",
           "with": [
             "suzuki"
@@ -734,7 +733,7 @@
           "who": "suzuki",
           "emo": "scared",
           "direction": "left",
-          "distance": 500,
+          "distance": 500.0,
           "pursuit": "pocong_merah",
           "with": [
             "bayu"
@@ -979,7 +978,6 @@
   "voice_low_asr": [],
   "thumb_layout": 2,
   "held_reasons": [
-    "sc4 action_mismatch: The action direction states: 'Iqbal kaget, Nicol dan Bayu spontan menoleh ke sumber bunyi', but across the frames none of the characters turn their heads or bo",
-    "sc6 vanish: Bayu and Suzuki are present at the start in frame 204.7s, but completely vanish by frame 206.8s onwards, leaving only the ghost."
+    "(produser) 4 baris suara masih kayak robot/bermasalah setelah diperbaiki"
   ]
 }
