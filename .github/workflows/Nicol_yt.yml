@@ -8,6 +8,7 @@ name: Kisah Nicol (Pararel Story)
 # Eps. 1 baru tayang setelah Bayu ep21 (arc rumah sakit) tayang (config start_after).
 on:
   schedule:
+    - cron: "45 9 * * *"  # 17:45 WITA, cadangan penjadwalan 19.00
     - cron: "0 6 * * *"     # 14:00 WITA  unggah privat + publishAt 19:00 (tahan sampai slot)
     - cron: "0 11 * * *"    # 19:00 WITA  slot episode Nicol (verifikasi/terbitkan)
     - cron: "30 11 * * *"   # 19:30 WITA  slot Short Nicol (dipotong dari episode hari ini, link ke episode penuh)
@@ -399,7 +400,7 @@ jobs:
           AFTER_PRODUCTION: ${{ needs.plan.outputs.task == 'both' }}
           GATED: ${{ github.event_name == 'schedule' && 'true' || inputs.gated }}
           REPLACE: ${{ inputs.replace }}
-        run: python drama_auto_publish.py
+        run: python nicol_tools/pararel_slot_guard.py nicol
       - name: Deteksi video baru yang sudah publik
         id: new_public
         continue-on-error: true

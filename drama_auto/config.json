@@ -7,7 +7,7 @@
   "channel_name": "Pararel Story",
   "privacy": "public",
   "playlist": "Kisah Nicol",
-  "playlist_description": "Kisah Nicol - serial kartun komedi orisinal. Nicol, mantan preman botak bertato yang tobat, jadi driver ojol motor di Komplek Diamond. Episode baru tiap hari 19:00 WITA!",
+  "playlist_description": "Kisah Nicol - serial kartun komedi orisinal. Nicol, mantan preman botak bertato yang tobat, jadi driver ojol motor di Komplek Diamond.\n\nEpisode baru Pararel Story pukul 19.00 WITA. Bayu dan Nicol tayang bergantian, satu episode per hari. Jadwal bisa bergeser kalau episode belum siap.",
   "episodes_per_day": 1,
   "drive_archive_from_internal": null,
   "drive_archive_folder_id": "1qvejD4wh1gm0Kwic16IP3kVfqqShzHYi",
@@ -171,7 +171,7 @@
   "enabled_cutover_note": "Nyalakan (true) saat cutover setelah repo terverifikasi; jadwal & satpam hanya jalan bila true.",
   "short_window_end_wita": "23:30",
   "short_same_day": true,
-  "_schedule_help": "t871u: 19:00 WITA episode Kisah Nicol, 19:30 WITA Short-nya (dipotong otomatis dari episode hari itu, link ke episode). 06:00/06:30 = Bayu (bayu-projek). Episode diproduksi duluan dan ditahan di release nicol-queue sampai slot.",
+  "_schedule_help": "19.00 WITA, satu episode penuh Pararel Story per hari total, bergiliran Nicol dan Bayu sejak 21 Desember 2026. Produksi tetap paralel; rilis menunggu kualitas dan urutan.",
   "branding": {
     "logo": "KISAH NICOL",
     "host": "nicol",
