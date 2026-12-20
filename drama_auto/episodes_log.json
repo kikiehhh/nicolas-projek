@@ -249,6 +249,38 @@
         "index": 2,
         "total": 5
       }
+    },
+    {
+      "id": "ep08",
+      "title": "Satu Sepatu Di Lantai | Kisah Nicol Eps. 8",
+      "status": "ready",
+      "cast": [
+        "iqbal",
+        "nicol",
+        "ara_hantu",
+        "bayu",
+        "suzuki"
+      ],
+      "sets": [
+        "rs_lorong",
+        "rs_bangsal",
+        "rs_bangsal",
+        "rs_lorong",
+        "rs_bangsal",
+        "rs_lorong",
+        "rs_lorong",
+        "loker_rs",
+        "loker_rs"
+      ],
+      "summary": "Nicol, Iqbal, dan Rara memastikan loker dijaga, lalu bertemu tim Bayu lagi.",
+      "cliffhanger": "",
+      "facts": [],
+      "arc": {
+        "id": "arc_selamatkan_udin",
+        "title": "Pencarian Udin di Rumah Sakit Harapan Kota",
+        "index": 4,
+        "total": 5
+      }
     }
   ]
 }

@@ -809,6 +809,10 @@
   {
    "ep": "ep06",
    "event": "Nicol dan Iqbal berakhir di kanan dan tidak melihat pasangan kiri lagi."
+  },
+  {
+   "ep": "ep08",
+   "event": "Nicol, Iqbal, dan Rara memastikan loker dijaga, lalu bertemu tim Bayu lagi."
   }
  ],
  "running_gags": [
@@ -827,13 +831,13 @@
  ],
  "bayu_channel": {
   "_help": "Status channel Bayu di dalam cerita. subs naik 2-3 tiap episode (otomatis setelah episode selesai); penonton live selalu kecil (2-10, paling banyak belasan).",
-  "subs": 15,
+  "subs": 17,
   "live_viewers": [],
   "per_episode": [
    2,
    3
   ],
-  "last_ep": "ep06"
+  "last_ep": "ep08"
  },
  "komplek": {
   "name": "Komplek Gang Kenari",

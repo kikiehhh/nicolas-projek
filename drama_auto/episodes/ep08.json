@@ -1,6 +1,6 @@
 {
   "id": "ep08",
-  "status": "voiced",
+  "status": "ready",
   "author": "Naskah produksi",
   "title": "SATU SEPATU DI LANTAI",
   "yt_title": "Satu Sepatu Di Lantai | Kisah Nicol Eps. 8",
@@ -97,7 +97,15 @@
           "emo": "worried",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "fx",
+              "kind": "shake",
+              "dur": 0.9,
+              "sfx": "thump"
+            }
+          ]
         },
         {
           "who": "iqbal",
@@ -153,19 +161,31 @@
       "rescue_shoe_outside": false,
       "steps": [
         {
+          "do": "caption",
+          "dur": 2.4,
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "DARI SISI SEBERANG"
+        },
+        {
           "do": "ghost",
+          "dur": 1.1,
+          "emo": "normal",
           "variant": "sundel_bolong_merah",
           "at": "right",
-          "dur": 1.1,
+          "mood": "spooky",
+          "size": 1.3,
           "reactors": []
         },
         {
           "do": "wait",
-          "dur": 2.4
+          "dur": 2.4,
+          "emo": "normal"
         },
         {
           "do": "wait",
-          "dur": 1.8
+          "dur": 1.8,
+          "emo": "normal"
         }
       ],
       "face_rest": "scared"
@@ -765,19 +785,31 @@
       "rescue_shoe_outside": true,
       "steps": [
         {
+          "do": "caption",
+          "dur": 2.4,
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "DARI SISI SEBERANG"
+        },
+        {
           "do": "ghost",
+          "dur": 1.1,
+          "emo": "normal",
           "variant": "sundel_bolong_merah",
           "at": "right",
-          "dur": 1.1,
+          "mood": "spooky",
+          "size": 1.3,
           "reactors": []
         },
         {
           "do": "wait",
-          "dur": 2.4
+          "dur": 2.4,
+          "emo": "normal"
         },
         {
           "do": "wait",
-          "dur": 1.8
+          "dur": 1.8,
+          "emo": "normal"
         }
       ],
       "face_rest": "scared"
@@ -844,7 +876,7 @@
         {
           "who": "iqbal",
           "text": "Bagi dua lagi. Bayu sama Mas Suzuki lari di depan hantunya. Aku sama Bang Nicol buka lokernya. Ketemu di luar.",
-          "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "worried",
           "sfx": "",
@@ -864,7 +896,7 @@
         {
           "who": "bayu",
           "text": "Siap. Kali ini kita pisah karena rencana, bukan karena panik.",
-          "dir": "Natural, santai Jakarta; jangan naik nada di setiap kata.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Natural, santai Jakarta; jangan naik nada di setiap kata.",
           "gesture": "explain",
           "emo": "worried",
           "sfx": "",
@@ -883,5 +915,6 @@
     "hook": "KENAPA CUMA ADA SATU SEPATU?"
   },
   "voice_missing": 0,
-  "voice_low_asr": []
+  "voice_low_asr": [],
+  "thumb_layout": 1
 }

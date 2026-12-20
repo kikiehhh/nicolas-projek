@@ -1,0 +1,27 @@
+{
+  "episode_id": "ep08",
+  "duration_s": 378.381,
+  "title": "Satu Sepatu Di Lantai | Kisah Nicol Eps. 8 | Kisah Nicol Eps. 8",
+  "description": "Nicol, Iqbal, dan Rara memastikan loker dijaga, lalu bertemu tim Bayu lagi.\n\nKalau kamu di posisi mereka, berani balik untuk temanmu? Tulis di kolom komentar!\n\nKisah Nicol adalah serial kartun komedi orisinal tentang Nicol, mantan preman botak bertato yang tobat dan jadi driver ojol motor di Komplek Diamond, bersama istrinya Sarah, Udin, Om Dedi dan warga sekitar. Episode baru tiap hari jam 19:00 WITA di Pararel Story.\n\nCerita, karakter dan gambar orisinal. Suara karakter dibuat dengan AI text-to-speech (suara bawaan, bukan tiruan suara orang).\n\n#KisahNicol #OjolSangar #kartunlucu #komediindonesia #animasiindonesia",
+  "tags": [
+    "Kisah Nicol",
+    "Ojol Sangar",
+    "kartun lucu",
+    "animasi indonesia",
+    "komedi indonesia",
+    "Pararel Story",
+    "pararel story",
+    "kartun indonesia",
+    "rumah sakit harapan kota",
+    "pencarian udin",
+    "kisah nicol"
+  ],
+  "playlist": "Kisah Nicol",
+  "voice_identity_policy": "bayu-nicol-voice-lock-v1",
+  "voice_contract_sha256": "9a21f0a0fcb190942d7fa390c995dbbd522ff87eca6627def096977a11954049",
+  "voice_takes_sha256": "1992542d9dd081861738f0f465ccd02b86e92e50ade2456797b9d6aeaeb10839",
+  "voice_identity_lines": 61,
+  "story_revision": "rescue-crossover-v1-nicol-4",
+  "score_policy": "lorong-nada-gesek-horror-only-v3",
+  "score_media_sha256": "6e84ae3329dc200b2dc84ebf3e7e1a1f8eb5b6a39c7efca672a5aa0ceaffab13"
+}
