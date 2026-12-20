@@ -23,7 +23,7 @@
     "total": 5
   },
   "final": true,
-  "story_revision": "rescue-crossover-v1-nicol-5",
+  "story_revision": "rescue-crossover-v1-nicol-5-matched-exit",
   "events": [],
   "memory": [],
   "facts": [],
@@ -517,7 +517,7 @@
               "do": "walk",
               "who": "udin",
               "to": "off_right",
-              "dur": 2.0,
+              "dur": 2,
               "emo": "worried"
             },
             {
@@ -547,7 +547,7 @@
       "lines": [
         {
           "who": "nicol",
-          "text": "Pelan, Din. Tuh, lampu luar. Pintu keluarnya tinggal di depan.",
+          "text": "Din, pintunya di depan. Pelan.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
           "emo": "normal",
@@ -593,26 +593,6 @@
         },
         {
           "who": "udin",
-          "text": "Bang, gue nggak tidur di motor nanti. Serius. Kalau merem, itu lagi mikir.",
-          "dir": "Suara berat, pelan, polos; artikulasi tersambung.",
-          "gesture": "scratch_r",
-          "emo": "normal",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "iqbal",
-          "text": "Kalau mikirnya sampai ngorok, gue minta lo kirim hasil pikirannya besok.",
-          "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
-          "gesture": "think_r",
-          "emo": "normal",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
-          "who": "udin",
           "text": "Boleh. Gue tulis satu kata: pulang.",
           "dir": "Suara berat, pelan, polos; artikulasi tersambung.",
           "gesture": "scratch_r",
@@ -632,7 +612,7 @@
               "do": "walk",
               "who": "udin",
               "to": "off_right",
-              "dur": 2.0,
+              "dur": 2,
               "emo": "worried"
             },
             {
@@ -646,8 +626,16 @@
         }
       ],
       "intro": [],
-      "action": "Nicol menuntun Udin dan Iqbal di lobi menuju pintu keluar. Ara mengikuti tepat dari belakang. Dari sisi luar Suzuki menahan pintu; Bayu menunggu di sebelah Suzuki, tidak ikut kembali ke bangsal.",
-      "udin_missing_left_shoe": true
+      "action": "Lampu gedung mati. Hanya area yang kena senter terlihat. Nicol menuntun Udin dan Iqbal di lobi menuju pintu keluar. Ara mengikuti tepat dari belakang. Dari sisi luar Suzuki menahan pintu; Bayu menunggu di sebelah Suzuki, tidak ikut kembali ke bangsal. Ini shot dalam gedung sampai mereka terlihat melewati ambang; tidak ada lampu plafon. Bayu dan Suzuki menunggu di luar, bukan mendadak ikut keluar dari belakang Udin.",
+      "udin_missing_left_shoe": true,
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch"
+      },
+      "iqbal_wide_torch": true,
+      "face_rest": "worried",
+      "review_note": "Hidupkan gerak sesuai aksi: berhenti dan menoleh; sorot benda; pegang/gerakkan properti; baru reaksi. Jangan bergerak selama clue belum terdengar.",
+      "crossover_beat_id": "rs-exit-shared-01"
     },
     {
       "set": "rs_parkir",
@@ -737,7 +725,10 @@
           ]
         }
       ],
-      "action": "Reverse cut dari sisi luar pintu darurat yang sama. Suzuki menahan pintu dan Bayu menunggu bersamanya; Ara mengikuti Nicol, Udin dan Iqbal ke luar. Bayu tidak berjalan dari bangsal. Sesudah ini semua sudah di luar."
+      "action": "Dari luar pintu darurat yang sama. Nicol menuntun Udin lewat dulu, Iqbal menyusul, Ara melewati ambang paling akhir. Suzuki menahan pintu dari luar dan Bayu sudah berada di sisinya. Baru di sisi luar cahaya parkiran terlihat. Udin hanya bersepatu kanan. Jangan memindah posisi angkot atau membalik sisi pintu.",
+      "arc_blackout": false,
+      "review_note": "Gunakan urutan dan posisi persis yang sama saat dipotong dari tim Nicol ke Bayu; kamera luar boleh pilih fokus berbeda, tidak boleh membalik geografi.",
+      "crossover_beat_id": "rs-exit-shared-02"
     },
     {
       "set": "rs_parkir",
@@ -839,7 +830,9 @@
         }
       ],
       "action": "Setelah tim bertemu di luar, Bayu menyorot senter ke dinding parkir di samping pintu darurat. Bayu, Iqbal dan Ara main tebak bayangan tangan. Ara tetap bersama bonekanya; yang lain sudah berada di luar bingkai. Tidak ada musik horor.",
-      "review_wide_camera": true
+      "review_wide_camera": true,
+      "arc_blackout": false,
+      "crossover_beat_id": "rs-exit-shared-03"
     },
     {
       "set": "rs_parkir",
@@ -917,17 +910,13 @@
           "emo": "normal",
           "sfx": "",
           "enter": false,
-          "exit": false
-        },
-        {
-          "who": "bayu",
-          "text": "Aku bilang persis. Bukan aku pendekin, bukan aku jadikan video.",
-          "dir": "Natural, santai Jakarta; jangan naik nada di setiap kata.",
-          "gesture": "explain",
-          "emo": "normal",
-          "sfx": "",
-          "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "wait",
+              "dur": 1.6
+            }
+          ]
         },
         {
           "who": "ara_hantu",
@@ -941,7 +930,9 @@
         }
       ],
       "action": "Di parkiran setelah permainan bayangan: Bayu, Ara dan Udin terlihat; Nicol dan Iqbal sudah di luar pada sisi pintu, Suzuki dekat angkot. Udin hanya memakai sepatu kanan. Ara menyampaikan salam untuk Tari yang masih hidup.",
-      "udin_missing_left_shoe": true
+      "udin_missing_left_shoe": true,
+      "arc_blackout": false,
+      "crossover_beat_id": "rs-exit-shared-04"
     },
     {
       "set": "rs_parkir",
@@ -1021,7 +1012,9 @@
           "enter": false,
           "exit": false
         }
-      ]
+      ],
+      "arc_blackout": false,
+      "crossover_beat_id": "rs-exit-shared-05"
     },
     {
       "set": "warung_kopi",
@@ -1147,5 +1140,16 @@
     "from_line": 0,
     "to_line": 7,
     "hook": "UDIN AKHIRNYA KETEMU!"
+  },
+  "crossover_master": {
+    "file": "drama_auto/world/rs-exit-shared-v1.json",
+    "camera": "nicol",
+    "scenes": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
   }
 }
