@@ -744,7 +744,7 @@
       "mood": "spooky",
       "horror_audio": true,
       "review_wide_camera": true,
-      "action": "Bayu dan Suzuki spontan lari ke kiri karena panik, tanpa aba-aba. Keduanya terus terlihat sedang bergerak ke tepi kiri sampai potongan berpindah ke Nicol dan Iqbal. Satu Pocong Merah mengejar dari belakang.",
+      "action": "Bayu dan Suzuki langsung berlari panik ke kiri, tanpa aba-aba. Pocong mengejar di belakang. Dua tahap lari menyambung tanpa jeda, sampai mereka benar-benar melewati tepi layar pada ujung shot; langsung potong ke Nicol dan Iqbal di jalur kanan.",
       "face_rest": "worried",
       "pos": {
         "bayu": 1140,
@@ -974,7 +974,7 @@
       "run_continuation": true
     }
   ],
-  "story_revision": "rescue-crossover-v1-nicol-panic-readable",
+  "story_revision": "rescue-crossover-v1-nicol-panic-staged-exit",
   "voice_missing": 0,
   "voice_low_asr": [],
   "thumb_layout": 2,
