@@ -23,7 +23,7 @@
     "total": 5
   },
   "final": false,
-  "story_revision": "rescue-crossover-v1-nicol-3-connected-dark-corridor",
+  "story_revision": "rescue-crossover-v1-nicol-3-connected-dark-corridor-no-repeated-entry",
   "events": [],
   "memory": [],
   "facts": [],
@@ -149,13 +149,14 @@
           "exit": false
         }
       ],
-      "action": "Dua lompatan berat dari Pocong Merah menjauh. Nicol menahan pintu servis sampai Iqbal lewat, kemudian menutupnya perlahan. Dari akhir Nicol 6 mereka sudah tiba di jalur kanan; jangan tampilkan lagi perpisahan. Setelah pintu servis tertutup dan bunyi menjauh, kamera samping tetap saat kedua tokoh berjalan. Lantai dan jalur pipa bergerak selaras langkah; pintu dan penanda terpasang pada denah. Berhenti saat tangisan pertama terdengar di depan, bukan langsung pindah ruang.",
+      "action": "Lanjutan langsung dari akhir Nicol 6: Nicol dan Iqbal sudah berada DI DALAM lorong servis kanan, dekat deret loker. Suzuki dan Bayu tetap di jalur kiri dan tidak masuk frame; jangan ulang adegan masuk lorong. Dua bunyi lompatan menjauh dari balik pintu servis. Nicol meraih gagang pintu yang masih sedikit terbuka dan menutupnya pelan dari dalam; Iqbal sudah di sebelahnya dan menyorot ke lantai. Keduanya lanjut berjalan dari titik yang sama lewat deret loker dan pipa. Kamera samping tetap, lantai dan latar bergeser selaras langkah; berhenti ketika terdengar tangisan dari depan bangsal.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
         "iqbal": "torch"
       },
-      "approved_reference": "lorong-panjang-samping-tetap"
+      "approved_reference": "lorong-panjang-samping-tetap",
+      "review_note": "Pertahankan posisi kaki, pintu di belakang, urutan Nicol–Iqbal, gelap dan senter Iqbal persis dari penutup Nicol 6. Potong dead air, jangan gunakan adegan Suzuki/Bayu atau shot masuk ulang. Sambungkan secara visual mulut lorong servis ke pintu bangsal."
     },
     {
       "set": "rs_bangsal",
