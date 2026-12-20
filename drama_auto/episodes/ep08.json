@@ -23,7 +23,7 @@
     "total": 5
   },
   "final": false,
-  "story_revision": "rescue-crossover-v1-nicol-4-matched-blue-star",
+  "story_revision": "rescue-crossover-v1-nicol-4-matched-blue-star-interior-outage",
   "events": [],
   "memory": [],
   "facts": [],
@@ -148,7 +148,12 @@
           "exit": false
         }
       ],
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch"
+      },
+      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot."
     },
     {
       "kind": "silent",
@@ -188,7 +193,10 @@
           "emo": "normal"
         }
       ],
-      "face_rest": "scared"
+      "face_rest": "scared",
+      "arc_blackout": true,
+      "outage_lights": {},
+      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot."
     },
     {
       "set": "rs_bangsal",
@@ -300,7 +308,12 @@
         }
       ],
       "action": "Sundel bergaun merah melintas, tanpa lompatan. Rara menunjukkan letak bintang di pintu, lalu merapat ke Nicol.",
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "arc_blackout": true,
+      "outage_lights": {
+        "nicol": "phone"
+      },
+      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot."
     },
     {
       "set": "rs_lorong",
@@ -437,7 +450,12 @@
         }
       ],
       "action": "Iqbal dan Nicol menunggu sampai bayangan merah bergeser, lalu bergerak satu langkah ke cakupan celah lemari.",
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch"
+      },
+      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot."
     },
     {
       "set": "rs_bangsal",
@@ -557,7 +575,12 @@
           "exit": false
         }
       ],
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch"
+      },
+      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot."
     },
     {
       "set": "rs_lorong",
@@ -670,7 +693,12 @@
         }
       ],
       "action": "Terdengar dua ketuk cepat dan satu terlambat dari sisi barat. Iqbal menirukan ritme dengan sangat pelan sambil mengintip.",
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch"
+      },
+      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot."
     },
     {
       "set": "rs_lorong",
@@ -772,7 +800,12 @@
         }
       ],
       "action": "Dari sisi utara lemari tua, Iqbal dan Nicol merespons dua ketuk cepat lalu satu terlambat. Ara berada bersama mereka dekat stiker bintang. Bayu dan Suzuki baru tiba di sisi barat, di luar bingkai shot ini; lihat pasangan satunya setelah potongan. Udin belum terlihat.",
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch"
+      },
+      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot."
     },
     {
       "kind": "silent",
@@ -812,7 +845,10 @@
           "emo": "normal"
         }
       ],
-      "face_rest": "scared"
+      "face_rest": "scared",
+      "arc_blackout": true,
+      "outage_lights": {},
+      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot."
     },
     {
       "set": "loker_rs",
@@ -929,7 +965,13 @@
         "continuity": "Satu lemari tua dan satu stiker bintang biru pudar, menghadap celah lorong. Bayu dan Suzuki datang dari sisi barat; Bayu melihat stiker lebih dulu. Nicol tampak dari sisi servis seberang bersama Iqbal. Mereka bertukar satu reaksi lega singkat, tidak mengulang gerak. Ara tetap di tanda di luar shot ini. Pintu loker dan satu sepatu kiri Udin tetap di tempatnya; Udin belum terlihat.",
         "style": "Bidikan lebar, pertahankan sisi masuk dan pencahayaan senter; tanda tidak berpindah. Tidak perlu insert panjang atau jump scare."
       },
-      "review_note": "Bidikan lebar, pertahankan sisi masuk dan pencahayaan senter; tanda tidak berpindah. Tidak perlu insert panjang atau jump scare."
+      "review_note": "Bidikan lebar, pertahankan sisi masuk dan pencahayaan senter; tanda tidak berpindah. Tidak perlu insert panjang atau jump scare. Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot.",
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch",
+        "suzuki": "torch",
+        "bayu": "phone"
+      }
     }
   ],
   "short": {
