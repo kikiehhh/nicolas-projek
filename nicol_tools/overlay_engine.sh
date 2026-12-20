@@ -67,6 +67,7 @@ path.write_text(source, encoding="utf-8")
 PY
 python3 nicol_tools/exact_scene_review.py
 python3 nicol_tools/steady_hands.py
+python3 nicol_tools/panic_pair.py
 # world: engine copy only where this series has none yet (sync_shared then refreshes the shared parts)
 mkdir -p drama_auto/world drama_auto/episodes drama_auto/meta drama_assets/v3/audio
 for f in "$E"/drama_auto/world/*.json; do [ -e "drama_auto/world/$(basename "$f")" ] || cp "$f" drama_auto/world/; done
