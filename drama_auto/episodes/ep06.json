@@ -95,7 +95,7 @@
           "text": "Saya bisa ingat jalur balik kalau lampunya tetap begini.",
           "emo": "worried",
           "gesture": "clasp",
-          "dir": "cermat, jelas, tegang tapi tanpa teriak",
+          "dir": "Iqbal berusaha meyakinkan diri, cemas karena lorong gelap. Tekankan ‘jalur balik’; nada melemah sedikit di ‘kalau lampunya tetap begini’ tapi suku kata terakhir utuh. Satu tarikan napas wajar, bukan baca formal.",
           "sfx": ""
         },
         {
@@ -199,7 +199,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "MENUJU MULUT LORONG"
@@ -447,7 +447,7 @@
         },
         {
           "do": "ghost",
-          "dur": 1.0,
+          "dur": 1,
           "emo": "normal",
           "variant": "pocong_merah",
           "at": "right",
@@ -481,7 +481,7 @@
       "steps": [
         {
           "do": "fx",
-          "dur": 1.0,
+          "dur": 1,
           "emo": "normal",
           "sfx": "thump",
           "kind": "shake",
@@ -503,7 +503,7 @@
         },
         {
           "do": "walk",
-          "dur": 1.0,
+          "dur": 1,
           "who": "nicol",
           "emo": "scared",
           "to": "center"
@@ -721,7 +721,7 @@
           "emo": "scared",
           "sfx": "whoosh",
           "direction": "left",
-          "distance": 460.0,
+          "distance": 460,
           "pursuit": "pocong_merah",
           "with": [
             "suzuki"
@@ -733,7 +733,7 @@
           "who": "suzuki",
           "emo": "scared",
           "direction": "left",
-          "distance": 500.0,
+          "distance": 500,
           "pursuit": "pocong_merah",
           "with": [
             "bayu"
@@ -864,7 +864,7 @@
           "text": "Jangan sampai kita ikut kepisah, Bal. Tetap saling lihat.",
           "emo": "worried",
           "gesture": "explain",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "Nicol bicara pelan dan sigap, takut kehilangan Iqbal juga. Dorong sedikit nada di ‘kepisah’, ambil satu napas pendek setelah ‘Bal’, lalu ‘Tetap saling lihat’ terdengar sungguh-sungguh. Jangan pakai nada humor.",
           "sfx": ""
         },
         {
@@ -912,7 +912,7 @@
           "text": "Jangan nebak. Kalau terdengar dekat lagi, kita jaga jarak dari simpang.",
           "emo": "worried",
           "gesture": "explain",
-          "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "Nicol menyela bisikan Iqbal cepat di ‘Jangan nebak’, lalu merendahkan suara seakan mendengar lagi. Tekankan ‘dekat’ dan ‘jaga jarak’, tutup ‘simpang’ utuh. Waspada, bukan santai atau baca daftar.",
           "sfx": ""
         },
         {
@@ -928,7 +928,7 @@
           "text": "Masih, Bal. Kita cek lorong ini dulu. Pintunya satu-satu aja.",
           "emo": "worried",
           "gesture": "explain",
-          "dir": "Nicol menenangkan Iqbal, tapi masih cemas. Sambungkan kalimat kedua secara alami, tekan ‘satu-satu’ pelan. Jangan baca seperti memberi instruksi formal.",
+          "dir": "Jawab ‘Masih, Bal’ langsung dan hangat, napas sedikit tertahan karena tegang. Dua kalimat berikutnya ringan tapi sigap, beri bobot pada ‘lorong ini’ dan baca ‘Pintunya satu-satu aja’ utuh, seperti menenangkan teman, bukan memberi pengarahan.",
           "sfx": ""
         },
         {
@@ -973,7 +973,7 @@
       "run_continuation": true
     }
   ],
-  "story_revision": "rescue-crossover-v1-nicol-panic-staged-exit",
+  "story_revision": "rescue-crossover-v1-nicol-panic-staged-exit-voice-four",
   "voice_missing": 0,
   "voice_low_asr": [],
   "thumb_layout": 2,
