@@ -474,9 +474,9 @@
     "cid": "bayu"
   },
   "line_c9dbf1c9828eefda.wav": {
-    "sha": "753a88641d9c9dfd",
+    "sha": "4cb5f58b4531f42e",
     "ok": true,
-    "score": 0.59,
+    "score": 0.81,
     "cid": "iqbal"
   },
   "line_fad0dd300251b347.wav": {
@@ -498,9 +498,9 @@
     "cid": "nicol"
   },
   "line_6c0d06bda31fcdbc.wav": {
-    "sha": "c1e2b0e8397fdb52",
+    "sha": "9ea664a9066e1755",
     "ok": true,
-    "score": 0.91,
+    "score": 0.82,
     "cid": "nicol"
   }
 }
