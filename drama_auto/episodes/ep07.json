@@ -1,6 +1,6 @@
 {
   "id": "ep07",
-  "status": "ready",
+  "status": "script",
   "author": "Naskah produksi",
   "title": "ARA MAU MAIN",
   "yt_title": "Ara Mau Main | Kisah Nicol Eps. 7",
@@ -23,7 +23,7 @@
     "total": 5
   },
   "final": false,
-  "story_revision": "rescue-crossover-v1-nicol-3",
+  "story_revision": "rescue-crossover-v1-nicol-3-connected-dark-corridor",
   "events": [],
   "memory": [],
   "facts": [],
@@ -44,7 +44,7 @@
       "lines": [
         {
           "who": "iqbal",
-          "text": "Bang, Mas Suzuki sama Bayu belok kiri. Kita kepisah.",
+          "text": "Bang, Bayu sama Mas Suzuki nggak ikut. Kita kepisah.",
           "dir": "Iqbal cemas dan pelan, napas sebelum bicara; jangan tarik vokal akhir. Logat biasanya, bukan teriak.",
           "gesture": "think_r",
           "emo": "worried",
@@ -149,8 +149,13 @@
           "exit": false
         }
       ],
-      "action": "Dua lompatan berat dari Pocong Merah menjauh. Nicol menahan pintu servis sampai Iqbal lewat, kemudian menutupnya perlahan.",
-      "face_rest": "worried"
+      "action": "Dua lompatan berat dari Pocong Merah menjauh. Nicol menahan pintu servis sampai Iqbal lewat, kemudian menutupnya perlahan. Dari akhir Nicol 6 mereka sudah tiba di jalur kanan; jangan tampilkan lagi perpisahan. Setelah pintu servis tertutup dan bunyi menjauh, kamera samping tetap saat kedua tokoh berjalan. Lantai dan jalur pipa bergerak selaras langkah; pintu dan penanda terpasang pada denah. Berhenti saat tangisan pertama terdengar di depan, bukan langsung pindah ruang.",
+      "face_rest": "worried",
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch"
+      },
+      "approved_reference": "lorong-panjang-samping-tetap"
     },
     {
       "set": "rs_bangsal",
@@ -296,13 +301,18 @@
           ]
         }
       ],
-      "action": "Dari lorong servis, Iqbal tetap di luar. Nicol berjalan mendekat; daun pintu dibuka perlahan. Nicol menengok melewati ambang dari luar, mundur ke Iqbal, lalu pintu menutup. Ara belum terlihat sampai shot berikutnya.",
+      "action": "Masih menyambung dari lorong servis yang sama, Iqbal tetap menahan posisi dan mengarahkan senter ke lantai dekat gagang. Nicol mencapai pintu bangsal, meraih gagang, dan daun membuka ke dalam pada engsel yang tetap. Dari luar hanya tepi ranjang dan bagian gelap; Ara baru terlihat setelah cut berikutnya. Tahan sebentar untuk dengar tangis, lalu mundur setapak ke Iqbal kalau belum masuk.",
       "review_wide_camera": true,
       "pos": {
         "nicol": 590,
         "iqbal": 1500
       },
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch"
+      },
+      "review_note": "Gunakan denah rute kanan, bukan latar laundry Bayu. Shot lebar/serong saat tangan menyentuh gagang, tanpa garis/arah pintu berubah; jangan tambahkan jeda kosong setelah pintu terbuka."
     },
     {
       "set": "rs_bangsal",
@@ -418,7 +428,11 @@
         }
       ],
       "action": "Rara, yang menyebut dirinya Ara, duduk dekat ranjang, satu mata tertutup, menangis pelan sambil mendekap boneka. Nicol merendahkan badan; cahaya tetap di lantai.",
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch"
+      }
     },
     {
       "set": "rs_lorong",
@@ -554,7 +568,11 @@
           "exit": false
         }
       ],
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "arc_blackout": true,
+      "outage_lights": {
+        "nicol": "phone"
+      }
     },
     {
       "set": "rs_bangsal",
@@ -674,7 +692,11 @@
           "exit": false
         }
       ],
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch"
+      }
     },
     {
       "set": "rs_lorong",
@@ -774,7 +796,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Siap. Baterai tinggal sedikit. Gue matiin layar, lampu doang satu.",
+          "text": "Baterai HP tinggal sedikit. Layar gue matiin, senter tetap nyala.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "worried",
@@ -804,7 +826,11 @@
         }
       ],
       "action": "Sebuah pipa bergetar dua kali cepat dan sekali tertunda. Bunyinya bukan lompatan Pocong Merah. Rara menunjukkan arah dengan boneka yang masih ia pegang.",
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch"
+      }
     },
     {
       "set": "rs_lorong",
@@ -885,7 +911,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Oke. Gue kasih ketuknya sekali. Habisan itu dengerin beneran.",
+          "text": "Oke. Gue kasih ketuknya sekali. Habis itu kita dengerin.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "worried",
@@ -894,7 +920,11 @@
           "exit": false
         }
       ],
-      "face_rest": "worried"
+      "face_rest": "worried",
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch"
+      }
     }
   ],
   "short": {
