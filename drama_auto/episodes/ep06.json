@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 2,
   "production_episode": null,
-  "status": "voiced",
+  "status": "ready",
   "final": false,
   "title": "SIMPANG LORONG SERVIS",
   "yt_title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
@@ -964,8 +964,5 @@
   "story_revision": "rescue-crossover-v1-nicol-panic-split-voice-five",
   "voice_missing": 0,
   "voice_low_asr": [],
-  "thumb_layout": 2,
-  "held_reasons": [
-    "(produser) 9 baris suara masih kayak robot/bermasalah setelah diperbaiki"
-  ]
+  "thumb_layout": 2
 }
