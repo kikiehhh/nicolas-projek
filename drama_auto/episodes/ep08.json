@@ -1,6 +1,6 @@
 {
   "id": "ep08",
-  "status": "voices_pending",
+  "status": "voiced",
   "author": "Naskah produksi",
   "title": "SATU SEPATU DI LANTAI",
   "yt_title": "Satu Sepatu Di Lantai | Kisah Nicol Eps. 8",
@@ -882,6 +882,6 @@
     "to_line": 6,
     "hook": "KENAPA CUMA ADA SATU SEPATU?"
   },
-  "voice_missing": 20,
+  "voice_missing": 0,
   "voice_low_asr": []
 }
