@@ -30,3 +30,9 @@ Acuan koreksi: lorong sekitar menit 03:00 Bayu 21. Berlaku untuk produksi beriku
 ### Shot pertama untuk uji produksi
 
 **Nicol 7 / ep07 — ambang bangsal sebelum Ara terlihat.** 0–4 dtk: dari jalur kanan, kamera geser mengikuti langkah Nicol sampai ambang, Iqbal tetap di luar. 4–8 dtk: kamera tahan pada kusen; Nicol membuka dari gagang dan cahaya jatuh ke ubin, tidak membocorkan Ara. 8–12 dtk: Nicol menengok lalu mundur, ekspresi dari waspada ke prihatin begitu tangisan terdengar. Uji bunyi pintu sinkron dengan gerak dan tidak menutupi tangisan. Patuhi naskah, arah masuk, dan cahaya alami set; tidak mengubah Nicol 6.
+
+## Denah bersama, petak latar kecil
+
+Satu denah resmi untuk dua seri: `hospital-routes.json`. Jangan ganti lantai, arah, lokasi pintu atau urutan rute cerita. Buat latar per petak yang menyambung, bukan satu gambar satu lantai; batas petak tidak boleh terlihat ketika kamera bergerak.
+
+Tes pertama 10–15 detik: satu lorong pendek, satu belokan, satu pintu servis. Tandai titik masuk, titik belok dan ambang pada denah; pakai patokan visual yang sama (ubin, kusen, dan satu properti tetap) di kedua seri. Saat melintas, kamera 2D menyamping atau mengikuti belokan dengan menyisakan patokan yang sama di layar. Saat membuka pintu, tahan kamera. Jika rute dilalui lagi dari arah terbalik, balik arah kamera/posisi masuk, bukan memindahkan pintu atau properti. Lanjut petak sebelah hanya setelah tes gerak dan sambungan lolos; jangan mengubah video tayang.

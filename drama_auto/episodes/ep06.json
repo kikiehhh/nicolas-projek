@@ -199,7 +199,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "MENUJU MULUT LORONG"
@@ -447,7 +447,7 @@
         },
         {
           "do": "ghost",
-          "dur": 1.0,
+          "dur": 1,
           "emo": "normal",
           "variant": "pocong_merah",
           "at": "right",
@@ -481,7 +481,7 @@
       "steps": [
         {
           "do": "fx",
-          "dur": 1.0,
+          "dur": 1,
           "emo": "normal",
           "sfx": "thump",
           "kind": "shake",
@@ -489,24 +489,31 @@
         },
         {
           "do": "react",
-          "dur": 1.6,
+          "dur": 1.3,
           "who": "iqbal",
           "emo": "scared",
           "gesture": "shock"
         },
         {
           "do": "react",
-          "dur": 1.4,
+          "dur": 0.8,
           "who": "nicol",
           "emo": "scared",
-          "gesture": "clasp"
+          "gesture": "shock"
+        },
+        {
+          "do": "walk",
+          "who": "nicol",
+          "to": "center",
+          "dur": 1,
+          "emo": "scared"
         },
         {
           "do": "react",
           "dur": 1.4,
           "who": "bayu",
           "emo": "scared",
-          "gesture": "clasp"
+          "gesture": "phone_shrug"
         },
         {
           "do": "caption",
@@ -519,11 +526,11 @@
       "horror_audio": true,
       "review_wide_camera": true,
       "face_rest": "worried",
-      "action": "Shot lebar rs_lorong, kamera wide diam: Iqbal di kiri menyorot senter, Nicol di tengah, Bayu di kanan menyalakan lampu HP; ketiganya berjajar menyebar dan terlihat jelas bersama sejak awal sampai akhir frame. Hentakan terdengar dari belakang; Iqbal kaget, Nicol dan Bayu spontan menoleh ke sumber bunyi. Tidak ada flicker gelap, isyarat membagi jalur, sisipan POV, atau pergantian ruang.",
+      "action": "Shot lebar yang sama, ketiganya terlihat. Hentakan memicu Iqbal tersentak; Nicol mengangkat tangan karena kaget lalu mundur satu pijakan; Bayu meringkuk dan mengangkat tangan kosong tanpa menjatuhkan HP. Tidak ada aba-aba belok dan tidak ada perubahan lokasi.",
       "pos": {
         "iqbal": 520,
-        "nicol": 960,
-        "bayu": 1400
+        "nicol": 1120,
+        "bayu": 1510
       },
       "outage_lights": {
         "iqbal": "torch",
@@ -715,7 +722,7 @@
           "emo": "scared",
           "sfx": "whoosh",
           "direction": "left",
-          "distance": 1920,
+          "distance": 460,
           "pursuit": "pocong_merah",
           "with": [
             "suzuki"
@@ -727,19 +734,21 @@
           "who": "suzuki",
           "emo": "scared",
           "direction": "left",
-          "distance": 1920,
+          "distance": 500,
           "pursuit": "pocong_merah",
-          "with": []
+          "with": [
+            "bayu"
+          ]
         }
       ],
       "mood": "spooky",
       "horror_audio": true,
       "review_wide_camera": true,
-      "action": "Bayu dan Suzuki sudah sama-sama panik di simpang. Karena posisi awal mereka, keduanya kebetulan lari ke kiri ke tangga darurat. Tidak ada isyarat atau aba-aba memilih arah. Satu Pocong Merah mengejar dari belakang.",
+      "action": "Bayu dan Suzuki spontan lari ke kiri karena panik, tanpa aba-aba. Keduanya terus terlihat sedang bergerak ke tepi kiri sampai potongan berpindah ke Nicol dan Iqbal. Satu Pocong Merah mengejar dari belakang.",
       "face_rest": "worried",
       "pos": {
-        "bayu": 650,
-        "suzuki": 1100
+        "bayu": 1140,
+        "suzuki": 1560
       },
       "arc_blackout": true,
       "outage_lights": {
@@ -965,7 +974,7 @@
       "run_continuation": true
     }
   ],
-  "story_revision": "rescue-crossover-v1-nicol-panic-split-hard-cut",
+  "story_revision": "rescue-crossover-v1-nicol-panic-readable",
   "voice_missing": 0,
   "voice_low_asr": [],
   "thumb_layout": 2,
