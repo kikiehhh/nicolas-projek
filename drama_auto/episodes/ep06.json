@@ -199,7 +199,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "MENUJU MULUT LORONG"
@@ -447,7 +447,7 @@
         },
         {
           "do": "ghost",
-          "dur": 1.0,
+          "dur": 1,
           "emo": "normal",
           "variant": "pocong_merah",
           "at": "right",
@@ -481,7 +481,7 @@
       "steps": [
         {
           "do": "fx",
-          "dur": 1.0,
+          "dur": 1,
           "emo": "normal",
           "sfx": "thump",
           "kind": "shake",
@@ -701,28 +701,34 @@
     {
       "set": "rs_lorong",
       "time": "night",
-      "card": "PISAH KE DUA JALUR",
+      "card": "",
       "cast": [
-        "bayu"
+        "bayu",
+        "suzuki"
       ],
       "kind": "silent",
       "steps": [
         {
-          "do": "caption",
-          "dur": 2.4,
-          "emo": "normal",
-          "text": "BAYU DAN SUZUKI KE TANGGA DARURAT"
-        },
-        {
           "do": "run",
-          "dur": 2.7,
+          "dur": 3,
           "who": "bayu",
           "emo": "scared",
           "sfx": "whoosh",
           "direction": "left",
           "distance": 1920,
           "pursuit": "pocong_merah",
-          "with": []
+          "with": [
+            "suzuki"
+          ]
+        },
+        {
+          "do": "run",
+          "dur": 3,
+          "who": "suzuki",
+          "emo": "scared",
+          "direction": "left",
+          "distance": 450,
+          "pursuit": "pocong_merah"
         }
       ],
       "mood": "spooky",
@@ -733,12 +739,17 @@
       "pos": {
         "bayu": 650,
         "suzuki": 1100
+      },
+      "arc_blackout": true,
+      "outage_lights": {
+        "suzuki": "torch",
+        "bayu": "phone"
       }
     },
     {
       "set": "rs_lorong",
       "time": "night",
-      "card": "IQBAL DAN NICOL AMBIL JALUR KANAN",
+      "card": "",
       "cast": [
         "nicol",
         "iqbal"
@@ -746,37 +757,24 @@
       "kind": "silent",
       "steps": [
         {
-          "do": "caption",
-          "dur": 2.4,
-          "emo": "normal",
-          "text": "IQBAL DAN NICOL AMBIL JALUR KANAN"
-        },
-        {
-          "do": "react",
-          "dur": 1.1,
-          "who": "nicol",
-          "emo": "worried",
-          "gesture": "shock",
-          "sfx": "whoosh"
-        },
-        {
-          "do": "react",
-          "dur": 1.0,
-          "who": "iqbal",
-          "emo": "worried",
-          "gesture": "clasp"
-        },
-        {
           "do": "run",
-          "dur": 2.7,
+          "dur": 3,
           "who": "nicol",
           "emo": "scared",
-          "sfx": "whoosh",
+          "sfx": "run_steps",
           "direction": "right",
           "distance": 1920,
           "with": [
             "iqbal"
           ]
+        },
+        {
+          "do": "run",
+          "dur": 3,
+          "who": "iqbal",
+          "emo": "scared",
+          "direction": "right",
+          "distance": 450
         }
       ],
       "mood": "spooky",
@@ -787,6 +785,10 @@
       "pos": {
         "nicol": 1110,
         "iqbal": 660
+      },
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch"
       }
     },
     {
@@ -961,7 +963,7 @@
       "run_continuation": true
     }
   ],
-  "story_revision": "rescue-crossover-v1-nicol-panic-split-voice-five",
+  "story_revision": "rescue-crossover-v1-nicol-panic-split-both-pairs",
   "voice_missing": 0,
   "voice_low_asr": [],
   "thumb_layout": 2
