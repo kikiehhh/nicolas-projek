@@ -751,7 +751,8 @@
       "outage_lights": {
         "suzuki": "torch",
         "bayu": "phone"
-      }
+      },
+      "review_note": " Samakan kejadian dengan potongan akhir Bayu 21 yang publik: lari panik, Suzuki bersama Bayu belok kiri; tidak ada aba-aba. Japit arah dan cahaya senter tetap sepadan."
     },
     {
       "set": "rs_lorong",
@@ -797,7 +798,8 @@
       "arc_blackout": true,
       "outage_lights": {
         "iqbal": "torch"
-      }
+      },
+      "review_note": " Pertahankan urutan yang sama dengan Bayu 21: Nicol memimpin di jalur kanan dan Iqbal menyusul. Perubahan sudut pandang hanya saat sudah masuk lorong servis."
     },
     {
       "set": "loker_rs",
@@ -848,6 +850,14 @@
               "gesture": "clasp"
             }
           ]
+        },
+        {
+          "who": "nicol",
+          "text": "Tenang, Nicol. Iqbal masih sama lo.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "Suara batin singkat. Nicol mencoba menenangkan diri dengan satu napas tertahan, intim, terang artikulasinya, dan jangan dibuat bergema.",
+          "inner": true
         },
         {
           "who": "iqbal",
@@ -966,12 +976,16 @@
       "horror_audio": true,
       "review_wide_camera": true,
       "mood": "spooky",
-      "action": "Potong ke set baru loker_rs di dalam lorong servis: Iqbal dan Nicol masuk berlari dari tepi kiri lalu berhenti bersama di area loker, masih saling terlihat. Bayu, Mas Suzuki, dan Pocong Merah tidak terlihat di jalur ini. Tanda lorong servis dan pintu-pintu loker jadi tanda mereka sudah masuk ke lorong servis tanpa sadar.",
+      "action": "Potong ke set baru loker_rs di dalam lorong servis: Iqbal dan Nicol masuk berlari dari tepi kiri lalu berhenti bersama di area loker, masih saling terlihat. Bayu, Mas Suzuki, dan Pocong Merah tidak terlihat di jalur ini. Tanda lorong servis dan pintu-pintu loker jadi tanda mereka sudah masuk ke lorong servis tanpa sadar. Di dalam lorong servis tetap gelap setelah kepisah. Iqbal memegang senter; HP Nicol tidak dijadikan cahaya utama. Satu kalimat batin Nicol terdengar setelah dia mengaku asal lari, mulut tetap diam. Tidak ada POV tambahan atau pengulangan adegan pecah arah.",
       "face_rest": "worried",
-      "run_continuation": true
+      "run_continuation": true,
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch"
+      }
     }
   ],
-  "story_revision": "rescue-crossover-v1-nicol-panic-staged-exit-voice-four-lobby-hit",
+  "story_revision": "rescue-crossover-v1-nicol-panic-staged-exit-voice-four-lobby-hit-nicol-inner",
   "voice_missing": 0,
   "voice_low_asr": [],
   "thumb_layout": 2,
