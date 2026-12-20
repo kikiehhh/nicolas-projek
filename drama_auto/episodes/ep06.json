@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 2,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "SIMPANG LORONG SERVIS",
   "yt_title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
@@ -199,8 +199,9 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2,
+          "dur": 2.0,
           "emo": "normal",
+          "sfx": "whoosh",
           "text": "MENUJU MULUT LORONG"
         },
         {
@@ -230,13 +231,6 @@
           "who": "iqbal",
           "emo": "worried",
           "gesture": "clasp"
-        },
-        {
-          "do": "walk",
-          "dur": 4.4,
-          "who": "suzuki",
-          "emo": "worried",
-          "to": "off_right"
         }
       ],
       "mood": "spooky",
@@ -426,10 +420,16 @@
       "time": "night",
       "cast": [],
       "set": "rs_lorong",
-      "card": "",
+      "card": "MALAM ITU...",
       "horror_audio": true,
       "mood": "tense",
       "steps": [
+        {
+          "do": "caption",
+          "dur": 2.4,
+          "emo": "normal",
+          "text": "MALAM ITU..."
+        },
         {
           "do": "wait",
           "dur": 1.48,
@@ -437,26 +437,28 @@
         },
         {
           "do": "fx",
-          "kind": "shake",
           "dur": 0.48,
+          "emo": "normal",
+          "kind": "shake",
           "wait": false
         },
         {
           "do": "fx",
-          "kind": "flicker",
           "dur": 0.4,
+          "emo": "normal",
+          "kind": "flicker",
           "wait": false
         },
         {
           "do": "ghost",
           "dur": 1.4,
           "emo": "normal",
+          "sfx": "thump",
           "variant": "pocong_merah",
           "at": "right",
           "mood": "spooky",
           "size": 0.88,
-          "reactors": [],
-          "sfx": "thump"
+          "reactors": []
         },
         {
           "do": "wait",
@@ -482,6 +484,7 @@
           "do": "fx",
           "dur": 0.55,
           "emo": "normal",
+          "sfx": "whoosh",
           "kind": "shake",
           "wait": true
         },
@@ -501,7 +504,7 @@
         },
         {
           "do": "walk",
-          "dur": 1,
+          "dur": 1.0,
           "who": "nicol",
           "emo": "scared",
           "to": "center"
@@ -534,7 +537,10 @@
         "bayu": "phone"
       },
       "iqbal_wide_torch": true,
-      "arc_blackout": true
+      "arc_blackout": true,
+      "acts": {
+        "nicol": "nyapu"
+      }
     },
     {
       "set": "rs_lorong",
@@ -719,7 +725,7 @@
           "emo": "scared",
           "sfx": "whoosh",
           "direction": "left",
-          "distance": 460,
+          "distance": 460.0,
           "pursuit": "pocong_merah",
           "with": [
             "suzuki"
@@ -731,7 +737,7 @@
           "who": "suzuki",
           "emo": "scared",
           "direction": "left",
-          "distance": 500,
+          "distance": 500.0,
           "pursuit": "pocong_merah",
           "with": [
             "bayu"
@@ -990,6 +996,6 @@
   "voice_low_asr": [],
   "thumb_layout": 2,
   "held_reasons": [
-    "sc1 vanish: Suzuki disappears completely from the frame between 63.4s and 71.9s without walking off screen as described in the action direction."
+    "(produser) 3 baris suara masih kayak robot/bermasalah setelah diperbaiki"
   ]
 }
