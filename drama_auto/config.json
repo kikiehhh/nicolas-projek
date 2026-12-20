@@ -2,7 +2,7 @@
   "_help": "Panel kontrol serial Kisah Nicol (repo nicolas-projek). Mesin = bayu-projek (pipeline sama: naskah, suara, render, gerbang satpam/produser/ekspresi/lari, Short). File ini hanya menimpa merek, jadwal, kunci dan status seri Nicol. Jangan taruh token/kunci di sini.",
   "series": "Kisah Nicol",
   "enabled": true,
-  "upload_enabled": true,
+  "upload_enabled": false,
   "channel_id": "UCsYXONkxl1DxkmvkLUdhmnA",
   "channel_name": "Pararel Story",
   "privacy": "public",
@@ -216,5 +216,7 @@
     "ep07": "ep24",
     "ep08": "ep25",
     "ep09": "ep26"
-  }
+  },
+  "owner_review_hold_episode": "ep06",
+  "owner_review_hold_note": "Bos minta lihat render Nico 6 terbaru sebelum setuju rilis; jangan ubah upload_enabled sampai ada persetujuan. Render dan suara tetap jalan. Jadwal 19.00 WITA tetap."
 }
