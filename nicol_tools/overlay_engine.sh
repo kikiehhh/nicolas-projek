@@ -198,3 +198,8 @@ cp nicol_tools/human_outro.py human_outro.py
 
 # Exact master east/reunion and scoped Ara waist-height refinement (tested).
 python3 nicol_tools/patch_n8_master.py .
+
+# Exact tested master finale: local staging, torch sprite/beam, continuity only.
+cp nicol_tools/drama_finale_torch.py drama_finale_torch.py
+python3 nicol_tools/patch_finale_master.py .
+python3 nicol_tools/patch_finale_torch.py .
