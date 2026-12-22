@@ -1,6 +1,6 @@
 {
   "id": "ep07",
-  "status": "voiced",
+  "status": "held",
   "author": "Naskah produksi",
   "title": "ARA MAU MAIN",
   "yt_title": "Ara Mau Main | Kisah Nicol Eps. 7",
@@ -957,7 +957,6 @@
   "voice_low_asr": [],
   "thumb_layout": 2,
   "held_reasons": [
-    "(produser) 1 baris suara masih kayak robot/bermasalah setelah diperbaiki",
     "(lari) scene 0 (rs_lorong): nicol lari di tempat (mulai & berhenti di set yang sama, tidak keluar frame / pindah set)",
     "(lari) scene 0 (rs_lorong): iqbal lari di tempat (mulai & berhenti di set yang sama, tidak keluar frame / pindah set)"
   ]
