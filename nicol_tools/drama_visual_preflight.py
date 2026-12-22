@@ -30,6 +30,8 @@ def run(ep,roster,cfg,out):
         R.draw_character=capture
         compiled=Y.compile_episode(built)
         preceding=None
+        master_previous=None
+        from drama_master_world import is_strip, camera_offset
         for S in compiled["scenes"]:
             if S["kind"]!="scene":continue
             t0,t1=S["t0"],S["t1"]; idx=S.get("source_scene",S["idx"])
@@ -39,6 +41,19 @@ def run(ep,roster,cfg,out):
                     raise RuntimeError(f"scene {idx} side hall world-position discontinuity {starts} != {preceding}")
                 preceding={c:Y.actor_x(S,c,t1-.001)+Y.side_hall_offset(S,t1-.001) for c in S["actors"]}
             else:preceding=None
+            world=S.get("world")
+            if is_strip(world):
+                key=(world["map"],world["location"])
+                start={c:Y.actor_x(S,c,t0)+camera_offset(world,S,t0,Y.actor_x) for c in S["actors"]}
+                finish={c:Y.actor_x(S,c,t1-.001)+camera_offset(world,S,t1-.001,Y.actor_x) for c in S["actors"]}
+                if master_previous and master_previous[0]==key and start:
+                    common=set(start)&set(master_previous[1])
+                    for c in common:
+                        if abs(start[c]-master_previous[1][c])>2:
+                            raise RuntimeError(f"scene {idx}: master world continuity {c} jumped from {master_previous[1][c]:.1f} to {start[c]:.1f}")
+                if start:master_previous=(key,finish)
+                elif master_previous and master_previous[0]!=key:master_previous=None
+            else:master_previous=None
             times=[t0+.1,min(t1-.2,t0+1.),max(t0+.1,t1-.7)]
             for fx in S["fx"]:
                 if fx["kind"] in ("inspection_door","key_pickup","ghost","key_check","key_store","side_knock","rescue_locker","rescue_wake","rescue_shoe_wear"):
