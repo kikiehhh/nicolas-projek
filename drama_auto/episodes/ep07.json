@@ -1,6 +1,6 @@
 {
   "id": "ep07",
-  "status": "voiced",
+  "status": "held",
   "author": "Naskah produksi",
   "title": "ARA MAU MAIN",
   "yt_title": "Ara Mau Main | Kisah Nicol Eps. 7",
@@ -1012,6 +1012,6 @@
   "voice_low_asr": [],
   "thumb_layout": 2,
   "held_reasons": [
-    "PREFLIGHT VISUAL (0 Gemini): ModuleNotFoundError: No module named 'drama_sets_rs_stock'"
+    "sc1 action_mismatch: Action direction states 'Nicol berjalan ke pintu bangsal, meraih gagang, lalu membuka daun pada engsel tetap', but across the frames from 60.2s to 100.8s, Nico"
   ]
 }
