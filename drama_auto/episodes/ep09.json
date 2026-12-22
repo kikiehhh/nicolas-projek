@@ -1,6 +1,6 @@
 {
   "id": "ep09",
-  "status": "voiced",
+  "status": "ready",
   "author": "Naskah produksi",
   "title": "KAU DENGAR GUE, DIN?",
   "yt_title": "Kau Dengar Gue, Din? | Kisah Nicol Eps. 9",
@@ -42,19 +42,31 @@
       "rescue_shoe_outside": false,
       "steps": [
         {
+          "do": "caption",
+          "dur": 2.4,
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "DARI SISI SEBERANG"
+        },
+        {
           "do": "ghost",
+          "dur": 1.1,
+          "emo": "normal",
           "variant": "sundel_bolong_merah",
           "at": "right",
-          "dur": 1.1,
+          "mood": "spooky",
+          "size": 1.3,
           "reactors": []
         },
         {
           "do": "wait",
-          "dur": 2.4
+          "dur": 2.4,
+          "emo": "normal"
         },
         {
           "do": "wait",
-          "dur": 1.8
+          "dur": 1.8,
+          "emo": "normal"
         }
       ],
       "arc_blackout": true,
@@ -147,7 +159,7 @@
                 "suzuki"
               ],
               "direction": "left",
-              "distance": 950,
+              "distance": 2400.0,
               "dur": 1.8,
               "emo": "scared"
             }
@@ -178,19 +190,28 @@
       "action": "Bayu dan Suzuki tetap di jalur kiri yang dijanjikan. Dalam sudut kamera ini mereka masuk ke lobi dari kanan layar, menepi dan menunggu dekat pintu keluar; mereka tidak kembali ke lemari atau loker.",
       "steps": [
         {
+          "do": "caption",
+          "dur": 2.4,
+          "emo": "normal",
+          "sfx": "whoosh",
+          "text": "TIM PENGALIH SAMPAI DI LOBI"
+        },
+        {
           "do": "react",
+          "dur": 1.8,
           "who": "suzuki",
           "emo": "worried",
-          "gesture": "idle",
-          "dur": 1.8
+          "gesture": "idle"
         },
         {
           "do": "wait",
-          "dur": 2.3
+          "dur": 2.3,
+          "emo": "normal"
         },
         {
           "do": "wait",
-          "dur": 2.8
+          "dur": 2.8,
+          "emo": "normal"
         }
       ],
       "arc_blackout": true,
@@ -242,7 +263,7 @@
         {
           "who": "ara_hantu",
           "text": "Yang di loker itu temannya Ara juga. Dia takut kalau nggak bisa denger suara orang.",
-          "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
           "emo": "worried",
           "sfx": "",
@@ -394,7 +415,7 @@
         {
           "who": "iqbal",
           "text": "Kaki aman? Gue cek, bukan biar lo disuruh lari.",
-          "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "worried",
           "sfx": "",
@@ -906,7 +927,15 @@
           "emo": "worried",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "fx",
+              "kind": "shake",
+              "dur": 0.9,
+              "sfx": "thump"
+            }
+          ]
         },
         {
           "who": "bayu",
@@ -1191,5 +1220,6 @@
     ]
   },
   "voice_missing": 0,
-  "voice_low_asr": []
+  "voice_low_asr": [],
+  "thumb_layout": 1
 }

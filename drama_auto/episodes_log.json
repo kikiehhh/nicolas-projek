@@ -281,6 +281,43 @@
         "index": 4,
         "total": 5
       }
+    },
+    {
+      "id": "ep09",
+      "title": "Kau Dengar Gue, Din? | Kisah Nicol Eps. 9",
+      "status": "ready",
+      "cast": [
+        "bayu",
+        "suzuki",
+        "ara_hantu",
+        "nicol",
+        "iqbal",
+        "udin",
+        "tari"
+      ],
+      "sets": [
+        "rs_lorong",
+        "rs_lorong",
+        "rs_lobi",
+        "loker_rs",
+        "loker_rs_open",
+        "rs_bangsal",
+        "rs_lobi",
+        "rs_parkir",
+        "rs_parkir",
+        "rs_parkir",
+        "rs_parkir",
+        "warung_kopi"
+      ],
+      "summary": "Empat sahabat pulang bersama Rara. Permintaan terakhirnya ternyata bukan soal main.",
+      "cliffhanger": "",
+      "facts": [],
+      "arc": {
+        "id": "arc_selamatkan_udin",
+        "title": "Pencarian Udin di Rumah Sakit Harapan Kota",
+        "index": 5,
+        "total": 5
+      }
     }
   ]
 }

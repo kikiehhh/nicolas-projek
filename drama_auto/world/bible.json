@@ -667,10 +667,6 @@
  },
  "timeline": [
   {
-   "ep": "ep01",
-   "event": "Bayu ngevlog di Gang Kenari; paket COD 4,7 juta atas nama Pak Harjo bikin heboh (misteri isi paket belum terjawab)."
-  },
-  {
    "ep": "ep02",
    "event": "Token listrik Kos Darmi bunyi terus; ternyata Pak Karto nyalakan freezer es lilin di gudang. Bu Darmi minta bagi hasil 60:40. Live Bayu tersiar 12 penonton."
   },
@@ -825,6 +821,10 @@
   {
    "ep": "ep08",
    "event": "Nicol, Iqbal, dan Rara memastikan loker dijaga, lalu bertemu tim Bayu lagi."
+  },
+  {
+   "ep": "ep09",
+   "event": "Empat sahabat pulang bersama Rara. Permintaan terakhirnya ternyata bukan soal main."
   }
  ],
  "running_gags": [
@@ -843,13 +843,13 @@
  ],
  "bayu_channel": {
   "_help": "Status channel Bayu di dalam cerita. subs naik 2-3 tiap episode (otomatis setelah episode selesai); penonton live selalu kecil (2-10, paling banyak belasan).",
-  "subs": 22,
+  "subs": 25,
   "live_viewers": [],
   "per_episode": [
    2,
    3
   ],
-  "last_ep": "ep08"
+  "last_ep": "ep09"
  },
  "komplek": {
   "name": "Komplek Gang Kenari",

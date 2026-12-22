@@ -404,6 +404,19 @@
       {
         "epid": "ep08",
         "used": []
+      },
+      {
+        "epid": "ep09",
+        "used": [
+          [
+            "tanaman_pot",
+            "puring"
+          ],
+          [
+            "burung",
+            "jalak"
+          ]
+        ]
       }
     ]
   }

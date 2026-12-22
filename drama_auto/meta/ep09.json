@@ -1,0 +1,27 @@
+{
+  "episode_id": "ep09",
+  "duration_s": 458.298,
+  "title": "Kau Dengar Gue, Din? | Kisah Nicol Eps. 9 | Kisah Nicol Eps. 9",
+  "description": "Nicol dan Iqbal membuka loker saat Bayu dan Suzuki memancing Sundel keluar. Janji kepada Rara tetap harus ditepati.\n\nApa yang ingin kamu bilang ke ara? Tulis di kolom komentar!\n\nKisah Nicol adalah serial kartun komedi orisinal tentang Nicol, mantan preman botak bertato yang tobat dan jadi driver ojol motor di Komplek Diamond, bersama istrinya Sarah, Udin, Om Dedi dan warga sekitar. Episode baru tiap hari jam 06:00 WITA di Pararel Story.\n\nCerita, karakter dan gambar orisinal. Suara karakter dibuat dengan AI text-to-speech (suara bawaan, bukan tiruan suara orang).\n\n#KisahNicol #OjolSangar #kartunlucu #komediindonesia #animasiindonesia",
+  "tags": [
+    "Kisah Nicol",
+    "Ojol Sangar",
+    "kartun lucu",
+    "animasi indonesia",
+    "komedi indonesia",
+    "Pararel Story",
+    "pararel story",
+    "kartun indonesia",
+    "rumah sakit harapan kota",
+    "pencarian udin",
+    "kisah nicol"
+  ],
+  "playlist": "Kisah Nicol",
+  "voice_identity_policy": "bayu-nicol-voice-lock-v1",
+  "voice_contract_sha256": "9a21f0a0fcb190942d7fa390c995dbbd522ff87eca6627def096977a11954049",
+  "voice_takes_sha256": "0a1735f7ca9dfee45cb580f737f817c4705982cdd6d63e836b1d14ddd9b747b3",
+  "voice_identity_lines": 69,
+  "story_revision": "rescue-crossover-v1-nicol-5-matched-exit-interior-outage",
+  "score_policy": "lorong-nada-gesek-horror-only-v3",
+  "score_media_sha256": "0f195ac3beb7fc7a5986f3ca7bb1ada5a98ae8da5488243416a662270348840a"
+}
