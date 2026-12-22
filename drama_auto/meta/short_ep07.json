@@ -1,0 +1,33 @@
+{
+  "episode_id": "short_ep07",
+  "source_episode": "ep07",
+  "kind": "short",
+  "title": "Kak, Main Yuk Sama Ara | Kisah Nicol Eps. 7 #Shorts",
+  "description": "Nicol dan Iqbal menemukan Rara yang menangis sambil memeluk boneka.\n\nEpisode lengkap: {FULL_URL}\n\nKisah Nicol: serial kartun komedi orisinal di Pararel Story. Episode baru tiap hari 06:00 WITA!\n#Shorts #KisahNicol #OjolSangar #kartunlucu",
+  "tags": [
+    "Shorts",
+    "Kisah Nicol",
+    "kartun lucu",
+    "komedi indonesia",
+    "pararel story",
+    "kartun indonesia",
+    "rumah sakit harapan kota",
+    "pencarian udin",
+    "kisah nicol"
+  ],
+  "playlist": "Kisah Nicol Shorts",
+  "window": {
+    "start": 83.73,
+    "end": 143.98,
+    "duration": 60.2,
+    "hook": "KAK, MAIN YUK SAMA ARA",
+    "layout": "safe-rows-v1"
+  },
+  "voice_identity_policy": "bayu-nicol-voice-lock-v1",
+  "voice_contract_sha256": "9a21f0a0fcb190942d7fa390c995dbbd522ff87eca6627def096977a11954049",
+  "voice_takes_sha256": "51acdff0935bfaf6e3f030ead6b1281739aa6a3b906f4fd14e27d6d3240fc7d7",
+  "voice_identity_lines": 65,
+  "story_revision": "rescue-crossover-v1-nicol-3-connected-dark-corridor-no-repeated-entry",
+  "score_policy": "lorong-nada-gesek-horror-only-v3",
+  "score_media_sha256": "200c628c0b99b1a20236db788f190ba2f2ce20c35d1402b2af52bdb5d2f2f84e"
+}

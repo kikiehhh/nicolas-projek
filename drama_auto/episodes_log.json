@@ -193,34 +193,6 @@
       }
     },
     {
-      "id": "ep07",
-      "title": "Ara Mau Main | Kisah Nicol Eps. 7",
-      "status": "ready",
-      "cast": [
-        "iqbal",
-        "nicol",
-        "ara_hantu"
-      ],
-      "sets": [
-        "rs_lorong",
-        "rs_bangsal",
-        "rs_bangsal",
-        "rs_lorong",
-        "rs_bangsal",
-        "rs_lorong",
-        "rs_lorong"
-      ],
-      "summary": "Nicol dan Iqbal menemukan Rara yang menangis sambil memeluk boneka.",
-      "cliffhanger": "",
-      "facts": [],
-      "arc": {
-        "id": "arc_selamatkan_udin",
-        "title": "Pencarian Udin di Rumah Sakit Harapan Kota",
-        "index": 3,
-        "total": 5
-      }
-    },
-    {
       "id": "ep08",
       "title": "Satu Sepatu Di Lantai | Kisah Nicol Eps. 8",
       "status": "ready",
@@ -279,6 +251,34 @@
         "id": "arc_selamatkan_udin",
         "title": "Pencarian Udin di Rumah Sakit Harapan Kota",
         "index": 2,
+        "total": 5
+      }
+    },
+    {
+      "id": "ep07",
+      "title": "Ara Mau Main | Kisah Nicol Eps. 7",
+      "status": "ready",
+      "cast": [
+        "iqbal",
+        "nicol",
+        "ara_hantu"
+      ],
+      "sets": [
+        "rs_lorong",
+        "rs_bangsal",
+        "rs_bangsal",
+        "rs_lorong",
+        "rs_bangsal",
+        "rs_lorong",
+        "rs_lorong"
+      ],
+      "summary": "Nicol dan Iqbal menemukan Rara yang menangis sambil memeluk boneka.",
+      "cliffhanger": "",
+      "facts": [],
+      "arc": {
+        "id": "arc_selamatkan_udin",
+        "title": "Pencarian Udin di Rumah Sakit Harapan Kota",
+        "index": 3,
         "total": 5
       }
     }

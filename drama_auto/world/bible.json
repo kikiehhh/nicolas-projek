@@ -817,6 +817,10 @@
   {
    "ep": "ep06",
    "event": "Nicol dan Iqbal berakhir di kanan dan tidak melihat pasangan kiri lagi."
+  },
+  {
+   "ep": "ep07",
+   "event": "Nicol dan Iqbal menemukan Rara yang menangis sambil memeluk boneka."
   }
  ],
  "running_gags": [
@@ -835,13 +839,13 @@
  ],
  "bayu_channel": {
   "_help": "Status channel Bayu di dalam cerita. subs naik 2-3 tiap episode (otomatis setelah episode selesai); penonton live selalu kecil (2-10, paling banyak belasan).",
-  "subs": 17,
+  "subs": 20,
   "live_viewers": [],
   "per_episode": [
    2,
    3
   ],
-  "last_ep": "ep06"
+  "last_ep": "ep07"
  },
  "komplek": {
   "name": "Komplek Gang Kenari",

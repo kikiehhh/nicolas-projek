@@ -1,8 +1,8 @@
 {
   "episode_id": "ep07",
-  "duration_s": 367.767,
+  "duration_s": 365.548,
   "title": "Ara Mau Main | Kisah Nicol Eps. 7 | Kisah Nicol Eps. 7",
-  "description": "Nicol dan Iqbal menemukan Rara yang menangis sambil memeluk boneka.\n\nKalau kamu di posisi mereka, berani balik untuk temanmu? Tulis di kolom komentar!\n\nKisah Nicol adalah serial kartun komedi orisinal tentang Nicol, mantan preman botak bertato yang tobat dan jadi driver ojol motor di Komplek Diamond, bersama istrinya Sarah, Udin, Om Dedi dan warga sekitar. Episode baru tiap hari jam 19:00 WITA di Pararel Story.\n\nCerita, karakter dan gambar orisinal. Suara karakter dibuat dengan AI text-to-speech (suara bawaan, bukan tiruan suara orang).\n\n#KisahNicol #OjolSangar #kartunlucu #komediindonesia #animasiindonesia",
+  "description": "Nicol dan Iqbal menemukan Rara yang menangis sambil memeluk boneka.\n\nKalau kamu di posisi mereka, berani balik untuk temanmu? Tulis di kolom komentar!\n\nKisah Nicol adalah serial kartun komedi orisinal tentang Nicol, mantan preman botak bertato yang tobat dan jadi driver ojol motor di Komplek Diamond, bersama istrinya Sarah, Udin, Om Dedi dan warga sekitar. Episode baru tiap hari jam 06:00 WITA di Pararel Story.\n\nCerita, karakter dan gambar orisinal. Suara karakter dibuat dengan AI text-to-speech (suara bawaan, bukan tiruan suara orang).\n\n#KisahNicol #OjolSangar #kartunlucu #komediindonesia #animasiindonesia",
   "tags": [
     "Kisah Nicol",
     "Ojol Sangar",
@@ -19,9 +19,9 @@
   "playlist": "Kisah Nicol",
   "voice_identity_policy": "bayu-nicol-voice-lock-v1",
   "voice_contract_sha256": "9a21f0a0fcb190942d7fa390c995dbbd522ff87eca6627def096977a11954049",
-  "voice_takes_sha256": "8e134b4f6e0aa5dd3e3eca9e481fcf34b066ad7a8dc727e0e5a2858c9cabb6fe",
+  "voice_takes_sha256": "51acdff0935bfaf6e3f030ead6b1281739aa6a3b906f4fd14e27d6d3240fc7d7",
   "voice_identity_lines": 65,
-  "story_revision": "rescue-crossover-v1-nicol-3",
+  "story_revision": "rescue-crossover-v1-nicol-3-connected-dark-corridor-no-repeated-entry",
   "score_policy": "lorong-nada-gesek-horror-only-v3",
-  "score_media_sha256": "b2b451880f455eec168c3cc954b0fa10aacffac0e169c4ed30614ecb6901e619"
+  "score_media_sha256": "f0f82d309517cb298991d2063783772247059636456f766bb1f0d4ebb4e86c01"
 }
