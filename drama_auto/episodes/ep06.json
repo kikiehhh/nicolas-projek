@@ -34,9 +34,10 @@
   "subs_after": 0,
   "short": {
     "scene": 5,
-    "from_line": 0,
-    "to_line": 4,
-    "hook": "JALAN MANA YANG AMAN?"
+    "from_line": 5,
+    "payoff_scene": 8,
+    "payoff_line": 1,
+    "hook": "POCONG MERAH BIKIN MEREKA TERPISAH!"
   },
   "scenes": [
     {
@@ -199,7 +200,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "MENUJU MULUT LORONG"
@@ -519,7 +520,7 @@
         },
         {
           "do": "walk",
-          "dur": 1.0,
+          "dur": 1,
           "who": "nicol",
           "emo": "scared",
           "to": "center"
