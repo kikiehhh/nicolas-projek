@@ -23,7 +23,7 @@
     "total": 5
   },
   "final": false,
-  "story_revision": "rescue-crossover-v2-nicol-3-connected-side-hall-door-continuity",
+  "story_revision": "rescue-crossover-v2-nicol-3-connected-side-hall-door-continuity-opening-run",
   "events": [],
   "memory": [],
   "facts": [],
@@ -149,15 +149,38 @@
           "exit": false
         }
       ],
-      "action": "Lanjutan langsung dari akhir Nicol 6: Nicol dan Iqbal sudah berada DI DALAM lorong servis kanan, dekat deret loker. Suzuki dan Bayu tetap di jalur kiri dan tidak masuk frame; jangan ulang adegan masuk lorong. Dua bunyi lompatan menjauh dari balik pintu servis. Nicol meraih gagang pintu yang masih sedikit terbuka dan menutupnya pelan dari dalam; Iqbal sudah di sebelahnya dan menyorot ke lantai. Keduanya lanjut berjalan dari titik yang sama lewat deret loker dan pipa. Kamera samping tetap, lantai dan latar bergeser selaras langkah; berhenti ketika terdengar tangisan dari depan bangsal. Ketika berhenti pada pintu, tangan Nicol mencapai gagang sebelum daun bergerak; jangan potong sampai pegangan dan gerakan selesai.",
+      "action": "Pembuka mulai di dalam lorong servis setelah Nicol 6; karena mereka sudah berada di dalam, Nicol dan Iqbal melanjutkan lari pendek ke kanan menuju titik aman dekat loker/pintu, bukan ulang adegan pecah arah atau masuk ulang. Nicol di depan, Iqbal menyusul dengan senter. Kamera samping tetap, kaki dan perpindahan posisi jelas. Setelah berhenti bersama baru Iqbal mulai bicara. Lanjutan langsung dari akhir Nicol 6: Nicol dan Iqbal sudah berada DI DALAM lorong servis kanan, dekat deret loker. Suzuki dan Bayu tetap di jalur kiri dan tidak masuk frame; jangan ulang adegan masuk lorong. Dua bunyi lompatan menjauh dari balik pintu servis. Nicol meraih gagang pintu yang masih sedikit terbuka dan menutupnya pelan dari dalam; Iqbal sudah di sebelahnya dan menyorot ke lantai. Keduanya lanjut berjalan dari titik yang sama lewat deret loker dan pipa. Kamera samping tetap, lantai dan latar bergeser selaras langkah; berhenti ketika terdengar tangisan dari depan bangsal. Ketika berhenti pada pintu, tangan Nicol mencapai gagang sebelum daun bergerak; jangan potong sampai pegangan dan gerakan selesai.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
         "iqbal": "torch"
       },
       "approved_reference": "lorong-panjang-samping-tetap",
-      "review_note": "Pertahankan posisi kaki, pintu di belakang, urutan Nicol–Iqbal, gelap dan senter Iqbal persis dari penutup Nicol 6. Potong dead air, jangan gunakan adegan Suzuki/Bayu atau shot masuk ulang. Sambungkan secara visual mulut lorong servis ke pintu bangsal. Pakai satu bentang lorong servis kanan (bukan laundry Bayu), posisi pintu, loker, pipa, dan arah perjalanan konsisten. Kamera samping lebar tetap; latar dan lantai bergerak selaras langkah. Gedung gelap tanpa lampu plafon, senter Iqbal hanya menyapu area tujuan. Jangan potong sampai langkah/aksi penting terlihat.",
-      "review_wide_camera": true
+      "review_note": "Pertahankan posisi kaki, pintu di belakang, urutan Nicol–Iqbal, gelap dan senter Iqbal persis dari penutup Nicol 6. Potong dead air, jangan gunakan adegan Suzuki/Bayu atau shot masuk ulang. Sambungkan secara visual mulut lorong servis ke pintu bangsal. Pakai satu bentang lorong servis kanan (bukan laundry Bayu), posisi pintu, loker, pipa, dan arah perjalanan konsisten. Kamera samping lebar tetap; latar dan lantai bergerak selaras langkah. Gedung gelap tanpa lampu plafon, senter Iqbal hanya menyapu area tujuan. Jangan potong sampai langkah/aksi penting terlihat. Pembukaan wajib terlihat masih lari, bergerak searah minimal beberapa langkah, berhenti utuh sebelum dialog pertama; jangan terpotong atau teleport. Tidak ada pengulangan footage episode sebelumnya.",
+      "review_wide_camera": true,
+      "pos": {
+        "nicol": 680,
+        "iqbal": 290
+      },
+      "intro": [
+        {
+          "do": "run",
+          "who": "nicol",
+          "with": [
+            "iqbal"
+          ],
+          "direction": "right",
+          "distance": 500,
+          "dur": 2.2,
+          "emo": "scared",
+          "sfx": "run_steps"
+        },
+        {
+          "do": "wait",
+          "dur": 0.6
+        }
+      ],
+      "run_continuation": true
     },
     {
       "set": "rs_lorong",
