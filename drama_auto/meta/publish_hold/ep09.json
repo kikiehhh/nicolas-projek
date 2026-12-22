@@ -1,0 +1,22 @@
+{
+  "episode": "ep09",
+  "cleared": false,
+  "scenes": [
+    {
+      "si": 9,
+      "issues": [
+        {
+          "kind": "voice_naturalness",
+          "severity": "blocking",
+          "fix": "Regenerate Bayu line 3 with locked voice; natural score >=6, recheck ASR and complete render."
+        }
+      ]
+    }
+  ],
+  "evidence": {
+    "workflow_run": 50984540223,
+    "job_id": 157413766027,
+    "score": 4,
+    "reason": "Producer reported 1/69 unresolved robotic line despite ACCEPT under old tolerance."
+  }
+}
