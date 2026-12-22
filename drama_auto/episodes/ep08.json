@@ -1,6 +1,6 @@
 {
   "id": "ep08",
-  "status": "voiced",
+  "status": "ready",
   "author": "Naskah produksi",
   "title": "SATU SEPATU DI LANTAI",
   "yt_title": "Satu Sepatu Di Lantai | Kisah Nicol Eps. 8",
@@ -857,8 +857,7 @@
       "cast": [
         "bayu",
         "suzuki",
-        "iqbal",
-        "nicol"
+        "iqbal"
       ],
       "horror_audio": true,
       "mood": "tense",
