@@ -406,5 +406,17 @@
     "ok": true,
     "score": 1.0,
     "cid": "iqbal"
+  },
+  "line_5872601335891a26.wav": {
+    "sha": "4f049967dac46d5c",
+    "ok": true,
+    "score": 1.0,
+    "cid": "iqbal"
+  },
+  "line_6cbbfc1a8d4f3b2c.wav": {
+    "sha": "2702f974a74148e0",
+    "ok": true,
+    "score": 0.89,
+    "cid": "nicol"
   }
 }
