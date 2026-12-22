@@ -188,10 +188,10 @@ cp nicol_tools/drama_master_locations.json drama_master_locations.json
 python3 nicol_tools/drama_master_patch.py .
 
 # New master locations/artwork only. Existing pinned engine and release gates are unchanged.
-python3 patch_rescue_sequence.py .
-python3 patch_master_door.py .
-python3 patch_hospital_stock.py .
-python3 patch_hall_props.py .
+python3 nicol_tools/patch_rescue_sequence.py .
+python3 nicol_tools/patch_master_door.py .
+python3 nicol_tools/patch_hospital_stock.py .
+python3 nicol_tools/patch_hall_props.py .
 cp nicol_tools/drama_sets_kenari_master.py drama_sets_kenari_master.py
 python3 nicol_tools/patch_kenari_master.py .
 cp nicol_tools/human_outro.py human_outro.py
