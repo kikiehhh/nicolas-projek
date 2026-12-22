@@ -195,3 +195,6 @@ python3 patch_hall_props.py .
 cp nicol_tools/drama_sets_kenari_master.py drama_sets_kenari_master.py
 python3 nicol_tools/patch_kenari_master.py .
 cp nicol_tools/human_outro.py human_outro.py
+
+# Exact master east/reunion and scoped Ara waist-height refinement (tested).
+python3 nicol_tools/patch_n8_master.py .
