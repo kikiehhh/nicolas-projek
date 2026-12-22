@@ -1012,7 +1012,6 @@
   "voice_low_asr": [],
   "thumb_layout": 2,
   "held_reasons": [
-    "(lari) scene 0 (rs_lorong): nicol lari di tempat (mulai & berhenti di set yang sama, tidak keluar frame / pindah set)",
-    "(lari) scene 0 (rs_lorong): iqbal lari di tempat (mulai & berhenti di set yang sama, tidak keluar frame / pindah set)"
+    "PREFLIGHT VISUAL (0 Gemini): ModuleNotFoundError: No module named 'drama_sets_rs_stock'"
   ]
 }
