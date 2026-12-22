@@ -203,3 +203,7 @@ python3 nicol_tools/patch_n8_master.py .
 cp nicol_tools/drama_finale_torch.py drama_finale_torch.py
 python3 nicol_tools/patch_finale_master.py .
 python3 nicol_tools/patch_finale_torch.py .
+
+# Canonical west V9 visual-only plate: three ordinary lockers, window, props, real exits.
+cp nicol_tools/drama_side_hall.py drama_side_hall.py
+python3 nicol_tools/patch_west_lockers.py .
