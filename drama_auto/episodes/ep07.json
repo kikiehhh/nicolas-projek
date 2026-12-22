@@ -23,7 +23,7 @@
     "total": 5
   },
   "final": false,
-  "story_revision": "rescue-crossover-v2-nicol-3-connected-side-hall-door-continuity-opening-run",
+  "story_revision": "rescue-crossover-v3-nicol7-master-east-ward",
   "events": [],
   "memory": [],
   "facts": [],
@@ -70,7 +70,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Yang di bawah kaki ini kertas, bukan kain. Gue masuk agak jauh dari pintu.",
+          "text": "Gue udah masuk agak jauh dari pintu servis. Jangan balik dulu.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "worried",
@@ -140,7 +140,7 @@
         },
         {
           "who": "nicol",
-          "text": "Gue jalan sebelah kiri lo. Kalau pandangan lo ke kanan, jangan pindah tanpa bilang.",
+          "text": "Gue jalan di depan lo. Kalau pandangan lo ke kanan, jangan pindah tanpa bilang.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
           "emo": "worried",
@@ -149,7 +149,7 @@
           "exit": false
         }
       ],
-      "action": "Pembuka mulai di dalam lorong servis setelah Nicol 6; karena mereka sudah berada di dalam, Nicol dan Iqbal melanjutkan lari pendek ke kanan menuju titik aman dekat loker/pintu, bukan ulang adegan pecah arah atau masuk ulang. Nicol di depan, Iqbal menyusul dengan senter. Kamera samping tetap, kaki dan perpindahan posisi jelas. Setelah berhenti bersama baru Iqbal mulai bicara. Lanjutan langsung dari akhir Nicol 6: Nicol dan Iqbal sudah berada DI DALAM lorong servis kanan, dekat deret loker. Suzuki dan Bayu tetap di jalur kiri dan tidak masuk frame; jangan ulang adegan masuk lorong. Dua bunyi lompatan menjauh dari balik pintu servis. Nicol meraih gagang pintu yang masih sedikit terbuka dan menutupnya pelan dari dalam; Iqbal sudah di sebelahnya dan menyorot ke lantai. Keduanya lanjut berjalan dari titik yang sama lewat deret loker dan pipa. Kamera samping tetap, lantai dan latar bergeser selaras langkah; berhenti ketika terdengar tangisan dari depan bangsal. Ketika berhenti pada pintu, tangan Nicol mencapai gagang sebelum daun bergerak; jangan potong sampai pegangan dan gerakan selesai.",
+      "action": "Lanjut langsung saat Nicol dan Iqbal masih berlari ke kanan di lorong servis yang gelap. Tidak mengulang lobi. Kamera lateral menyusuri strip timur, keduanya berhenti lalu bicara; Iqbal mengarahkan senter ke depan. Pintu bangsal di depan mereka masih tertutup.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
@@ -180,11 +180,18 @@
           "dur": 0.6
         }
       ],
-      "run_continuation": true
+      "run_continuation": true,
+      "world": {
+        "map": "hospital",
+        "location": "east",
+        "offset": 100,
+        "end_offset": 550,
+        "follow": "nicol"
+      }
     },
     {
       "set": "rs_lorong",
-      "card": "AMBANG BANGSAL ANAK",
+      "card": "",
       "time": "night",
       "cast": [
         "nicol",
@@ -222,22 +229,15 @@
             {
               "do": "walk",
               "who": "nicol",
-              "to": "center",
+              "to": "master_door_ward",
               "dur": 1.6,
-              "emo": "worried"
-            },
-            {
-              "do": "react",
-              "who": "nicol",
-              "gesture": "point_r",
-              "dur": 0.9,
               "emo": "worried"
             },
             {
               "do": "fx",
               "kind": "inspection_door",
-              "dur": 2.5,
-              "label": "rs-right-middle",
+              "dur": 3.2,
+              "label": "master:ward",
               "who": "nicol",
               "sfx": "creak"
             }
@@ -313,11 +313,11 @@
           ]
         }
       ],
-      "action": "Tetap di bentang lorong servis kanan yang sama. Iqbal menyorot ke lantai dekat gagang. Nicol mendekat dari samping, berhenti, menyentuh gagang dulu, lalu daun pintu bergerak di engsel yang tetap. Tahan hanya seperlunya agar pembukaan terlihat. Ara belum muncul dari lorong; interior baru kelihatan sesudah keduanya melewati ambang pada akhir shot. Jangan tiba-tiba berganti latar saat memegang pintu.",
+      "action": "Lorong timur yang sama, posisi kedua tokoh meneruskan akhir shot sebelumnya. Nicol berjalan ke pintu bangsal, meraih gagang, lalu membuka daun pada engsel tetap; Iqbal menyinari dari belakang. Daun tetap terbuka sampai potong ke dalam bangsal.",
       "review_wide_camera": true,
       "pos": {
-        "nicol": 590,
-        "iqbal": 1500
+        "nicol": 1180,
+        "iqbal": 790
       },
       "face_rest": "worried",
       "arc_blackout": true,
@@ -325,7 +325,13 @@
         "iqbal": "torch"
       },
       "review_note": "Gunakan denah rute kanan, bukan latar laundry Bayu. Shot lebar/serong saat tangan menyentuh gagang, tanpa garis/arah pintu berubah; jangan tambahkan jeda kosong setelah pintu terbuka. Pakai satu bentang lorong servis kanan (bukan laundry Bayu), posisi pintu, loker, pipa, dan arah perjalanan konsisten. Kamera samping lebar tetap; latar dan lantai bergerak selaras langkah. Gedung gelap tanpa lampu plafon, senter Iqbal hanya menyapu area tujuan. Jangan potong sampai langkah/aksi penting terlihat.",
-      "approved_reference": "lorong-panjang-samping-tetap"
+      "approved_reference": "lorong-panjang-samping-tetap",
+      "world": {
+        "map": "hospital",
+        "location": "east",
+        "offset": 550
+      },
+      "run_continuation": true
     },
     {
       "set": "rs_bangsal",
@@ -445,6 +451,10 @@
       "arc_blackout": true,
       "outage_lights": {
         "iqbal": "torch"
+      },
+      "world": {
+        "map": "hospital",
+        "location": "ward"
       }
     },
     {
@@ -581,7 +591,11 @@
         "iqbal": "torch"
       },
       "review_wide_camera": true,
-      "action": "Masih di bangsal yang sama dekat pintu. Ara menunjuk jalur baju dari sisi ambang; Nicol memperhatikan arah yang ditunjuk tanpa pindah tempat, Iqbal tetap menyorot lantai. Tidak ada perpindahan lorong sebelum ketiganya keluar."
+      "action": "Masih di bangsal yang sama dekat pintu. Ara menunjuk jalur baju dari sisi ambang; Nicol memperhatikan arah yang ditunjuk tanpa pindah tempat, Iqbal tetap menyorot lantai. Tidak ada perpindahan lorong sebelum ketiganya keluar.",
+      "world": {
+        "map": "hospital",
+        "location": "ward"
+      }
     },
     {
       "set": "rs_bangsal",
@@ -708,11 +722,15 @@
         "iqbal": "torch"
       },
       "review_wide_camera": true,
-      "action": "Masih di pintu bangsal yang sama, Iqbal menenangkan Ara sementara Nicol berjaga. Setelah kalimat terakhir, ketiganya menuju ambang nyata yang sama, lewat pintu sebelum potong kembali ke lorong. Tangan dan bukaan pintu perlu terlihat bila daun bergerak."
+      "action": "Masih di pintu bangsal yang sama, Iqbal menenangkan Ara sementara Nicol berjaga. Setelah kalimat terakhir, ketiganya menuju ambang nyata yang sama, lewat pintu sebelum potong kembali ke lorong. Tangan dan bukaan pintu perlu terlihat bila daun bergerak.",
+      "world": {
+        "map": "hospital",
+        "location": "ward"
+      }
     },
     {
       "set": "rs_lorong",
-      "card": "DARI BALIK LEMARI SERVIS",
+      "card": "KEMBALI KE LORONG TIMUR",
       "time": "night",
       "cast": [
         "nicol",
@@ -834,10 +852,23 @@
           "emo": "worried",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "walk",
+              "who": "nicol",
+              "with": [
+                "iqbal",
+                "ara_hantu"
+              ],
+              "dur": 2.7,
+              "emo": "worried",
+              "to": "master_group_east"
+            }
+          ]
         }
       ],
-      "action": "Setelah ketiganya melewati ambang, lanjut menyusuri lorong servis kanan yang sama dengan deret loker dan pipa. Nicol di samping Iqbal, Ara ikut dengan boneka. Sebuah pipa bergetar dua kali cepat dan sekali tertunda. Bunyinya bukan lompatan Pocong Merah. Rara menunjukkan arah dengan boneka yang masih ia pegang.",
+      "action": "Keluar dari bangsal melalui pintu yang sama di sisi timur. Ketiganya berhenti di lorong sambil membicarakan bunyi ketukan kecil dari depan. Ara tetap terlihat membawa boneka.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
@@ -845,7 +876,20 @@
       },
       "approved_reference": "lorong-panjang-samping-tetap",
       "review_wide_camera": true,
-      "review_note": " Pakai satu bentang lorong servis kanan (bukan laundry Bayu), posisi pintu, loker, pipa, dan arah perjalanan konsisten. Kamera samping lebar tetap; latar dan lantai bergerak selaras langkah. Gedung gelap tanpa lampu plafon, senter Iqbal hanya menyapu area tujuan. Jangan potong sampai langkah/aksi penting terlihat."
+      "review_note": " Pakai satu bentang lorong servis kanan (bukan laundry Bayu), posisi pintu, loker, pipa, dan arah perjalanan konsisten. Kamera samping lebar tetap; latar dan lantai bergerak selaras langkah. Gedung gelap tanpa lampu plafon, senter Iqbal hanya menyapu area tujuan. Jangan potong sampai langkah/aksi penting terlihat.",
+      "world": {
+        "map": "hospital",
+        "location": "east",
+        "offset": 550,
+        "end_offset": 1100,
+        "follow": "nicol"
+      },
+      "pos": {
+        "nicol": 1340,
+        "iqbal": 940,
+        "ara_hantu": 540
+      },
+      "run_continuation": true
     },
     {
       "set": "rs_lorong",
@@ -944,7 +988,18 @@
       "approved_reference": "lorong-panjang-samping-tetap",
       "review_wide_camera": true,
       "review_note": " Pakai satu bentang lorong servis kanan (bukan laundry Bayu), posisi pintu, loker, pipa, dan arah perjalanan konsisten. Kamera samping lebar tetap; latar dan lantai bergerak selaras langkah. Gedung gelap tanpa lampu plafon, senter Iqbal hanya menyapu area tujuan. Jangan potong sampai langkah/aksi penting terlihat.",
-      "action": "Ketiganya berhenti dekat lemari di jalur servis kanan yang sama. Ara tetap berdiri dengan bonekanya di samping Iqbal dalam sorot, bukan hilang mendadak. Iqbal memberi ketuk dari posisi tetap; lanjut adegan Nicol 8 tanpa balik ke bangsal."
+      "action": "Ketiganya berhenti di lorong timur yang sama meneruskan posisi terakhir. Ara tetap membawa boneka. Iqbal memberi ketuk pelan sebagai tanda. Tidak mengulang masuk bangsal; perjalanan ke lemari ujung lorong diteruskan pada Nicol 8.",
+      "world": {
+        "map": "hospital",
+        "location": "east",
+        "offset": 1100
+      },
+      "pos": {
+        "nicol": 1690,
+        "iqbal": 1290,
+        "ara_hantu": 890
+      },
+      "run_continuation": true
     }
   ],
   "short": {
