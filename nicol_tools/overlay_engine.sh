@@ -188,6 +188,10 @@ cp nicol_tools/drama_master_locations.json drama_master_locations.json
 python3 nicol_tools/drama_master_patch.py .
 
 # New master locations/artwork only. Existing pinned engine and release gates are unchanged.
+cp nicol_tools/drama_rescue_sequence.py drama_rescue_sequence.py
+cp nicol_tools/drama_master_door.py drama_master_door.py
+cp nicol_tools/drama_sets_rs_stock.py drama_sets_rs_stock.py
+cp nicol_tools/drama_master_props.py drama_master_props.py
 python3 nicol_tools/patch_rescue_sequence.py .
 python3 nicol_tools/patch_master_door.py .
 python3 nicol_tools/patch_hospital_stock.py .
