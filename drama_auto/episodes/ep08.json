@@ -23,7 +23,7 @@
     "total": 5
   },
   "final": false,
-  "story_revision": "rescue-crossover-v2-nicol-4-side-hall-before-shared-reunion",
+  "story_revision": "rescue-crossover-v4-nicol8-master-east-to-morgue",
   "events": [],
   "memory": [],
   "facts": [],
@@ -33,7 +33,7 @@
   "scenes": [
     {
       "set": "rs_lorong",
-      "card": "LANJUTAN, SISI DALAM JALUR BAJU",
+      "card": "",
       "time": "night",
       "cast": [
         "nicol",
@@ -45,7 +45,7 @@
       "lines": [
         {
           "who": "iqbal",
-          "text": "Ada jawaban. Dua ketuk rapat, satu agak telat. Tapi dari cabang yang nggak ada pintunya.",
+          "text": "Ada jawaban. Dua ketuk rapat, satu agak telat. Tapi kedengarannya dari depan lorong.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "worried",
@@ -61,7 +61,7 @@
         },
         {
           "who": "nicol",
-          "text": "Suara dari belakang lemari. Kita cari celah supaya bisa lihat dulu.",
+          "text": "Suara dari arah gudang. Kita cari jalan supaya bisa lihat dulu.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
           "emo": "worried",
@@ -71,7 +71,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Lantainya bersih di sebelah kanan. Yang kiri banyak tutup botol.",
+          "text": "Senter gue arahkan ke lantai sebelah kanan.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "worried",
@@ -81,7 +81,7 @@
         },
         {
           "who": "nicol",
-          "text": "Hindari tutupnya. Satu bunyi sekarang bisa bikin dia lihat ke sini.",
+          "text": "Jalan pelan. Satu bunyi sekarang bisa bikin dia lihat ke sini.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
           "emo": "worried",
@@ -91,21 +91,13 @@
         },
         {
           "who": "ara_hantu",
-          "text": "Yang tadi bunyi ting ada di sebelah kiri. Kalau dari sini, cahayanya jatuh di ujung pintu.",
+          "text": "Yang tadi bunyi ting ada di sebelah kiri. Kalau dari sini, cahayanya mengarah ke lorong.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
           "emo": "worried",
           "sfx": "",
           "enter": false,
-          "exit": false,
-          "after": [
-            {
-              "do": "fx",
-              "kind": "shake",
-              "dur": 0.9,
-              "sfx": "thump"
-            }
-          ]
+          "exit": false
         },
         {
           "who": "iqbal",
@@ -145,7 +137,20 @@
           "emo": "worried",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "walk",
+              "who": "nicol",
+              "with": [
+                "iqbal",
+                "ara_hantu"
+              ],
+              "to": "master_group_east",
+              "dur": 2.7,
+              "emo": "worried"
+            }
+          ]
         }
       ],
       "face_rest": "worried",
@@ -156,57 +161,78 @@
       "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot. Lanjut satu bentang lorong servis kanan yang sama dari Nicol 7, posisi pintu, loker, pipa, lemari, stiker serta arah perjalanan tetap. Kamera samping lebar tetap; lantai dan latar geser mengikuti langkah tanpa reset denah atau teleportasi. Gedung gelap; senter Iqbal hanya menyapu area tujuan.",
       "review_wide_camera": true,
       "approved_reference": "lorong-panjang-samping-tetap",
-      "action": "Persis dari akhir Nicol 7: Nicol, Iqbal dan Ara bersama, dekat lemari di lorong servis kanan, terus menelusuri jalur yang sama tanpa ulang masuk ruangan. Senter menunjukkan tutup botol dan celah di depan sebelum bergerak."
+      "action": "Mulai di lorong timur persis pada koordinat akhir Nicol 7; shot samping lebar di-reframe 350px pada titik awal agar tiga tokoh punya ruang melangkah ke kanan. Setelah percakapan, ketiganya berjalan bersama 350px di layar dengan kamera mengikuti sepanjang 600px dari offset 1450 ke 2050. Jangan kembali ke bangsal atau lobi.",
+      "world": {
+        "map": "hospital",
+        "location": "east",
+        "offset": 1450,
+        "end_offset": 2050,
+        "follow": "nicol"
+      },
+      "pos": {
+        "nicol": 1340,
+        "iqbal": 940,
+        "ara_hantu": 540
+      },
+      "run_continuation": true
     },
     {
       "kind": "silent",
       "time": "night",
-      "cast": [],
+      "cast": [
+        "nicol",
+        "iqbal",
+        "ara_hantu"
+      ],
       "set": "rs_lorong",
-      "card": "DARI SISI SEBERANG",
+      "card": "",
       "horror_audio": true,
       "mood": "tense",
-      "rescue_shoe_outside": false,
       "steps": [
         {
-          "do": "caption",
-          "dur": 2.4,
-          "emo": "normal",
-          "sfx": "whoosh",
-          "text": "DARI SISI SEBERANG"
-        },
-        {
           "do": "ghost",
-          "dur": 1.1,
+          "dur": 2.8,
           "emo": "normal",
           "variant": "sundel_bolong_merah",
           "at": "right",
           "mood": "spooky",
           "size": 1.3,
-          "reactors": []
+          "reactors": [
+            "nicol",
+            "iqbal"
+          ],
+          "sfx": "ghost_reveal"
         },
         {
           "do": "wait",
-          "dur": 2.4,
-          "emo": "normal"
-        },
-        {
-          "do": "wait",
-          "dur": 1.8,
+          "dur": 1.0,
           "emo": "normal"
         }
       ],
       "face_rest": "scared",
       "arc_blackout": true,
-      "outage_lights": {},
+      "outage_lights": {
+        "iqbal": "torch"
+      },
       "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot. Lanjut satu bentang lorong servis kanan yang sama dari Nicol 7, posisi pintu, loker, pipa, lemari, stiker serta arah perjalanan tetap. Kamera samping lebar tetap; lantai dan latar geser mengikuti langkah tanpa reset denah atau teleportasi. Gedung gelap; senter Iqbal hanya menyapu area tujuan.",
       "review_wide_camera": true,
       "approved_reference": "lorong-panjang-samping-tetap",
-      "action": "Insert singkat di ujung lorong servis yang sama dekat pintu dan stiker: siluet Sundel Bolong Merah melintas ke arah yang dapat dilacak. Tidak masuk bangsal atau ganti denah."
+      "action": "Shot pada lorong timur yang sama, recrop ke kanan untuk menampakkan arah gudang; tiga tokoh tidak berpindah koordinat. Iqbal tetap memegang senter ketika Sundel Bolong Merah melintas di depan, lalu berhenti. Satu hantu saja, tidak ada ulang kemunculan.",
+      "world": {
+        "map": "hospital",
+        "location": "east",
+        "offset": 2500
+      },
+      "pos": {
+        "nicol": 1240,
+        "iqbal": 840,
+        "ara_hantu": 440
+      },
+      "run_continuation": true
     },
     {
       "set": "rs_lorong",
-      "card": "UJUNG JALUR SEBELUM LOKER",
+      "card": "",
       "time": "night",
       "cast": [
         "nicol",
@@ -245,7 +271,7 @@
         },
         {
           "who": "ara_hantu",
-          "text": "Ara bisa lihat ujung kainnya dari bawah, Kak.",
+          "text": "Ara tadi bisa lihat ujung kainnya dari bawah, Kak.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
           "emo": "worried",
@@ -305,7 +331,7 @@
         },
         {
           "who": "ara_hantu",
-          "text": "Oke. Tunggu dia lihat ujung lorong. Sekarang dia masih lihat ke sini.",
+          "text": "Oke. Tunggu dia menjauh dulu, ya, Kak.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
           "emo": "worried",
@@ -314,7 +340,7 @@
           "exit": false
         }
       ],
-      "action": "Sundel bergaun merah melintas di ujung koridor yang sama, tanpa lompatan. Ara menunjukkan letak bintang di pintu; Iqbal menyorot sisi aman dan tetap bersama Nicol. Jangan berpindah ke ruang lain.",
+      "action": "Mereka bertiga menahan posisi persis dari kemunculan tadi, tetap pada lorong timur dan dalam cahaya senter. Ara memberi tahu kapan aman. Tidak munculkan hantu kedua.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
@@ -322,15 +348,26 @@
       },
       "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot. Lanjut satu bentang lorong servis kanan yang sama dari Nicol 7, posisi pintu, loker, pipa, lemari, stiker serta arah perjalanan tetap. Kamera samping lebar tetap; lantai dan latar geser mengikuti langkah tanpa reset denah atau teleportasi. Gedung gelap; senter Iqbal hanya menyapu area tujuan.",
       "review_wide_camera": true,
-      "approved_reference": "lorong-panjang-samping-tetap"
+      "approved_reference": "lorong-panjang-samping-tetap",
+      "world": {
+        "map": "hospital",
+        "location": "east",
+        "offset": 2500
+      },
+      "pos": {
+        "nicol": 1240,
+        "iqbal": 840,
+        "ara_hantu": 440
+      },
+      "run_continuation": true
     },
     {
       "set": "rs_lorong",
-      "card": "JALUR UTARA, DI BALIK LEMARI",
+      "card": "",
       "time": "night",
       "cast": [
-        "iqbal",
         "nicol",
+        "iqbal",
         "ara_hantu"
       ],
       "horror_audio": true,
@@ -338,7 +375,7 @@
       "lines": [
         {
           "who": "iqbal",
-          "text": "Ada dua celah. Yang kiri keliatan kaki rak, yang kanan keliatan bawah loker.",
+          "text": "Di depan ada pintu. Tapi gue belum berani deket.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "worried",
@@ -354,7 +391,7 @@
         },
         {
           "who": "nicol",
-          "text": "Pilih yang kanan. Lo tunduk dikit. Gue di belakang lo, tapi nggak nempel.",
+          "text": "Kita ambil sisi kanan. Lo di samping gue, jangan nempel.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
           "emo": "worried",
@@ -364,7 +401,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Yang ada karatnya sebelah bawah. Kalau dia pegang atas, kita masih punya ruang bernapas.",
+          "text": "Senter gue tetap ke bawah. Kalau dia balik, kita masih punya ruang mundur.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "worried",
@@ -404,23 +441,27 @@
           "after": [
             {
               "do": "walk",
-              "who": "iqbal",
-              "to": "center",
-              "dur": 1.4,
+              "who": "nicol",
+              "with": [
+                "iqbal",
+                "ara_hantu"
+              ],
+              "to": "master_group_east",
+              "dur": 2.7,
               "emo": "worried"
             },
             {
               "do": "react",
               "who": "iqbal",
               "gesture": "think_r",
-              "dur": 1.25,
+              "dur": 0.9,
               "emo": "worried"
             }
           ]
         },
         {
           "who": "iqbal",
-          "text": "Oke. Dari sini kelihatan sempit banget buat orang setinggi Bang Nicol.",
+          "text": "Oke. Dari sini kelihatan lebih jauh, Bang.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "worried",
@@ -430,7 +471,7 @@
         },
         {
           "who": "nicol",
-          "text": "Makanya tadi kita nggak masuk bertiga atau berempat di jalur ini. Biar pelan, yang penting masih bisa mundur.",
+          "text": "Pelan aja. Kita masih bisa mundur kalau dia balik.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
           "emo": "worried",
@@ -440,7 +481,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Gue lihat karet hitam di lantai. Bisa jadi bagian sepatu.",
+          "text": "Kayaknya tinggal sedikit lagi ke pintu gudang.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "worried",
@@ -450,7 +491,7 @@
         },
         {
           "who": "nicol",
-          "text": "Jangan pungut. Lihat dulu posisinya, ingat gagang mana yang paling dekat.",
+          "text": "Lihat dulu dari jauh. Ingat gagangnya, jangan asal buka.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
           "emo": "worried",
@@ -459,7 +500,7 @@
           "exit": false
         }
       ],
-      "action": "Iqbal dan Nicol menunggu sampai bayangan merah bergeser, lalu bergerak satu langkah ke cakupan celah lemari. Ara tetap di sisi Iqbal dengan bonekanya, tidak hilang.",
+      "action": "Satu jalur timur. Setelah menerima instruksi Nicol, ketiganya berjalan bersama ke kanan menuju gudang, 350px di layar dan kamera bergeser menerus 600px. Tidak menginjak sepatu, tidak memunculkan loker palsu.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
@@ -467,23 +508,36 @@
       },
       "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot. Lanjut satu bentang lorong servis kanan yang sama dari Nicol 7, posisi pintu, loker, pipa, lemari, stiker serta arah perjalanan tetap. Kamera samping lebar tetap; lantai dan latar geser mengikuti langkah tanpa reset denah atau teleportasi. Gedung gelap; senter Iqbal hanya menyapu area tujuan.",
       "review_wide_camera": true,
-      "approved_reference": "lorong-panjang-samping-tetap"
+      "approved_reference": "lorong-panjang-samping-tetap",
+      "world": {
+        "map": "hospital",
+        "location": "east",
+        "offset": 2500,
+        "end_offset": 3100,
+        "follow": "nicol"
+      },
+      "pos": {
+        "nicol": 1240,
+        "iqbal": 840,
+        "ara_hantu": 440
+      },
+      "run_continuation": true
     },
     {
       "set": "rs_lorong",
-      "card": "RARA MENUNGGU DEKAT TANDA",
+      "card": "",
       "time": "night",
       "cast": [
-        "ara_hantu",
+        "nicol",
         "iqbal",
-        "nicol"
+        "ara_hantu"
       ],
       "horror_audio": true,
       "mood": "tense",
       "lines": [
         {
           "who": "ara_hantu",
-          "text": "Kak Iqbal, kalau hujan masuk dari jendela itu, bintangnya bakal copot nggak?",
+          "text": "Kak Iqbal, itu bintangnya bakal copot nggak?",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
           "emo": "worried",
@@ -499,7 +553,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Kalau besok hujan, mungkin. Tapi malam ini bintangnya bantu kita sampai sini.",
+          "text": "Udah pudar. Tapi malam ini bintangnya bantu kita sampai sini.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "worried",
@@ -529,7 +583,7 @@
         },
         {
           "who": "ara_hantu",
-          "text": "Ara dulu nempelnya tinggi biar bisa kelihatan dari ranjang.",
+          "text": "Ara dulu nempelnya tinggi biar gampang kelihatan.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
           "emo": "worried",
@@ -596,15 +650,26 @@
       "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot. Lanjut satu bentang lorong servis kanan yang sama dari Nicol 7, posisi pintu, loker, pipa, lemari, stiker serta arah perjalanan tetap. Kamera samping lebar tetap; lantai dan latar geser mengikuti langkah tanpa reset denah atau teleportasi. Gedung gelap; senter Iqbal hanya menyapu area tujuan.",
       "review_wide_camera": true,
       "approved_reference": "lorong-panjang-samping-tetap",
-      "action": "Masih dari lorong yang sama di dekat tanda bintang, Iqbal dan Ara bercakap di ambang, menunjuk jendela bangsal dari luar; Nicol tetap menjaga arah di depan. Tidak masuk bangsal atau berganti latar."
+      "action": "Mereka berhenti di lorong timur yang sama; reframe memperlihatkan tanda bintang biru di pintu gudang paling ujung. Ara dan Iqbal berbicara, Nicol berjaga di depan. Lampu tetap mati.",
+      "world": {
+        "map": "hospital",
+        "location": "east",
+        "offset": 3400
+      },
+      "pos": {
+        "nicol": 1290,
+        "iqbal": 890,
+        "ara_hantu": 490
+      },
+      "run_continuation": true
     },
     {
       "set": "rs_lorong",
-      "card": "MENJAWAB DARI SISI SEBERANG",
+      "card": "",
       "time": "night",
       "cast": [
-        "iqbal",
         "nicol",
+        "iqbal",
         "ara_hantu"
       ],
       "horror_audio": true,
@@ -612,7 +677,7 @@
       "lines": [
         {
           "who": "iqbal",
-          "text": "Yang ini pas. Kayak ada yang ngetuk pakai kunci. Gue jawab dari sisi lemari aja.",
+          "text": "Yang ini pas. Kayak ada yang ngetuk pakai kunci. Gue jawab pelan aja.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "worried",
@@ -621,19 +686,11 @@
           "exit": false,
           "after": [
             {
-              "do": "wait",
-              "dur": 1.8
-            },
-            {
               "do": "react",
               "who": "iqbal",
               "gesture": "point_r",
-              "dur": 1.25,
+              "dur": 0.9,
               "emo": "worried"
-            },
-            {
-              "do": "wait",
-              "dur": 0.7
             }
           ]
         },
@@ -645,7 +702,20 @@
           "emo": "scared",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "walk",
+              "who": "nicol",
+              "with": [
+                "iqbal",
+                "ara_hantu"
+              ],
+              "to": "master_group_east",
+              "dur": 2.7,
+              "emo": "worried"
+            }
+          ]
         },
         {
           "who": "iqbal",
@@ -708,7 +778,7 @@
           "exit": false
         }
       ],
-      "action": "Terdengar dua ketuk cepat dan satu terlambat dari sisi barat. Iqbal menirukan ritme dengan sangat pelan sambil mengintip.",
+      "action": "Ketiganya berjalan pelan bersama ke arah pintu gudang jenazah pada master x5270. Setelah mendengar balasan, mereka berhenti sebelum ambang; kamera tetap di lorong timur.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
@@ -716,15 +786,28 @@
       },
       "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot. Lanjut satu bentang lorong servis kanan yang sama dari Nicol 7, posisi pintu, loker, pipa, lemari, stiker serta arah perjalanan tetap. Kamera samping lebar tetap; lantai dan latar geser mengikuti langkah tanpa reset denah atau teleportasi. Gedung gelap; senter Iqbal hanya menyapu area tujuan.",
       "review_wide_camera": true,
-      "approved_reference": "lorong-panjang-samping-tetap"
+      "approved_reference": "lorong-panjang-samping-tetap",
+      "world": {
+        "map": "hospital",
+        "location": "east",
+        "offset": 3400,
+        "end_offset": 3540,
+        "follow": "nicol"
+      },
+      "pos": {
+        "nicol": 1290,
+        "iqbal": 890,
+        "ara_hantu": 490
+      },
+      "run_continuation": true
     },
     {
       "set": "rs_lorong",
-      "card": "LEMARI TUA DEKAT STIKER BINTANG",
+      "card": "",
       "time": "night",
       "cast": [
-        "iqbal",
         "nicol",
+        "iqbal",
         "ara_hantu"
       ],
       "horror_audio": false,
@@ -778,7 +861,7 @@
         },
         {
           "who": "ara_hantu",
-          "text": "Kak, yang merah belum pergi. Ara lihat lengannya masih di pintu loker.",
+          "text": "Kak, yang merah belum pergi. Ara tadi lihat dia ke arah loker.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
           "emo": "worried",
@@ -788,7 +871,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Itu sepatu kiri Udin. Yang kanan masih sama dia, kalau dia belum nyeker dua-duanya.",
+          "text": "Sorot dari sela pintu dulu. Mungkin ada tanda Udin di dalam.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "worried",
@@ -798,7 +881,7 @@
         },
         {
           "who": "nicol",
-          "text": "Jangan ambil. Kalau geser, dia bisa lihat kita.",
+          "text": "Jangan masuk dulu. Kalau geser, dia bisa lihat kita.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
           "emo": "worried",
@@ -817,7 +900,7 @@
           "exit": false
         }
       ],
-      "action": "Dari sisi utara lemari tua, Iqbal dan Nicol merespons dua ketuk cepat lalu satu terlambat. Ara berada bersama mereka dekat stiker bintang. Bayu dan Suzuki baru tiba di sisi barat, di luar bingkai shot ini; lihat pasangan satunya setelah potongan. Udin belum terlihat.",
+      "action": "Ketiganya tetap berhenti di depan pintu gudang jenazah pada master x5270, tanda bintang biru pudar terlihat. Iqbal dan Nicol menyahut Bayu dan Suzuki dari sisi lain. Baru setelah ini potong ke gudang/loker yang sama; sepatu pertama kali nyata terlihat pada shot berikutnya.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
@@ -825,50 +908,64 @@
       },
       "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot. Lanjut satu bentang lorong servis kanan yang sama dari Nicol 7, posisi pintu, loker, pipa, lemari, stiker serta arah perjalanan tetap. Kamera samping lebar tetap; lantai dan latar geser mengikuti langkah tanpa reset denah atau teleportasi. Gedung gelap; senter Iqbal hanya menyapu area tujuan.",
       "review_wide_camera": true,
-      "approved_reference": "lorong-panjang-samping-tetap"
+      "approved_reference": "lorong-panjang-samping-tetap",
+      "world": {
+        "map": "hospital",
+        "location": "east",
+        "offset": 3540
+      },
+      "pos": {
+        "nicol": 1640,
+        "iqbal": 1240,
+        "ara_hantu": 840
+      },
+      "run_continuation": true
     },
     {
       "kind": "silent",
       "time": "night",
-      "cast": [],
+      "cast": [
+        "iqbal"
+      ],
       "set": "loker_rs",
-      "card": "DARI SISI SEBERANG",
+      "card": "DARI SISI LAIN",
       "horror_audio": true,
       "mood": "tense",
       "rescue_shoe_outside": true,
       "steps": [
         {
-          "do": "caption",
-          "dur": 2.4,
+          "do": "ghost",
+          "dur": 5.8,
           "emo": "normal",
           "sfx": "whoosh",
-          "text": "DARI SISI SEBERANG"
-        },
-        {
-          "do": "ghost",
-          "dur": 1.1,
-          "emo": "normal",
           "variant": "sundel_bolong_merah",
-          "at": "right",
+          "at": "center",
           "mood": "spooky",
-          "size": 1.3,
+          "size": 1.11,
           "reactors": []
         },
         {
-          "do": "wait",
-          "dur": 2.4,
-          "emo": "normal"
-        },
-        {
-          "do": "wait",
-          "dur": 1.8,
-          "emo": "normal"
+          "do": "caption",
+          "dur": 2.2,
+          "emo": "normal",
+          "text": "LOKER BESI, SATU SEPATU KIRI"
         }
       ],
-      "face_rest": "scared",
+      "action": "Cutaway lebar dari posisi Iqbal di kiri lorong servis. Ia menahan senter mengarah ke kanan, menyorot Sundel Bolong Merah yang menjaga loker tertutup dan tepat satu sepatu kiri Udin di lantai. Tanpa cahaya gedung, tanpa Udin atau sepatu kedua. Iqbal tetap diam, lalu potong kembali ke kelompok. Lokasi tetap di gudang kamar mayat, titik temu kedua lorong. Sepatu kiri itu belum dipungut.",
+      "review_wide_camera": true,
       "arc_blackout": true,
-      "outage_lights": {},
-      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot."
+      "outage_lights": {
+        "iqbal": "torch"
+      },
+      "face_rest": "scared",
+      "pos": {
+        "iqbal": 440
+      },
+      "iqbal_wide_torch": true,
+      "world": {
+        "map": "hospital",
+        "location": "morgue_store"
+      }
     },
     {
       "set": "loker_rs",
@@ -877,7 +974,8 @@
       "cast": [
         "bayu",
         "suzuki",
-        "iqbal"
+        "iqbal",
+        "nicol"
       ],
       "horror_audio": true,
       "mood": "tense",
@@ -926,7 +1024,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Kalau dia lihat kalian, jangan balik ke loker. Ambil jalur kiri sampai lobi.",
+          "text": "Kalau lorong kiri ketutup, balik lewat bangsal, bukan bawa dia ke arah kita.",
           "dir": "Natural, santai; tekan kata penting tanpa bertele-tele.",
           "gesture": "think_r",
           "emo": "normal",
@@ -947,7 +1045,7 @@
         {
           "who": "iqbal",
           "text": "Bagi dua lagi. Bayu sama Mas Suzuki lari di depan hantunya. Aku sama Bang Nicol buka lokernya. Ketemu di luar.",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Natural, santai; tekan kata penting tanpa bertele-tele.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Panik tertahan dan berbisik jelas, seperti Iqbal bicara langsung kepada temannya; cukup satu tarikan nap",
           "gesture": "think_r",
           "emo": "worried",
           "sfx": "",
@@ -956,7 +1054,7 @@
         },
         {
           "who": "suzuki",
-          "text": "Di luar dekat angkot. Kalau gue belum ada, mesin tetap mati. Kita nggak ninggalin siapa-siapa.",
+          "text": "Tunggu di dekat angkot. Engkok nggak bakal nyalain mesin sebelum semuanya keluar.",
           "dir": "Natural, logat Madura sesuai profil; ritme hidup, tidak dibuat-buat.",
           "gesture": "point_r",
           "emo": "normal",
@@ -965,10 +1063,80 @@
           "exit": false
         },
         {
+          "who": "nicol",
+          "text": "Sebelum kita bergerak, aku mau pastikan jalur baliknya. Tadi kita lewat tanda bintang itu, kan? Kalau tanda itu masih kelihatan, kita nggak perlu nebak-nebak lagi.",
+          "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
+          "gesture": "explain",
+          "emo": "worried",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
           "who": "bayu",
-          "text": "Siap. Kali ini kita pisah karena rencana, bukan karena panik.",
+          "text": "Iya, Bang. Gue hafal lemari sama kusennya. Tapi pas lari nanti jangan sampai senter Iqbal malah mengarah ke muka kita.",
           "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Natural, santai Jakarta; jangan naik nada di setiap kata.",
           "gesture": "explain",
+          "emo": "worried",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "iqbal",
+          "text": "Gue sorot bawah aja. Kalau kalian kasih tanda, gue langsung lihat ke arah loker. Selama belum ada tanda, gue nggak akan buka.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Natural, takut tertahan, ritme percakapan; jangan membaca datar.",
+          "gesture": "think_r",
+          "emo": "worried",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "suzuki",
+          "text": "Jangan teriak manggil Udin, Cong. Kalau dia denger suara kita, yang merah juga bisa dengar. Biar engkok sama Bayu yang bikin perhatian dia pindah.",
+          "dir": "Natural, logat Madura sesuai profil; ritme hidup, tidak dibuat-buat.",
+          "gesture": "point_r",
+          "emo": "worried",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Aku berdiri dekat Iqbal. Kalau pintunya macet, kita tahan dulu, jangan dipaksa. Yang penting Udin tahu kita sudah datang.",
+          "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
+          "gesture": "explain",
+          "emo": "worried",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "bayu",
+          "text": "Mas Suzuki, jangan jauh dari gue. Tadi pas kepisah aja gue hampir salah arah. Kita bergerak bareng sampai pintu bangsal.",
+          "dir": "Natural, santai Jakarta; jangan naik nada di setiap kata.",
+          "gesture": "explain",
+          "emo": "worried",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "iqbal",
+          "text": "Oke. Bang Nicol, aku di sampingmu. Begitu lorong aman, kita buka loker pelan. Jangan sampai sepatunya malah ketendang.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Natural, takut tertahan, ritme percakapan; jangan membaca datar.",
+          "gesture": "think_r",
+          "emo": "worried",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "suzuki",
+          "text": "Siap. Kita tunggu dia menoleh dulu. Jangan ada yang bergerak sendiri.",
+          "dir": "Natural, logat Madura sesuai profil; ritme hidup, tidak dibuat-buat.",
+          "gesture": "point_r",
           "emo": "worried",
           "sfx": "",
           "enter": false,
@@ -976,7 +1144,14 @@
         }
       ],
       "rescue_shoe_outside": true,
-      "action": "Satu lemari tua dan satu stiker bintang biru pudar, menghadap celah lorong. Bayu dan Suzuki datang dari sisi barat; Bayu melihat stiker lebih dulu. Nicol tampak dari sisi servis seberang bersama Iqbal. Mereka bertukar satu reaksi lega singkat, tidak mengulang gerak. Ara tetap di tanda di luar shot ini. Pintu loker dan satu sepatu kiri Udin tetap di tempatnya; Udin belum terlihat. Dalam adegan sesudahnya mereka bagi tugas untuk mengambil Udin dan bertemu lagi di luar.",
+      "action": "Satu lemari tua dan satu stiker bintang biru pudar, menghadap celah lorong. Bayu dan Suzuki datang dari sisi barat; Bayu melihat stiker lebih dulu. Nicol tampak dari sisi servis seberang bersama Iqbal. Mereka bertukar satu reaksi lega singkat, tidak mengulang gerak. Ara tetap di tanda di luar shot ini. Pintu loker dan satu sepatu kiri Udin tetap di tempatnya; Udin belum terlihat. Dalam adegan sesudahnya mereka bagi tugas untuk mengambil Udin dan bertemu lagi di luar. Semua bertemu di gudang kamar mayat yang sama; pintu kiri dan kanan tersambung ke dua sayap.",
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch",
+        "suzuki": "torch",
+        "bayu": "phone"
+      },
+      "iqbal_wide_torch": true,
       "review_wide_camera": true,
       "reunion_match": {
         "landmark": "bintang",
@@ -984,19 +1159,17 @@
         "continuity": "Satu lemari tua dan satu stiker bintang biru pudar, menghadap celah lorong. Bayu dan Suzuki datang dari sisi barat; Bayu melihat stiker lebih dulu. Nicol tampak dari sisi servis seberang bersama Iqbal. Mereka bertukar satu reaksi lega singkat, tidak mengulang gerak. Ara tetap di tanda di luar shot ini. Pintu loker dan satu sepatu kiri Udin tetap di tempatnya; Udin belum terlihat.",
         "style": "Bidikan lebar, pertahankan sisi masuk dan pencahayaan senter; tanda tidak berpindah. Tidak perlu insert panjang atau jump scare."
       },
-      "review_note": "Bidikan lebar, pertahankan sisi masuk dan pencahayaan senter; tanda tidak berpindah. Tidak perlu insert panjang atau jump scare. Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot.",
-      "arc_blackout": true,
-      "outage_lights": {
-        "iqbal": "torch",
-        "suzuki": "torch",
-        "bayu": "phone"
+      "review_note": "Bidikan lebar, pertahankan sisi masuk dan pencahayaan senter; tanda tidak berpindah. Tidak perlu insert panjang atau jump scare.",
+      "world": {
+        "map": "hospital",
+        "location": "morgue_store"
       }
     }
   ],
   "short": {
     "scene": 8,
     "from_line": 0,
-    "to_line": 6,
+    "to_line": 5,
     "hook": "KENAPA CUMA ADA SATU SEPATU?"
   },
   "voice_missing": 0,
