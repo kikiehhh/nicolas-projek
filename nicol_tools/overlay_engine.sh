@@ -181,3 +181,8 @@ for f in "$E"/drama_auto/world/*.json; do [ -e "drama_auto/world/$(basename "$f"
 [ -f drama_auto/published.json ] || echo '{"videos": []}' > drama_auto/published.json
 echo "engine overlay: bayu-projek@$(git -C "$E" rev-parse --short HEAD) -> Kisah Nicol"
 
+
+# Fixed world master: do not unpin or replace the Nicol engine.
+cp nicol_tools/drama_master_world.py drama_master_world.py
+cp nicol_tools/drama_master_locations.json drama_master_locations.json
+python3 nicol_tools/drama_master_patch.py .
