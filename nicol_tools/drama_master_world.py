@@ -72,8 +72,10 @@ def bind_episode(ep, cfg=None, num=None):
     for i,sc in enumerate(ep.get("scenes",[])):
         if sc.get("world"):continue
         actual=sc.get("set")
-        if actual=="rs_lorong":
-            raise ValueError(f"Scene {i+1}: select west/east master and exact camera offset; no random corridor")
+        if actual in ("rs_lorong","rs_lorong_cadangan"):
+            raise ValueError(f"Scene {i+1}: select the appropriate west/east/stock master and exact camera offset; no random corridor")
+        if actual in ("kenari_jalan_master","kenari_teras_master"):
+            raise ValueError(f"Scene {i+1}: select Kenari master and exact camera offset")
         candidates=[(m,l) for m,world in MAPS.items() for l,v in world["locations"].items()
                     if actual in [v["set"],*v.get("alternate_sets",[])]]
         if actual=="rs_kamar_mayat":
@@ -104,11 +106,17 @@ def camera_offset(w,S,t,actor_x):
         elif t>t0:gone+=abs(actor_x(S,w["follow"],t)-x0)
     return a+(float(w["end_offset"])-a)*max(0.,min(1.,gone/total))
 
-@lru_cache(maxsize=2)
+@lru_cache(maxsize=3)
 def hospital_strip(wing):
     # Same wall, ceiling, tile, door geometry as the accepted side-on Bayu asset.
-    if wing not in ("west","east"):raise ValueError("Unknown hospital wing")
+    if wing not in ("west","east","stock","fork"):raise ValueError("Unknown hospital wing")
     loc=location("hospital",wing)
+    if wing=="west":
+        from drama_side_hall import plate,tray,TRAY_WORLD_X
+        im=plate().copy()
+        if im.size!=(loc["width"],1080):raise ValueError("West master size mismatch")
+        tray(im,TRAY_WORLD_X)
+        return im
     im=Image.new("RGB",(loc["width"],1080),"#63786f")
     d=ImageDraw.Draw(im); W=loc["width"]
     d.rectangle((0,0,W,126),fill="#777b79")
@@ -128,6 +136,19 @@ def hospital_strip(wing):
         d.text((x+102,266),label,fill="#242c29",anchor="mm",font=ImageFont.load_default(size=15))
         if entry["to"]=="morgue_store" or (wing=="west" and x==730):
             d.polygon([(x-28,400),(x-23,412),(x-10,412),(x-20,420),(x-16,433),(x-28,425),(x-40,433),(x-36,420),(x-46,412),(x-33,412)],fill="#639ac5",outline="#326084")
+    if wing=="east":
+        d.rectangle((1000,215,1270,254),fill="#aeb9b0",outline="#293d36",width=3)
+        d.text((1135,234),"LORONG SERVIS",font=ImageFont.load_default(size=21),fill="#263b31",anchor="mm")
+    if wing=="fork":
+        # Open portals into the two right-running branches. Door labels stay readable.
+        for entry in loc["doors"]:
+            x=entry["x"]
+            d.rectangle((x,294,x+300,758),fill="#202f31",outline="#25282a",width=5)
+            d.polygon([(x,294),(x+58,310),(x+58,742),(x,758)],fill="#66747a",outline="#25282a",width=4)
+            d.rectangle((x+270,310,x+291,741),fill="#36494b")
+        return im
+    from drama_master_props import dress
+    dress(im,wing,W,loc["doors"])
     return im
 
 @lru_cache(maxsize=1)
@@ -140,9 +161,26 @@ def hospital_master_plate():
     im.paste(west,(0,0));im.paste(east,(west.width,0))
     return im
 
-def view(w,offset,size=(1920,1080)):
+def view(w,offset,size=(1920,1080),time=None):
     loc=location(w["map"],w["location"])
     x=int(round(offset))
     if not loc.get("strip") or not 0<=x<=loc["width"]-VIEW:raise ValueError("Invalid side master camera")
+    if loc["strip"]=="west":
+        from drama_side_hall import view as west_view,tray,TRAY_WORLD_X
+        crop=west_view(x,1920,1080,time=time)
+        tx=TRAY_WORLD_X-x
+        if -125<tx<VIEW+125:tray(crop,tx)
+        return crop.resize(size,Image.Resampling.BILINEAR)
+    if loc["strip"]=="fork":
+        return hospital_strip("fork").crop((x,0,x+VIEW,1080)).resize(size,Image.Resampling.BILINEAR)
+    if loc["strip"]=="stock":
+        from drama_master_props import animate_drip
+        crop=hospital_strip("stock").crop((x,0,x+VIEW,1080))
+        return animate_drip(crop,"stock",x,time).resize(size,Image.Resampling.BILINEAR)
+    if w["map"]=="kenari":
+        from drama_sets_kenari_master import kenari_strip
+        return kenari_strip(loc["strip"]).crop((x,0,x+VIEW,1080)).resize(size,Image.Resampling.BILINEAR)
     base=0 if loc["strip"]=="west" else location("hospital","west")["width"]
-    return hospital_master_plate().crop((base+x,0,base+x+VIEW,1080)).resize(size,Image.Resampling.BILINEAR)
+    from drama_master_props import animate_drip
+    crop=hospital_master_plate().crop((base+x,0,base+x+VIEW,1080))
+    return animate_drip(crop,loc["strip"],x,time).resize(size,Image.Resampling.BILINEAR)
