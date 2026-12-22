@@ -11,7 +11,7 @@ def edit(path,old,new):
 edit("drama_auto_stage.py",'''            if name=="master_group_east":
                 if not CUR_MASTER[0] or CUR_MASTER[0].get("location")!="east":raise ValueError("East walk needs east master")
                 members=st.get("with") or []''','''            if name in ("master_group_east","master_group_lobby_west","master_group_lobby_east"):
-                loc,sign={"master_group_east":("east",1),"master_group_lobby_west":("west",1),"master_group_lobby_east":("east",-1)}[name]
+                loc,sign={"master_group_east":("east",1),"master_group_lobby_west":("west",-1),"master_group_lobby_east":("east",-1)}[name]
                 if not CUR_MASTER[0] or CUR_MASTER[0].get("location")!=loc or CUR_MASTER[0].get("map")!="hospital":
                     raise ValueError("Group walk needs its fixed hospital master")
                 d["group_shift"]=350*sign
