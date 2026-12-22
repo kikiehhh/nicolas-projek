@@ -1,6 +1,6 @@
 {
   "id": "ep08",
-  "status": "ready",
+  "status": "voiced",
   "author": "Naskah produksi",
   "title": "SATU SEPATU DI LANTAI",
   "yt_title": "Satu Sepatu Di Lantai | Kisah Nicol Eps. 8",
@@ -23,7 +23,7 @@
     "total": 5
   },
   "final": false,
-  "story_revision": "rescue-crossover-v1-nicol-4-matched-blue-star-interior-outage",
+  "story_revision": "rescue-crossover-v2-nicol-4-side-hall-before-shared-reunion",
   "events": [],
   "memory": [],
   "facts": [],
@@ -153,13 +153,16 @@
       "outage_lights": {
         "iqbal": "torch"
       },
-      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot."
+      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot. Lanjut satu bentang lorong servis kanan yang sama dari Nicol 7, posisi pintu, loker, pipa, lemari, stiker serta arah perjalanan tetap. Kamera samping lebar tetap; lantai dan latar geser mengikuti langkah tanpa reset denah atau teleportasi. Gedung gelap; senter Iqbal hanya menyapu area tujuan.",
+      "review_wide_camera": true,
+      "approved_reference": "lorong-panjang-samping-tetap",
+      "action": "Persis dari akhir Nicol 7: Nicol, Iqbal dan Ara bersama, dekat lemari di lorong servis kanan, terus menelusuri jalur yang sama tanpa ulang masuk ruangan. Senter menunjukkan tutup botol dan celah di depan sebelum bergerak."
     },
     {
       "kind": "silent",
       "time": "night",
       "cast": [],
-      "set": "rs_bangsal",
+      "set": "rs_lorong",
       "card": "DARI SISI SEBERANG",
       "horror_audio": true,
       "mood": "tense",
@@ -196,14 +199,18 @@
       "face_rest": "scared",
       "arc_blackout": true,
       "outage_lights": {},
-      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot."
+      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot. Lanjut satu bentang lorong servis kanan yang sama dari Nicol 7, posisi pintu, loker, pipa, lemari, stiker serta arah perjalanan tetap. Kamera samping lebar tetap; lantai dan latar geser mengikuti langkah tanpa reset denah atau teleportasi. Gedung gelap; senter Iqbal hanya menyapu area tujuan.",
+      "review_wide_camera": true,
+      "approved_reference": "lorong-panjang-samping-tetap",
+      "action": "Insert singkat di ujung lorong servis yang sama dekat pintu dan stiker: siluet Sundel Bolong Merah melintas ke arah yang dapat dilacak. Tidak masuk bangsal atau ganti denah."
     },
     {
-      "set": "rs_bangsal",
+      "set": "rs_lorong",
       "card": "UJUNG JALUR SEBELUM LOKER",
       "time": "night",
       "cast": [
         "nicol",
+        "iqbal",
         "ara_hantu"
       ],
       "horror_audio": true,
@@ -307,13 +314,15 @@
           "exit": false
         }
       ],
-      "action": "Sundel bergaun merah melintas, tanpa lompatan. Rara menunjukkan letak bintang di pintu, lalu merapat ke Nicol.",
+      "action": "Sundel bergaun merah melintas di ujung koridor yang sama, tanpa lompatan. Ara menunjukkan letak bintang di pintu; Iqbal menyorot sisi aman dan tetap bersama Nicol. Jangan berpindah ke ruang lain.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
-        "nicol": "phone"
+        "iqbal": "torch"
       },
-      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot."
+      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot. Lanjut satu bentang lorong servis kanan yang sama dari Nicol 7, posisi pintu, loker, pipa, lemari, stiker serta arah perjalanan tetap. Kamera samping lebar tetap; lantai dan latar geser mengikuti langkah tanpa reset denah atau teleportasi. Gedung gelap; senter Iqbal hanya menyapu area tujuan.",
+      "review_wide_camera": true,
+      "approved_reference": "lorong-panjang-samping-tetap"
     },
     {
       "set": "rs_lorong",
@@ -321,7 +330,8 @@
       "time": "night",
       "cast": [
         "iqbal",
-        "nicol"
+        "nicol",
+        "ara_hantu"
       ],
       "horror_audio": true,
       "mood": "tense",
@@ -449,21 +459,24 @@
           "exit": false
         }
       ],
-      "action": "Iqbal dan Nicol menunggu sampai bayangan merah bergeser, lalu bergerak satu langkah ke cakupan celah lemari.",
+      "action": "Iqbal dan Nicol menunggu sampai bayangan merah bergeser, lalu bergerak satu langkah ke cakupan celah lemari. Ara tetap di sisi Iqbal dengan bonekanya, tidak hilang.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
         "iqbal": "torch"
       },
-      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot."
+      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot. Lanjut satu bentang lorong servis kanan yang sama dari Nicol 7, posisi pintu, loker, pipa, lemari, stiker serta arah perjalanan tetap. Kamera samping lebar tetap; lantai dan latar geser mengikuti langkah tanpa reset denah atau teleportasi. Gedung gelap; senter Iqbal hanya menyapu area tujuan.",
+      "review_wide_camera": true,
+      "approved_reference": "lorong-panjang-samping-tetap"
     },
     {
-      "set": "rs_bangsal",
+      "set": "rs_lorong",
       "card": "RARA MENUNGGU DEKAT TANDA",
       "time": "night",
       "cast": [
         "ara_hantu",
-        "iqbal"
+        "iqbal",
+        "nicol"
       ],
       "horror_audio": true,
       "mood": "tense",
@@ -580,7 +593,10 @@
       "outage_lights": {
         "iqbal": "torch"
       },
-      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot."
+      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot. Lanjut satu bentang lorong servis kanan yang sama dari Nicol 7, posisi pintu, loker, pipa, lemari, stiker serta arah perjalanan tetap. Kamera samping lebar tetap; lantai dan latar geser mengikuti langkah tanpa reset denah atau teleportasi. Gedung gelap; senter Iqbal hanya menyapu area tujuan.",
+      "review_wide_camera": true,
+      "approved_reference": "lorong-panjang-samping-tetap",
+      "action": "Masih dari lorong yang sama di dekat tanda bintang, Iqbal dan Ara bercakap di ambang, menunjuk jendela bangsal dari luar; Nicol tetap menjaga arah di depan. Tidak masuk bangsal atau berganti latar."
     },
     {
       "set": "rs_lorong",
@@ -698,7 +714,9 @@
       "outage_lights": {
         "iqbal": "torch"
       },
-      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot."
+      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot. Lanjut satu bentang lorong servis kanan yang sama dari Nicol 7, posisi pintu, loker, pipa, lemari, stiker serta arah perjalanan tetap. Kamera samping lebar tetap; lantai dan latar geser mengikuti langkah tanpa reset denah atau teleportasi. Gedung gelap; senter Iqbal hanya menyapu area tujuan.",
+      "review_wide_camera": true,
+      "approved_reference": "lorong-panjang-samping-tetap"
     },
     {
       "set": "rs_lorong",
@@ -805,7 +823,9 @@
       "outage_lights": {
         "iqbal": "torch"
       },
-      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot."
+      "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot. Lanjut satu bentang lorong servis kanan yang sama dari Nicol 7, posisi pintu, loker, pipa, lemari, stiker serta arah perjalanan tetap. Kamera samping lebar tetap; lantai dan latar geser mengikuti langkah tanpa reset denah atau teleportasi. Gedung gelap; senter Iqbal hanya menyapu area tujuan.",
+      "review_wide_camera": true,
+      "approved_reference": "lorong-panjang-samping-tetap"
     },
     {
       "kind": "silent",
