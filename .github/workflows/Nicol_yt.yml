@@ -3,11 +3,17 @@ name: Kisah Nicol (Pararel Story)
 # Repo nicolas-projek = STATE (naskah, meta, published.json, suara Nicol). MESIN = bayu-projek (kode, gerbang satpam/
 # produser/ekspresi/lari, set, rig, Short) diambil tiap run (nicol_tools/overlay_engine.sh), jadi Kisah Nicol selalu
 # memakai pipeline yang sama dengan Bayu Vlog. 4 tahap: 1 Plan -> 2 Naskah & Suara -> 3 Render & Fisika (+QA) -> 4 Publikasi.
-# t871u jadwal Pararel Story: 06:00/06:30 WITA = Bayu (bayu-projek); 19:00 WITA episode Kisah Nicol, 19:30 WITA Short-nya.
+# Jadwal 06:00 WITA, satu episode penuh per hari, seri bergantian; Short pendamping setelah rilis.
 # Produksi jalan duluan, hasil ditahan di release "nicol-queue", unggah privat + publishAt tepat di slot.
 # Eps. 1 baru tayang setelah Bayu ep21 (arc rumah sakit) tayang (config start_after).
 on:
   schedule:
+    - cron: "10 17 * * *"  # 01:10 WITA: prepare morning full release
+    - cron: "45 20 * * *"  # 04:45 WITA: pre-schedule retry
+    - cron: "30 21 * * *"  # 05:30 WITA: last pre-schedule retry
+    - cron: "0 22 * * *"   # 06:00 WITA: reconcile full release
+    - cron: "35 22 * * *"  # 06:35 WITA: companion Short
+    - cron: "15 23 * * *"  # 07:15 WITA: reconcile / Short retry
     - cron: "45 9 * * *"  # 17:45 WITA, cadangan penjadwalan 19.00
     - cron: "0 6 * * *"     # 14:00 WITA  unggah privat + publishAt 19:00 (tahan sampai slot)
     - cron: "0 11 * * *"    # 19:00 WITA  slot episode Nicol (verifikasi/terbitkan)
@@ -80,7 +86,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: kikiehhh/bayu-projek
-          ref: 8dd55923cd6d20bb1c37504cf5c40d87a4bc3706
+          ref: 69c3de35b2d7cdec82041a10e61d756e109471f0
           path: _engine
           persist-credentials: false
       - name: Mesin bayu-projek -> Kisah Nicol
@@ -156,7 +162,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: kikiehhh/bayu-projek
-          ref: 8dd55923cd6d20bb1c37504cf5c40d87a4bc3706
+          ref: 69c3de35b2d7cdec82041a10e61d756e109471f0
           path: _engine
           persist-credentials: false
       - name: Mesin bayu-projek -> Kisah Nicol
@@ -244,7 +250,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: kikiehhh/bayu-projek
-          ref: 8dd55923cd6d20bb1c37504cf5c40d87a4bc3706
+          ref: 69c3de35b2d7cdec82041a10e61d756e109471f0
           path: _engine
           persist-credentials: false
       - name: Mesin bayu-projek -> Kisah Nicol
@@ -323,7 +329,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: kikiehhh/bayu-projek
-          ref: 8dd55923cd6d20bb1c37504cf5c40d87a4bc3706
+          ref: 69c3de35b2d7cdec82041a10e61d756e109471f0
           sparse-checkout: tools
           persist-credentials: false
       - uses: actions/download-artifact@v4
@@ -358,7 +364,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: kikiehhh/bayu-projek
-          ref: 8dd55923cd6d20bb1c37504cf5c40d87a4bc3706
+          ref: 69c3de35b2d7cdec82041a10e61d756e109471f0
           path: _engine
           persist-credentials: false
       - name: Mesin bayu-projek -> Kisah Nicol
