@@ -138,7 +138,7 @@ def patch(path,old,new):
 anchor='    disabled = {k.strip() for k in disabled if isinstance(k, str)}'
 patch("drama_keys.py",anchor,anchor+'''
     if os.getenv("DRAMA_GEMINI_USE_RESERVE","").strip().lower()!="true":
-        disabled.update(_preferred(os.getenv("DRAMA_GEMINI_RESERVED_KEYS","").split(",")))
+        disabled.update(_preferred(os.getenv("DRAMA_GEMINI_RESERVED_KEYS","GEMINI_API_KEY_13,GEMINI_API_KEY_14").split(",")))
 ''')
 anchor='def voices_stage(epid, ep, roster, cfg, budget):'
 patch("drama_auto_produce.py",anchor,'''def visual_before_voice(epid, ep, roster, cfg):
