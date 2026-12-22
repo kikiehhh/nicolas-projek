@@ -388,5 +388,23 @@
     "ok": true,
     "score": 1.0,
     "cid": "ara_hantu"
+  },
+  "line_70b9d3e98bef0545.wav": {
+    "sha": "b333c9d4caf7cff8",
+    "ok": true,
+    "score": 1.0,
+    "cid": "iqbal"
+  },
+  "line_241f3e25932daf35.wav": {
+    "sha": "0b8410d4197515a7",
+    "ok": true,
+    "score": 0.78,
+    "cid": "iqbal"
+  },
+  "line_7001dffc4b84cc6a.wav": {
+    "sha": "4d35924b52aad97d",
+    "ok": true,
+    "score": 1.0,
+    "cid": "iqbal"
   }
 }
