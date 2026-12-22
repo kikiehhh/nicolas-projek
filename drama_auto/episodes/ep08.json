@@ -1,6 +1,6 @@
 {
   "id": "ep08",
-  "status": "voiced",
+  "status": "script",
   "author": "Naskah produksi",
   "title": "SATU SEPATU DI LANTAI",
   "yt_title": "Satu Sepatu Di Lantai | Kisah Nicol Eps. 8",
@@ -1104,7 +1104,7 @@
         },
         {
           "who": "nicol",
-          "text": "Aku berdiri dekat Iqbal. Kalau pintunya macet, kita tahan dulu, jangan dipaksa. Yang penting Udin tahu kita sudah datang.",
+          "text": "Aku berdiri dekat Iqbal. Kalau pintunya macet, kita tahan dulu, jangan dipaksa. Yang penting Udin tahu kita udah datang.",
           "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
           "gesture": "explain",
           "emo": "worried",
