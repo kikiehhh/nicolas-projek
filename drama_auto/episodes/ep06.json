@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 2,
   "production_episode": null,
-  "status": "held",
+  "status": "voiced",
   "final": false,
   "title": "SIMPANG LORONG SERVIS",
   "yt_title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
@@ -199,7 +199,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "MENUJU MULUT LORONG"
@@ -219,6 +219,13 @@
           "gesture": "explain"
         },
         {
+          "do": "react",
+          "who": "iqbal",
+          "gesture": "clasp",
+          "emo": "worried",
+          "dur": 0.65
+        },
+        {
           "do": "walk",
           "dur": 2.35,
           "who": "iqbal",
@@ -231,6 +238,13 @@
           "who": "iqbal",
           "emo": "worried",
           "gesture": "clasp"
+        },
+        {
+          "do": "walk",
+          "who": "suzuki",
+          "to": "off_right",
+          "dur": 1.8,
+          "emo": "worried"
         }
       ],
       "mood": "spooky",
@@ -242,7 +256,8 @@
         "nicol": 490,
         "iqbal": 860,
         "suzuki": 1410
-      }
+      },
+      "review_note": "Iqbal sudah terlihat dari awal; reaksi sebelum jalan mencegah mesin menempatkannya sebagai karakter baru masuk dari luar. Suzuki keluar kanan setelah menunjuk. Jangan tabrakan posisi."
     },
     {
       "set": "rs_lorong",
@@ -504,7 +519,7 @@
         },
         {
           "do": "walk",
-          "dur": 1.0,
+          "dur": 1,
           "who": "nicol",
           "emo": "scared",
           "to": "center"
@@ -725,7 +740,7 @@
           "emo": "scared",
           "sfx": "whoosh",
           "direction": "left",
-          "distance": 460.0,
+          "distance": 460,
           "pursuit": "pocong_merah",
           "with": [
             "suzuki"
@@ -737,7 +752,7 @@
           "who": "suzuki",
           "emo": "scared",
           "direction": "left",
-          "distance": 500.0,
+          "distance": 500,
           "pursuit": "pocong_merah",
           "with": [
             "bayu"
@@ -777,7 +792,7 @@
           "emo": "scared",
           "sfx": "run_steps",
           "direction": "right",
-          "distance": 2400.0,
+          "distance": 2400,
           "with": [
             "iqbal"
           ]
@@ -788,7 +803,7 @@
           "who": "iqbal",
           "emo": "scared",
           "direction": "right",
-          "distance": 2400.0,
+          "distance": 2400,
           "with": []
         }
       ],
@@ -995,7 +1010,5 @@
   "voice_missing": 0,
   "voice_low_asr": [],
   "thumb_layout": 2,
-  "held_reasons": [
-    "(b) (b) scene 3 nicol/iqbal overlap 100% for 0.8s at 69.9s"
-  ]
+  "staging_revision": "lobby-react-before-walk-suzuki-exit-v1"
 }
