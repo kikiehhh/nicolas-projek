@@ -211,3 +211,153 @@ python3 nicol_tools/patch_finale_torch.py .
 # Canonical west V9 visual-only plate: three ordinary lockers, window, props, real exits.
 cp nicol_tools/drama_side_hall.py drama_side_hall.py
 python3 nicol_tools/patch_west_lockers.py .
+
+# Canonical side-hall key animation: keep every legacy Nicol spirit unchanged outside key_run.
+python3 - <<'PY_SIDEHALL_ART'
+from pathlib import Path
+p=Path('drama_rescue_art.py')
+s=p.read_text(encoding='utf-8')
+old='def spirit(frame,variant,sx,sy,scale,t,alpha,*,authored_size=None):'
+if s.count(old)!=1 or 'def key_ring(' in s:
+    raise SystemExit('Pinned rescue art changed; recheck side-hall compatibility')
+s=s.replace(old,old.replace('def spirit','def _nicol_legacy_spirit'),1)
+s += '\n\n' + '''def key_ring(draw, x, y, scale=1.0):
+    """Readable metal ring and two teeth on a small keychain, anchored to its holder."""
+    s=max(.2,float(scale)); ink=(50,38,25); brass=(235,192,82); gleam=(249,238,181)
+    def pt(dx,dy): return (round(x+dx*s),round(y+dy*s))
+    draw.ellipse([pt(-12,-10),pt(12,14)], outline=ink, width=max(1,round(5*s)))
+    draw.ellipse([pt(-9,-7),pt(9,11)], outline=gleam, width=max(1,round(3*s)))
+    draw.line([pt(-5,11),pt(-14,45),pt(-5,45),pt(-5,38)], fill=brass, width=max(2,round(6*s)))
+    draw.line([pt(7,12),pt(19,38),pt(12,43),pt(10,36)], fill=gleam, width=max(2,round(6*s)))
+
+def spirit(frame,variant,sx,sy,scale,t,alpha,*,authored_size=None,key_run=False,carry_keys=False,key_anchor_out=None,ground_y=None,key_direction=1,run_distance=None,taunt=False,startled=False,inline_key=True):
+    # Preserve existing Nicol sprites unless this is the canonical stolen-key run.
+    if not key_run:
+        return _nicol_legacy_spirit(frame,variant,sx,sy,scale,t,alpha,authored_size=authored_size)
+    if variant not in VARIANTS:
+        return False
+    # Temporary sprite render for proper alpha over RGB or RGBA frames.
+    k=max(.2,float(scale))
+    im=Image.new("RGBA",(340,460)); d=ImageDraw.Draw(im)
+    ink=(23,21,33); ash=(174,183,185); silver=(227,228,211)
+    bob=math.sin(t*12)
+    def ellipse(*a,**kw): d.ellipse(*a,**kw)
+    def poly(*a,**kw): d.polygon(*a,**kw)
+    if variant in ("pocong","pocong_merah"):
+        if variant=="pocong_merah":
+            silver,ash=(187,51,57),(139,41,66)  # dyed fabric; no blood, stains or wounds
+        ellipse((100,105,244,418),fill=silver,outline=ink,width=7)
+        poly([(143,103),(127,42),(170,55),(191,30),(204,105)],fill=ash,outline=ink,width=6)
+        ellipse((123,119,219,205),fill=ink,outline=(150,155,151),width=5)
+        for x in (150,190):
+            ellipse((x,151,x+12,161),fill=(207,222,208))
+        for y in (222,290,360):
+            poly([(107,y),(232,y+13),(239,y+29),(103,y+20)],fill=ash,outline=ink,width=3)
+        bob=abs(bob)*-30
+    elif variant=="tuyul":
+        if key_run:
+            # Each full stride comes from actual world travel, not wall-clock time.
+            # One foot is always planted; reverse only when explicitly facing during the tease.
+            phase=(float(run_distance)/105.0*math.tau if run_distance is not None else t*15)
+            if taunt or startled:phase=0.
+            for sign,hip in ((-1,153),(1,183)):
+                leg_phase=phase+(math.pi if sign<0 else 0.)
+                swing=math.sin(leg_phase)
+                lift=0. if taunt or startled else 30*max(0.,swing)
+                step_x=(sign*19 if taunt or startled else 41*math.cos(leg_phase))
+                knee=(int(hip+step_x*.62+(12 if lift else 0)),315-int(lift*.38))
+                foot=(int(hip+step_x),358-int(lift))
+                d.line([(hip,278),knee,foot],fill=ink,width=25)
+                d.line([(hip,278),knee,foot],fill=(143,150,137) if sign<0 else (172,177,161),width=16)
+                d.ellipse((foot[0]-10,foot[1]-8,foot[0]+19,foot[1]+8),fill=(169,174,158),outline=ink,width=4)
+            swing=0. if taunt or startled else math.sin(phase)*24
+            d.line([(109,221),(92,245),(int(82-swing),230)],fill=ink,width=22)
+            d.line([(109,221),(92,245),(int(82-swing),230)],fill=(177,183,169),width=13)
+            key_y=167 if taunt else 186 if startled else 221
+            elbow_y=188 if taunt else 203 if startled else 239
+            d.line([(222,215),(242,elbow_y),(258,key_y)],fill=ink,width=25)
+            d.line([(222,215),(242,elbow_y),(258,key_y)],fill=(177,183,169),width=15)
+            ellipse((246,key_y-12,270,key_y+12),fill=(177,183,169),outline=ink,width=4)
+            if carry_keys and inline_key:
+                key_ring(d,263,key_y+10,.80)
+        ellipse((102,198,235,290 if key_run else 338),fill=(174,180,162) if key_run else (114,131,94),outline=ink,width=7)
+        ellipse((79,74,261,234),fill=(186,193,181) if key_run else (167,178,127),outline=ink,width=8)
+        for x in (112,197):
+            ellipse((x,145,x+30,177),fill=(225,229,214) if key_run else (208,225,172),outline=ink,width=5)
+            ellipse((x+11,150,x+24,171),fill=(100,19,24) if key_run else ink)
+        if key_run and startled:
+            # Wide eyes, brows raised, startled open mouth. Feet remain planted.
+            for x in (112,197):
+                ellipse((x-3,141,x+33,182),fill=(232,235,219),outline=ink,width=4)
+                ellipse((x+17,151,x+29,172),fill=(100,19,24))
+                d.line([(x-1,132),(x+30,127)],fill=ink,width=5)
+            ellipse((149,184,193,219),fill=ink,outline=ink,width=4)
+        elif key_run and taunt:
+            # Raised eyebrows and grin make the stolen-key joke visible without dialogue.
+            d.line([(111,143),(139,137)],fill=ink,width=5)
+            d.line([(198,137),(227,143)],fill=ink,width=5)
+            d.arc((132,184,214,219),5,174,fill=ink,width=7)
+        elif key_run:
+            d.line([(112,141),(142,149)],fill=ink,width=5)
+            d.line([(197,149),(227,141)],fill=ink,width=5)
+            d.arc((139,199,205,223),190,345,fill=ink,width=5)
+        else:
+            d.arc((130,174,212,211),9,168,fill=ink,width=5)
+        poly([(106,277 if key_run else 294),(233,277 if key_run else 297),(217,293 if key_run else 347),(123,293 if key_run else 347)],fill=(65,72,76),outline=ink,width=5)
+        bob=bob*4 if key_run else bob*7+24
+    elif variant=="kuntilanak":
+        poly([(172,78),(102,109),(102,244),(86,394),(118,429),(250,416),(225,336),
+              (235,137),(197,88)],fill=(224,229,234),outline=ink,width=8)
+        d.line((126,394,146,271,145,206),fill=(156,167,191),width=6)
+        d.line((206,390,189,296,196,191),fill=(168,177,201),width=6)
+        poly([(101,239),(78,197),(98,136),(107,71),(145,54),(191,57),(223,87),
+              (237,187),(223,239),(199,206),(199,135),(178,115),(162,84),
+              (142,107),(127,141),(126,219)],fill=(22,20,30),outline=ink,width=6)
+        ellipse((132,89,191,153),fill=(192,198,208),outline=ink,width=4)
+        d.line((148,124,157,121,163,125),fill=ink,width=4)
+        d.line((173,124,181,124),fill=ink,width=4)
+        bob=bob*6
+    else:
+        poly([(165,82),(103,115),(89,210),(102,262),(114,380),(72,425),(257,425),(224,362),
+              (243,213),(230,110)],fill=(132,44,60),outline=ink,width=8)
+        poly([(165,157),(135,270),(149,330),(109,402),(223,388),(189,334),(194,256)],
+             fill=(156,57,70),outline=(101,36,52),width=3)
+        ellipse((112,63,223,176),fill=(32,24,38),outline=ink,width=6)
+        ellipse((128,87,203,157),fill=(191,166,178),outline=ink,width=4)
+        poly([(128,89),(187,76),(211,100),(193,163),(189,124),(169,114),(139,141)],
+             fill=ink,outline=ink,width=4)
+        d.line((143,127,154,126),fill=(226,198,168),width=4)
+        d.line((187,130,197,131),fill=(226,198,168),width=4)
+        bob=bob*8
+    if authored_size is not None:
+        top, bottom = ((74,367) if key_run else _TUYUL_BOUNDS) if variant == "tuyul" else _ADULT_BOUNDS[variant]
+        world_height = 190.0 if variant == "tuyul" else _ADULT_WORLD_HEIGHT
+        authored = max(.2, float(authored_size))
+        # scale entered as authored * camera * .9; preserve depth without miniature adults.
+        camera = float(scale) / (.9 * authored)
+        depth = min(1.12, max(.82, authored))
+        adult_k = camera * depth * world_height / (bottom - top)
+        planted = sy + (bottom - 460 * .47) * k
+        # A wide shot that already showed the head should not lose it merely from resizing.
+        # An intentionally cropped/occluded original keeps the framing.
+        if planted - (bottom - top - bob) * k >= 8:
+            adult_k = min(adult_k, (planted - 8) / (bottom - top - bob))
+        sy -= (bottom - 460 * .47) * (adult_k - k)
+        k = adult_k
+    if key_run and key_direction<0:
+        im=im.transpose(Image.Transpose.FLIP_LEFT_RIGHT)
+    im=im.resize((max(1,round(340*k)),max(1,round(460*k))),Image.Resampling.LANCZOS)
+    im.putalpha(im.getchannel("A").point(lambda a: round(a*max(0,min(1,alpha)))))
+    left, top = round(sx-im.width/2),round(sy-im.height*.47+bob*k)
+    if key_run and ground_y is not None:
+        # The actual opaque foot pixels determine the floor contact, including outline.
+        bounds = im.getchannel("A").getbbox()
+        if bounds:
+            top = round(ground_y - bounds[3])
+    if key_run and key_anchor_out is not None:
+        key_anchor_out.update(x=left+(340-263 if key_direction<0 else 263)*k,y=top+(177 if taunt else 196 if startled else 231)*k,scale=k*.8)
+    frame.paste(im,(left,top),im)
+    return True''' + '\n'
+compile(s,str(p),'exec')
+p.write_text(s,encoding='utf-8')
+PY_SIDEHALL_ART
