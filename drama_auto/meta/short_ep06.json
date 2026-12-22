@@ -3,7 +3,7 @@
   "source_episode": "ep06",
   "kind": "short",
   "title": "Jalan Mana Yang Aman? | Kisah Nicol Eps. 6 #Shorts",
-  "description": "Pocong Merah mengejar rombongan. Di simpang Bayu bersama Suzuki mengambil kiri menuju tangga darurat, Nicol bersama Iqbal memilih kanan. Tidak ada yang menemukan Udin.\n\nEpisode lengkap: {FULL_URL}\n\nKisah Nicol: serial kartun komedi orisinal di Pararel Story. Episode baru tiap hari 19:00 WITA!\n#Shorts #KisahNicol #OjolSangar #kartunlucu",
+  "description": "Pocong Merah mengejar rombongan. Di simpang Bayu bersama Suzuki mengambil kiri menuju tangga darurat, Nicol bersama Iqbal memilih kanan. Tidak ada yang menemukan Udin.\n\nEpisode lengkap: {FULL_URL}\n\nKisah Nicol: serial kartun komedi orisinal di Pararel Story. Episode baru tiap hari 06:00 WITA!\n#Shorts #KisahNicol #OjolSangar #kartunlucu",
   "tags": [
     "Shorts",
     "Kisah Nicol",
@@ -15,17 +15,17 @@
   ],
   "playlist": "Kisah Nicol Shorts",
   "window": {
-    "start": 130.98,
-    "end": 191.12,
+    "start": 120.85,
+    "end": 180.9,
     "duration": 60.1,
     "hook": "JALAN MANA YANG AMAN?",
     "layout": "safe-rows-v1"
   },
   "voice_identity_policy": "bayu-nicol-voice-lock-v1",
   "voice_contract_sha256": "9a21f0a0fcb190942d7fa390c995dbbd522ff87eca6627def096977a11954049",
-  "voice_takes_sha256": "4ee5ffd2300d1976ae6402d89c67bd017eebe6b03e55956427465e01facacccf",
-  "voice_identity_lines": 52,
-  "story_revision": "rescue-crossover-v1-nicol-panic-split-voice-five",
+  "voice_takes_sha256": "c12a07fdf79737065a059a8bad59cc5e10fd47238cd3d459db8250704c29c6ea",
+  "voice_identity_lines": 53,
+  "story_revision": "rescue-crossover-v1-nicol-panic-staged-exit-voice-four-lobby-hit-nicol-inner",
   "score_policy": "lorong-nada-gesek-horror-only-v3",
-  "score_media_sha256": "8fe7449e87ddde671d47159b43cb55a1eb4cd93d08a4d1fe07410de92971fbbe"
+  "score_media_sha256": "cbc020ae70524ec5b0cbf62b213b2953b63cda894da1bf4f052f240abd801229"
 }

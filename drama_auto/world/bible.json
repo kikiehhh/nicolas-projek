@@ -813,6 +813,10 @@
   {
    "ep": "ep08",
    "event": "Nicol, Iqbal, dan Rara memastikan loker dijaga, lalu bertemu tim Bayu lagi."
+  },
+  {
+   "ep": "ep06",
+   "event": "Nicol dan Iqbal berakhir di kanan dan tidak melihat pasangan kiri lagi."
   }
  ],
  "running_gags": [
@@ -837,7 +841,7 @@
    2,
    3
   ],
-  "last_ep": "ep08"
+  "last_ep": "ep06"
  },
  "komplek": {
   "name": "Komplek Gang Kenari",

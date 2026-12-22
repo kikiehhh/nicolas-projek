@@ -1,8 +1,8 @@
 {
   "episode_id": "ep06",
-  "duration_s": 308.298,
+  "duration_s": 305.381,
   "title": "Simpang Lorong Servis | Kisah Nicol Eps. 6 | Kisah Nicol Eps. 6",
-  "description": "Pocong Merah mengejar rombongan. Di simpang Bayu bersama Suzuki mengambil kiri menuju tangga darurat, Nicol bersama Iqbal memilih kanan. Tidak ada yang menemukan Udin.\n\nKamu bakal ikut masuk? Tulis di kolom komentar!\n\nKisah Nicol adalah serial kartun komedi orisinal tentang Nicol, mantan preman botak bertato yang tobat dan jadi driver ojol motor di Komplek Diamond, bersama istrinya Sarah, Udin, Om Dedi dan warga sekitar. Episode baru tiap hari jam 19:00 WITA di Pararel Story.\n\nCerita, karakter dan gambar orisinal. Suara karakter dibuat dengan AI text-to-speech (suara bawaan, bukan tiruan suara orang).\n\n#KisahNicol #OjolSangar #kartunlucu #komediindonesia #animasiindonesia",
+  "description": "Pocong Merah mengejar rombongan. Di simpang Bayu bersama Suzuki mengambil kiri menuju tangga darurat, Nicol bersama Iqbal memilih kanan. Tidak ada yang menemukan Udin.\n\nKamu bakal ikut masuk? Tulis di kolom komentar!\n\nKisah Nicol adalah serial kartun komedi orisinal tentang Nicol, mantan preman botak bertato yang tobat dan jadi driver ojol motor di Komplek Diamond, bersama istrinya Sarah, Udin, Om Dedi dan warga sekitar. Episode baru tiap hari jam 06:00 WITA di Pararel Story.\n\nCerita, karakter dan gambar orisinal. Suara karakter dibuat dengan AI text-to-speech (suara bawaan, bukan tiruan suara orang).\n\n#KisahNicol #OjolSangar #kartunlucu #komediindonesia #animasiindonesia",
   "tags": [
     "Kisah Nicol",
     "Ojol Sangar",
@@ -17,9 +17,9 @@
   "playlist": "Kisah Nicol",
   "voice_identity_policy": "bayu-nicol-voice-lock-v1",
   "voice_contract_sha256": "9a21f0a0fcb190942d7fa390c995dbbd522ff87eca6627def096977a11954049",
-  "voice_takes_sha256": "4ee5ffd2300d1976ae6402d89c67bd017eebe6b03e55956427465e01facacccf",
-  "voice_identity_lines": 52,
-  "story_revision": "rescue-crossover-v1-nicol-panic-split-voice-five",
+  "voice_takes_sha256": "c12a07fdf79737065a059a8bad59cc5e10fd47238cd3d459db8250704c29c6ea",
+  "voice_identity_lines": 53,
+  "story_revision": "rescue-crossover-v1-nicol-panic-staged-exit-voice-four-lobby-hit-nicol-inner",
   "score_policy": "lorong-nada-gesek-horror-only-v3",
-  "score_media_sha256": "d0362927ff6a9f86f2e5083f049a7b612eaabc947b5ca2a5b2e598bb6438cb26"
+  "score_media_sha256": "93c460b7dffef49b87d888a7f1c24e16d16c3a870ff78251e0b60399a44c3cf4"
 }
