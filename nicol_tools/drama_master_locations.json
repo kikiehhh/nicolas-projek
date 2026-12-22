@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "source": "Existing Gang Kenari bible and approved Bayu long side corridor; hospital loop extension requested 22 Dec 2026",
+  "version": 4,
+  "source": "23 Dec 2026 approved parallel rightward branches, two doors at Pocong junction",
   "maps": {
     "kenari": {
       "name": "Komplek Gang Kenari",
@@ -107,6 +107,77 @@
         },
         "komplek_map": {
           "set": "komplek_map"
+        },
+        "jalan_master": {
+          "set": "kenari_jalan_master",
+          "strip": "jalan",
+          "width": 8000,
+          "landmarks": [
+            {
+              "to": "warung",
+              "label": "WARUNG BU NINGSIH",
+              "x": 1420
+            },
+            {
+              "to": "pos_ronda",
+              "label": "POS RONDA RT 05",
+              "x": 3770
+            },
+            {
+              "to": "gang",
+              "label": "PINTU MASUK GANG",
+              "x": 4560
+            },
+            {
+              "to": "wc_umum",
+              "label": "WC UMUM",
+              "x": 6800
+            }
+          ],
+          "note": "Sisi samping berkesinambungan; landmark merujuk lokasi lama. Kamera offset eksplisit; kendaraan hanya dari layer dinamis, bukan latar."
+        },
+        "teras_master": {
+          "set": "kenari_teras_master",
+          "strip": "teras",
+          "width": 12000,
+          "landmarks": [
+            {
+              "to": "rumah_bayu",
+              "label": "RUMAH BAYU",
+              "x": 1000
+            },
+            {
+              "to": "rumah_udin",
+              "label": "RUMAH UDIN",
+              "x": 3000
+            },
+            {
+              "to": "rumah_suzuki",
+              "label": "RUMAH MAS SUZUKI",
+              "x": 5000
+            },
+            {
+              "to": "rumah_darmi",
+              "label": "KOS DARMI",
+              "x": 7000
+            },
+            {
+              "to": "rumah_pak_rt",
+              "label": "RUMAH PAK RT",
+              "x": 9000
+            },
+            {
+              "to": "rumah_bu_yati",
+              "label": "RUMAH BU YATI",
+              "x": 11000
+            },
+            {
+              "to": "tangga",
+              "label": "TANGGA KE GANG",
+              "x": 6000
+            }
+          ],
+          "note": "Sisi samping berkesinambungan; landmark merujuk lokasi lama. Kamera offset eksplisit; kendaraan hanya dari layer dinamis, bukan latar."
         }
       },
       "links": [
@@ -237,6 +308,54 @@
         [
           "jalan_angkot",
           "warung_kopi"
+        ],
+        [
+          "jalan_master",
+          "jalan_angkot"
+        ],
+        [
+          "jalan_master",
+          "warung"
+        ],
+        [
+          "jalan_master",
+          "pos_ronda"
+        ],
+        [
+          "jalan_master",
+          "gang"
+        ],
+        [
+          "jalan_master",
+          "wc_umum"
+        ],
+        [
+          "teras_master",
+          "tangga"
+        ],
+        [
+          "teras_master",
+          "rumah_bayu"
+        ],
+        [
+          "teras_master",
+          "rumah_udin"
+        ],
+        [
+          "teras_master",
+          "rumah_suzuki"
+        ],
+        [
+          "teras_master",
+          "rumah_darmi"
+        ],
+        [
+          "teras_master",
+          "rumah_pak_rt"
+        ],
+        [
+          "teras_master",
+          "rumah_bu_yati"
         ]
       ]
     },
@@ -252,34 +371,59 @@
         "west": {
           "set": "rs_lorong",
           "strip": "west",
-          "width": 5600,
+          "width": 11000,
           "doors": [
             {
               "x": 90,
-              "label": "GUDANG JENAZAH",
-              "to": "morgue_store"
+              "label": "PINTU CABANG KIRI",
+              "to": "lobby"
             },
             {
-              "x": 730,
+              "x": 9150,
               "label": "BANGSAL ANAK",
               "to": "ward"
             },
             {
-              "x": 1950,
-              "label": "PINTU SERVIS",
-              "to": "service"
-            },
-            {
-              "x": 2660,
-              "label": "PINTU KUNING",
-              "to": "laundry"
-            },
-            {
-              "x": 4350,
-              "label": "TANGGA DARURAT",
-              "to": "lobby"
+              "x": 10590,
+              "label": "GUDANG JENAZAH",
+              "to": "morgue_store"
             }
-          ]
+          ],
+          "lockers": [
+            {
+              "x": 2620,
+              "label": "LOKER 1",
+              "id": "ordinary_1",
+              "height": "wardrobe"
+            },
+            {
+              "x": 3350,
+              "label": "LOKER 2",
+              "id": "ordinary_2",
+              "height": "wardrobe"
+            },
+            {
+              "x": 5530,
+              "label": "LOKER 3",
+              "id": "ordinary_3",
+              "height": "wardrobe"
+            }
+          ],
+          "windows": [
+            {
+              "x": 5980,
+              "right": 6430,
+              "top": 330,
+              "bottom": 574,
+              "id": "honde_window"
+            }
+          ],
+          "key_tray": {
+            "x": 6585,
+            "y": 710
+          },
+          "wall_corner": 6900,
+          "note": "V11: all rescue groups travel rightward from branching entrance; tall corridor wardrobe lockers, fixed Honde window, fixed bump column and tray; continue rightward to ward and morgue."
         },
         "east": {
           "set": "rs_lorong",
@@ -316,7 +460,8 @@
           "note": "Branch access in both wings; new side shot must explicitly select wing and camera, no invented third corridor."
         },
         "laundry": {
-          "set": "rs_lorong"
+          "set": "rs_lorong",
+          "note": "Stored room asset; not an active entry in west V9. Register a new real connection before using."
         },
         "morgue_store": {
           "set": "loker_rs",
@@ -328,6 +473,100 @@
         },
         "morgue": {
           "set": "rs_kamar_mayat"
+        },
+        "stock": {
+          "set": "rs_lorong_cadangan",
+          "strip": "stock",
+          "width": 9200,
+          "doors": [
+            {
+              "x": 90,
+              "label": "KEMBALI KE LOBI",
+              "to": "lobby"
+            },
+            {
+              "x": 920,
+              "label": "IGD",
+              "to": "igd"
+            },
+            {
+              "x": 1840,
+              "label": "RUANG SUSTER",
+              "to": "suster"
+            },
+            {
+              "x": 2760,
+              "label": "RUANG PASIEN",
+              "to": "pasien"
+            },
+            {
+              "x": 3680,
+              "label": "RUANG OPERASI",
+              "to": "operasi"
+            },
+            {
+              "x": 4600,
+              "label": "FARMASI",
+              "to": "farmasi"
+            },
+            {
+              "x": 5520,
+              "label": "LABORATORIUM",
+              "to": "laboratorium"
+            },
+            {
+              "x": 6440,
+              "label": "RADIOLOGI",
+              "to": "radiologi"
+            },
+            {
+              "x": 7360,
+              "label": "RUANG STAF",
+              "to": "staf"
+            },
+            {
+              "x": 8280,
+              "label": "GUDANG MEDIS",
+              "to": "gudang_medis"
+            }
+          ],
+          "note": "Sayap cadangan terpisah dari loop Udin. Akses dari papan IGD di lobi, tidak memindah pintu lama."
+        },
+        "igd": {
+          "set": "rs_igd",
+          "note": "Stok IGD. Akses dari satu pintu tetap di sayap cadangan."
+        },
+        "suster": {
+          "set": "rs_ruang_suster",
+          "note": "Stok RUANG SUSTER. Akses dari satu pintu tetap di sayap cadangan."
+        },
+        "pasien": {
+          "set": "rs_ruang_pasien",
+          "note": "Stok RUANG PASIEN. Akses dari satu pintu tetap di sayap cadangan."
+        },
+        "operasi": {
+          "set": "rs_ruang_operasi",
+          "note": "Stok RUANG OPERASI. Akses dari satu pintu tetap di sayap cadangan."
+        },
+        "farmasi": {
+          "set": "rs_farmasi",
+          "note": "Stok FARMASI. Akses dari satu pintu tetap di sayap cadangan."
+        },
+        "laboratorium": {
+          "set": "rs_laboratorium",
+          "note": "Stok LABORATORIUM. Akses dari satu pintu tetap di sayap cadangan."
+        },
+        "radiologi": {
+          "set": "rs_radiologi",
+          "note": "Stok RADIOLOGI. Akses dari satu pintu tetap di sayap cadangan."
+        },
+        "staf": {
+          "set": "rs_ruang_staf",
+          "note": "Stok RUANG STAF. Akses dari satu pintu tetap di sayap cadangan."
+        },
+        "gudang_medis": {
+          "set": "rs_gudang_medis",
+          "note": "Stok GUDANG MEDIS. Akses dari satu pintu tetap di sayap cadangan."
         }
       },
       "links": [
@@ -348,14 +587,6 @@
           "ward"
         ],
         [
-          "west",
-          "service"
-        ],
-        [
-          "west",
-          "laundry"
-        ],
-        [
           "east",
           "ward"
         ],
@@ -374,6 +605,46 @@
         [
           "morgue_store",
           "morgue"
+        ],
+        [
+          "lobby",
+          "stock"
+        ],
+        [
+          "stock",
+          "igd"
+        ],
+        [
+          "stock",
+          "suster"
+        ],
+        [
+          "stock",
+          "pasien"
+        ],
+        [
+          "stock",
+          "operasi"
+        ],
+        [
+          "stock",
+          "farmasi"
+        ],
+        [
+          "stock",
+          "laboratorium"
+        ],
+        [
+          "stock",
+          "radiologi"
+        ],
+        [
+          "stock",
+          "staf"
+        ],
+        [
+          "stock",
+          "gudang_medis"
         ]
       ],
       "loop": [
@@ -384,10 +655,19 @@
         "lobby"
       ],
       "orientation": {
-        "west": "walk left from lobby; x decreases toward Gudang Jenazah",
-        "east": "walk right from lobby; x increases toward Gudang Jenazah"
+        "west": "Left entrance at the Pocong corridor fork; both teams approach and travel screen-right, increasing x on their parallel branches, then reunite at the same morgue.",
+        "east": "Right entrance at the same fork; Nicol/Iqbal continue screen-right, increasing x toward the same morgue.",
+        "stock": "walk right from lobby; x increases from IGD to Gudang Medis; return left to lobby"
       },
-      "blackout": true
+      "blackout": true,
+      "fork": {
+        "set": "rs_lorong",
+        "approach": "right",
+        "left_door": "west",
+        "right_door": "east",
+        "after_entry": "right",
+        "reunion": "morgue_store"
+      }
     },
     "kota": {
       "name": "Lokasi kota terdaftar (aset lama, belum satu denah fisik)",
