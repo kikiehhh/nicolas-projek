@@ -17,8 +17,8 @@ edit("drama_auto_stage.py",'            if st["kind"]=="inspection_door" and str
 edit("drama_satpam.py",'SFX_EXEMPT = {','SFX_EXEMPT = {"ara_cry","ara_cry_distant","ara_cry_soft","quiet_single_knock",')
 edit("drama_satpam.py",'{"cast": GHOSTS, "do": {"ghost"}, "next": True}','{"cast": GHOSTS | {"ara_hantu"}, "do": {"ghost"}, "next": True}')
 # Scope custom poses to existing ward Ara and exact episode; never change other renders.
-edit("drama_auto_produce.py",'        scn["source_scene"] = si','        if ep.get("id")=="ep07" and ep.get("story_revision") in ("rescue-crossover-v5-nicol7-ara-natural-dialogue","rescue-crossover-v6-nicol7-ward-door-clear","rescue-crossover-v7-nicol7-long-hall-ara-cry"):\n            scn["ara_ward_revision"]=True\n            if si==2:\n                actors["nicol"]["x"]=200.; actors["iqbal"]["x"]=-130.\n                scn["beats"]=[("cam","wide"),("walk","nicol",810.,2.15,False),("walk","iqbal",480.,2.15,False),("wait",2.15)]+scn["beats"]\n            if si==4:\n                scn["beats"] += [("cam","wide"),("walk","iqbal",-850.,3.5,False),("walk","nicol",-520.,3.5,False),("walk","ara_hantu",-10.,3.5,False),("wait",3.5)]\n        scn["source_scene"] = si')
-edit("drama_yt.py",'        if type(sc.get("source_scene")) is int:', '        if sc.get("ara_ward_revision"): S["ara_ward_revision"]=True\n        if type(sc.get("source_scene")) is int:')
+edit("drama_auto_produce.py",'        scn["source_scene"] = si','        if ep.get("id")=="ep07" and ep.get("story_revision") in ("rescue-crossover-v5-nicol7-ara-natural-dialogue","rescue-crossover-v6-nicol7-ward-door-clear","rescue-crossover-v7-nicol7-long-hall-ara-cry","rescue-crossover-v8-nicol7-ara-missing-doll"):\n            scn["ara_ward_revision"]=True\n            if ep.get("story_revision")=="rescue-crossover-v8-nicol7-ara-missing-doll": scn["ara_doll_missing"]=True\n            if si==2:\n                actors["nicol"]["x"]=200.; actors["iqbal"]["x"]=-130.\n                scn["beats"]=[("cam","wide"),("walk","nicol",810.,2.15,False),("walk","iqbal",480.,2.15,False),("wait",2.15)]+scn["beats"]\n            if si==4:\n                scn["beats"] += [("cam","wide"),("walk","iqbal",-850.,3.5,False),("walk","nicol",-520.,3.5,False),("walk","ara_hantu",-10.,3.5,False),("wait",3.5)]\n        scn["source_scene"] = si')
+edit("drama_yt.py",'        if type(sc.get("source_scene")) is int:', '        if sc.get("ara_ward_revision"): S["ara_ward_revision"]=True\n        if sc.get("ara_doll_missing"): S["ara_doll_missing"]=True\n        if type(sc.get("source_scene")) is int:')
 edit("drama_yt.py",'def make_sfx(name):','''def make_sfx(name):
     if name=="quiet_single_knock":
         return make_sfx("quiet_knocks")[:round(SR*.23)]
@@ -46,7 +46,7 @@ edit("drama_yt.py",'def make_sfx(name):','''def make_sfx(name):
         return out.astype(np.float32)''')
 # Floor-seated legs with a child-scale constrained ground anchor, independent of adult stool seating.
 edit("drama_rig.py",'    if cid == "ara_hantu":\n        st = dict(st, hands=((6.,-20.),(-3.5,-19.)), prop="boneka_ara")','''    if cid == "ara_hantu":
-        st = dict(st, hands=((6.,-20.),(-3.5,-19.)), prop="boneka_ara")
+        st = dict(st, hands=((6.,-20.),(-3.5,-19.)), prop=None if st.get("ara_doll_missing") else "boneka_ara")
         if st.get("ara_floor") and st.get("pose")=="sit":
             st["sit_facing"]=-1
             st["lean"]=-7.
@@ -54,6 +54,7 @@ edit("drama_rig.py",'    if cid == "ara_hantu":\n        st = dict(st, hands=((6
             fy += 15.0*ppu*CAST[cid]["height"]''')
 # Both hands adhere to same body; original torch remains in Iqbal's right hand.
 edit("drama_yt.py",'        y = actor_y(S, cid, t)\n        if st.get("board"):', '''        y = actor_y(S, cid, t)
+        if cid=="ara_hantu" and S.get("ara_doll_missing"): st["ara_doll_missing"]=True
         if S.get("ara_ward_revision") and S.get("bg")=="rs_bangsal":
             if cid=="ara_hantu" and st.get("pose")=="sit":
                 # The hip rests on the fixed ward mattress at y=700. During
