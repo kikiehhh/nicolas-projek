@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 2,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "SIMPANG LORONG SERVIS",
   "yt_title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
@@ -205,7 +205,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2,
+          "dur": 2.0,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "MENUJU MULUT LORONG"
@@ -273,7 +273,7 @@
     {
       "set": "rs_lorong",
       "time": "night",
-      "card": "",
+      "card": "DI LORONG LANTAI DUA RS HARAPAN KOTA...",
       "cast": [
         "nicol",
         "iqbal",
@@ -463,7 +463,7 @@
         "iqbal"
       ],
       "set": "rs_lorong",
-      "card": "",
+      "card": "MALAM ITU...",
       "horror_audio": true,
       "mood": "tense",
       "steps": [
@@ -742,7 +742,7 @@
           "emo": "scared",
           "sfx": "run_steps",
           "direction": "right",
-          "distance": 1600,
+          "distance": 2400.0,
           "with": [
             "iqbal"
           ]
@@ -771,7 +771,7 @@
     {
       "set": "rs_lorong_cadangan",
       "time": "night",
-      "card": "",
+      "card": "DI RS_LORONG_CADANGAN...",
       "cast": [
         "nicol",
         "iqbal"
@@ -942,5 +942,8 @@
   "voice_missing": 0,
   "voice_low_asr": [],
   "thumb_layout": 2,
-  "staging_revision": "lobby-react-before-walk-suzuki-exit-v1"
+  "staging_revision": "lobby-react-before-walk-suzuki-exit-v1",
+  "held_reasons": [
+    "Episode 269.6s kurang dari 300s. Tambah bagian cerita sebelum rilis."
+  ]
 }
