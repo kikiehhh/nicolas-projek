@@ -2,8 +2,8 @@
   "episode": "ep07",
   "status": "held",
   "reasons": [
-    "sc1 action_mismatch: Action direction requires Nicol to walk to the ward door, reach for the handle, and open it on its fixed hinge, but across all frames (27.1s to 45.2s) Nicol an"
+    "sc1 action_mismatch: Action direction requires Nicol walking toward the ward door and actually reaching for the handle, with the door swinging open almost 90 degrees. In frames 27."
   ],
   "rerender": "ep07",
-  "checked_wita": "2026-12-23 11:48"
+  "checked_wita": "2026-12-23 12:23"
 }
