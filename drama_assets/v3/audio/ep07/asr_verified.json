@@ -850,5 +850,59 @@
     "ok": true,
     "score": 1.0,
     "cid": "suster_ngesot"
+  },
+  "line_e61eca9f6b5c0333.wav": {
+    "sha": "80102e0be3392345",
+    "ok": true,
+    "score": 0.86,
+    "cid": "iqbal"
+  },
+  "line_bf21012624d2bed6.wav": {
+    "sha": "0e08da459dc662cf",
+    "ok": true,
+    "score": 0.88,
+    "cid": "iqbal"
+  },
+  "line_836d183dfb9b96d4.wav": {
+    "sha": "59795be4f78fd709",
+    "ok": true,
+    "score": 0.83,
+    "cid": "iqbal"
+  },
+  "line_695062ad2135fb67.wav": {
+    "sha": "cbe38cebcf9da292",
+    "ok": true,
+    "score": 0.88,
+    "cid": "nicol"
+  },
+  "line_57360bcaf9819554.wav": {
+    "sha": "e3e3b4a2c3a1186b",
+    "ok": true,
+    "score": 0.82,
+    "cid": "nicol"
+  },
+  "line_1f051c645a344c3b.wav": {
+    "sha": "766cf9bf42f72132",
+    "ok": true,
+    "score": 1.0,
+    "cid": "ara_hantu"
+  },
+  "line_eff22efe328484ec.wav": {
+    "sha": "f9e3cbe6ea2204df",
+    "ok": true,
+    "score": 0.92,
+    "cid": "ara_hantu"
+  },
+  "line_34709c41953cb0e4.wav": {
+    "sha": "6f3116ebce614306",
+    "ok": true,
+    "score": 0.83,
+    "cid": "ara_hantu"
+  },
+  "line_44e5e7470d6eb7f3.wav": {
+    "sha": "41f3eec987cfbb1e",
+    "ok": true,
+    "score": 1.0,
+    "cid": "hantu_dokter"
   }
 }
