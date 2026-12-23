@@ -126,7 +126,16 @@ edit("drama_auto_produce.py",'actor["scale"]=float(actor.get("scale") or 1.0)*.4
 # Ara is a persistent companion, not a ghost reveal effect. Draw into the base
 # scene under the same blackout ambient/torch mask as the adults. Other ghosts
 # retain their existing reveal-only behavior.
-edit("drama_yt.py",'        if powerless and (ident in GHOST_IDS or ident.startswith(("hantu_", "pocong", "sundel", "tuyul", "kuntilanak"))):','        if powerless and (ident in GHOST_IDS or ident.startswith(("hantu_", "pocong", "sundel", "tuyul", "kuntilanak"))) and not (ident=="ara_hantu" and S.get("ara_ward_revision")):')
+edit("drama_yt.py",'        if powerless and (ident in GHOST_IDS or ident.startswith(("hantu_", "pocong", "sundel", "tuyul", "kuntilanak"))):','''        if powerless and ident=="ara_hantu" and S.get("arc_blackout"):
+            # 80% ghost opacity, physically present in the base frame so
+            # ambient darkness cannot erase her. No self-emitting glow.
+            layer=Image.new("RGBA",fr.size,(0,0,0,0))
+            an=R.draw_character(layer,ident,round(PPU*z*actor_scale(S,ident,t),2),sx,sy,st)
+            mask=layer.getchannel("A").point(lambda v:round(v*.8))
+            fr.paste(layer.convert("RGB"),(0,0),mask)
+            anchors[ident]=an;states[ident]=st
+            continue
+        if powerless and (ident in GHOST_IDS or ident.startswith(("hantu_", "pocong", "sundel", "tuyul", "kuntilanak"))):''')
 
 # Longer lateral travel with more camera movement, no actor cropping at the ward.
 edit("drama_auto_stage.py",'if name in ("master_group_east","master_group_lobby_west","master_group_lobby_east","master_group_fork"):', 'if name in ("master_group_east","master_group_lobby_west","master_group_lobby_east","master_group_fork","master_group_east_stroll"):')
