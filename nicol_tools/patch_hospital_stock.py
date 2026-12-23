@@ -31,6 +31,7 @@ p.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
 def edit(file,old,new):
     p=base/file;s=p.read_text(encoding="utf8")
     if new in s:return
+    if file=="drama_master_world.py" and (("if wing not in" in old and 'if wing not in ("west","east","stock","fork"):' in s) or ("base=0" in old and 'if loc["strip"]=="stock":' in s)):return
     if s.count(old)!=1:raise RuntimeError(f"Unexpected single-anchor match for {file}: {old}")
     s=s.replace(old,new,1)
     compile(s,str(p),"exec");p.write_text(s,encoding="utf8")

@@ -91,7 +91,7 @@
         },
         {
           "who": "ara_hantu",
-          "text": "Yang tadi bunyi ting ada di sebelah kiri. Kalau dari sini, cahayanya mengarah ke lorong.",
+          "text": "Pintu yang ada bintang biru itu di depan, Kak. Ara takut penjaganya.",
           "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
           "emo": "worried",
@@ -161,7 +161,7 @@
       "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot. Lanjut satu bentang lorong servis kanan yang sama dari Nicol 7, posisi pintu, loker, pipa, lemari, stiker serta arah perjalanan tetap. Kamera samping lebar tetap; lantai dan latar geser mengikuti langkah tanpa reset denah atau teleportasi. Gedung gelap; senter Iqbal hanya menyapu area tujuan.",
       "review_wide_camera": true,
       "approved_reference": "lorong-panjang-samping-tetap",
-      "action": "Mulai di lorong timur persis pada koordinat akhir Nicol 7; shot samping lebar di-reframe 350px pada titik awal agar tiga tokoh punya ruang melangkah ke kanan. Setelah percakapan, ketiganya berjalan bersama 350px di layar dengan kamera mengikuti sepanjang 600px dari offset 1450 ke 2050. Jangan kembali ke bangsal atau lobi.",
+      "action": "Mulai di lorong timur persis pada koordinat akhir Nicol 7; shot samping lebar di-reframe 350px pada titik awal agar tiga tokoh punya ruang melangkah ke kanan. Setelah percakapan, ketiganya berjalan bersama 350px di layar dengan kamera mengikuti sepanjang 600px dari offset 1450 ke 2050. Jangan kembali ke bangsal atau lobi. Di awal terdengar jawaban dua ketuk rapat, satu agak telat, sebelum Iqbal bicara.",
       "world": {
         "map": "hospital",
         "location": "east",
@@ -174,7 +174,17 @@
         "iqbal": 940,
         "ara_hantu": 540
       },
-      "run_continuation": true
+      "run_continuation": true,
+      "intro": [
+        {
+          "do": "react",
+          "who": "iqbal",
+          "emo": "worried",
+          "gesture": "think_r",
+          "dur": 1.65,
+          "sfx": "quiet_knocks"
+        }
+      ]
     },
     {
       "kind": "silent",
@@ -205,7 +215,7 @@
         },
         {
           "do": "wait",
-          "dur": 1.0,
+          "dur": 1,
           "emo": "normal"
         }
       ],

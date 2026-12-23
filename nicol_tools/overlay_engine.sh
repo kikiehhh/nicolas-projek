@@ -363,3 +363,6 @@ p.write_text(s,encoding='utf-8')
 PY_SIDEHALL_ART
 # V4 locked junction route; scoped source only, no publishing or external calls.
 python3 nicol_tools/patch_fork_v4.py .
+
+# Nicol7: grounded child, aligned torch and original sob/knock cues.
+python3 nicol_tools/patch_ara_ward.py .
