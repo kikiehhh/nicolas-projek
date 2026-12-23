@@ -2,8 +2,8 @@
   "episode": "ep07",
   "status": "held",
   "reasons": [
-    "RuntimeError: ffmpeg failed (234): [fc#0 @ 0x555a4dd03e00] Stream specifier ':v' in filtergraph description [0:v][0:a][1:v][1:a][2:v][2:a]concat=n=3:v=1:a=1[v][a] matches no streams.\nError binding filtergraph inputs/outputs: Invalid argument\n"
+    "Episode 281.7s kurang dari 300s. Tambah bagian cerita sebelum rilis."
   ],
   "rerender": "ep07",
-  "checked_wita": "2026-12-23 12:58"
+  "checked_wita": "2026-12-23 20:17"
 }

@@ -670,5 +670,113 @@
     "ok": true,
     "score": 0.84,
     "cid": "ara_hantu"
+  },
+  "line_bfddf805cdc1edf8.wav": {
+    "sha": "0c0733f13c0f56a2",
+    "ok": true,
+    "score": 0.85,
+    "cid": "iqbal"
+  },
+  "line_16646f2f63c6b81b.wav": {
+    "sha": "187d542895c833a4",
+    "ok": true,
+    "score": 0.75,
+    "cid": "iqbal"
+  },
+  "line_40af5a5cd563f023.wav": {
+    "sha": "84ebab4057a5e6e0",
+    "ok": true,
+    "score": 0.83,
+    "cid": "iqbal"
+  },
+  "line_e95c552d57604f12.wav": {
+    "sha": "22f83b4b1d449117",
+    "ok": true,
+    "score": 0.84,
+    "cid": "nicol"
+  },
+  "line_93d50572834e4a92.wav": {
+    "sha": "66946f798bedb518",
+    "ok": true,
+    "score": 0.82,
+    "cid": "nicol"
+  },
+  "line_fb949d23838ebfa5.wav": {
+    "sha": "2a6dad57e11c1586",
+    "ok": true,
+    "score": 0.84,
+    "cid": "nicol"
+  },
+  "line_a7ed8f74d18d6ef0.wav": {
+    "sha": "c899751b6b2a0459",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_638e421b2ffb7c7e.wav": {
+    "sha": "911737db8f025074",
+    "ok": true,
+    "score": 0.92,
+    "cid": "nicol"
+  },
+  "line_54153082f6efd72c.wav": {
+    "sha": "5aac9dc34e6397c3",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_eff76335786080f9.wav": {
+    "sha": "f60e5285a5be7b8a",
+    "ok": true,
+    "score": 0.89,
+    "cid": "nicol"
+  },
+  "line_e0b470a20a7f0ab3.wav": {
+    "sha": "4206a7ac4247291a",
+    "ok": true,
+    "score": 0.72,
+    "cid": "ara_hantu"
+  },
+  "line_e61df4efcb6152ae.wav": {
+    "sha": "1f53feb31f57a692",
+    "ok": true,
+    "score": 0.75,
+    "cid": "ara_hantu"
+  },
+  "line_7f377aba94f5ecd1.wav": {
+    "sha": "90a7d2fe1981712c",
+    "ok": true,
+    "score": 0.8,
+    "cid": "ara_hantu"
+  },
+  "line_dac996d0aed25574.wav": {
+    "sha": "cf7337e70fee24ee",
+    "ok": true,
+    "score": 1.0,
+    "cid": "ara_hantu"
+  },
+  "line_6448741a7dd9643f.wav": {
+    "sha": "02911736ab92c2fc",
+    "ok": true,
+    "score": 1.0,
+    "cid": "ara_hantu"
+  },
+  "line_d836917d52d7dc2b.wav": {
+    "sha": "5a363ed4bac1e37d",
+    "ok": true,
+    "score": 1.0,
+    "cid": "ara_hantu"
+  },
+  "line_475e8bd68d70a680.wav": {
+    "sha": "3ad818b8425f33e7",
+    "ok": true,
+    "score": 0.83,
+    "cid": "ara_hantu"
+  },
+  "line_84678617c481da3e.wav": {
+    "sha": "92db3fbbd1829098",
+    "ok": true,
+    "score": 0.83,
+    "cid": "ara_hantu"
   }
 }
