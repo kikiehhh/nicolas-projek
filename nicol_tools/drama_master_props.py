@@ -14,7 +14,7 @@ POSITIONS = {
         ("damp", 390), ("stretcher", 1110), ("pipe", 2295),
         ("wheelchair", 3170), ("damp", 3850), ("bench", 4690)],
     "east": [
-        ("damp", 280), ("stretcher", 1120), ("pipe", 2305),
+        ("damp", 280), ("locker", 997), ("stretcher", 1120), ("pipe", 2305),
         ("wheelchair", 3240), ("bench", 3960), ("damp", 4750)],
     "stock": [
         ("stretcher", 380), ("damp", 1405), ("bench", 2160),
@@ -22,7 +22,7 @@ POSITIONS = {
         ("stretcher", 5840), ("bench", 6750), ("damp", 7780),
         ("wheelchair", 8630)],
 }
-WIDTH = {"damp": 140, "stretcher": 415, "pipe": 146, "wheelchair": 180, "bench": 300}
+WIDTH = {"damp": 140, "stretcher": 415, "pipe": 146, "wheelchair": 180, "bench": 300, "locker": 113}
 INK = "#354641"
 METAL = "#98a59e"
 DARK_METAL = "#596963"
@@ -122,12 +122,19 @@ def _pipe(d,x):
     d.arc((x+43,823,x+122,837),195,346,fill="#b1bcb1",width=2)
 
 
+def _locker(d,x):
+    d.rectangle((x,307,x+113,759),fill="#63716d",outline=INK,width=4)
+    d.rectangle((x+8,315,x+105,749),fill="#7c8c84",outline="#48584f",width=3)
+    for y in (342,352,362,698,708,718):
+        d.line((x+24,y,x+88,y),fill="#374b43",width=3)
+    d.rounded_rectangle((x+81,526,x+94,548),3,fill="#ab925e",outline=INK,width=2)
+
 def dress(im, wing, width, doors):
     """Add only fixed background props. Draw before actors, lighting or doors animate."""
     validate(wing, width, doors)
     d = ImageDraw.Draw(im)
     drawers = {"damp": _damp, "stretcher": _stretcher, "pipe": _pipe,
-               "wheelchair": _wheelchair, "bench": _bench}
+               "wheelchair": _wheelchair, "bench": _bench, "locker": _locker}
     for k,x in POSITIONS[wing]:
         drawers[k](d, x)
     return im
