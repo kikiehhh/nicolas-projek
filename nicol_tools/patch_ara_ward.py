@@ -7,39 +7,43 @@ def edit(file,old,new):
     if new in s:return
     if s.count(old)!=1:raise RuntimeError(f"Expected one anchor: {file}: {old[:80]}")
     s=s.replace(old,new,1);compile(s,str(p),"exec");p.write_text(s)
-edit("drama_auto_stage.py",'SFX_OK = {','SFX_OK = {"ara_cry","ara_cry_distant","quiet_single_knock",')
-edit("drama_auto_stage.py",'\nFX_OK = {','\nFX_OK = {"ara_pull","ara_knock",')
+edit("drama_auto_stage.py",'SFX_OK = {','SFX_OK = {"ara_cry","ara_cry_distant","ara_cry_soft","quiet_single_knock",')
+edit("drama_auto_stage.py",'\nFX_OK = {','\nFX_OK = {"ara_pull","ara_knock","ara_bed_down",')
 edit("drama_auto_stage.py",'            if st["kind"]=="inspection_door" and str(p.get("label","")).startswith("master:"):','''            if st["kind"]=="ara_knock":
                 beats.extend([("wait",dur*.5),("sfx","quiet_single_knock"),("wait",dur*.5)])
                 i+=1
                 continue
             if st["kind"]=="inspection_door" and str(p.get("label","")).startswith("master:"):''')
-edit("drama_satpam.py",'SFX_EXEMPT = {','SFX_EXEMPT = {"ara_cry","ara_cry_distant","quiet_single_knock",')
+edit("drama_satpam.py",'SFX_EXEMPT = {','SFX_EXEMPT = {"ara_cry","ara_cry_distant","ara_cry_soft","quiet_single_knock",')
 edit("drama_satpam.py",'{"cast": GHOSTS, "do": {"ghost"}, "next": True}','{"cast": GHOSTS | {"ara_hantu"}, "do": {"ghost"}, "next": True}')
 # Scope custom poses to existing ward Ara and exact episode; never change other renders.
-edit("drama_auto_produce.py",'        scn["source_scene"] = si','        if ep.get("id")=="ep07" and ep.get("story_revision") in ("rescue-crossover-v5-nicol7-ara-natural-dialogue","rescue-crossover-v6-nicol7-ward-door-clear"):\n            scn["ara_ward_revision"]=True\n            if si==2:\n                actors["nicol"]["x"]=200.; actors["iqbal"]["x"]=-130.\n                scn["beats"]=[("cam","wide"),("walk","nicol",810.,2.15,False),("walk","iqbal",480.,2.15,False),("wait",2.15)]+scn["beats"]\n            if si==4:\n                scn["beats"] += [("cam","wide"),("walk","iqbal",-850.,3.5,False),("walk","nicol",-520.,3.5,False),("walk","ara_hantu",-10.,3.5,False),("wait",3.5)]\n        scn["source_scene"] = si')
+edit("drama_auto_produce.py",'        scn["source_scene"] = si','        if ep.get("id")=="ep07" and ep.get("story_revision") in ("rescue-crossover-v5-nicol7-ara-natural-dialogue","rescue-crossover-v6-nicol7-ward-door-clear","rescue-crossover-v7-nicol7-long-hall-ara-cry"):\n            scn["ara_ward_revision"]=True\n            if si==2:\n                actors["nicol"]["x"]=200.; actors["iqbal"]["x"]=-130.\n                scn["beats"]=[("cam","wide"),("walk","nicol",810.,2.15,False),("walk","iqbal",480.,2.15,False),("wait",2.15)]+scn["beats"]\n            if si==4:\n                scn["beats"] += [("cam","wide"),("walk","iqbal",-850.,3.5,False),("walk","nicol",-520.,3.5,False),("walk","ara_hantu",-10.,3.5,False),("wait",3.5)]\n        scn["source_scene"] = si')
 edit("drama_yt.py",'        if type(sc.get("source_scene")) is int:', '        if sc.get("ara_ward_revision"): S["ara_ward_revision"]=True\n        if type(sc.get("source_scene")) is int:')
 edit("drama_yt.py",'def make_sfx(name):','''def make_sfx(name):
     if name=="quiet_single_knock":
         return make_sfx("quiet_knocks")[:round(SR*.23)]
-    if name in ("ara_cry","ara_cry_distant"):
-        # Original breathy voiced sob contour; different length/pitch per exhale,
-        # quiet inhalations and room-tail, no speech or copied recordings.
-        dur=2.65; audio=np.zeros(round(SR*dur),np.float32)
-        rng=np.random.default_rng(427)
-        for at,length,f0 in ((.08,.49,393),(.77,.63,459),(1.59,.68,410)):
-            n=round(SR*length); tt=np.arange(n)/SR; q=tt/length
-            hz=f0-94*q+31*np.sin(2*np.pi*5.8*tt)+12*np.sin(2*np.pi*10.7*tt)
-            phase=2*np.pi*np.cumsum(hz)/SR
-            voice=sum((.75 if h==1 else .32*np.exp(-((h*f0-1050)/750)**2)/h)*np.sin(h*phase) for h in range(1,7))
-            env=np.sin(np.pi*q)**.72*(.70+.30*np.sin(2*np.pi*6.8*tt)**2)
-            breath=rng.standard_normal(n)*.07
-            sig=(voice+breath)*env*.23
-            ix=round(at*SR);audio[ix:ix+n]+=sig.astype(np.float32)
-            for delay,g in ((.058,.20),(.124,.12),(.211,.07)):
-                k=ix+round(delay*SR);m=min(n,len(audio)-k)
-                if m>0:audio[k:k+m]+=sig[:m]*g
-        return (audio*(.43 if name.endswith("distant") else .90)).astype(np.float32)''')
+    if name in ("ara_cry","ara_cry_distant","ara_cry_soft"):
+        # CC0 recorded child sniffle: Craig Smith, R15-57-Child Crying.wav,
+        # https://freesound.org/people/craigsmith/sounds/479836/ (edited and level-matched).
+        import base64,zlib
+        pcm=zlib.decompress(base64.b64decode((Path(__file__).resolve().parent/"nicol_tools"/"ara_cry_pcm.b64").read_text()))
+        src=np.frombuffer(pcm,dtype="<i2").astype(np.float32)/32768.
+        tt=np.arange(round(len(src)*SR/16000))*16000/SR
+        audio=np.interp(tt,np.arange(len(src)),src).astype(np.float32)
+        distant=name.endswith("distant")
+        if distant:
+            # Mild lowpass for sound through a closed ward door.
+            audio=np.convolve(audio,np.ones(7,np.float32)/7,mode="same").astype(np.float32)
+        audio=np.tanh(2.4*audio).astype(np.float32)  # soften loud peak, bring up real sniffles
+        dry=audio*(.54 if distant else .74)
+        out=dry.copy()
+        for delay,g in ((.067,.20),(.131,.10)):
+            n=round(delay*SR)
+            out[n:]+=dry[:-n]*g
+        if name=="ara_cry_soft":
+            out=out[round(.9*SR):round(1.75*SR)].copy()*.45
+            n=round(.06*SR);out[:n]*=np.linspace(0,1,n);out[-n:]*=np.linspace(1,0,n)
+        return out.astype(np.float32)''')
 # Floor-seated legs with a child-scale constrained ground anchor, independent of adult stool seating.
 edit("drama_rig.py",'    if cid == "ara_hantu":\n        st = dict(st, hands=((6.,-20.),(-3.5,-19.)), prop="boneka_ara")','''    if cid == "ara_hantu":
         st = dict(st, hands=((6.,-20.),(-3.5,-19.)), prop="boneka_ara")
@@ -52,7 +56,21 @@ edit("drama_rig.py",'    if cid == "ara_hantu":\n        st = dict(st, hands=((6
 edit("drama_yt.py",'        y = actor_y(S, cid, t)\n        if st.get("board"):', '''        y = actor_y(S, cid, t)
         if S.get("ara_ward_revision") and S.get("bg")=="rs_bangsal":
             if cid=="ara_hantu" and st.get("pose")=="sit":
-                st["ara_floor"]=True
+                # The hip rests on the fixed ward mattress at y=700. During
+                # descent, lower hip continuously, extending legs before landing.
+                k=PPU*R.CAST[cid]["height"]*actor_scale(S,cid,t)
+                fdown=next((f for f in S["fx"] if f["kind"]=="ara_bed_down" and f["t0"]<=t<f["t1"]),None)
+                if fdown:
+                    u=max(0.,min(1.,(t-fdown["t0"])/(fdown["t1"]-fdown["t0"])))
+                    ease_down=u*u*(3-2*u)
+                    hip=700+(y-34*k-700)*ease_down
+                    st["pose"]="sit" if u<.44 else "stand"
+                    y=hip+(25 if st["pose"]=="sit" else 34)*k
+                    st["lean"]=-5*math.sin(math.pi*u)
+                else:
+                    y=700+25*k; st["lean"]=-3.
+                if st["pose"]=="sit":st["sit_facing"]=-1
+                st["bob"]=0.;st["sway"]=0.
                 if current_speaker(S,t) is None:st["expr"]="sad"
             f=next((f for f in S["fx"] if f["kind"]=="ara_pull" and f["t0"]<=t<f["t1"]),None)
             if f and cid in ("iqbal","nicol"):
@@ -103,3 +121,14 @@ edit("drama_sets_rs.py",'    p.line([(1220, 580), (1250, 580), (1262, 545), (127
 
 # Ara reaches the adults' waist when standing (.73 rig height × .69 scale), rather than looking toy-sized.
 edit("drama_auto_produce.py",'actor["scale"]=float(actor.get("scale") or 1.0)*.45','actor["scale"]=float(actor.get("scale") or 1.0)*.69')
+
+
+# Ara is a persistent companion, not a ghost reveal effect. Draw into the base
+# scene under the same blackout ambient/torch mask as the adults. Other ghosts
+# retain their existing reveal-only behavior.
+edit("drama_yt.py",'        if powerless and (ident in GHOST_IDS or ident.startswith(("hantu_", "pocong", "sundel", "tuyul", "kuntilanak"))):','        if powerless and (ident in GHOST_IDS or ident.startswith(("hantu_", "pocong", "sundel", "tuyul", "kuntilanak"))) and not (ident=="ara_hantu" and S.get("ara_ward_revision")):')
+
+# Longer lateral travel with more camera movement, no actor cropping at the ward.
+edit("drama_auto_stage.py",'if name in ("master_group_east","master_group_lobby_west","master_group_lobby_east","master_group_fork"):', 'if name in ("master_group_east","master_group_lobby_west","master_group_lobby_east","master_group_fork","master_group_east_stroll"):')
+edit("drama_auto_stage.py",'loc,sign={"master_group_east":("east",1),','loc,sign={"master_group_east_stroll":("east",1),"master_group_east":("east",1),')
+edit("drama_auto_stage.py",'d["group_shift"]=350*sign','d["group_shift"]=(200 if name=="master_group_east_stroll" else 350)*sign')
