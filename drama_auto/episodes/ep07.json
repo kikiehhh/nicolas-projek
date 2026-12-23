@@ -23,7 +23,7 @@
     "total": 5
   },
   "final": false,
-  "story_revision": "rescue-crossover-v3-nicol7-master-east-ward",
+  "story_revision": "rescue-crossover-v4-nicol7-continuity-no-repeat",
   "events": [],
   "memory": [],
   "facts": [],
@@ -42,32 +42,6 @@
       "horror_audio": true,
       "mood": "tense",
       "lines": [
-        {
-          "who": "iqbal",
-          "text": "Bang, Bayu sama Mas Suzuki nggak ikut. Kita kepisah.",
-          "dir": "Iqbal cemas dan pelan, napas sebelum bicara; jangan tarik vokal akhir. Logat biasanya, bukan teriak.",
-          "gesture": "think_r",
-          "emo": "worried",
-          "sfx": "",
-          "enter": false,
-          "exit": false,
-          "after": [
-            {
-              "do": "wait",
-              "dur": 1.8
-            }
-          ]
-        },
-        {
-          "who": "nicol",
-          "text": "Iya. Lo sama gue dulu. Kalau kita buka pintu lagi sekarang, yang masuk belum tentu Bayu.",
-          "dir": "Nicol serius, berat agak serak seperti biasa. Jawab pendek, jeda setelah 'dulu', turunkan nada tanpa menelan 'Bayu'.",
-          "gesture": "explain",
-          "emo": "worried",
-          "sfx": "creak",
-          "enter": false,
-          "exit": false
-        },
         {
           "who": "iqbal",
           "text": "Gue udah masuk agak jauh dari pintu servis. Jangan balik dulu.",
@@ -156,7 +130,7 @@
         "iqbal": "torch"
       },
       "approved_reference": "lorong-panjang-samping-tetap",
-      "review_note": "Pertahankan posisi kaki, pintu di belakang, urutan Nicol–Iqbal, gelap dan senter Iqbal persis dari penutup Nicol 6. Potong dead air, jangan gunakan adegan Suzuki/Bayu atau shot masuk ulang. Sambungkan secara visual mulut lorong servis ke pintu bangsal. Pakai satu bentang lorong servis kanan (bukan laundry Bayu), posisi pintu, loker, pipa, dan arah perjalanan konsisten. Kamera samping lebar tetap; latar dan lantai bergerak selaras langkah. Gedung gelap tanpa lampu plafon, senter Iqbal hanya menyapu area tujuan. Jangan potong sampai langkah/aksi penting terlihat. Pembukaan wajib terlihat masih lari, bergerak searah minimal beberapa langkah, berhenti utuh sebelum dialog pertama; jangan terpotong atau teleport. Tidak ada pengulangan footage episode sebelumnya.",
+      "review_note": "Pertahankan posisi kaki, pintu di belakang, urutan Nicol–Iqbal, gelap dan senter Iqbal persis dari penutup Nicol 6. Potong dead air, jangan gunakan adegan Suzuki/Bayu atau shot masuk ulang. Sambungkan secara visual mulut lorong servis ke pintu bangsal. Pakai satu bentang lorong servis kanan (bukan laundry Bayu), posisi pintu, loker, pipa, dan arah perjalanan konsisten. Kamera samping lebar tetap; latar dan lantai bergerak selaras langkah. Gedung gelap tanpa lampu plafon, senter Iqbal hanya menyapu area tujuan. Jangan potong sampai langkah/aksi penting terlihat. Pembukaan wajib terlihat masih lari, bergerak searah minimal beberapa langkah, berhenti utuh sebelum dialog pertama; jangan terpotong atau teleport. Tidak ada pengulangan footage episode sebelumnya. Dialog setelah lari mulai dari kelanjutan jalur servis; pertanyaan Bayu dan Suzuki yang sudah terjawab di penutup Nicol 6 tidak diulang. Tidak ada SFX pintu sebelum pintu bergerak.",
       "review_wide_camera": true,
       "pos": {
         "nicol": 680,
