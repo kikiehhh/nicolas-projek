@@ -129,6 +129,19 @@ def _locker(d,x):
         d.line((x+24,y,x+88,y),fill="#374b43",width=3)
     d.rounded_rectangle((x+81,526,x+94,548),3,fill="#ab925e",outline=INK,width=2)
 
+def _gecko(d,x,y):
+    # One small wall gecko, spotted gray-brown, natural silhouette.
+    skin="#87887b"; dark="#62665d"
+    d.line([(x-4,y+8),(x-12,y+17),(x-24,y+18),(x-31,y+12),(x-35,y+15)],fill=dark,width=3,joint="curve")
+    for (a,b,c,e) in [(-3,-3,-16,-13),(3,-3,16,-12),(-3,5,-14,15),(3,5,14,15)]:
+        d.line((x+a,y+b,x+c,y+e),fill=dark,width=3)
+        for dx,dy in [(-3,-2),(0,-4),(3,-2)]:
+            d.line((x+c,y+e,x+c+dx,y+e+dy),fill=skin,width=1)
+    d.ellipse((x-6,y-12,x+6,y+10),fill=skin,outline=dark,width=1)
+    d.ellipse((x-6,y-19,x+6,y-8),fill=skin,outline=dark,width=1)
+    for dx in (-3,3): d.ellipse((x+dx-1,y-16,x+dx+1,y-14),fill="#343b34")
+
+
 def dress(im, wing, width, doors):
     """Add only fixed background props. Draw before actors, lighting or doors animate."""
     validate(wing, width, doors)
@@ -137,6 +150,7 @@ def dress(im, wing, width, doors):
                "wheelchair": _wheelchair, "bench": _bench, "locker": _locker}
     for k,x in POSITIONS[wing]:
         drawers[k](d, x)
+    if wing=="east": _gecko(d,1570,490)
     return im
 
 
