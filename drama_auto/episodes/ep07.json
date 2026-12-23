@@ -5,8 +5,8 @@
   "title": "ARA MAU MAIN",
   "yt_title": "Ara Mau Main | Kisah Nicol Eps. 7",
   "thumb_text": "ARA MAU MAIN",
-  "description": "Nicol dan Iqbal menemukan Ara yang sedang menangis di bangsal gelap. Ara memberi petunjuk menuju tempat Udin dibawa.",
-  "summary": "Nicol dan Iqbal menemukan Ara yang sedang menangis di bangsal gelap. Ara memberi petunjuk menuju tempat Udin dibawa.",
+  "description": "Nicol dan Iqbal menyusuri lorong, menemukan Ara yang kehilangan bonekanya, lalu sepakat mencari Udin dan boneka bersama.",
+  "summary": "Nicol dan Iqbal menyusuri lorong, menemukan Ara yang kehilangan bonekanya, lalu sepakat mencari Udin dan boneka bersama.",
   "recap": "MENCARI UDIN DI RUMAH SAKIT HARAPAN KOTA",
   "cold_open": true,
   "tags": [
@@ -23,7 +23,7 @@
     "total": 5
   },
   "final": false,
-  "story_revision": "rescue-crossover-v7-nicol7-long-hall-ara-cry",
+  "story_revision": "rescue-crossover-v8-nicol7-ara-missing-doll",
   "events": [],
   "memory": [],
   "facts": [],
@@ -155,7 +155,7 @@
           "exit": false
         }
       ],
-      "action": "Nicol dan Iqbal lanjut berlari ke kanan, berhenti utuh, lalu berjalan jauh dua kali di lorong servis gelap. Mereka melewati pintu cabang dan loker tinggi yang menempel dinding, tetap satu kamera samping. Iqbal kaget dengar tetesan air; Nicol menenangkan dengan candaan singkat. Mereka terus maju, bukan diam, lalu berhenti dekat bangsal yang masih tertutup. Tangisan Ara baru terdengar pada adegan berikutnya.",
+      "action": "Nicol dan Iqbal lanjut berlari ke kanan, berhenti utuh, lalu berjalan jauh dua kali di lorong servis gelap. Mereka melewati pintu cabang dan loker tinggi yang menempel dinding, tetap satu kamera samping. Iqbal kaget dengar tetesan air; Nicol menenangkan dengan candaan singkat. Mereka terus maju, bukan diam, lalu berhenti dekat bangsal yang masih tertutup. Tangisan Ara baru terdengar pada adegan berikutnya. Satu cicak kecil menempel di dinding lorong; bukan hantu dan tidak memicu kejadian baru.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
@@ -381,8 +381,48 @@
         },
         {
           "who": "ara_hantu",
-          "text": "K-k-kak... Kakak... A-a-a... Ara nggak ada teman, Kak... Mau temenan sama Ara nggak?",
-          "dir": "Suara anak perempuan habis menangis, napas putus-putus; gagap alami (K-k-kak dan A-a-a adalah pengulangan suku kata, jangan eja huruf satu per satu), beri jeda sesenggukan singkat lalu bertanya lirih, sedih, artikulasi tetap jelas. Jangan langsung ceria.",
+          "text": "K-kak... A-a-aku... aku takut, Kak. Aku sendirian di sini.",
+          "dir": "Suara anak kecil yang masih sesenggukan. Awal suku kata tersangkut alami, tarik napas pendek, jangan baca huruf satu per satu.",
+          "gesture": "clasp",
+          "emo": "sad",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Kakak Nicol. Ini Iqbal. Nama kamu siapa, Dek?",
+          "dir": "Nada tenang, hangat, tegas, percakapan natural.",
+          "gesture": "explain",
+          "emo": "worried",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "ara_hantu",
+          "text": "A-ara, Kak...",
+          "dir": "Suara anak kecil yang masih sesenggukan. Awal suku kata tersangkut alami, tarik napas pendek, jangan baca huruf satu per satu.",
+          "gesture": "clasp",
+          "emo": "sad",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Kok nangis? Ada yang bikin kamu takut?",
+          "dir": "Nada tenang, hangat, tegas, percakapan natural.",
+          "gesture": "explain",
+          "emo": "worried",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "ara_hantu",
+          "text": "Boneka Ara diambil sama hantu, Kak... Ara nggak berani ambil sendiri.",
+          "dir": "Suara anak kecil yang masih sesenggukan. Awal suku kata tersangkut alami, tarik napas pendek, jangan baca huruf satu per satu.",
           "gesture": "clasp",
           "emo": "sad",
           "sfx": "",
@@ -431,7 +471,7 @@
         },
         {
           "who": "ara_hantu",
-          "text": "Ara bisa bantuin. Tapi nanti kakak-kakak mau temenin Ara main, ya?",
+          "text": "Ara mau bantuin kakak-kakak... tapi tolong ambilin boneka Ara juga, ya?",
           "dir": "Suara anak kecil yang alami, lembut; sesenggukan hanya sebelum kata jika sedang menangis.",
           "gesture": "clasp",
           "emo": "worried",
@@ -451,7 +491,7 @@
         },
         {
           "who": "nicol",
-          "text": "Tenang, Bal. Dia cuma pengin ditemenin. Kita dengerin dulu.",
+          "text": "Tenang, Bal. Dia lagi sedih. Kita dengerin dulu.",
           "dir": "Nada tenang, hangat, tegas, percakapan natural.",
           "gesture": "explain",
           "emo": "worried",
@@ -461,7 +501,7 @@
         },
         {
           "who": "nicol",
-          "text": "Ara, kamu bantuin kami ya cari teman kami. Nanti kami temenin kamu main.",
+          "text": "Iya, Ara. Kita cari Udin sama boneka kamu. Kamu tunjukin jalannya, ya.",
           "dir": "Nada tenang, hangat, tegas, percakapan natural.",
           "gesture": "explain",
           "emo": "worried",
@@ -483,7 +523,7 @@
           ]
         }
       ],
-      "action": "Interior bangsal dari denah master: bentang samping panjang, ranjang berdebu, meja perawatan, kursi, lemari dan tirai tua. Ara benar-benar duduk di tepi kasur ranjang ketiga memeluk boneka, sesenggukan menyeramkan terdengar sebelum Iqbal bicara; senter mengungkap wajah dan tubuh setinggi pinggang dewasa saat berdiri. Iqbal kaget dan menarik lengan Nicol ke arah pintu, Nicol menahan dan mengajak mendekat. Ara masih duduk di ranjang sepanjang percakapan awal sambil menahan tangis. Setelah setuju membantu, ia turun dari tepi kasur hingga kedua kaki menapak lantai sebelum berdiri. Tidak ada lampu ruangan.",
+      "action": "Interior bangsal dari denah master: bentang samping panjang, ranjang berdebu, meja perawatan, kursi, lemari dan tirai tua. Ara benar-benar duduk di tepi kasur ranjang ketiga dengan tangan kosong, sesenggukan menyeramkan terdengar sebelum Iqbal bicara; senter mengungkap wajah dan tubuh setinggi pinggang dewasa saat berdiri. Iqbal kaget dan menarik lengan Nicol ke arah pintu, Nicol menahan dan mengajak mendekat. Ara masih duduk di ranjang sepanjang percakapan awal sambil menahan tangis. Setelah memperkenalkan diri, menjelaskan boneka yang hilang, dan setuju membantu, ia turun dari tepi kasur hingga kedua kaki menapak lantai sebelum berdiri. Tidak ada lampu ruangan.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
@@ -494,7 +534,7 @@
         "location": "ward"
       },
       "review_wide_camera": true,
-      "review_note": "Tangisan anak menyeramkan terdengar sebelum dialog. Duduk nyata di tepi ranjang: pinggul menyentuh kasur, lutut ditekuk, kaki menggantung secara wajar. Setelah setuju membantu, turun perlahan sampai menapak lantai, tanpa melayang atau teleport. Boneka tetap di tangan. Iqbal menarik lengan Nicol dengan kontak tangan yang jelas, tidak ada anggota tubuh terlepas. Kamera samping lebar seperti Bayu, interior master panjang dengan perabot tetap. Senter satu-satunya cahaya, jangan menyalakan lampu ruangan. Ara setinggi pinggang dewasa saat berdiri; jangan ganti ukuran.",
+      "review_note": "Tangisan anak menyeramkan terdengar sebelum dialog. Duduk nyata di tepi ranjang: pinggul menyentuh kasur, lutut ditekuk, kaki menggantung secara wajar. Setelah setuju membantu, turun perlahan sampai menapak lantai, tanpa melayang atau teleport. Boneka belum ditemukan; kedua tangan Ara kosong. Iqbal menarik lengan Nicol dengan kontak tangan yang jelas, tidak ada anggota tubuh terlepas. Kamera samping lebar seperti Bayu, interior master panjang dengan perabot tetap. Senter satu-satunya cahaya, jangan menyalakan lampu ruangan. Ara setinggi pinggang dewasa saat berdiri; jangan ganti ukuran.",
       "pos": {
         "iqbal": 480,
         "nicol": 810,
@@ -650,7 +690,7 @@
       "lines": [
         {
           "who": "iqbal",
-          "text": "Ara, kalau nanti kita ketemu sama Udin, kami kasih hadiah deh. Bantuin kami, ya.",
+          "text": "Ara, boneka kamu disimpen di dekat tempat Udin dibawa, ya?",
           "dir": "Iqbal berbicara natural, tidak kaku.",
           "gesture": "think_r",
           "emo": "worried",
@@ -660,7 +700,7 @@
         },
         {
           "who": "ara_hantu",
-          "text": "Ara nggak perlu hadiah. Ara cuma pengin ada yang main sama Ara.",
+          "text": "Iya, Kak. Hantu itu yang ambil boneka Ara. Ara takut balik sendiri.",
           "dir": "Suara anak kecil yang alami, lembut; sesenggukan hanya sebelum kata jika sedang menangis.",
           "gesture": "clasp",
           "emo": "worried",
@@ -696,7 +736,7 @@
         },
         {
           "who": "ara_hantu",
-          "text": "Kalau Kak Udin udah ketemu, kakak-kakak janji main sama Ara, ya?",
+          "text": "Kalau Kak Udin udah ketemu, jangan lupa boneka Ara juga, ya?",
           "dir": "Suara anak kecil yang alami, lembut; sesenggukan hanya sebelum kata jika sedang menangis.",
           "gesture": "clasp",
           "emo": "worried",
@@ -706,7 +746,7 @@
         },
         {
           "who": "nicol",
-          "text": "Janji. Yuk, kita cari Udin dulu.",
+          "text": "Janji. Yuk, kita cari Udin sama boneka kamu.",
           "dir": "Nada tenang, hangat, tegas, percakapan natural.",
           "gesture": "explain",
           "emo": "worried",
@@ -721,7 +761,7 @@
         "iqbal": "torch"
       },
       "review_wide_camera": true,
-      "action": "Di bangsal yang sama: Iqbal masih takut, namun bertekad mencari Udin; Ara memeluk boneka dan meminta janji bermain. Nicol mengajak keluar melalui pintu yang sudah terbuka. Nicol di depan, Iqbal menyenter jalur, Ara berjalan terakhir. Perlihatkan langkah sampai keluar ambang, lalu lanjut pada strip lorong timur yang sama.",
+      "action": "Di bangsal yang sama: Iqbal masih takut, namun bertekad mencari Udin; Ara masih bertangan kosong dan meminta janji mengambil bonekanya. Nicol mengajak keluar melalui pintu yang sudah terbuka. Nicol di depan, Iqbal menyenter jalur, Ara berjalan terakhir. Perlihatkan langkah sampai keluar ambang, lalu lanjut pada strip lorong timur yang sama.",
       "world": {
         "map": "hospital",
         "location": "ward"
@@ -745,6 +785,46 @@
       "horror_audio": true,
       "mood": "tense",
       "lines": [
+        {
+          "who": "iqbal",
+          "text": "Dek? Ara masih di belakang, kan? Gue takut pas nengok malah hilang.",
+          "dir": "Iqbal ketakutan, suara gemetar natural; jangan membaca datar.",
+          "gesture": "think_r",
+          "emo": "scared",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "ara_hantu",
+          "text": "Iya, Kak. Ara di sini kok.",
+          "dir": "Suara anak kecil yang alami, lembut; sesenggukan hanya sebelum kata jika sedang menangis.",
+          "gesture": "clasp",
+          "emo": "worried",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Nah, Bal. Jangan malah kamu yang kabur ninggalin Ara.",
+          "dir": "Nada tenang, hangat, tegas, percakapan natural.",
+          "gesture": "explain",
+          "emo": "worried",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "after": [
+            {
+              "do": "react",
+              "who": "iqbal",
+              "emo": "worried",
+              "gesture": "think_r",
+              "dur": 1.7,
+              "sfx": "quiet_knocks"
+            }
+          ]
+        },
         {
           "who": "iqbal",
           "text": "Bang, denger nggak? Ada dua ketukan cepat, terus satu lagi.",
@@ -789,23 +869,10 @@
           "emo": "worried",
           "sfx": "",
           "enter": false,
-          "exit": false,
-          "after": [
-            {
-              "do": "walk",
-              "who": "nicol",
-              "with": [
-                "iqbal",
-                "ara_hantu"
-              ],
-              "dur": 2.7,
-              "emo": "worried",
-              "to": "master_group_east"
-            }
-          ]
+          "exit": false
         }
       ],
-      "action": "Ketiganya keluar dari pintu bangsal ke lorong timur yang panjang dan gelap, susunan perabot tetap. Dari arah depan terdengar dua ketukan rapat dan satu terlambat, sama seperti motif Bayu 22. Mereka berhenti, lalu berjalan mengikuti arah suara dengan Ara di belakang.",
+      "action": "Ketiganya benar-benar berjalan bersama di lorong timur panjang. Iqbal noleh mencari Ara; Ara masih di belakang, samar tapi jelas terlihat. Nicol bercanda singkat, lalu mereka berhenti setelah mendengar dua ketukan rapat dan satu terlambat dari depan, sama seperti Bayu 22.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
@@ -829,12 +896,15 @@
       "run_continuation": true,
       "intro": [
         {
-          "do": "react",
-          "who": "iqbal",
+          "do": "walk",
+          "who": "nicol",
+          "with": [
+            "iqbal",
+            "ara_hantu"
+          ],
+          "dur": 2.7,
           "emo": "worried",
-          "gesture": "think_r",
-          "dur": 1.7,
-          "sfx": "quiet_knocks"
+          "to": "master_group_east"
         }
       ]
     },
@@ -916,7 +986,7 @@
     "scene": 2,
     "from_line": 0,
     "to_line": 3,
-    "hook": "KAK, MAIN YUK SAMA ARA"
+    "hook": "ARA MINTA TOLONG CARI BONEKANYA"
   },
   "voice_missing": 0,
   "voice_low_asr": [],
