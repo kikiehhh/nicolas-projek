@@ -195,3 +195,25 @@ edit("drama_yt.py",'                    ph = abs(x1 - x0) * (u if op == "run" el
                     if S.get("nicol_doctor_chase") and op=="run":
                         w=S["world"];physical+=abs(float(w.get("end_offset",w["offset"]))-float(w["offset"]))
                     ph = physical * (u if op == "run" else walk_profile(u, dur)) / stride''')
+
+edit("drama_auto_produce.py",'        scenes.append(scn)\n        for tr in travel:', '''        scenes.append(scn)
+        if ep.get("id")=="ep07" and ep.get("story_revision")=="rescue-crossover-v10-nicol7-chase-continuity" and si in (1,4):
+            scenes.append(dict(kind="card",style="door_transition",bg=sc["set"],dur=.86,text="",sfx="nicol_door_transition",arc_blackout=True,hard_cut=True))
+        for tr in travel:''')
+edit("drama_yt.py",'            if sc.get("sfx"):\n                sfx.append((t + 0.1, sc["sfx"]))\n            sfx.append((t + 0.05, "whoosh"))', '''            if S["style"]=="door_transition":
+                sfx.append((t+.02,sc["sfx"]))
+            else:
+                if sc.get("sfx"):
+                    sfx.append((t+.1,sc["sfx"]))
+                sfx.append((t+.05,"whoosh"))''')
+edit("drama_yt.py",'    if S.get("arc_blackout") and S["kind"] in ("title","card","end"):', '''    if S.get("style")=="door_transition" and S["kind"]=="card":
+        return Image.new("RGB",(W,H),(0,0,0)).tobytes()
+    if S.get("arc_blackout") and S["kind"] in ("title","card","end"):''')
+edit("drama_yt.py",'def make_sfx(name):', '''def make_sfx(name):
+    if name=="nicol_door_transition":
+        # Audible hinge from the existing CC0 real door recording; short cut, no whoosh.
+        raw=make_sfx("hall_door_open_recorded")
+        x=raw[round(1.79*SR):round(2.59*SR)].copy()
+        n=round(.035*SR)
+        x[:n]*=np.linspace(0,1,n);x[-n:]*=np.linspace(1,0,n)
+        return x''')
