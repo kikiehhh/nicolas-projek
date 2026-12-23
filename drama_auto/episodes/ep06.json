@@ -3,7 +3,7 @@
   "series": "Kisah Nicol",
   "arc_position": 2,
   "production_episode": null,
-  "status": "voiced",
+  "status": "held",
   "final": false,
   "title": "SIMPANG LORONG SERVIS",
   "yt_title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
@@ -944,6 +944,7 @@
   "thumb_layout": 2,
   "staging_revision": "lobby-react-before-walk-suzuki-exit-v1",
   "held_reasons": [
-    "(produser) 1 baris suara masih kayak robot/bermasalah setelah diperbaiki"
+    "sc3 action_mismatch: Action direction states 'Pocong Merah tampak dari belakang sisi kiri di sorot senter Iqbal', but the Red Pocong is missing in the initial frames (141.1s, 143.2",
+    "sc4 action_mismatch: The action direction states that the four friends move quickly to the right down the hallway while the camera pans, but across all frames (147.7s to 153.0s) th"
   ]
 }
