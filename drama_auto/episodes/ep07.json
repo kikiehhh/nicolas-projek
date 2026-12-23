@@ -23,7 +23,7 @@
     "total": 5
   },
   "final": false,
-  "story_revision": "rescue-crossover-v9-nicol7-doll-doctor-chase",
+  "story_revision": "rescue-crossover-v10-nicol7-chase-continuity",
   "events": [],
   "memory": [],
   "facts": [],
@@ -619,7 +619,7 @@
         },
         {
           "who": "ara_hantu",
-          "text": "Kak Nicol, kok suaranya jadi pelan?",
+          "text": "Kak, nanti Ara boleh jalan di belakang aja?",
           "dir": "Suara anak kecil yang alami, lembut; sesenggukan hanya sebelum kata jika sedang menangis.",
           "gesture": "clasp",
           "emo": "worried",
@@ -629,7 +629,7 @@
         },
         {
           "who": "nicol",
-          "text": "Aku nggak mau bikin kamu tambah takut, Dek.",
+          "text": "Boleh, Dek. Kamu tetap deket sama kami, ya.",
           "dir": "Nada tenang, hangat, tegas, percakapan natural.",
           "gesture": "explain",
           "emo": "worried",
@@ -690,7 +690,7 @@
       "lines": [
         {
           "who": "iqbal",
-          "text": "Ara, boneka kamu disimpen di dekat tempat Udin dibawa, ya?",
+          "text": "Ara, dari sini kita mesti lewat mana?",
           "dir": "Iqbal berbicara natural, tidak kaku.",
           "gesture": "think_r",
           "emo": "worried",
@@ -700,7 +700,7 @@
         },
         {
           "who": "ara_hantu",
-          "text": "Iya, Kak. Hantu itu yang ambil boneka Ara. Ara takut balik sendiri.",
+          "text": "Lewat lorong itu, Kak. Tapi Ara takut kalau hantunya masih di sana.",
           "dir": "Suara anak kecil yang alami, lembut; sesenggukan hanya sebelum kata jika sedang menangis.",
           "gesture": "clasp",
           "emo": "worried",
@@ -726,7 +726,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Gue takut banget. Tapi teman kami lebih penting daripada rasa takut gue.",
+          "text": "Gue takut banget, tapi Udin harus kita temuin.",
           "dir": "Iqbal ketakutan, suara gemetar natural; jangan membaca datar.",
           "gesture": "think_r",
           "emo": "scared",
@@ -736,7 +736,7 @@
         },
         {
           "who": "ara_hantu",
-          "text": "Kalau Kak Udin udah ketemu, jangan lupa boneka Ara juga, ya?",
+          "text": "Kalau sudah ketemu Kak Udin, boneka Ara juga diambil, ya?",
           "dir": "Suara anak kecil yang alami, lembut; sesenggukan hanya sebelum kata jika sedang menangis.",
           "gesture": "clasp",
           "emo": "worried",
@@ -795,11 +795,11 @@
       "run_continuation": true,
       "card": "KEMBALI KE LORONG TIMUR",
       "pos": {
-        "suster_ngesot": 180,
-        "hantu_dokter": 510,
-        "ara_hantu": 840,
-        "iqbal": 1240,
-        "nicol": 1640
+        "suster_ngesot": 150,
+        "hantu_dokter": 430,
+        "ara_hantu": 810,
+        "iqbal": 1090,
+        "nicol": 1390
       },
       "lines": [
         {
@@ -814,7 +814,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Bang! Hantu itu lagi, Bang! Yang dokter sama suster!",
+          "text": "Bang! Dokter sama suster itu lagi!",
           "dir": "Panik, suara bergetar dan napas lekas, natural.",
           "gesture": "shock",
           "emo": "scared",
@@ -824,7 +824,7 @@
         },
         {
           "who": "hantu_dokter",
-          "text": "Berhenti! Kalian belum saya periksa!",
+          "text": "Berhenti! Kalian belum diperiksa!",
           "dir": "Suara dokter jaga berat, dingin, serak menggema. Kesal, artikulasi jelas.",
           "gesture": "point_r",
           "emo": "angry",
@@ -833,18 +833,8 @@
           "exit": false
         },
         {
-          "who": "suster_ngesot",
-          "text": "Jangan lari! Kakinya belum diperiksa!",
-          "dir": "Suara suster serak menyeramkan, mengeluh kesal dan sesak, tetap jelas.",
-          "gesture": "point_r",
-          "emo": "angry",
-          "sfx": "",
-          "enter": false,
-          "exit": false
-        },
-        {
           "who": "nicol",
-          "text": "Anjir, Bal! Gue juga takut. Ara, ayo ikut lari!",
+          "text": "Anjir, Bal! Ara, lari!",
           "dir": "Nicol yang biasanya tenang sekarang benar-benar takut. Ucapkan spontan, jangan datar.",
           "gesture": "both_out",
           "emo": "scared",
@@ -862,9 +852,11 @@
                 "suster_ngesot"
               ],
               "direction": "right",
-              "distance": 350,
-              "dur": 3,
-              "emo": "scared"
+              "distance": 250,
+              "dur": 6.5,
+              "emo": "scared",
+              "nicol_chase": true,
+              "sfx": "run_steps"
             }
           ]
         }
@@ -872,11 +864,11 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 250,
-        "end_offset": 350,
+        "offset": 0,
+        "end_offset": 500,
         "follow": "nicol"
       },
-      "action": "Tepat setelah keluar bangsal, mereka melihat dua hantu dari belakang. Iqbal dan Nicol kaget, Ara ikut takut. Dokter mengejar dan suster ngesot ikut menyusul. Kelima terlihat bergerak nyata ke kanan. Kamera tetap mengikuti lorong dan perpindahan mereka.",
+      "action": "Begitu dua hantu terlihat di belakang, Iqbal panik dan Nicol langsung menyuruh lari. Kelima berlari ke kanan 6,5 detik nyata dengan 750 px perjalanan dunia, kaki menapak, suster ngesot dengan tangan. Latar lorong panjang bergeser jauh. Dokter-suster rapat di belakang; Ara rapat dengan Iqbal dan Nicol. Jarak antar kelompok jelas. Hantu tetap samar saat tidak tersorot.",
       "nicol_doctor_chase": true,
       "review_note": "Satu lorong timur master, kamera samping. Dokter dan Suster Ngesot muncul di belakang dan benar-benar mengejar; suster bergerak dengan tangan, bukan berjalan dengan kaki. Iqbal menyorot ke belakang pada penampakan, senter tetap di tangannya. Tidak ada cahaya plafon. Ara tangan kosong, siluet 80 persen, semua karakter berjarak dan kaki menapak. Saat hantu berselisih, pencari kabur jauh ke kanan; jangan ulangi arah atau teleportasi."
     },
@@ -902,11 +894,11 @@
       "run_continuation": true,
       "card": "",
       "pos": {
-        "suster_ngesot": 230,
-        "hantu_dokter": 560,
-        "ara_hantu": 890,
-        "iqbal": 1290,
-        "nicol": 1690
+        "suster_ngesot": 150,
+        "hantu_dokter": 430,
+        "ara_hantu": 810,
+        "iqbal": 1090,
+        "nicol": 1390
       },
       "lines": [
         {
@@ -977,9 +969,11 @@
                 "ara_hantu"
               ],
               "direction": "right",
-              "distance": 350,
-              "dur": 3,
-              "emo": "scared"
+              "distance": 250,
+              "dur": 6,
+              "emo": "scared",
+              "nicol_chase": true,
+              "sfx": "run_steps"
             }
           ]
         }
@@ -987,11 +981,11 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 650,
-        "end_offset": 750,
+        "offset": 750,
+        "end_offset": 1050,
         "follow": "nicol"
       },
-      "action": "Suster ngos-ngosan tertinggal dan berhenti ngesot. Dokter menoleh dan berhenti karena kesal. Suster dan dokter berbantah sebentar; ketiga pencari panik sambil menoleh ke belakang, kemudian langsung lari ke kanan meninggalkan dua hantu di tempat. Ketiganya lari bersama, jangan membiarkan Ara hilang.",
+      "action": "Setelah kejaran 6,5 detik, suster tertinggal dan berhenti, dokter menoleh kesal. Suster dan dokter berbantah sebentar; trio panik lalu lari lagi 6 detik sampai para hantu tertinggal di luar layar, tanpa U-turn. Ara tetap dekat dua kakaknya. Kedua hantu tetap terlihat walau senter bergeser.",
       "nicol_doctor_chase": true,
       "review_note": "Satu lorong timur master, kamera samping. Dokter dan Suster Ngesot muncul di belakang dan benar-benar mengejar; suster bergerak dengan tangan, bukan berjalan dengan kaki. Iqbal menyorot ke belakang pada penampakan, senter tetap di tangannya. Tidak ada cahaya plafon. Ara tangan kosong, siluet 80 persen, semua karakter berjarak dan kaki menapak. Saat hantu berselisih, pencari kabur jauh ke kanan; jangan ulangi arah atau teleportasi."
     },
@@ -1106,12 +1100,12 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 1100
+        "offset": 1250
       },
       "pos": {
-        "nicol": 1690,
-        "iqbal": 1290,
-        "ara_hantu": 890
+        "nicol": 1440,
+        "iqbal": 1140,
+        "ara_hantu": 860
       },
       "run_continuation": true
     },
@@ -1179,12 +1173,12 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 1100
+        "offset": 1250
       },
       "pos": {
-        "nicol": 1690,
-        "iqbal": 1290,
-        "ara_hantu": 890
+        "nicol": 1440,
+        "iqbal": 1140,
+        "ara_hantu": 860
       },
       "run_continuation": true
     }
