@@ -24,8 +24,9 @@ def geometry(S,f,t,actor_x):
     world=S["world"]
     q=opening(f,t)
     x=door_spec(world,f["p"]["label"])["x"]-MW.camera_offset(world,S,t,actor_x)
-    leafw=204*math.cos(1.2*q)
-    return x,leafw,q,(x+184*math.cos(1.2*q),534.)
+    angle=1.46 if f['p'].get('mode')=='ward_entry' else 1.2
+    leafw=204*math.cos(angle*q)
+    return x,leafw,q,(x+184*math.cos(angle*q),534.)
 def draw(frame,S,f,t,actor_x):
     if t<f["t0"]:return
     x,w,q,_=geometry(S,f,t,actor_x)
@@ -34,6 +35,14 @@ def draw(frame,S,f,t,actor_x):
     # unchanged jamb, top/bottom, wall label. Only leaf and exposed room change.
     d.rectangle((x,294,x+204,758),fill="#253332",outline="#25282a",width=4)
     d.polygon([(x+2,755),(x+202,755),(x+202,657),(x+w+8,625)],fill="#68756f")
+    if f["p"].get("mode")=="ward_entry" and q>.32:
+        # The torch reveals the dark threshold and a distant bed rail beyond the leaf.
+        d.rectangle((x+8,307,x+197,657),fill="#263433")
+        d.line((x+196,308,x+196,755),fill="#a1a49e",width=6)
+        d.line((x+8,755,x+196,755),fill="#afb1a8",width=5)
+        d.rectangle((x+68,585,x+191,607),fill="#89928a",outline="#4b5350",width=3)
+        d.line((x+70,607,x+70,650),fill="#626c64",width=4)
+        d.line((x+188,607,x+188,650),fill="#626c64",width=4)
     for y in (365,414,462):
         d.line((x+w+6,y,x+195,y),fill="#52605e",width=3)
     d.polygon([(x,294),(x+w,294+18*q),(x+w,758-15*q),(x,758)],fill="#66747a",outline="#25282a",width=4)
@@ -61,6 +70,12 @@ def pose(st,S,ident,f,t,actor_x,feet_x,feet_y,k):
 def walk_target(world, name):
     """The named handle approach is always relative to the specific door and fixed camera."""
     if not str(name).startswith("master_door_"):return None
-    label=PREFIX+name[len("master_door_"):]
+    target=name[len("master_door_"):]
+    shift=-20
+    if target.startswith("follow_"):
+        target=target[len("follow_"):];shift=-340
+    elif target.startswith("entry_"):
+        target=target[len("entry_"):];shift=140
+    label=PREFIX+target
     if not world or "end_offset" in world:raise ValueError("Master door staging needs a fixed camera")
-    return float(door_spec(world,label)["x"]-world["offset"]-20)
+    return float(door_spec(world,label)["x"]-world["offset"]+shift)

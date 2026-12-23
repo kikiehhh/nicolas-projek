@@ -23,7 +23,7 @@
     "total": 5
   },
   "final": false,
-  "story_revision": "rescue-crossover-v5-nicol7-ara-natural-dialogue",
+  "story_revision": "rescue-crossover-v6-nicol7-ward-door-clear",
   "events": [],
   "memory": [],
   "facts": [],
@@ -184,16 +184,17 @@
               "do": "walk",
               "who": "nicol",
               "to": "master_door_ward",
-              "dur": 1.6,
+              "dur": 2.5,
               "emo": "worried"
             },
             {
               "do": "fx",
               "kind": "inspection_door",
-              "dur": 3.2,
+              "dur": 6,
               "label": "master:ward",
               "who": "nicol",
-              "sfx": "creak"
+              "sfx": "creak",
+              "mode": "ward_entry"
             }
           ]
         },
@@ -205,7 +206,16 @@
           "emo": "scared",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "walk",
+              "who": "iqbal",
+              "to": "master_door_follow_ward",
+              "dur": 2.2,
+              "emo": "scared"
+            }
+          ]
         },
         {
           "who": "nicol",
@@ -215,10 +225,19 @@
           "emo": "worried",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "walk",
+              "who": "nicol",
+              "to": "master_door_entry_ward",
+              "dur": 2.2,
+              "emo": "worried"
+            }
+          ]
         }
       ],
-      "action": "Lorong timur yang sama, posisi kedua tokoh meneruskan akhir shot sebelumnya. Nicol berjalan ke pintu bangsal, meraih gagang, lalu membuka daun pada engsel tetap; Iqbal menyinari dari belakang. Daun tetap terbuka sampai potong ke dalam bangsal.",
+      "action": "Lorong timur gelap, dari posisi akhir sebelumnya. Nicol berjalan menuju pintu bangsal, benar-benar meraih gagang. Daun pintu menipis saat berputar pada engsel kiri yang tetap sampai hampir 90 derajat; celah gelap dalam bangsal membuka lebar dan terlihat disenter. Iqbal melangkah mendekat di belakang. Saat Nicol bilang ikut, Nicol melangkah ke ambang, lalu cut ke dalam bangsal. Daun tetap terbuka selama mereka bergerak.",
       "review_wide_camera": true,
       "pos": {
         "nicol": 1180,
@@ -229,7 +248,7 @@
       "outage_lights": {
         "iqbal": "torch"
       },
-      "review_note": "Gunakan denah rute kanan, bukan latar laundry Bayu. Shot lebar/serong saat tangan menyentuh gagang, tanpa garis/arah pintu berubah; jangan tambahkan jeda kosong setelah pintu terbuka. Pakai satu bentang lorong servis kanan (bukan laundry Bayu), posisi pintu, loker, pipa, dan arah perjalanan konsisten. Kamera samping lebar tetap; latar dan lantai bergerak selaras langkah. Gedung gelap tanpa lampu plafon, senter Iqbal hanya menyapu area tujuan. Jangan potong sampai langkah/aksi penting terlihat.",
+      "review_note": "Kamera samping tetap, pintu BANGSAL MAWAR benar-benar berubah dari daun tertutup ke terbuka hampir tegak lurus pada engsel kiri; lihat celah dan bagian dalam bangsal, tangan Nicol mencapai gagang. Setelah terbuka Iqbal maju, Nicol melangkah ke ambang; jangan potong sebelum langkahnya. Lampu plafon mati, hanya senter Iqbal. Jangan tambahkan adegan atau dialog baru, jangan ubah jalur master.",
       "approved_reference": "lorong-panjang-samping-tetap",
       "world": {
         "map": "hospital",

@@ -17,7 +17,7 @@ edit("drama_auto_stage.py",'            if st["kind"]=="inspection_door" and str
 edit("drama_satpam.py",'SFX_EXEMPT = {','SFX_EXEMPT = {"ara_cry","ara_cry_distant","quiet_single_knock",')
 edit("drama_satpam.py",'{"cast": GHOSTS, "do": {"ghost"}, "next": True}','{"cast": GHOSTS | {"ara_hantu"}, "do": {"ghost"}, "next": True}')
 # Scope custom poses to existing ward Ara and exact episode; never change other renders.
-edit("drama_auto_produce.py",'        scn["source_scene"] = si','        if ep.get("id")=="ep07" and ep.get("story_revision")=="rescue-crossover-v5-nicol7-ara-natural-dialogue":\n            scn["ara_ward_revision"]=True\n            if si==2:\n                actors["nicol"]["x"]=200.; actors["iqbal"]["x"]=-130.\n                scn["beats"]=[("cam","wide"),("walk","nicol",810.,2.15,False),("walk","iqbal",480.,2.15,False),("wait",2.15)]+scn["beats"]\n            if si==4:\n                scn["beats"] += [("cam","wide"),("walk","iqbal",-850.,3.5,False),("walk","nicol",-520.,3.5,False),("walk","ara_hantu",-10.,3.5,False),("wait",3.5)]\n        scn["source_scene"] = si')
+edit("drama_auto_produce.py",'        scn["source_scene"] = si','        if ep.get("id")=="ep07" and ep.get("story_revision") in ("rescue-crossover-v5-nicol7-ara-natural-dialogue","rescue-crossover-v6-nicol7-ward-door-clear"):\n            scn["ara_ward_revision"]=True\n            if si==2:\n                actors["nicol"]["x"]=200.; actors["iqbal"]["x"]=-130.\n                scn["beats"]=[("cam","wide"),("walk","nicol",810.,2.15,False),("walk","iqbal",480.,2.15,False),("wait",2.15)]+scn["beats"]\n            if si==4:\n                scn["beats"] += [("cam","wide"),("walk","iqbal",-850.,3.5,False),("walk","nicol",-520.,3.5,False),("walk","ara_hantu",-10.,3.5,False),("wait",3.5)]\n        scn["source_scene"] = si')
 edit("drama_yt.py",'        if type(sc.get("source_scene")) is int:', '        if sc.get("ara_ward_revision"): S["ara_ward_revision"]=True\n        if type(sc.get("source_scene")) is int:')
 edit("drama_yt.py",'def make_sfx(name):','''def make_sfx(name):
     if name=="quiet_single_knock":
@@ -100,3 +100,6 @@ edit("drama_yt.py",'        tint = np.asarray((1.0, 0.95, 0.79) if torch else (0
             m+=.22*np.exp(-((dx/190)**2+(dy/230)**2))
         tint = np.asarray((1.0, 0.95, 0.79) if torch else (0.80, 0.90, 1.0), np.float32)''')
 edit("drama_sets_rs.py",'    p.line([(1220, 580), (1250, 580), (1262, 545), (1278, 605), (1290, 580), (1330, 580)], (90, 255, 140), 3)','    p.line([(1220, 580), (1250, 580), (1262, 545), (1278, 605), (1290, 580), (1330, 580)], (50, 60, 59), 2)')
+
+# Ara reaches the adults' waist when standing (.73 rig height × .69 scale), rather than looking toy-sized.
+edit("drama_auto_produce.py",'actor["scale"]=float(actor.get("scale") or 1.0)*.45','actor["scale"]=float(actor.get("scale") or 1.0)*.69')
