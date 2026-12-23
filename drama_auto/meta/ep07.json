@@ -1,8 +1,8 @@
 {
   "episode_id": "ep07",
-  "duration_s": 365.548,
+  "duration_s": 331.673,
   "title": "Ara Mau Main | Kisah Nicol Eps. 7 | Kisah Nicol Eps. 7",
-  "description": "Nicol dan Iqbal menemukan Rara yang menangis sambil memeluk boneka.\n\nKalau kamu di posisi mereka, berani balik untuk temanmu? Tulis di kolom komentar!\n\nKisah Nicol adalah serial kartun komedi orisinal tentang Nicol, mantan preman botak bertato yang tobat dan jadi driver ojol motor di Komplek Diamond, bersama istrinya Sarah, Udin, Om Dedi dan warga sekitar. Episode baru tiap hari jam 06:00 WITA di Pararel Story.\n\nCerita, karakter dan gambar orisinal. Suara karakter dibuat dengan AI text-to-speech (suara bawaan, bukan tiruan suara orang).\n\n#KisahNicol #OjolSangar #kartunlucu #komediindonesia #animasiindonesia",
+  "description": "Nicol dan Iqbal menyusuri lorong, menemukan Ara yang kehilangan bonekanya, lalu sepakat mencari Udin dan boneka bersama.\n\nKalau kamu di posisi mereka, berani balik untuk temanmu? Tulis di kolom komentar!\n\nKisah Nicol adalah serial kartun komedi orisinal tentang Nicol, mantan preman botak bertato yang tobat dan jadi driver ojol motor di Komplek Diamond, bersama istrinya Sarah, Udin, Om Dedi dan warga sekitar. Episode baru tiap hari jam 06:00 WITA di Pararel Story.\n\nCerita, karakter dan gambar orisinal. Suara karakter dibuat dengan AI text-to-speech (suara bawaan, bukan tiruan suara orang).\n\n#KisahNicol #OjolSangar #kartunlucu #komediindonesia #animasiindonesia",
   "tags": [
     "Kisah Nicol",
     "Ojol Sangar",
@@ -19,9 +19,11 @@
   "playlist": "Kisah Nicol",
   "voice_identity_policy": "bayu-nicol-voice-lock-v1",
   "voice_contract_sha256": "9a21f0a0fcb190942d7fa390c995dbbd522ff87eca6627def096977a11954049",
-  "voice_takes_sha256": "51acdff0935bfaf6e3f030ead6b1281739aa6a3b906f4fd14e27d6d3240fc7d7",
-  "voice_identity_lines": 65,
-  "story_revision": "rescue-crossover-v1-nicol-3-connected-dark-corridor-no-repeated-entry",
+  "voice_takes_sha256": "2c034bb19d607dbdaf81903a65a937331cc0d5ad6f8ac43c8c024c8d87577ee4",
+  "voice_identity_lines": 64,
+  "story_revision": "rescue-crossover-v9-nicol7-doll-doctor-chase",
   "score_policy": "lorong-nada-gesek-horror-only-v3",
-  "score_media_sha256": "f0f82d309517cb298991d2063783772247059636456f766bb1f0d4ebb4e86c01"
+  "score_media_sha256": "9e2c6d62c45fccc9b4f3943ca1896529be46ed0a65919502bfd8c79b99bb0121",
+  "source_episode": "ep07",
+  "kind": "fixed"
 }
