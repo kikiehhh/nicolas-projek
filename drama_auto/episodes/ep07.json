@@ -23,7 +23,7 @@
     "total": 5
   },
   "final": false,
-  "story_revision": "rescue-crossover-v6-nicol7-ward-door-clear",
+  "story_revision": "rescue-crossover-v7-nicol7-long-hall-ara-cry",
   "events": [],
   "memory": [],
   "facts": [],
@@ -60,7 +60,19 @@
           "emo": "worried",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "walk",
+              "who": "nicol",
+              "with": [
+                "iqbal"
+              ],
+              "to": "master_group_east_stroll",
+              "dur": 4.5,
+              "emo": "worried"
+            }
+          ]
         },
         {
           "who": "iqbal",
@@ -76,6 +88,46 @@
           "who": "nicol",
           "text": "Mereka lewat pintu sebelah. Kita cari Udin dulu. Nanti kita nyusul.",
           "dir": "Nada tenang, hangat, tegas, percakapan natural.",
+          "gesture": "explain",
+          "emo": "worried",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "after": [
+            {
+              "do": "walk",
+              "who": "nicol",
+              "with": [
+                "iqbal"
+              ],
+              "to": "master_group_east_stroll",
+              "dur": 4.5,
+              "emo": "worried"
+            },
+            {
+              "do": "react",
+              "who": "iqbal",
+              "emo": "scared",
+              "gesture": "shock",
+              "dur": 1.35,
+              "sfx": "quiet_pipe_drips"
+            }
+          ]
+        },
+        {
+          "who": "iqbal",
+          "text": "Bang! Loker tadi bunyi, Bang!",
+          "dir": "Percakapan natural, bukan membaca; tempo singkat, komedi dari gugup Iqbal.",
+          "gesture": "shock",
+          "emo": "scared",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Cuma air netes, Bal. Jangan senter muka gue terus.",
+          "dir": "Percakapan natural, bukan membaca; tempo singkat, komedi dari gugup Iqbal.",
           "gesture": "explain",
           "emo": "worried",
           "sfx": "",
@@ -103,18 +155,18 @@
           "exit": false
         }
       ],
-      "action": "Lanjut langsung saat Nicol dan Iqbal masih berlari ke kanan di lorong servis yang gelap. Tidak mengulang lobi. Kamera lateral menyusuri strip timur, keduanya berhenti lalu bicara; Iqbal mengarahkan senter ke depan. Pintu bangsal di depan mereka masih tertutup.",
+      "action": "Nicol dan Iqbal lanjut berlari ke kanan, berhenti utuh, lalu berjalan jauh dua kali di lorong servis gelap. Mereka melewati pintu cabang dan loker tinggi yang menempel dinding, tetap satu kamera samping. Iqbal kaget dengar tetesan air; Nicol menenangkan dengan candaan singkat. Mereka terus maju, bukan diam, lalu berhenti dekat bangsal yang masih tertutup. Tangisan Ara baru terdengar pada adegan berikutnya.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
         "iqbal": "torch"
       },
       "approved_reference": "lorong-panjang-samping-tetap",
-      "review_note": "Pertahankan posisi kaki, pintu di belakang, urutan Nicol–Iqbal, gelap dan senter Iqbal persis dari penutup Nicol 6. Potong dead air, jangan gunakan adegan Suzuki/Bayu atau shot masuk ulang. Sambungkan secara visual mulut lorong servis ke pintu bangsal. Pakai satu bentang lorong servis kanan (bukan laundry Bayu), posisi pintu, loker, pipa, dan arah perjalanan konsisten. Kamera samping lebar tetap; latar dan lantai bergerak selaras langkah. Gedung gelap tanpa lampu plafon, senter Iqbal hanya menyapu area tujuan. Jangan potong sampai langkah/aksi penting terlihat. Pembukaan wajib terlihat masih lari, bergerak searah minimal beberapa langkah, berhenti utuh sebelum dialog pertama; jangan terpotong atau teleport. Tidak ada pengulangan footage episode sebelumnya. Dialog setelah lari lanjut di jalur servis; tidak mengulang adegan perpisahan. Tidak ada SFX pintu sebelum pintu bergerak.",
+      "review_note": "Pintu cabang, loker tinggi, perabot dan lantai harus bergeser konsisten seiring langkah nyata; pembuka sambung dari arah kanan, dua kali jalan kelompok aktif, tidak teleport. Reaksi Iqbal terhadap tetes air singkat, jangan ubah gelap lampu/senter.",
       "review_wide_camera": true,
       "pos": {
-        "nicol": 680,
-        "iqbal": 290
+        "nicol": 520,
+        "iqbal": 150
       },
       "intro": [
         {
@@ -124,7 +176,7 @@
             "iqbal"
           ],
           "direction": "right",
-          "distance": 500,
+          "distance": 350,
           "dur": 2.2,
           "emo": "scared",
           "sfx": "run_steps"
@@ -138,7 +190,7 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 100,
+        "offset": 0,
         "end_offset": 550,
         "follow": "nicol"
       }
@@ -240,8 +292,8 @@
       "action": "Lorong timur gelap, dari posisi akhir sebelumnya. Nicol berjalan menuju pintu bangsal, benar-benar meraih gagang. Daun pintu menipis saat berputar pada engsel kiri yang tetap sampai hampir 90 derajat; celah gelap dalam bangsal membuka lebar dan terlihat disenter. Iqbal melangkah mendekat di belakang. Saat Nicol bilang ikut, Nicol melangkah ke ambang, lalu cut ke dalam bangsal. Daun tetap terbuka selama mereka bergerak.",
       "review_wide_camera": true,
       "pos": {
-        "nicol": 1180,
-        "iqbal": 790
+        "nicol": 1270,
+        "iqbal": 900
       },
       "face_rest": "worried",
       "arc_blackout": true,
@@ -262,7 +314,7 @@
           "who": "iqbal",
           "emo": "scared",
           "gesture": "think_r",
-          "dur": 2.4,
+          "dur": 3.4,
           "sfx": "ara_cry_distant"
         }
       ]
@@ -315,14 +367,24 @@
           "emo": "worried",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "react",
+              "who": "ara_hantu",
+              "emo": "sad",
+              "gesture": "clasp",
+              "dur": 1.0,
+              "sfx": "ara_cry_soft"
+            }
+          ]
         },
         {
           "who": "ara_hantu",
           "text": "Ara nggak ada teman, Kak. Kakak mau main sama Ara?",
           "dir": "Suara anak kecil yang alami, lembut; sesenggukan hanya sebelum kata jika sedang menangis.",
           "gesture": "clasp",
-          "emo": "worried",
+          "emo": "sad",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -352,7 +414,7 @@
           "text": "Oh, Kak Udin! Tadi Ara lihat dia dibawa ke lorong.",
           "dir": "Suara anak kecil yang alami, lembut; sesenggukan hanya sebelum kata jika sedang menangis.",
           "gesture": "clasp",
-          "emo": "worried",
+          "emo": "sad",
           "sfx": "",
           "enter": false,
           "exit": false
@@ -408,14 +470,20 @@
           "exit": false,
           "after": [
             {
+              "do": "fx",
+              "kind": "ara_bed_down",
+              "who": "ara_hantu",
+              "dur": 1.65
+            },
+            {
               "do": "stand",
               "who": "ara_hantu",
-              "dur": 0.8
+              "dur": 0.5
             }
           ]
         }
       ],
-      "action": "Interior bangsal dari denah master: bentang samping panjang, ranjang berdebu, meja perawatan, kursi, lemari dan tirai tua. Ara benar-benar duduk di lantai di sisi ranjang memeluk boneka, sesenggukan menyeramkan terdengar sebelum Iqbal bicara; senter mengungkap wajah dan tubuh setinggi pinggang dewasa saat berdiri. Iqbal kaget dan menarik lengan Nicol ke arah pintu, Nicol menahan dan mengajak mendekat. Ara masih duduk sepanjang percakapan awal, lalu berdiri ketika setuju membantu. Tidak ada lampu ruangan.",
+      "action": "Interior bangsal dari denah master: bentang samping panjang, ranjang berdebu, meja perawatan, kursi, lemari dan tirai tua. Ara benar-benar duduk di tepi kasur ranjang ketiga memeluk boneka, sesenggukan menyeramkan terdengar sebelum Iqbal bicara; senter mengungkap wajah dan tubuh setinggi pinggang dewasa saat berdiri. Iqbal kaget dan menarik lengan Nicol ke arah pintu, Nicol menahan dan mengajak mendekat. Ara masih duduk di ranjang sepanjang percakapan awal sambil menahan tangis. Setelah setuju membantu, ia turun dari tepi kasur hingga kedua kaki menapak lantai sebelum berdiri. Tidak ada lampu ruangan.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
@@ -426,11 +494,11 @@
         "location": "ward"
       },
       "review_wide_camera": true,
-      "review_note": "Tangisan anak menyeramkan terdengar sebelum dialog. Duduk nyata: bokong dekat lantai, lutut ditekuk, kaki menyentuh lantai; tidak mengambang. Boneka tetap di tangan. Iqbal menarik lengan Nicol dengan kontak tangan yang jelas, tidak ada anggota tubuh terlepas. Kamera samping lebar seperti Bayu, interior master panjang dengan perabot tetap. Senter satu-satunya cahaya, jangan menyalakan lampu ruangan. Ara setinggi pinggang dewasa saat berdiri; jangan ganti ukuran.",
+      "review_note": "Tangisan anak menyeramkan terdengar sebelum dialog. Duduk nyata di tepi ranjang: pinggul menyentuh kasur, lutut ditekuk, kaki menggantung secara wajar. Setelah setuju membantu, turun perlahan sampai menapak lantai, tanpa melayang atau teleport. Boneka tetap di tangan. Iqbal menarik lengan Nicol dengan kontak tangan yang jelas, tidak ada anggota tubuh terlepas. Kamera samping lebar seperti Bayu, interior master panjang dengan perabot tetap. Senter satu-satunya cahaya, jangan menyalakan lampu ruangan. Ara setinggi pinggang dewasa saat berdiri; jangan ganti ukuran.",
       "pos": {
         "iqbal": 480,
         "nicol": 810,
-        "ara_hantu": 1320
+        "ara_hantu": 1450
       },
       "sit": [
         "ara_hantu"
@@ -441,7 +509,7 @@
           "who": "ara_hantu",
           "emo": "sad",
           "gesture": "clasp",
-          "dur": 2.8,
+          "dur": 3.4,
           "sfx": "ara_cry"
         }
       ],
@@ -564,7 +632,7 @@
       "pos": {
         "iqbal": 480,
         "nicol": 810,
-        "ara_hantu": 1320
+        "ara_hantu": 1450
       },
       "run_continuation": true
     },
@@ -598,12 +666,18 @@
           "emo": "worried",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "wait",
+              "dur": 0.35
+            }
+          ]
         },
         {
           "who": "ara_hantu",
-          "text": "Kakak takut pocong yang merah itu juga?",
-          "dir": "Suara anak kecil yang alami, lembut; sesenggukan hanya sebelum kata jika sedang menangis.",
+          "text": "Kak, kalian juga takut sama pocong merah itu?",
+          "dir": "Anak yang masih cemas, jeda natural setelah Kak, nada bertanya, tidak melengking atau ceria.",
           "gesture": "clasp",
           "emo": "scared",
           "sfx": "",
@@ -655,7 +729,7 @@
       "pos": {
         "iqbal": 480,
         "nicol": 810,
-        "ara_hantu": 1320
+        "ara_hantu": 1450
       },
       "run_continuation": true
     },
@@ -739,7 +813,7 @@
       },
       "approved_reference": "lorong-panjang-samping-tetap",
       "review_wide_camera": true,
-      "review_note": " Pakai satu bentang lorong servis kanan (bukan laundry Bayu), posisi pintu, loker, pipa, dan arah perjalanan konsisten. Kamera samping lebar tetap; latar dan lantai bergerak selaras langkah. Gedung gelap tanpa lampu plafon, senter Iqbal hanya menyapu area tujuan. Jangan potong sampai langkah/aksi penting terlihat.",
+      "review_note": "Pakai satu bentang lorong servis kanan (bukan laundry Bayu), posisi pintu, loker, pipa, dan arah perjalanan konsisten. Kamera samping lebar tetap; latar dan lantai bergerak selaras langkah. Gedung gelap tanpa lampu plafon, senter Iqbal hanya menyapu area tujuan. Jangan potong sampai langkah/aksi penting terlihat. Ara tetap hadir sebagai siluet samar di luar sorotan, wajah jelas hanya saat terkena senter. Jangan hilang tiba-tiba.",
       "world": {
         "map": "hospital",
         "location": "east",
@@ -823,7 +897,7 @@
       },
       "approved_reference": "lorong-panjang-samping-tetap",
       "review_wide_camera": true,
-      "review_note": " Pakai satu bentang lorong servis kanan (bukan laundry Bayu), posisi pintu, loker, pipa, dan arah perjalanan konsisten. Kamera samping lebar tetap; latar dan lantai bergerak selaras langkah. Gedung gelap tanpa lampu plafon, senter Iqbal hanya menyapu area tujuan. Jangan potong sampai langkah/aksi penting terlihat.",
+      "review_note": "Pakai satu bentang lorong servis kanan (bukan laundry Bayu), posisi pintu, loker, pipa, dan arah perjalanan konsisten. Kamera samping lebar tetap; latar dan lantai bergerak selaras langkah. Gedung gelap tanpa lampu plafon, senter Iqbal hanya menyapu area tujuan. Jangan potong sampai langkah/aksi penting terlihat. Ara tetap hadir sebagai siluet samar di luar sorotan, wajah jelas hanya saat terkena senter. Jangan hilang tiba-tiba.",
       "action": "Iqbal menggunakan tangan bebas untuk mengetuk satu kali pipa logam tetap pada koordinat timur 2379, tepat ketika buku jari menyentuh pipa. Senter tetap di tangan kanan; suara jelas. Mereka diam mendengar. Akhiri setelah ketukan; jawaban dua rapat satu terlambat menjadi pembuka Nicol 8.",
       "world": {
         "map": "hospital",
