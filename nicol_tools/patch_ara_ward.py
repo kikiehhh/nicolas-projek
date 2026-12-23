@@ -141,3 +141,11 @@ edit("drama_yt.py",'        if powerless and (ident in GHOST_IDS or ident.starts
 edit("drama_auto_stage.py",'if name in ("master_group_east","master_group_lobby_west","master_group_lobby_east","master_group_fork"):', 'if name in ("master_group_east","master_group_lobby_west","master_group_lobby_east","master_group_fork","master_group_east_stroll"):')
 edit("drama_auto_stage.py",'loc,sign={"master_group_east":("east",1),','loc,sign={"master_group_east_stroll":("east",1),"master_group_east":("east",1),')
 edit("drama_auto_stage.py",'d["group_shift"]=350*sign','d["group_shift"]=(200 if name=="master_group_east_stroll" else 350)*sign')
+
+edit("drama_rig.py",'name="Rara", skin=(208,210,226), hair=(48,38,65), face="young",','name="Rara", skin=(200,212,222), hair=(40,34,57), face="young",')
+
+edit("drama_rig.py",'head_wear="long", hair_clip=(189,165,200), blush=True, height=.73,','head_wear="long", hair_clip=(174,159,187), blush=False, height=.73,')
+
+edit("drama_rig.py",'        if cid == "ara_hantu":\n            from drama_rescue_art import face_detail','        if cid == "ara_hantu":\n            if s==-1:\n                cv.ell(ex,ey+3.9,3.7,2.4,(140,145,168))\n                cv.arc(ex,ey+3.0,3.0,2.1,15,165,(112,119,146),.45)\n            from drama_rescue_art import face_detail')
+
+edit("drama_rig.py",'    cv.poly(body, c)\n    if _belly(ch) >= 4 and not seated:','    cv.poly(body, c)\n    if cid=="ara_hantu":\n        # Weathered pajama cloth, no injury/gore: fixed smudges and worn seam\n        # stay attached to torso as she sits, descends or walks.\n        cv.ell(-5.6,-26.0,2.3,2.9,(104,102,132))\n        cv.ell(6.1,-11.7,1.5,2.3,(108,102,134))\n        cv.line([(-8.,-3.2),(-4.,-2.4),(-1.,-3.5),(2.,-2.5),(5.,-3.4)],(84,84,111),.55)\n    if _belly(ch) >= 4 and not seated:')
