@@ -53,9 +53,9 @@ edit("drama_auto_publish.py", [(anchor,anchor+
     '                continue  # removed historical upload is not a release signal\n',1)])
 
 # Native compiled marks now replace the old renderer-side patch; fail closed
-# unless every Nicol 6 source scene has an exact rendered time boundary.
+# unless every Nicol 6/7 source scene has an exact rendered time boundary.
 anchor="    windows = scene_windows(ep, marks, duration)"
-exact='''    if epid == "ep06":
+exact='''    if epid in ("ep06", "ep07"):
         try:
             rows = marks["scenes"]
             bounds = {row["si"]: row for row in rows}
@@ -74,9 +74,44 @@ exact='''    if epid == "ep06":
             windows = exact
         except (KeyError, TypeError, ValueError):
             report["status"] = "deferred"
-            report["detail"] = "Nicol 6 requires valid compiled scene timing before vision review"
+            report["detail"] = f"{epid} requires valid compiled scene timing before vision review"
             return report'''
 edit("drama_auto_review.py", [(anchor,anchor+"\n"+exact,1)])
+
+# Nicol 7 review originally missed the silent ward-door and exit actions, sampling
+# mostly dialogue frames. Require compiled inspection phases, include the action
+# and post-dialogue walking tail, and preserve the strict vision verdict.
+phase_anchor='    action_samples = {}'
+phase_code='''    if epid == "ep07":
+        try:
+            door = bounds[1]
+            phases, = door["inspection_phases"]
+            opened, = door["inspection"]
+            a, b = float(door["t0"]), float(door["t1"])
+            p0, p1, p2 = map(float, phases)
+            opened = float(opened)
+            if not a < p0 < p1 < p2 < opened < b:
+                raise ValueError("invalid ordered ward door phases")
+            # Closed leaf, reach, swing, open hold, then actual entry.
+            action_samples[1] = [max(a+.1, p0-2.3), p0, p1, p2, opened,
+                                 min(b-.1, opened+1.3), b-2.0, b-.15]
+            # Final line ends before the authored group exit. Capture the walking
+            # tail, never adjacent shots; retain full dialogue samples as well.
+            row = bounds[4]
+            a, b = float(row["t0"]), float(row["t1"])
+            last = max(float(l["t1"]) for l in marks["lines"]
+                       if a <= float(l["t0"]) < b)
+            if not a < last < b:
+                raise ValueError("missing ward exit tail")
+            action_samples[4] = [last+(b-last)*f for f in (.05,.3,.6,.9)]
+        except (KeyError, TypeError, ValueError):
+            report["status"] = "deferred"
+            report["ok"] = False
+            report["detail"] = "Nicol 7 requires ordered ward door and exit action marks"
+            return report'''
+edit("drama_auto_review.py", [(phase_anchor,phase_anchor+"\n"+phase_code,1),
+    ('if not contact_sheet(mp4, times, sheet):',
+     'if not contact_sheet(mp4, times, sheet, width=1536 if epid == "ep07" and si in (1, 4) else 960):',1)])
 
 # Authored open-hand wave should not acquire the default phone prop.
 fn="def _prop_for(cid, gesture):\n"
