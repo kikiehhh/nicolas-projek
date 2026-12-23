@@ -374,7 +374,7 @@
               "who": "ara_hantu",
               "emo": "sad",
               "gesture": "clasp",
-              "dur": 1.0,
+              "dur": 1,
               "sfx": "ara_cry_soft"
             }
           ]
@@ -441,8 +441,8 @@
         },
         {
           "who": "iqbal",
-          "text": "Badannya bulat, rambutnya mohawk. Kamu lihat nggak, Dek?",
-          "dir": "Iqbal ketakutan, suara gemetar natural; jangan membaca datar.",
+          "text": "Badannya bulat, rambutnya mohawk. Pernah lihat, Dek?",
+          "dir": "Iqbal menjelaskan ciri Udin dengan nada waswas. Ucapkan persis sekali, tanpa tambahan, tanpa mengulang kata.",
           "gesture": "think_r",
           "emo": "scared",
           "sfx": "",
@@ -481,8 +481,8 @@
         },
         {
           "who": "iqbal",
-          "text": "Bang, kita mau percaya sama dia? Gue masih takut, Bang.",
-          "dir": "Iqbal ketakutan, suara gemetar natural; jangan membaca datar.",
+          "text": "Bang, lo yakin sama anak ini? Gue masih takut.",
+          "dir": "Iqbal bicara pelan ke Nicol, waswas, satu kalimat tanya lalu jeda kecil dan satu kalimat pendek. Hanya ucapkan teks persis, jangan menambah kata, mengulang, atau menyambung dialog lain.",
           "gesture": "think_r",
           "emo": "scared",
           "sfx": "",
