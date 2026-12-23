@@ -366,3 +366,17 @@ python3 nicol_tools/patch_fork_v4.py .
 
 # Nicol7: grounded child, aligned torch and original sob/knock cues.
 python3 nicol_tools/patch_ara_ward.py .
+
+# Recorded character-voice SFX, only on explicitly authored apparition cues.
+cp nicol_tools/drama_ghost_voice.py drama_ghost_voice.py
+python3 - <<'PY_GHOSTVOICE'
+from pathlib import Path
+def edit(file,old,new):
+    p=Path(file);s=p.read_text()
+    if new in s:return
+    if s.count(old)!=1:raise RuntimeError("Ghost voice anchor mismatch: "+file)
+    s=s.replace(old,new,1);compile(s,str(p),"exec");p.write_text(s)
+edit("drama_auto_stage.py","\nSFX_OK = {",'\nSFX_OK = {"kunti_voice_laugh","sundel_voice_laugh",')
+edit("drama_satpam.py",'"ghost": {"scream_f", "ghost", "laugh_f", "ghost_reveal"}','"ghost": {"kunti_voice_laugh","sundel_voice_laugh","scream_f", "ghost", "laugh_f", "ghost_reveal"}')
+edit("drama_yt.py","def make_sfx(name):",'def make_sfx(name):\n    if name in ("kunti_voice_laugh","sundel_voice_laugh"):\n        from drama_ghost_voice import render\n        return render(name,SR).copy()')
+PY_GHOSTVOICE
