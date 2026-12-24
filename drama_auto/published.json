@@ -77,7 +77,39 @@
       "asset": "Nicol7-V11b-Short.mp4",
       "sha256": "f7598bb1f0fd4ace20ae14d168a3a57256216b37e61f116cc8d9d56dbe8d38ff",
       "playlist_name": "Kisah Nicol Shorts",
-      "owner_approved_teaser": true
+      "owner_approved_teaser": true,
+      "caption_status": "COMING SOON — Full Kisah Nicol Eps. 7."
+    },
+    {
+      "episode_id": "ep06",
+      "video_id": "WrRzhmtcuWk",
+      "url": "https://youtu.be/WrRzhmtcuWk",
+      "title": "Simpang Lorong Servis | Kisah Nicol Eps. 6",
+      "published_wita": "2026-12-24 14:08",
+      "playlist": "PLPKNKzYTglAs",
+      "status": "public",
+      "privacy": "public",
+      "asset": "Nicol6-Sinkron-Bayu21-Final.mp4",
+      "sha256": "fcaf4c52606c89986bc778690372a39085b467bedb29c322c017327c5fcbc43a",
+      "owner_approved": true,
+      "source_bayu_public": "l5kvLMo9owA",
+      "archive_id": "1Jgng3HGRIXm_gze7S-3PHABf6Q80lbWf",
+      "notes": "Studio direct publish; exact Bayu 21 shared event through split, exclusive Nicol corridor continuation."
+    },
+    {
+      "episode_id": "short_ep06",
+      "source_episode": "ep06",
+      "video_id": "JDaC33I1qE0",
+      "url": "https://youtube.com/shorts/JDaC33I1qE0",
+      "title": "Dikejar Pocong, Nicol Terpisah! | Kisah Nicol Eps. 6 #Shorts",
+      "published_wita": "2026-12-24 14:12",
+      "status": "public",
+      "privacy": "public",
+      "playlist_name": "Kisah Nicol Shorts",
+      "asset": "Nicol6-Sinkron-Short.mp4",
+      "sha256": "32dc0ac862dcbdf43aded845850d844df6ca603ea3c829633450d9a2024c7622",
+      "related_video_id": "WrRzhmtcuWk",
+      "archive_id": "1xzII5VbfBcf-Ata1_Xc9Gfd1kqxlA1mt"
     }
   ],
   "_note": "Sinkron dengan YouTube Studio Pararel Story. Tanggal tanpa jam untuk rilis manual. Video Udin ep02 yang ditarik tidak dihitung.",
