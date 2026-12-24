@@ -14,8 +14,8 @@ POSITIONS = {
         ("damp", 390), ("stretcher", 1110), ("pipe", 2295),
         ("wheelchair", 3170), ("damp", 3850), ("bench", 4690)],
     "east": [
-        ("damp", 280), ("locker", 997), ("stretcher", 1120), ("pipe", 2305),
-        ("wheelchair", 3240), ("bench", 3960), ("damp", 4750)],
+        ("damp", 280), ("locker", 997), ("stretcher", 1120), ("damp", 2390), ("bench", 2850), ("wheelchair", 3460), ("stretcher", 3920), ("pipe", 4705),
+        ("wheelchair", 5640), ("bench", 6360), ("damp", 7150)],
     "stock": [
         ("stretcher", 380), ("damp", 1405), ("bench", 2160),
         ("wheelchair", 3090), ("pipe", 4100), ("damp", 5000),
