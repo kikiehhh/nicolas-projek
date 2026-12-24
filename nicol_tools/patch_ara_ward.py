@@ -411,3 +411,30 @@ edit("drama_satpam.py",'        if "rescue_quartet" not in sc and len(set(cast) 
                           and set(cast)=={"nicol","iqbal","ara_hantu","hantu_dokter"} and set(speakers)<=set(cast)
                           and sc.get("world",{}).get("map")=="hospital" and sc.get("world",{}).get("location")=="east")
         if not exact_v11_escape and "rescue_quartet" not in sc and len(set(cast) | set(speakers)) > MAX_ON_SCREEN:''')
+# Nicol6 final review: exact staged four-person fork run, not a general gate exemption.
+edit("drama_auto_produce.py",'        scn["source_scene"] = si','''        if ep.get("id")=="ep06" and ep.get("story_revision")=="rescue-crossover-v2-nicol-all-right-two-door-fork" and si==4 and sc.get("nicol6_fork_run") is True:
+            if not sc.get("fork_approach") or set(actors)!={"bayu","suzuki","iqbal","nicol"} or sc.get("world",{}).get("location")!="fork":
+                raise ValueError("Invalid exact Nicol6 fork run")
+            bs=scn["beats"];ix=[j for j,b in enumerate(bs) if b[0]=="walk"]
+            if len(ix)!=4 or bs[ix[-1]+1][0]!="wait":raise ValueError("Missing staged four-person parallel approach")
+            for j in ix:
+                b=bs[j];bs[j]=("run",b[1],b[2],6.5,False)
+            bs[ix[-1]+1]=("wait",6.5)
+            scn["nicol6_fork_run"]=True
+        scn["source_scene"] = si''')
+edit("drama_yt.py",'        if sc.get("nicol_v11_phase"): S["nicol_v11_phase"]=sc["nicol_v11_phase"]','''        if sc.get("nicol_v11_phase"): S["nicol_v11_phase"]=sc["nicol_v11_phase"]
+        if sc.get("nicol6_fork_run"): S["nicol6_fork_run"]=True''')
+edit("drama_yt.py",'            if S.get("nicol_doctor_chase") and (cid,t0) in S.get("runs",{}):','            if (S.get("nicol_doctor_chase") or S.get("nicol6_fork_run")) and (cid,t0) in S.get("runs",{}):')
+edit("drama_yt.py",'                    if S.get("nicol_doctor_chase") and op=="run":','                    if (S.get("nicol_doctor_chase") or S.get("nicol6_fork_run")) and op=="run":')
+edit("drama_run_gate.py",'        if not runs:\n            continue\n        # The explicit scrolling east hospital chase','''        if not runs:
+            continue
+        if aligned and ep.get("id")=="ep06" and i==4 and ep_scenes[i].get("nicol6_fork_run") is True:
+            w=s.get("world") or {};nxt=acted[i+1];nw=nxt.get("world") or {}
+            a=s["actors"];na=nxt["actors"];expected={"bayu","suzuki","iqbal","nicol"}
+            valid=set(b[1] for b in runs)==expected and w.get("location")==nw.get("location")=="fork"
+            for b in runs:
+                who=b[1];d=float(b[2])-float(a[who]["x"]);physical=d+float(w["end_offset"])-float(w["offset"])
+                valid=valid and d>=350 and physical>=1900 and abs(float(b[3])-6.5)<.01 and abs(float(b[2])+float(w["end_offset"])-float(na[who]["x"])-float(nw["offset"]))<=2
+            if not valid:issues.append("Nicol6 fork approach failed real 6.5-second run and world continuity")
+            continue
+        # The explicit scrolling east hospital chase''')
