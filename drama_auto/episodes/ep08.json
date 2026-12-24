@@ -1,6 +1,6 @@
 {
   "id": "ep08",
-  "status": "voiced",
+  "status": "held",
   "author": "Naskah produksi",
   "title": "SATU SEPATU DI LANTAI",
   "yt_title": "Satu Sepatu Di Lantai | Kisah Nicol Eps. 8",
@@ -92,7 +92,7 @@
         {
           "who": "ara_hantu",
           "text": "Pintu yang ada bintang biru itu di depan, Kak. Ara takut penjaganya.",
-          "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
           "emo": "worried",
           "sfx": "",
@@ -282,7 +282,7 @@
         {
           "who": "ara_hantu",
           "text": "Ara takut, Kak. Dia pernah ambil boneka Ara.",
-          "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
           "emo": "worried",
           "sfx": "",
@@ -872,7 +872,7 @@
         {
           "who": "ara_hantu",
           "text": "Kak, yang merah masih dekat loker itu. Ara takut.",
-          "dir": "Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
+          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, Suara kecil hangat; sisa sesenggukan boleh sebelum bicara, jangan putus kata.",
           "gesture": "clasp",
           "emo": "worried",
           "sfx": "",
@@ -1185,5 +1185,8 @@
   },
   "voice_missing": 0,
   "voice_low_asr": [],
-  "thumb_layout": 1
+  "thumb_layout": 1,
+  "held_reasons": [
+    "sc3 action_mismatch: Action direction requires the characters to walk together to the right toward the warehouse with the camera panning continuously by 600px. The frames show stat"
+  ]
 }
