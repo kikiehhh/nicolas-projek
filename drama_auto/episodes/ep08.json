@@ -161,18 +161,18 @@
       "review_note": " Semua lampu gedung mati; pencahayaan hanya alat yang dipegang atau siluet gelap saat gambar sisipan tanpa tokoh. Benda dan wajah terlihat hanya di arah sorot. Lanjut satu bentang lorong servis kanan yang sama dari Nicol 7, posisi pintu, loker, pipa, lemari, stiker serta arah perjalanan tetap. Kamera samping lebar tetap; lantai dan latar geser mengikuti langkah tanpa reset denah atau teleportasi. Gedung gelap; senter Iqbal hanya menyapu area tujuan.",
       "review_wide_camera": true,
       "approved_reference": "lorong-panjang-samping-tetap",
-      "action": "Mulai di lorong timur persis pada koordinat akhir Nicol 7; shot samping lebar di-reframe 350px pada titik awal agar tiga tokoh punya ruang melangkah ke kanan. Setelah percakapan, ketiganya berjalan bersama 350px di layar dengan kamera mengikuti sepanjang 600px dari offset 1450 ke 2050. Jangan kembali ke bangsal atau lobi. Di awal terdengar jawaban dua ketuk rapat, satu agak telat, sebelum Iqbal bicara.",
+      "action": "Mulai di lorong timur persis pada koordinat akhir Nicol 7; shot samping lebar di-reframe 200px pada titik awal agar tiga tokoh punya ruang melangkah ke kanan. Setelah percakapan, ketiganya berjalan bersama 350px di layar dengan kamera mengikuti sepanjang 600px dari offset 1450 ke 2050. Jangan kembali ke bangsal atau lobi. Di awal terdengar jawaban dua ketuk rapat, satu agak telat, sebelum Iqbal bicara.",
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 1450,
-        "end_offset": 2050,
+        "offset": 3850,
+        "end_offset": 4450,
         "follow": "nicol"
       },
       "pos": {
-        "nicol": 1340,
+        "nicol": 1270,
         "iqbal": 940,
-        "ara_hantu": 540
+        "ara_hantu": 610
       },
       "run_continuation": true,
       "intro": [
@@ -231,12 +231,12 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 2500
+        "offset": 4900
       },
       "pos": {
-        "nicol": 1240,
+        "nicol": 1170,
         "iqbal": 840,
-        "ara_hantu": 440
+        "ara_hantu": 510
       },
       "run_continuation": true
     },
@@ -362,12 +362,12 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 2500
+        "offset": 4900
       },
       "pos": {
-        "nicol": 1240,
+        "nicol": 1170,
         "iqbal": 840,
-        "ara_hantu": 440
+        "ara_hantu": 510
       },
       "run_continuation": true
     },
@@ -522,14 +522,14 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 2500,
-        "end_offset": 3100,
+        "offset": 4900,
+        "end_offset": 5500,
         "follow": "nicol"
       },
       "pos": {
-        "nicol": 1240,
+        "nicol": 1170,
         "iqbal": 840,
-        "ara_hantu": 440
+        "ara_hantu": 510
       },
       "run_continuation": true
     },
@@ -664,12 +664,12 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 3400
+        "offset": 5800
       },
       "pos": {
-        "nicol": 1290,
+        "nicol": 1220,
         "iqbal": 890,
-        "ara_hantu": 490
+        "ara_hantu": 560
       },
       "run_continuation": true
     },
@@ -788,7 +788,7 @@
           "exit": false
         }
       ],
-      "action": "Ketiganya berjalan pelan bersama ke arah pintu gudang jenazah pada master x5270. Setelah mendengar balasan, mereka berhenti sebelum ambang; kamera tetap di lorong timur.",
+      "action": "Ketiganya berjalan pelan bersama ke arah pintu gudang jenazah pada master x7670. Setelah mendengar balasan, mereka berhenti sebelum ambang; kamera tetap di lorong timur.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
@@ -800,14 +800,14 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 3400,
-        "end_offset": 3540,
+        "offset": 5800,
+        "end_offset": 5940,
         "follow": "nicol"
       },
       "pos": {
-        "nicol": 1290,
+        "nicol": 1220,
         "iqbal": 890,
-        "ara_hantu": 490
+        "ara_hantu": 560
       },
       "run_continuation": true
     },
@@ -910,7 +910,7 @@
           "exit": false
         }
       ],
-      "action": "Ketiganya tetap berhenti di depan pintu gudang jenazah pada master x5270, tanda bintang biru pudar terlihat. Iqbal dan Nicol menyahut Bayu dan Suzuki dari sisi lain. Baru setelah ini potong ke gudang/loker yang sama; sepatu pertama kali nyata terlihat pada shot berikutnya.",
+      "action": "Ketiganya tetap berhenti di depan pintu gudang jenazah pada master x7670, tanda bintang biru pudar terlihat. Iqbal dan Nicol menyahut Bayu dan Suzuki dari sisi lain. Baru setelah ini potong ke gudang/loker yang sama; sepatu pertama kali nyata terlihat pada shot berikutnya.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
@@ -922,12 +922,12 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 3540
+        "offset": 5940
       },
       "pos": {
-        "nicol": 1640,
+        "nicol": 1570,
         "iqbal": 1240,
-        "ara_hantu": 840
+        "ara_hantu": 910
       },
       "run_continuation": true
     },
