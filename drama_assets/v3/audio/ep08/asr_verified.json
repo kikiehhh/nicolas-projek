@@ -420,7 +420,7 @@
     "cid": "iqbal"
   },
   "line_92b90759b1aee3ed.wav": {
-    "sha": "394fe565df592631",
+    "sha": "16b1445257dd6aac",
     "ok": true,
     "score": 0.83,
     "cid": "iqbal"
@@ -474,9 +474,9 @@
     "cid": "iqbal"
   },
   "line_b319bb4ae3cc2588.wav": {
-    "sha": "bf561a68b8c4c247",
+    "sha": "a128489d5e31b264",
     "ok": true,
-    "score": 1.0,
+    "score": 0.86,
     "cid": "iqbal"
   },
   "line_b4e3a5cd0e3a1927.wav": {
@@ -684,7 +684,7 @@
     "cid": "ara_hantu"
   },
   "line_35c36e38c7dd7419.wav": {
-    "sha": "d5ab0685c8d2e0e7",
+    "sha": "7bc5a1f41a804f43",
     "ok": true,
     "score": 0.83,
     "cid": "ara_hantu"
