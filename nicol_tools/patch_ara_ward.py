@@ -405,3 +405,9 @@ edit("drama_finale_torch.py",'        if moving:\n            a,b=moving\n      
             if S.get("nicol_v11_phase")=="throw_escape":
                 return (pi+.08,.84) if t<a+12.7 else (.09,.55)
             return (pi+.08,.84) if a+.12*(b-a)<=t<a+.82*(b-a) else (.09,.55)''')
+# Preserve Ara as the fourth non-speaking runner, only for the exact validated V11 east scene.
+edit("drama_satpam.py",'        if "rescue_quartet" not in sc and len(set(cast) | set(speakers)) > MAX_ON_SCREEN:', '''        exact_v11_escape=(ep.get("id")=="ep07" and ep.get("story_revision")=="rescue-crossover-v10-nicol7-chase-continuity"
+                          and sc.get("nicol_v11_phase")=="throw_escape" and sc.get("nicol_doctor_chase") is True
+                          and set(cast)=={"nicol","iqbal","ara_hantu","hantu_dokter"} and set(speakers)<=set(cast)
+                          and sc.get("world",{}).get("map")=="hospital" and sc.get("world",{}).get("location")=="east")
+        if not exact_v11_escape and "rescue_quartet" not in sc and len(set(cast) | set(speakers)) > MAX_ON_SCREEN:''')
