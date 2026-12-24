@@ -217,3 +217,191 @@ edit("drama_yt.py",'def make_sfx(name):', '''def make_sfx(name):
         n=round(.035*SR)
         x[:n]*=np.linspace(0,1,n);x[-n:]*=np.linspace(1,0,n)
         return x''')
+# V11: explicit two connected fifteen-second corridor runs and non-graphic detachable ghost sleeve.
+# Only the exact approved Nicol7 scenes carry nicol_v11_phase. The east map is extended
+# between ward and pipe, preserving all earlier doors/props; later references migrate by 2400.
+import json
+p=base/"drama_master_locations.json"
+m=json.loads(p.read_text()); east=m["maps"]["hospital"]["locations"]["east"]
+if east["width"]==5600:
+    east["width"]=8000
+    for door in east["doors"]:
+        if door["x"]>=2200:door["x"]+=2400
+    p.write_text(json.dumps(m,ensure_ascii=False,indent=2)+"\n")
+elif east["width"]!=8000:raise ValueError("east master width changed unexpectedly")
+edit("drama_master_props.py",'("stretcher", 1120), ("pipe", 2305),\n        ("wheelchair", 3240), ("bench", 3960), ("damp", 4750)', '("stretcher", 1120), ("damp", 2390), ("bench", 2850), ("wheelchair", 3460), ("stretcher", 3920), ("pipe", 4705),\n        ("wheelchair", 5640), ("bench", 6360), ("damp", 7150)')
+# Add two unique alcove doors visually to the added section without registering unconnected passage.
+edit("drama_master_world.py",'        d.text((1135,234),"LORONG SERVIS",font=ImageFont.load_default(size=21),fill="#263b31",anchor="mm")','''        d.text((1135,234),"LORONG SERVIS",font=ImageFont.load_default(size=21),fill="#263b31",anchor="mm")
+        if W==8000:
+            for xx,label in ((2530,"LORONG SERVIS A"),(3650,"LORONG SERVIS B")):
+                d.rectangle((xx,216,xx+220,254),fill="#aeb9b0",outline="#293d36",width=3)
+                d.text((xx+110,235),label,font=ImageFont.load_default(size=16),fill="#263b31",anchor="mm")''')
+edit("drama_auto_stage.py",'\nFX_OK = {"ara_pull","ara_knock","ara_bed_down",','\nFX_OK = {"nicol_arm_pull","nicol_arm_throw","ara_pull","ara_knock","ara_bed_down",')
+edit("drama_auto_stage.py",'{"nicol","iqbal","ara_hantu"},{"nicol","iqbal","ara_hantu","hantu_dokter","suster_ngesot"}','{"nicol","iqbal","ara_hantu"},{"nicol","iqbal","ara_hantu","hantu_dokter"},{"nicol","iqbal","ara_hantu","hantu_dokter","suster_ngesot"}')
+edit("drama_auto_stage.py",'8 if _chase else 3','15 if _chase else 3')
+edit("drama_auto_produce.py",'beats += ST.steps_to_beats(extra, pos, rest_of, _prop_for, occ, max_total=10.0)','beats += ST.steps_to_beats(extra, pos, rest_of, _prop_for, occ, max_total=16.0 if sc.get("nicol_v11_phase") in ("pull_chase","throw_escape") else 10.0)')
+edit("drama_auto_produce.py",'            if sc.get("nicol_doctor_chase"): scn["nicol_doctor_chase"]=True','            if sc.get("nicol_doctor_chase"): scn["nicol_doctor_chase"]=True\n            if sc.get("nicol_v11_phase"): scn["nicol_v11_phase"]=sc["nicol_v11_phase"]')
+edit("drama_yt.py",'        if sc.get("nicol_doctor_chase"): S["nicol_doctor_chase"]=True','        if sc.get("nicol_doctor_chase"): S["nicol_doctor_chase"]=True\n        if sc.get("nicol_v11_phase"): S["nicol_v11_phase"]=sc["nicol_v11_phase"]')
+edit("drama_yt.py",'S.get("source_scene")==6 and cid in ("hantu_dokter","suster_ngesot")','(S.get("source_scene")==6 or S.get("nicol_v11_phase")=="throw_escape") and cid in ("hantu_dokter","suster_ngesot")')
+edit("drama_yt.py",'target=(2379-float(S["world"]["offset"])-cx)*z+W/2','target=((4779 if float(S["world"]["offset"])>3000 else 2379)-float(S["world"]["offset"])-cx)*z+W/2')
+# Preserve the old proven run gate; added phases require each intended actor, >=1450 world pixels and 15s.
+edit("drama_run_gate.py",'            expect={"nicol","iqbal","ara_hantu","hantu_dokter","suster_ngesot"} if i==5 else {"nicol","iqbal","ara_hantu"}','''            phase=ep_scenes[i].get("nicol_v11_phase")
+            if phase in ("pull_chase","throw_escape"):
+                expect={"nicol","iqbal","ara_hantu"} | ({"hantu_dokter"} if phase=="pull_chase" else set())
+                moving={b[1]:b for b in runs}
+                valid=(set(moving)==expect and w.get("location")==nw.get("location")=="east" and w.get("map")==nw.get("map")=="hospital")
+                for c,b in moving.items():
+                    delta=float(b[2])-float(actors[c]["x"])
+                    valid=valid and delta>=250 and delta+float(w["end_offset"])-float(w["offset"])>=1450 and 14.9<=float(b[3])<=15.1
+                    if c in na:valid=valid and abs(float(b[2])+float(w["end_offset"])-float(na[c]["x"])-float(nw["offset"]))<=2
+                if not valid:issues.append(f"scene {i}: V11 chase missing physical 15-second corridor travel or exact continuity")
+                continue
+            expect={"nicol","iqbal","ara_hantu","hantu_dokter","suster_ngesot"} if i==5 else {"nicol","iqbal","ara_hantu"}''')
+# Natural panting pose; no separate synthetic sound: the actor's approved voice delivers breath.
+edit("drama_yt.py",'        y = actor_y(S, cid, t)\n        if cid=="ara_hantu"','''        y = actor_y(S, cid, t)
+        if S.get("nicol_v11_phase")=="pant" and cid in ("nicol","iqbal","ara_hantu") and t<S["t0"]+5:
+            u=max(0.,1-(t-S["t0"])/5)
+            st["lean"]=-8*u; st["bob"]=(.8+.75*math.sin((t-S["t0"])*10))*u
+            if current_speaker(S,t) is None:st["mouth"]=2
+        if cid=="ara_hantu"''')
+# Detachable arm state is specific to the two scenes, with normal rig anchors.
+edit("drama_rig.py",'    if st.get("view") == "back":\n        return draw_character_rear','''    if st.get("nicol_pull_hands"):
+        st=dict(st,hands=st["nicol_pull_hands"],arm_free=(False,False),arm_front=(True,True),hand_kind=("fist","fist"))
+    if st.get("view") == "back":
+        return draw_character_rear''')
+edit("drama_rig.py",'    for a in arm_draws:\n        if not a[9]:','    for idx,a in enumerate(arm_draws):\n        if st.get("nicol_missing_arm") and idx==0:continue\n        if not a[9]:')
+edit("drama_rig.py",'    for a in arm_draws:\n        if a[9]:','    for idx,a in enumerate(arm_draws):\n        if st.get("nicol_missing_arm") and idx==0:continue\n        if a[9]:')
+edit("drama_rig.py",'    for i, (sx, sy, ex, ey, hx, hy, kind, _l1, _l2, _fr) in enumerate(arm_draws):\n        if prop','''    for i, (sx, sy, ex, ey, hx, hy, kind, _l1, _l2, _fr) in enumerate(arm_draws):
+        if st.get("nicol_missing_arm") and i==0:continue
+        if st.get("nicol_hold_arm") and i==1:
+            nicol_loose_arm(frame,*S(hx,hy),kk,-.40)
+        if prop''')
+edit("drama_rig.py",'    return {"head": S(nx, ny - 14 + head_dy), "hand_r": S(*arm_draws[0][4:6]), "mouth": S(nx, ny - 6 + head_dy)}','''    return {"head": S(nx, ny - 14 + head_dy), "hand_r": S(*arm_draws[0][4:6]), "hand_l": S(*arm_draws[1][4:6]), "mouth": S(nx, ny - 6 + head_dy)}
+
+def nicol_loose_arm(frame,x,y,k,angle):
+    # Ghost's detachable sleeve, stylized sealed cloth and hand, no open wound.
+    a=math.cos(angle);b=math.sin(angle)
+    def pt(d):return (x+a*d*k,y+b*d*k)
+    start,elbow,wrist=pt(-13),pt(1),pt(15)
+    up=arm_seg_sprite("suster_ngesot",round(k,2),"upper",14.0)
+    fore=arm_seg_sprite("suster_ngesot",round(k,2),"fore",14.0)
+    hand=hand_sprite("suster_ngesot",round(k,2),"open")
+    for im,piv,at,angle2 in [(up[0],up[1],start,seg_angle(*start,*elbow)),(fore[0],fore[1],elbow,seg_angle(*elbow,*wrist)),(hand[0],hand[1],wrist,seg_angle(*elbow,*wrist))]:
+        _paste_rot(frame,im,piv,angle2,at)''')
+# Draw a staged reach, detach, carry and ballistic throw in the actual compositor.
+edit("drama_yt.py",'        if powerless and ident=="ara_hantu" and S.get("arc_blackout"):', '''        phase=S.get("nicol_v11_phase")
+        pull=next((f for f in S["fx"] if f["kind"]=="nicol_arm_pull"),None)
+        throw=next((f for f in S["fx"] if f["kind"]=="nicol_arm_throw"),None)
+        if phase=="pull_chase" and pull and ident in ("hantu_dokter","suster_ngesot"):
+            detach=pull["t0"]+.68*(pull["t1"]-pull["t0"])
+            if pull["t0"]<=t<detach:
+                u=(t-pull["t0"])/(detach-pull["t0"]);a=min(1,u*2.4)
+                k=PPU*z*R.CAST[ident]["height"]*actor_scale(S,ident,t)
+                sx+=(-105 if ident=="hantu_dokter" else 47)*z*a
+                if ident=="hantu_dokter":st["pose"]="sit";st["sit_facing"]=0;sy+=42*z*a
+                midpoint=( (actor_x(S,"hantu_dokter",t)+actor_x(S,"suster_ngesot",t))*.5-40-cx)*z+W/2
+                # Reach sleeve wrist toward shared contact point; hands use the existing IK.
+                target=((midpoint-sx+(20*z if ident=="suster_ngesot" else 0))/k,(815*z-cy*z+H/2-sy)/k-(35 if ident=="suster_ngesot" else 9))
+                st["nicol_pull_hands"]=(st["hands"][0],target) if ident=="hantu_dokter" else (target,st["hands"][1])
+            if t>=detach:
+                if ident=="suster_ngesot":st["nicol_missing_arm"]=True
+                else:
+                    st["nicol_hold_arm"]=True;st["hands"]=(st["hands"][0],(-9.,-44.));st["arm_free"]=(True,False)
+        if phase=="throw_escape" and ident=="hantu_dokter":
+            release=(throw["t0"]+.50) if throw else S["t0"]+.50
+            st["hands"]=(st["hands"][0],(13.,-45.));st["arm_free"]=(True,False);st["arm_front"]=(False,True)
+            st["nicol_hold_arm"]=t<release
+        if powerless and ident=="ara_hantu" and S.get("arc_blackout"):''')
+edit("drama_yt.py",'            R.draw_character(ghost_layer, ident, round(PPU * z * scale, 2), sx, sy, st)\n            continue','''            gan=R.draw_character(ghost_layer, ident, round(PPU * z * scale, 2), sx, sy, st)
+            if S.get("nicol_v11_phase")=="throw_escape" and ident=="hantu_dokter" and throw:
+                release=throw["t0"]+.50
+                if t>=release:
+                    u=min(1.,(t-release)/1.20)
+                    # During flight the hand starts at actual doctor wrist; afterwards
+                    # landing stays fixed on world floor as camera follows the trio.
+                    hx,hy=gan["hand_l"]
+                    endx=(float(S["actors"][ident]["x0"])+235-(float(__import__("drama_master_world").camera_offset(S["world"],S,t,actor_x))-float(S["world"]["offset"]))-cx)*z+W/2
+                    endy=(915-cy)*z+H/2
+                    px=hx+(endx-hx)*u;py=hy+(endy-hy)*u-math.sin(math.pi*u)*110*z
+                    R.nicol_loose_arm(ghost_layer,px,py,round(PPU*z*.95,2),-.40+u*math.tau*1.15)
+            continue''')
+# Dialogue and throw happen WHILE running, not after 15 seconds.
+edit("drama_auto_produce.py",'beats += ST.steps_to_beats(clean_prior, pos, rest_of, _prop_for, occ, max_total=10.0)','beats += ST.steps_to_beats(clean_prior, pos, rest_of, _prop_for, occ, max_total=16.0 if sc.get("nicol_v11_phase") in ("pull_chase","throw_escape") else 10.0)')
+edit("drama_auto_produce.py",'            if sc.get("nicol_v11_phase"): scn["nicol_v11_phase"]=sc["nicol_v11_phase"]','''            if sc.get("nicol_v11_phase"):
+                scn["nicol_v11_phase"]=sc["nicol_v11_phase"]
+                phase=sc["nicol_v11_phase"]
+                if phase in ("pull_chase","throw_escape"):
+                    bs=scn["beats"]
+                    last=max(j for j,b in enumerate(bs) if b[0]=="run")
+                    if bs[last+1]!=("wait",15):raise ValueError("V11 run needs exact 15s wait")
+                    bs.pop(last+1)
+                    if phase=="throw_escape":
+                        # Doctor advances 450 px in seven seconds while the camera moves 560;
+                        # relative screen position moves left; he stops after seven seconds.
+                        bs.insert(last+1,("run","hantu_dokter",float(actors["hantu_dokter"]["x"])-110,7.,False))
+                    bs.append(("wait_run",))''')
+edit("drama_yt.py",'            elif op == "wait":\n                t += b[1]','''            elif op == "wait_run":
+                t=max(t,max(S["runs"].values(),default=t))
+            elif op == "wait":
+                t += b[1]''')
+edit("drama_yt.py",'                return True, d, (1 if x1 > x0 else -1), t - t0, t1 - t','                return True, d, (1 if x1 > x0 else -1), t - t0, t1 - t') if False else None
+edit("drama_yt.py",'            d = physical * (u if (cid, t0) in S.get("runs", {}) else walk_profile(u, t1 - t0))\n            return True, d, (1 if x1 > x0 else -1), t - t0, t1 - t','''            if S.get("nicol_v11_phase")=="throw_escape" and cid=="hantu_dokter":
+                physical=450.
+            d = physical * (u if (cid, t0) in S.get("runs", {}) else walk_profile(u, t1 - t0))
+            return True, d, (1 if x1 > x0 or (S.get("nicol_v11_phase")=="throw_escape" and cid=="hantu_dokter") else -1), t - t0, t1 - t''')
+edit("drama_yt.py",'                    ph = physical * (u if op == "run" else walk_profile(u, dur)) / stride','''                    if S.get("nicol_v11_phase")=="throw_escape" and cid=="hantu_dokter":physical=450.
+                    ph = physical * (u if op == "run" else walk_profile(u, dur)) / stride''')
+edit("drama_yt.py",'                S["fx"].append(dict(kind=kindfx, target=target, t0=t, t1=t + dur, p=params))','''                S["fx"].append(dict(kind=kindfx, target=target, t0=t, t1=t + dur, p=params))
+                if kindfx=="nicol_arm_pull":sfx.append((t+.68*dur,"nicol_arm_crack"))''')
+edit("drama_yt.py",'def make_sfx(name):','''def make_sfx(name):
+    if name=="nicol_arm_crack":
+        # Reuse the sharp latch transient from the user's existing recorded hinge asset.
+        raw=make_sfx("hall_door_open_recorded")
+        x=raw[round(.40*SR):round(.56*SR)].copy()
+        n=max(1,round(.008*SR));x[:n]*=np.linspace(0,1,n);x[-n:]*=np.linspace(1,0,n)
+        return x''')
+edit("drama_run_gate.py",'                expect={"nicol","iqbal","ara_hantu"} | ({"hantu_dokter"} if phase=="pull_chase" else set())','                expect={"nicol","iqbal","ara_hantu","hantu_dokter"}')
+edit("drama_run_gate.py",'                    valid=valid and delta>=250 and delta+float(w["end_offset"])-float(w["offset"])>=1450 and 14.9<=float(b[3])<=15.1','''                    physical=delta+float(w["end_offset"])-float(w["offset"])
+                    valid=valid and ((6.9<=float(b[3])<=7.1 and 449<=delta+(float(w["end_offset"])-float(w["offset"]))*7/15<=451) if (phase=="throw_escape" and c=="hantu_dokter") else (14.9<=float(b[3])<=15.1 and delta>=250 and physical>=1450))''')
+edit("drama_satpam.py",'            limit = 5 if exact_chase else (4 if rescue_quartet(sc) else MAX_ON_SCREEN)','            limit = 5 if exact_chase else (4 if rescue_quartet(sc) or (ep.get("id")=="ep07" and sc.get("nicol_v11_phase")=="throw_escape" and set(cast)=={"nicol","iqbal","ara_hantu","hantu_dokter"}) else MAX_ON_SCREEN)')
+# Flight uses fixed world ballistic endpoint as the camera pans.
+edit("drama_yt.py",'                    hx,hy=gan["hand_l"]\n                    endx=', '                    hx,hy=gan["hand_l"]\n                    hx-=min(7.,max(0.,t-release))*64.2857*z\n                    endx=')
+# The doctor stops for a shoe-lace gag; the trio's parallel runs remain 15 seconds.
+edit("drama_auto_produce.py",'                    bs.append(("wait_run",))','''                    if phase=="throw_escape":
+                        j=next(j for j,b in enumerate(bs) if b[0]=="say" and b[1]=="hantu_dokter" and b[2].startswith("Tungguuu!"))
+                        bs.insert(j,("wait_actor_run","hantu_dokter"))
+                    bs.append(("wait_run",))''')
+edit("drama_yt.py",'            elif op == "wait_run":','''            elif op == "wait_actor_run":
+                t=max(t,max((x[1] for x in S["walks"].get(b[1],[])),default=t))
+            elif op == "wait_run":''')
+edit("drama_yt.py",'    if S.get("nicol_doctor_chase") and (S.get("source_scene")==6 or S.get("nicol_v11_phase")=="throw_escape") and cid in ("hantu_dokter","suster_ngesot") and not S["walks"][cid]:','''    if S.get("nicol_v11_phase")=="throw_escape" and cid=="hantu_dokter" and S["walks"][cid]:
+        end=S["walks"][cid][-1][1]
+        if t>=end:
+            from drama_master_world import camera_offset
+            w=S["world"];x-=camera_offset(w,S,t,actor_x)-camera_offset(w,S,end,actor_x)
+    if S.get("nicol_doctor_chase") and (S.get("source_scene")==6 or S.get("nicol_v11_phase")=="throw_escape") and cid in ("hantu_dokter","suster_ngesot") and not S["walks"][cid]:''')
+edit("drama_yt.py",'            st["nicol_hold_arm"]=t<release','''            st["nicol_hold_arm"]=t<release
+            end=next((b for a,b,_,_ in S["walks"].get(ident,[])),None)
+            if end and t>=end:
+                u=min(1.,(t-end)/.35)
+                # Crouch low, both hands reach the shoelace; no other cast stops.
+                st["pose"]="sit";st["sit_facing"]=1;st["lean"]=-43*u
+                st["hands"]=((20.,-9.+1.2*math.sin((t-end)*8)),(23.,-10.));st["arm_free"]=(False,False);st["arm_front"]=(True,True)
+                st["nicol_shoe_tie"]=True''')
+edit("drama_rig.py",'    if st.get("nicol_pull_hands"):', '''    if st.get("nicol_shoe_tie"):
+        # Lower seated hip/body toward footwear while keeping feet on floor.
+        st=dict(st);fy-=0.8*ppu
+    if st.get("nicol_pull_hands"):''')
+# Loose white shoelace loop close to the front shoe, disappears only when tied.
+edit("drama_rig.py",'    return {"head": S(nx, ny - 14 + head_dy), "hand_r": S(*arm_draws[0][4:6]), "hand_l": S(*arm_draws[1][4:6]), "mouth": S(nx, ny - 6 + head_dy)}','''    if st.get("nicol_shoe_tie"):
+        d=ImageDraw.Draw(frame)
+        pts=[S(19.,0.),S(23.,-1.),S(27.,1.),S(24.,-4.),S(20.,0.)]
+        d.line(pts,fill=(221,226,220),width=max(2,int(k*.45)),joint="curve")
+        shoe=S(21.,0.);grip=min((S(a[4],a[5]) for a in arm_draws),key=lambda h:math.dist(h,shoe))
+        d.line([shoe,(grip[0]+3*k,grip[1]+2*k),grip],fill=(221,226,220),width=max(2,int(k*.4)),joint="curve")
+    return {"head": S(nx, ny - 14 + head_dy), "hand_r": S(*arm_draws[0][4:6]), "hand_l": S(*arm_draws[1][4:6]), "mouth": S(nx, ny - 6 + head_dy)}''')
+edit("drama_finale_torch.py",'        if moving:\n            a,b=moving\n            return (pi+.08,.84) if a+.12*(b-a)<=t<a+.82*(b-a) else (.09,.55)','''        if moving:
+            a,b=moving
+            if S.get("nicol_v11_phase")=="throw_escape":
+                return (pi+.08,.84) if t<a+12.7 else (.09,.55)
+            return (pi+.08,.84) if a+.12*(b-a)<=t<a+.82*(b-a) else (.09,.55)''')
