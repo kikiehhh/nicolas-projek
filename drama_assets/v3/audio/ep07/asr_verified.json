@@ -904,5 +904,17 @@
     "ok": true,
     "score": 1.0,
     "cid": "hantu_dokter"
+  },
+  "line_2e3002fa11863699.wav": {
+    "sha": "84848bfc4cef7a7e",
+    "ok": true,
+    "score": 0.8,
+    "cid": "iqbal"
+  },
+  "line_1d2d72fc701d6187.wav": {
+    "sha": "7e52640f97186353",
+    "ok": true,
+    "score": 1.0,
+    "cid": "iqbal"
   }
 }

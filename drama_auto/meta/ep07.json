@@ -1,6 +1,6 @@
 {
   "episode_id": "ep07",
-  "duration_s": 326.756,
+  "duration_s": 327.517,
   "title": "Ara Mau Main | Kisah Nicol Eps. 7 | Kisah Nicol Eps. 7",
   "description": "Nicol dan Iqbal menyusuri lorong, menemukan Ara yang kehilangan bonekanya, lalu sepakat mencari Udin dan boneka bersama.\n\nKalau kamu di posisi mereka, berani balik untuk temanmu? Tulis di kolom komentar!\n\nKisah Nicol adalah serial kartun komedi orisinal tentang Nicol, mantan preman botak bertato yang tobat dan jadi driver ojol motor di Komplek Diamond, bersama istrinya Sarah, Udin, Om Dedi dan warga sekitar. Episode baru tiap hari jam 06:00 WITA di Pararel Story.\n\nCerita, karakter dan gambar orisinal. Suara karakter dibuat dengan AI text-to-speech (suara bawaan, bukan tiruan suara orang).\n\n#KisahNicol #OjolSangar #kartunlucu #komediindonesia #animasiindonesia",
   "tags": [
@@ -19,11 +19,11 @@
   "playlist": "Kisah Nicol",
   "voice_identity_policy": "bayu-nicol-voice-lock-v1",
   "voice_contract_sha256": "9a21f0a0fcb190942d7fa390c995dbbd522ff87eca6627def096977a11954049",
-  "voice_takes_sha256": "3eb2d6e1bc71bce0f554a7a1aa22aab637cd565acdbf3dd6e7e6d19bc6c5a473",
+  "voice_takes_sha256": "e57716c731ca50de9e242ba9b5ef354935edfd676970c31bd2bac3784a8df9e1",
   "voice_identity_lines": 63,
   "story_revision": "rescue-crossover-v10-nicol7-chase-continuity",
   "score_policy": "lorong-nada-gesek-horror-only-v3",
-  "score_media_sha256": "3d9570ff03bf77a6e434a9186f5d18276cd3d08d4c740776d9013418f25d55ea",
+  "score_media_sha256": "990dc45c3e53881196dfd6f3176590a5d42e747f31e95eb2654aa2fbd9a4ee04",
   "source_episode": "ep07",
   "kind": "fixed"
 }
