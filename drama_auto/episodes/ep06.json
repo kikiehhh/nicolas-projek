@@ -52,7 +52,7 @@
       "lines": [
         {
           "who": "iqbal",
-          "text": "Bang Nicol, saya enggak dengar jawaban Udin sama sekali.",
+          "text": "Bang Nicol, gue udah manggil Udin dari tadi. Nggak ada jawaban.",
           "emo": "worried",
           "gesture": "clasp",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
@@ -60,7 +60,7 @@
         },
         {
           "who": "nicol",
-          "text": "Gue juga belum. Tapi jangan anggap dia udah jauh cuma karena enggak jawab.",
+          "text": "Gue juga belum dengar, Bal. Bisa jadi dia masih di dalam.",
           "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
@@ -77,7 +77,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Tadi Bang Bayu di sisi seberang meja. Saya masih lihat dia dari sini.",
+          "text": "Tadi gue lihat Bayu di seberang meja itu, Bang.",
           "emo": "worried",
           "gesture": "explain",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
@@ -93,7 +93,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Saya bisa ingat jalur balik kalau senternya tetap nyala.",
+          "text": "Selama senter masih nyala, gue masih inget jalan balik.",
           "emo": "worried",
           "gesture": "clasp",
           "dir": "Iqbal berusaha meyakinkan diri, cemas karena lorong gelap. Tekankan ‘jalur balik’; nada melemah sedikit di ‘kalau lampunya tetap begini’ tapi suku kata terakhir utuh. Satu tarikan napas wajar, bukan baca formal.",
@@ -109,7 +109,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Ada satu koridor dari lobi. Di situ kita bisa panggil lagi.",
+          "text": "Di depan ada lorong. Coba kita panggil Udin dari sana.",
           "emo": "worried",
           "gesture": "explain",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
@@ -134,7 +134,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Kalau bunyinya bukan orang, kita berhenti dulu.",
+          "text": "Kalau ada suara aneh, jangan langsung nyamperin ya, Bang.",
           "emo": "worried",
           "gesture": "clasp",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
@@ -142,7 +142,7 @@
         },
         {
           "who": "nicol",
-          "text": "Betul. Orang hidup biasanya enggak jawab pakai dua benturan yang sama.",
+          "text": "Iya, kita dengerin dulu. Takutnya bukan Udin yang jawab.",
           "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
@@ -150,7 +150,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Saya kasih tahu Bang Bayu dari sini supaya dia ikut ke lorong.",
+          "text": "Bay! Sini, kita cek lorong bareng!",
           "emo": "worried",
           "gesture": "explain",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
@@ -167,7 +167,7 @@
         },
         {
           "who": "nicol",
-          "text": "Kita pindah setelah semua siap. Gue enggak mau ada yang kehilangan arah lagi.",
+          "text": "Tunggu semuanya siap dulu. Jangan sampai kepisah.",
           "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
@@ -205,7 +205,7 @@
       "steps": [
         {
           "do": "caption",
-          "dur": 2.0,
+          "dur": 2,
           "emo": "normal",
           "sfx": "whoosh",
           "text": "MENUJU MULUT LORONG"
@@ -282,7 +282,7 @@
       "lines": [
         {
           "who": "bayu",
-          "text": "Bang, dari depan meja aku bisa lihat pintu belakang. Sekarang sudah ketutup sudut.",
+          "text": "Bang, itu pintu belakang tadi kelihatan dari meja. Sekarang ketutup tembok.",
           "emo": "worried",
           "gesture": "clasp",
           "dir": "cepat natural, logat Jakarta, gugup tertahan",
@@ -290,7 +290,7 @@
         },
         {
           "who": "nicol",
-          "text": "Enggak apa. Lo tandai jalurnya. Jangan balik dari jalur yang belum kita kenal.",
+          "text": "Oke, Bay. Ingat arah baliknya ya.",
           "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
@@ -307,7 +307,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Saya dengar berat dari belakang kita. Bukan dari arah yang lagi kita lihat.",
+          "text": "Bang, gue denger suara berat dari belakang.",
           "emo": "worried",
           "gesture": "explain",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
@@ -315,7 +315,7 @@
         },
         {
           "who": "nicol",
-          "text": "Enggak usah nengok semua. Gue perhatiin belakang, lo tandai arah di depan.",
+          "text": "Bal, senter ke depan. Gue lihat belakang.",
           "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
@@ -323,7 +323,7 @@
         },
         {
           "who": "bayu",
-          "text": "Mas Suzuki dekat aku. Dia masih bisa lihat kita dari sisi tembok.",
+          "text": "Mas Suzuki masih di dekat tembok sini, Bang.",
           "emo": "worried",
           "gesture": "clasp",
           "dir": "cepat natural, logat Jakarta, gugup tertahan",
@@ -331,7 +331,7 @@
         },
         {
           "who": "nicol",
-          "text": "Bagus. Sebelum maju lagi, kita tunggu bunyinya berhenti.",
+          "text": "Oke. Semuanya deket-deket dulu.",
           "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
@@ -355,7 +355,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Itu ada lagi, Bang. Dua bunyi, berat semua, makin dekat.",
+          "text": "Denger nggak, Bang? Bunyi itu makin deket!",
           "emo": "worried",
           "gesture": "clasp",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
@@ -387,7 +387,7 @@
         },
         {
           "who": "nicol",
-          "text": "Gue lihat geraknya. Cari jalan keluar yang enggak bikin kita balik ke dia.",
+          "text": "Gue lihat. Jangan balik ke sana, cari jalan ke depan!",
           "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
@@ -395,7 +395,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Jalur lurus di depan ada simpang. Saya bisa lihat dua arahnya.",
+          "text": "Bang, di depan ada dua pintu. Gue kelihatan dari sini.",
           "emo": "scared",
           "gesture": "clasp",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
@@ -412,7 +412,7 @@
         },
         {
           "who": "nicol",
-          "text": "Kalau kita pindah, sebut nama teman yang lo bawa. Jangan putus tanpa kabar.",
+          "text": "Kalau nanti kepisah, jangan sendirian!",
           "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
@@ -420,7 +420,7 @@
         },
         {
           "who": "bayu",
-          "text": "Aku dengar. Mas Suzuki masih di sini, dia siap ikut.",
+          "text": "Mas Suzuki masih sama aku, Bang!",
           "emo": "worried",
           "gesture": "clasp",
           "dir": "cepat natural, logat Jakarta, gugup tertahan",
@@ -428,7 +428,7 @@
         },
         {
           "who": "nicol",
-          "text": "Dekat aja. Satu tikungan lagi kita bisa tentukan arahnya.",
+          "text": "Ayo, semua ke kanan! Jangan jauh-jauh!",
           "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
@@ -551,9 +551,9 @@
             "iqbal",
             "nicol"
           ],
-          "dur": 4.5,
+          "dur": 6.5,
           "emo": "scared",
-          "sfx": "step",
+          "sfx": "run_steps",
           "to": "master_group_fork"
         }
       ],
@@ -561,7 +561,7 @@
       "horror_audio": true,
       "review_wide_camera": true,
       "face_rest": "worried",
-      "action": "Empat teman yang baru melihat Pocong di belakang merapat dan bergerak cepat ke kanan, kamera ikut menyusuri lorong panjang hingga dua pintu simpang. Tak ada yang tiba-tiba muncul di tempat lain.",
+      "action": "Empat teman berlari cepat searah kanan selama 6,5 detik menuju dua pintu simpang. Kamera menyusuri lorong permanen; kaki menapak dan langkah mengikuti jarak dunia. Jangan berhenti dekat pocong atau loncat antar lokasi.",
       "pos": {
         "bayu": 250,
         "suzuki": 630,
@@ -584,7 +584,8 @@
       },
       "rescue_quartet": true,
       "fork_approach": true,
-      "run_continuation": true
+      "run_continuation": true,
+      "nicol6_fork_run": true
     },
     {
       "set": "rs_lorong",
@@ -742,7 +743,7 @@
           "emo": "scared",
           "sfx": "run_steps",
           "direction": "right",
-          "distance": 2400.0,
+          "distance": 2400,
           "with": [
             "iqbal"
           ]
@@ -804,7 +805,7 @@
         },
         {
           "who": "nicol",
-          "text": "Tenang, Nicol. Iqbal masih sama lo.",
+          "text": "Gue harus tenang. Yang penting Iqbal masih sama gue.",
           "emo": "worried",
           "gesture": "clasp",
           "dir": "Suara batin singkat. Nicol mencoba menenangkan diri dengan satu napas tertahan, intim, terang artikulasinya, dan jangan dibuat bergema.",
@@ -812,7 +813,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Kalau mereka perlu kita, kita enggak bisa lihat dari sini.",
+          "text": "Kalau Bayu sama Mas Suzuki butuh bantuan gimana, Bang?",
           "emo": "worried",
           "gesture": "clasp",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
@@ -828,7 +829,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Ada tanda lorong servis. Pantes tempatnya beda.",
+          "text": "Oh, itu tulisannya lorong servis. Pantes beda tempat.",
           "emo": "worried",
           "gesture": "explain",
           "dir": "Napas mulai turun setelah berlari. Bingung dan cemas, bukan membaca penjelasan.",
@@ -836,7 +837,7 @@
         },
         {
           "who": "nicol",
-          "text": "Baik. Hafalin tanda itu, terus cari pintu yang bisa kita kenali.",
+          "text": "Inget tanda itu, Bal. Kalau balik nanti jangan salah lorong.",
           "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
@@ -853,7 +854,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Suara beratnya jauh sebentar. Saya enggak tahu dia ikut siapa.",
+          "text": "Suara pocongnya mulai jauh. Gue nggak tau dia ke mana.",
           "emo": "worried",
           "gesture": "clasp",
           "dir": "cermat, jelas, tegang tapi tanpa teriak",
@@ -861,7 +862,7 @@
         },
         {
           "who": "nicol",
-          "text": "Jangan nebak. Kalau terdengar dekat lagi, kita jaga jarak dari simpang.",
+          "text": "Jangan balik dulu. Kalau bunyinya deket lagi, kita lari.",
           "emo": "worried",
           "gesture": "explain",
           "dir": "Nicol menyela bisikan Iqbal cepat di ‘Jangan nebak’, lalu merendahkan suara seakan mendengar lagi. Tekankan ‘dekat’ dan ‘jaga jarak’, tutup ‘simpang’ utuh. Waspada, bukan santai atau baca daftar.",
@@ -877,7 +878,7 @@
         },
         {
           "who": "nicol",
-          "text": "Masih, Bal. Kita cek lorong ini dulu. Pintunya satu-satu aja.",
+          "text": "Masih, Bal. Coba kita cari Udin di lorong ini.",
           "emo": "worried",
           "gesture": "explain",
           "dir": "Jawab ‘Masih, Bal’ langsung dan hangat, napas sedikit tertahan karena tegang. Dua kalimat berikutnya ringan tapi sigap, beri bobot pada ‘lorong ini’ dan baca ‘Pintunya satu-satu aja’ utuh, seperti menenangkan teman, bukan memberi pengarahan.",
@@ -885,7 +886,7 @@
         },
         {
           "who": "iqbal",
-          "text": "Gue mau manggil lagi, tapi suaranya mantul ke mana-mana.",
+          "text": "Gue mau manggil Udin, tapi suara di sini mantul banget.",
           "emo": "worried",
           "gesture": "clasp",
           "dir": "Iqbal menanggapi Nicol. Awalnya nyaris berbisik, lalu kecepatannya naik sedikit di ‘mantul ke mana-mana’. Jeda kecil sebelum ‘tapi’, akhir utuh.",
@@ -902,7 +903,7 @@
         },
         {
           "who": "nicol",
-          "text": "Nanti kalau udah berhenti. Sekarang deket gue dulu, Bal.",
+          "text": "Jangan kenceng-kenceng, nanti malah ganggu hantu lain.",
           "emo": "worried",
           "gesture": "explain",
           "dir": "Nicol, khawatir dan sigap. Bagian pertama pelan tapi jelas, lalu bagian kedua lebih tegas, bukan berbisik.",
@@ -910,7 +911,7 @@
         },
         {
           "who": "nicol",
-          "text": "Udin bisa di mana aja. Ayo, Bal. Kita lanjut ke kanan dan jangan pisah.",
+          "text": "Ayo, Bal. Kita lanjut ke kanan. Jangan sampai kepisah lagi.",
           "emo": "worried",
           "gesture": "clasp",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
