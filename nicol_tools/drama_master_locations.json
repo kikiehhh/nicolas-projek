@@ -428,7 +428,7 @@
         "east": {
           "set": "rs_lorong",
           "strip": "east",
-          "width": 5600,
+          "width": 8000,
           "doors": [
             {
               "x": 730,
@@ -441,12 +441,12 @@
               "to": "ward"
             },
             {
-              "x": 2660,
+              "x": 5060,
               "label": "PINTU SERVIS",
               "to": "service"
             },
             {
-              "x": 5270,
+              "x": 7670,
               "label": "GUDANG JENAZAH",
               "to": "morgue_store"
             }
