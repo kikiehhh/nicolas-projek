@@ -438,3 +438,11 @@ edit("drama_run_gate.py",'        if not runs:\n            continue\n        # 
             if not valid:issues.append("Nicol6 fork approach failed real 6.5-second run and world continuity")
             continue
         # The explicit scrolling east hospital chase''')
+
+# Owner-review-only remains private even when a rerender caller defaults to queue_release=True.
+edit("drama_auto_produce.py",'    if not offline and queue_release:\n        dest = OUT / f"{out_id}_thumb.png"','''    # A GitHub pre-release in this public repo is not a private review store.
+    if str(cfg.get("owner_review_hold_episode") or "").strip() in {epid, out_id}:
+        queue_release = False
+        log(f"  {out_id}: owner review hold; skip public release assets, retain Actions artifact")
+    if not offline and queue_release:
+        dest = OUT / f"{out_id}_thumb.png"''')
