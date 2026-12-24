@@ -104,7 +104,7 @@
           "text": "Kalau senternya mati, inget meja. Meja enggak ikut panik kayak kita.",
           "emo": "worried",
           "gesture": "clasp",
-          "dir": "panik ketakutan, napas terengah-engah, berteriak cepat, suara berat sedikit serak, santai, humor kering, jelas",
+          "dir": "Nicol bicara natural menenangkan Iqbal, humor kering ringan, tanpa teriak.",
           "sfx": ""
         },
         {
@@ -130,6 +130,47 @@
           "emo": "worried",
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Udin! Lo denger suara gue nggak? Kita datang jemput lo!",
+          "emo": "worried",
+          "gesture": "both_out",
+          "dir": "Iqbal cemas, suara natural bahasa Indonesia, artikulasi jelas, satu napas wajar.",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "iqbal",
+              "gesture": "clasp",
+              "dur": 2,
+              "emo": "worried"
+            }
+          ]
+        },
+        {
+          "who": "nicol",
+          "text": "Ssst. Dengerin dulu, Bal. Ada yang jawab dari ruang sebelah nggak?",
+          "emo": "worried",
+          "gesture": "explain",
+          "dir": "Nicol bicara natural dengan suara berat sedikit serak, tegang, artikulasi jelas.",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Nggak ada, Bang. Yang kedengeran cuma suara air netes.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "Iqbal cemas, suara natural bahasa Indonesia, artikulasi jelas, satu napas wajar.",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Berarti kita cek lorongnya. Jangan nyebar, kita jalan bareng.",
+          "emo": "worried",
+          "gesture": "explain",
+          "dir": "Nicol bicara natural dengan suara berat sedikit serak, tegang, artikulasi jelas.",
           "sfx": ""
         },
         {
@@ -320,6 +361,47 @@
           "gesture": "explain",
           "dir": "suara berat sedikit serak, santai, humor kering, jelas",
           "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Bang, tadi bunyinya di sebelah sini. Sekarang kok pindah ke belakang gue?",
+          "emo": "worried",
+          "gesture": "point_l",
+          "dir": "Iqbal cemas, suara natural bahasa Indonesia, artikulasi jelas, satu napas wajar.",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Jangan asal nengok. Sorot lantainya dulu, jangan sampai nabrak sesuatu.",
+          "emo": "worried",
+          "gesture": "explain",
+          "dir": "Nicol bicara natural dengan suara berat sedikit serak, tegang, artikulasi jelas.",
+          "sfx": ""
+        },
+        {
+          "who": "bayu",
+          "text": "Mas Suzuki, jangan matiin senternya, Mas. Di depan gelap banget.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "Bayu gugup, nada ngobrol Jakarta, jelas.",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Gue merinding, Bang. Dari tadi nggak ada angin, tapi kayak ada orang di belakang.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "Iqbal cemas, suara natural bahasa Indonesia, artikulasi jelas, satu napas wajar.",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "iqbal",
+              "gesture": "clasp",
+              "dur": 1.5,
+              "emo": "worried"
+            }
+          ]
         },
         {
           "who": "bayu",
@@ -795,9 +877,19 @@
           "sfx": "",
           "after": [
             {
-              "do": "react",
+              "do": "walk",
               "who": "nicol",
-              "dur": 2.7,
+              "with": [
+                "iqbal"
+              ],
+              "dur": 5,
+              "to": "master_group_east_stroll",
+              "emo": "worried"
+            },
+            {
+              "do": "react",
+              "who": "iqbal",
+              "dur": 1.2,
               "emo": "worried",
               "gesture": "clasp"
             }
@@ -851,6 +943,88 @@
               "gesture": "clasp"
             }
           ]
+        },
+        {
+          "who": "iqbal",
+          "text": "Coba gue panggil pelan, Bang. Udin... Din? Lo ada di sini nggak?",
+          "emo": "worried",
+          "gesture": "both_out",
+          "dir": "Iqbal cemas, suara natural bahasa Indonesia, artikulasi jelas, satu napas wajar.",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "iqbal",
+              "gesture": "clasp",
+              "dur": 1.8,
+              "emo": "worried"
+            }
+          ]
+        },
+        {
+          "who": "nicol",
+          "text": "Belum ada jawaban. Sorot dekat ranjang itu, mungkin ada barangnya yang ketinggalan.",
+          "emo": "worried",
+          "gesture": "point_r",
+          "dir": "Nicol bicara natural dengan suara berat sedikit serak, tegang, artikulasi jelas.",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Kosong, Bang. Cuma ranjang tua. Gue kira tadi ada orang di situ.",
+          "emo": "worried",
+          "gesture": "point_r",
+          "dir": "Iqbal cemas, suara natural bahasa Indonesia, artikulasi jelas, satu napas wajar.",
+          "sfx": "",
+          "after": [
+            {
+              "do": "react",
+              "who": "iqbal",
+              "gesture": "clasp",
+              "dur": 1.4,
+              "emo": "worried"
+            }
+          ]
+        },
+        {
+          "who": "nicol",
+          "text": "Ranjangnya jangan disentuh. Kita nggak tahu apa yang ada di balik pintu sebelah.",
+          "emo": "worried",
+          "gesture": "explain",
+          "dir": "Nicol bicara natural dengan suara berat sedikit serak, tegang, artikulasi jelas.",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Lo yakin jalan kita nggak buntu? Kalau ketemu pocong lagi, gue lari duluan, Bang.",
+          "emo": "worried",
+          "gesture": "clasp",
+          "dir": "Iqbal cemas, suara natural bahasa Indonesia, artikulasi jelas, satu napas wajar.",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Kalau lari sendiri nanti malah nyari lo juga. Udin satu aja belum ketemu, Bal.",
+          "emo": "worried",
+          "gesture": "explain",
+          "dir": "Nicol bicara natural dengan suara berat sedikit serak, tegang, artikulasi jelas.",
+          "sfx": ""
+        },
+        {
+          "who": "iqbal",
+          "text": "Iya, iya. Gue di belakang lo aja, Bang. Yang penting jangan lepas dari pandangan.",
+          "emo": "worried",
+          "gesture": "explain",
+          "dir": "Iqbal cemas, suara natural bahasa Indonesia, artikulasi jelas, satu napas wajar.",
+          "sfx": ""
+        },
+        {
+          "who": "nicol",
+          "text": "Sip. Senter tetap ke arah depan. Kita periksa jalur ini pelan-pelan.",
+          "emo": "worried",
+          "gesture": "point_r",
+          "dir": "Nicol bicara natural dengan suara berat sedikit serak, tegang, artikulasi jelas.",
+          "sfx": ""
         },
         {
           "who": "iqbal",
@@ -921,7 +1095,7 @@
       "horror_audio": true,
       "review_wide_camera": true,
       "mood": "spooky",
-      "action": "Setelah melewati pintu cabang kanan, Nicol dan Iqbal masuk dari kiri dan terus ke kanan di strip timur permanen (offset100). Mereka berhenti bersama pada world780/390, senter Iqbal ke depan, posisi yang sama persis dengan pembuka Nicol7.",
+      "action": "Setelah melewati pintu cabang kanan, Nicol dan Iqbal berlari masuk dari kiri, lalu maju bersama menyusuri strip timur sambil menyinari lorong, mencari jejak Udin dan memeriksa brankar kosong secara visual. Mereka berhenti di world780/390, senter Iqbal ke depan, posisi yang sama dengan pembuka Nicol7.",
       "face_rest": "worried",
       "run_continuation": true,
       "arc_blackout": true,
@@ -931,11 +1105,13 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 100
+        "offset": 0,
+        "end_offset": 100,
+        "follow": "nicol"
       },
       "pos": {
-        "nicol": 680,
-        "iqbal": 290
+        "nicol": 480,
+        "iqbal": 90
       }
     }
   ],
