@@ -748,5 +748,101 @@
     "ok": true,
     "score": 1.0,
     "cid": "bayu"
+  },
+  "line_df87e437f5af762d.wav": {
+    "sha": "d402572de65dc643",
+    "ok": true,
+    "score": 0.76,
+    "cid": "iqbal"
+  },
+  "line_c00dc0670c6d1347.wav": {
+    "sha": "f383821264682802",
+    "ok": true,
+    "score": 0.89,
+    "cid": "iqbal"
+  },
+  "line_739d0b33feedec26.wav": {
+    "sha": "4e0416a91fa3a35b",
+    "ok": true,
+    "score": 1.0,
+    "cid": "iqbal"
+  },
+  "line_1aaf4c6b80c5a052.wav": {
+    "sha": "99f4595e50580da6",
+    "ok": true,
+    "score": 0.93,
+    "cid": "iqbal"
+  },
+  "line_76589d91d724437a.wav": {
+    "sha": "66c1badfe8799abe",
+    "ok": true,
+    "score": 0.83,
+    "cid": "iqbal"
+  },
+  "line_45ac3d4805db202e.wav": {
+    "sha": "ab938010ec7ecabe",
+    "ok": true,
+    "score": 0.87,
+    "cid": "iqbal"
+  },
+  "line_7a1eca2475ba70de.wav": {
+    "sha": "553ab5e9de824250",
+    "ok": true,
+    "score": 0.79,
+    "cid": "iqbal"
+  },
+  "line_a815865e293ff004.wav": {
+    "sha": "97197b7b1fa35dc6",
+    "ok": true,
+    "score": 0.86,
+    "cid": "iqbal"
+  },
+  "line_d01e2bbd6cab4945.wav": {
+    "sha": "94617a4263d68f87",
+    "ok": true,
+    "score": 0.81,
+    "cid": "nicol"
+  },
+  "line_6103b65ea1d52d9f.wav": {
+    "sha": "b7af00eb8737af8b",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_1ffa3967446bebc6.wav": {
+    "sha": "24cf1356563ec24d",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_4fdcde0ddd1842d3.wav": {
+    "sha": "4cfa6e2d99697336",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_ab131e37858f4229.wav": {
+    "sha": "ef59add61103c721",
+    "ok": true,
+    "score": 1.0,
+    "cid": "nicol"
+  },
+  "line_ff9e8c4269c82d44.wav": {
+    "sha": "60de64b6763bb987",
+    "ok": true,
+    "score": 0.73,
+    "cid": "nicol"
+  },
+  "line_5554b62bec5d07da.wav": {
+    "sha": "f6d48e10c7084114",
+    "ok": true,
+    "score": 0.69,
+    "cid": "nicol"
+  },
+  "line_66e048e61135cbdb.wav": {
+    "sha": "cb5254de8bda04bb",
+    "ok": true,
+    "score": 1.0,
+    "cid": "bayu"
   }
 }
