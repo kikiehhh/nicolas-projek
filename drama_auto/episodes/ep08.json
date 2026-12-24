@@ -1,6 +1,6 @@
 {
   "id": "ep08",
-  "status": "voiced",
+  "status": "held",
   "author": "Naskah produksi",
   "title": "SATU SEPATU DI LANTAI",
   "yt_title": "Satu Sepatu Di Lantai | Kisah Nicol Eps. 8",
@@ -1187,6 +1187,6 @@
   "voice_low_asr": [],
   "thumb_layout": 1,
   "held_reasons": [
-    "(produser) 1 baris suara masih kayak robot/bermasalah setelah diperbaiki"
+    "Episode 279.3s kurang dari 300s. Tambah bagian cerita sebelum rilis."
   ]
 }
