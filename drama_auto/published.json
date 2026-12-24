@@ -64,6 +64,20 @@
       "title": "Order Malam Dialihkan | Kisah Nicol Eps. 5",
       "published_wita": "2026-12-18 17:45",
       "playlist": "PLPKNKzYTglAs"
+    },
+    {
+      "episode_id": "short_ep07",
+      "source_episode": "ep07",
+      "video_id": "UvOZIEr8eZs",
+      "url": "https://youtube.com/shorts/UvOZIEr8eZs",
+      "title": "Dokter Hantu Nagih Gaji?! | Kisah Nicol Eps. 7 #Shorts",
+      "published_wita": "2026-12-24 10:38",
+      "privacy": "public",
+      "status": "public",
+      "asset": "Nicol7-V11b-Short.mp4",
+      "sha256": "f7598bb1f0fd4ace20ae14d168a3a57256216b37e61f116cc8d9d56dbe8d38ff",
+      "playlist_name": "Kisah Nicol Shorts",
+      "owner_approved_teaser": true
     }
   ],
   "_note": "Sinkron dengan YouTube Studio Pararel Story. Tanggal tanpa jam untuk rilis manual. Video Udin ep02 yang ditarik tidak dihitung.",
