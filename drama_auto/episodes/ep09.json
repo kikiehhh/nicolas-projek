@@ -694,7 +694,7 @@
           ]
         }
       ],
-      "action": "Nicol menuntun Udin, Iqbal membawa satu senter, Ara berjalan paling belakang bersama boneka. Udin memakai dua sepatu. Dari pintu gudang di x5270, empat tokoh kembali ke kiri mengikuti lorong timur, bukan kembali ke bangsal.",
+      "action": "Nicol menuntun Udin, Iqbal membawa satu senter, Ara berjalan paling belakang bersama boneka. Udin memakai dua sepatu. Dari pintu gudang di x7670, empat tokoh kembali ke kiri mengikuti lorong timur, bukan kembali ke bangsal.",
       "udin_missing_left_shoe": false,
       "arc_blackout": true,
       "outage_lights": {
@@ -706,8 +706,8 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 3500,
-        "end_offset": 2750,
+        "offset": 5900,
+        "end_offset": 5150,
         "follow": "nicol"
       },
       "pos": {
@@ -745,8 +745,8 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 2400,
-        "end_offset": 1650,
+        "offset": 4800,
+        "end_offset": 4050,
         "follow": "nicol"
       },
       "pos": {
@@ -796,8 +796,8 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 1300,
-        "end_offset": 550,
+        "offset": 3700,
+        "end_offset": 2950,
         "follow": "nicol"
       },
       "pos": {
@@ -847,7 +847,7 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 200,
+        "offset": 2600,
         "end_offset": 0,
         "follow": "nicol"
       },
