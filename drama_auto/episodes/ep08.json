@@ -1,6 +1,6 @@
 {
   "id": "ep08",
-  "status": "script",
+  "status": "voiced",
   "author": "Naskah produksi",
   "title": "SATU SEPATU DI LANTAI",
   "yt_title": "Satu Sepatu Di Lantai | Kisah Nicol Eps. 8",
@@ -1028,7 +1028,7 @@
           "text": "Engkok sama kamu bisa alihin perhatian hantunya, Cong.",
           "dir": "Natural, logat Madura sesuai profil; ritme hidup, tidak dibuat-buat.",
           "gesture": "point_r",
-          "emo": "normal",
+          "emo": "worried",
           "sfx": "",
           "enter": false,
           "exit": false
