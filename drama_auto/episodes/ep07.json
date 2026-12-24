@@ -796,10 +796,10 @@
       "card": "KEMBALI KE LORONG TIMUR",
       "pos": {
         "suster_ngesot": 150,
-        "hantu_dokter": 430,
+        "hantu_dokter": 480,
         "ara_hantu": 810,
-        "iqbal": 1090,
-        "nicol": 1390
+        "iqbal": 1140,
+        "nicol": 1470
       },
       "lines": [
         {
@@ -895,10 +895,10 @@
       "card": "",
       "pos": {
         "suster_ngesot": 150,
-        "hantu_dokter": 430,
+        "hantu_dokter": 480,
         "ara_hantu": 810,
-        "iqbal": 1090,
-        "nicol": 1390
+        "iqbal": 1140,
+        "nicol": 1470
       },
       "lines": [
         {
@@ -929,7 +929,16 @@
           "emo": "angry",
           "sfx": "",
           "enter": false,
-          "exit": false
+          "exit": false,
+          "after": [
+            {
+              "do": "fx",
+              "kind": "nicol_arm_pull",
+              "who": "hantu_dokter",
+              "dur": 2.2,
+              "wait": true
+            }
+          ]
         },
         {
           "who": "iqbal",
@@ -966,14 +975,41 @@
               "who": "nicol",
               "with": [
                 "iqbal",
-                "ara_hantu"
+                "ara_hantu",
+                "hantu_dokter"
               ],
               "direction": "right",
               "distance": 250,
-              "dur": 6,
+              "dur": 15,
               "emo": "scared",
               "nicol_chase": true,
               "sfx": "run_steps"
+            }
+          ]
+        },
+        {
+          "who": "hantu_dokter",
+          "text": "WOI! Pada ke mana? Pasien wajib periksa!",
+          "dir": "Suara dokter hantu berat, serak, melengking pada akhir kalimat, teriak kesal dan lucu, pengucapan jelas tanpa kata tambahan.",
+          "gesture": "point_r",
+          "emo": "angry",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "hantu_dokter",
+          "text": "Lho, kok cuma ada tangannya? Susternya manaaa?!",
+          "dir": "Dokter hantu serak dan melengking panik, bicara sambil berlari ngos-ngosan. Kalimat persis sekali, jangan tambah kata.",
+          "gesture": "shock",
+          "emo": "scared",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "before": [
+            {
+              "do": "wait",
+              "dur": 3
             }
           ]
         }
@@ -982,12 +1018,116 @@
         "map": "hospital",
         "location": "east",
         "offset": 750,
-        "end_offset": 1050,
+        "end_offset": 1950,
         "follow": "nicol"
       },
-      "action": "Setelah kejaran 6,5 detik, suster tertinggal dan berhenti, dokter menoleh kesal. Suster dan dokter berbantah sebentar; trio panik lalu lari lagi 6 detik sampai para hantu tertinggal di luar layar, tanpa U-turn. Ara tetap dekat dua kakaknya. Kedua hantu tetap terlihat walau senter bergeser.",
+      "action": "Dokter mencoba menarik suster yang ketinggalan, lengan kartun suster terlepas tanpa darah. Dokter teriak, berlari mengejar trio sambil membawa satu lengan suster, suster tertinggal tanpa lengan kanan. Lari nyata 15 detik melintasi lorong pertama, 1450 px perjalanan dunia. Dokter baru sadar saat berlari, bukan berhenti; bunyi krak sinkron saat tangan terlepas.",
       "nicol_doctor_chase": true,
-      "review_note": "Satu lorong timur master, kamera samping. Dokter dan Suster Ngesot muncul di belakang dan benar-benar mengejar; suster bergerak dengan tangan, bukan berjalan dengan kaki. Iqbal menyorot ke belakang pada penampakan, senter tetap di tangannya. Tidak ada cahaya plafon. Ara tangan kosong, siluet 80 persen, semua karakter berjarak dan kaki menapak. Saat hantu berselisih, pencari kabur jauh ke kanan; jangan ulangi arah atau teleportasi."
+      "review_note": "Satu lorong timur master, kamera samping. Dokter dan Suster Ngesot muncul di belakang dan benar-benar mengejar; suster bergerak dengan tangan, bukan berjalan dengan kaki. Iqbal menyorot ke belakang pada penampakan, senter tetap di tangannya. Tidak ada cahaya plafon. Ara tangan kosong, siluet 80 persen, semua karakter berjarak dan kaki menapak. Saat hantu berselisih, pencari kabur jauh ke kanan; jangan ulangi arah atau teleportasi.",
+      "nicol_v11_phase": "pull_chase"
+    },
+    {
+      "set": "rs_lorong",
+      "time": "night",
+      "cast": [
+        "hantu_dokter",
+        "ara_hantu",
+        "iqbal",
+        "nicol"
+      ],
+      "horror_audio": true,
+      "mood": "tense",
+      "face_rest": "worried",
+      "arc_blackout": true,
+      "outage_lights": {
+        "iqbal": "torch"
+      },
+      "approved_reference": "lorong-panjang-samping-tetap",
+      "review_wide_camera": true,
+      "run_continuation": true,
+      "card": "",
+      "pos": {
+        "hantu_dokter": 480,
+        "ara_hantu": 810,
+        "iqbal": 1140,
+        "nicol": 1470
+      },
+      "lines": [
+        {
+          "who": "hantu_dokter",
+          "text": "BAYAR DULUUU! Dokter udah lama belummm digajihhh!",
+          "dir": "Suara dokter hantu berat, serak, melengking pada akhir kalimat, teriak kesal dan lucu, pengucapan jelas tanpa kata tambahan.",
+          "gesture": "point_r",
+          "emo": "angry",
+          "sfx": "",
+          "enter": false,
+          "exit": false,
+          "before": [
+            {
+              "do": "run",
+              "who": "nicol",
+              "with": [
+                "iqbal",
+                "ara_hantu"
+              ],
+              "direction": "right",
+              "distance": 250,
+              "dur": 15,
+              "emo": "scared",
+              "nicol_chase": true,
+              "sfx": "run_steps"
+            },
+            {
+              "do": "fx",
+              "kind": "nicol_arm_throw",
+              "who": "hantu_dokter",
+              "dur": 2.5,
+              "wait": false
+            }
+          ]
+        },
+        {
+          "who": "iqbal",
+          "text": "Bang! Tangannya dilempar!",
+          "dir": "Iqbal panik sambil berlari, spontan, jangan tambah kata.",
+          "gesture": "shock",
+          "emo": "scared",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "nicol",
+          "text": "Lari terus, Bal!",
+          "dir": "Nicol panik, teriak cepat dan jelas.",
+          "gesture": "point_r",
+          "emo": "scared",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        },
+        {
+          "who": "hantu_dokter",
+          "text": "Tungguuu! Tali sepatu dokter lepas! Dokter ikat dulu!",
+          "dir": "Dokter hantu serak melengking, terengah lalu mengeluh lucu sambil jongkok ikat tali sepatu, artikulasi jelas. Ucap persis sekali.",
+          "gesture": "think_r",
+          "emo": "angry",
+          "sfx": "",
+          "enter": false,
+          "exit": false
+        }
+      ],
+      "world": {
+        "map": "hospital",
+        "location": "east",
+        "offset": 2200,
+        "end_offset": 3400,
+        "follow": "nicol"
+      },
+      "action": "Dokter terus berlari sambil menagih gaji, makin tertinggal. Ia melempar lengan suster saat berlari, lengan melayang lalu jatuh ke lantai sebelum mencapai Ara. Trio terus lari nyata 15 detik melintasi lorong kedua 1450 px, dokter berlari lebih lambat sehingga tertinggal keluar pandangan. Dokter berhenti setelah tujuh detik dan jongkok mengikat tali sepatu. Trio terus berlari hingga benar-benar lolos; jangan hentikan trio ketika dokter berhenti.",
+      "nicol_doctor_chase": true,
+      "review_note": "Satu lorong timur master, kamera samping. Dokter dan Suster Ngesot muncul di belakang dan benar-benar mengejar; suster bergerak dengan tangan, bukan berjalan dengan kaki. Iqbal menyorot ke belakang pada penampakan, senter tetap di tangannya. Tidak ada cahaya plafon. Ara tangan kosong, siluet 80 persen, semua karakter berjarak dan kaki menapak. Saat hantu berselisih, pencari kabur jauh ke kanan; jangan ulangi arah atau teleportasi.",
+      "nicol_v11_phase": "throw_escape"
     },
     {
       "set": "rs_lorong",
@@ -1003,8 +1143,8 @@
       "lines": [
         {
           "who": "iqbal",
-          "text": "Dek? Ara masih ikut sama kita, kan? Gue tadi panik banget.",
-          "dir": "Iqbal ketakutan, suara gemetar natural; jangan membaca datar.",
+          "text": "Hah... hah... Dek? Ara masih ikut, kan? Gue tadi panik banget.",
+          "dir": "Iqbal terengah-engah sehabis lari, dua helaan napas jelas lalu bicara takut natural, tanpa kata tambahan.",
           "gesture": "think_r",
           "emo": "scared",
           "sfx": "",
@@ -1014,7 +1154,7 @@
         {
           "who": "ara_hantu",
           "text": "Iya, Kak. Ara di sini kok.",
-          "dir": "Suara anak kecil yang alami, lembut; sesenggukan hanya sebelum kata jika sedang menangis.",
+          "dir": "Ara suara anak kecil alami, dua napas kecil sebelum berkata, lelah dan takut, tidak menambah kata.",
           "gesture": "clasp",
           "emo": "worried",
           "sfx": "",
@@ -1023,8 +1163,8 @@
         },
         {
           "who": "nicol",
-          "text": "Nah, Bal. Jangan malah kamu yang kabur ninggalin Ara.",
-          "dir": "Nada tenang, hangat, tegas, percakapan natural.",
+          "text": "Bal, kamu di belakang aja. Jangan malah Ara yang kamu tinggalin.",
+          "dir": "Nicol terengah sedikit, tegas dan hangat, ucap tepat sekali.",
           "gesture": "explain",
           "emo": "worried",
           "sfx": "",
@@ -1079,7 +1219,7 @@
         },
         {
           "who": "nicol",
-          "text": "Kamu di belakang aja, Ara. Bal, sorot ke depan. Kita jalan pelan.",
+          "text": "Ara di tengah aja. Bal, sorot ke depan. Kita jalan pelan.",
           "dir": "Nada tenang, hangat, tegas, percakapan natural.",
           "gesture": "explain",
           "emo": "worried",
@@ -1088,7 +1228,7 @@
           "exit": false
         }
       ],
-      "action": "Selesai lari mereka berhenti di ujung lorong yang sama, terengah dan menoleh. Ara masih di belakang. Komedi pendek Iqbal disusul suara dua ketukan cepat, satu terlambat (Bayu 22), tanpa pindah tempat. Lanjut langsung ke ketukan pipa pada koordinat yang sama.",
+      "action": "Tiga tokoh berhenti jauh di lorong yang sama, terengah dan menoleh; Ara di tengah, Iqbal ditugaskan menjaga paling belakang setelah berhenti. Ketukan Bayu tetap sama. Jangan pindah koordinat mendadak.",
       "face_rest": "worried",
       "arc_blackout": true,
       "outage_lights": {
@@ -1100,14 +1240,15 @@
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 1250
+        "offset": 3650
       },
       "pos": {
-        "nicol": 1440,
+        "nicol": 1470,
         "iqbal": 1140,
-        "ara_hantu": 860
+        "ara_hantu": 810
       },
-      "run_continuation": true
+      "run_continuation": true,
+      "nicol_v11_phase": "pant"
     },
     {
       "set": "rs_lorong",
@@ -1169,16 +1310,16 @@
       "approved_reference": "lorong-panjang-samping-tetap",
       "review_wide_camera": true,
       "review_note": "Pakai satu bentang lorong servis kanan (bukan laundry Bayu), posisi pintu, loker, pipa, dan arah perjalanan konsisten. Kamera samping lebar tetap; latar dan lantai bergerak selaras langkah. Gedung gelap tanpa lampu plafon, senter Iqbal hanya menyapu area tujuan. Jangan potong sampai langkah/aksi penting terlihat. Ara tetap hadir sebagai siluet samar di luar sorotan, wajah jelas hanya saat terkena senter. Jangan hilang tiba-tiba.",
-      "action": "Iqbal menggunakan tangan bebas untuk mengetuk satu kali pipa logam tetap pada koordinat timur 2379, tepat ketika buku jari menyentuh pipa. Senter tetap di tangan kanan; suara jelas. Mereka diam mendengar. Akhiri setelah ketukan; jawaban dua rapat satu terlambat menjadi pembuka Nicol 8.",
+      "action": "Iqbal menggunakan tangan bebas untuk mengetuk satu kali pipa logam tetap pada koordinat timur 4779, tepat ketika buku jari menyentuh pipa. Senter tetap di tangan kanan; suara jelas. Mereka diam mendengar. Akhiri setelah ketukan; jawaban dua rapat satu terlambat menjadi pembuka Nicol 8.",
       "world": {
         "map": "hospital",
         "location": "east",
-        "offset": 1250
+        "offset": 3650
       },
       "pos": {
-        "nicol": 1440,
+        "nicol": 1470,
         "iqbal": 1140,
-        "ara_hantu": 860
+        "ara_hantu": 810
       },
       "run_continuation": true
     }
