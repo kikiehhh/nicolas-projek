@@ -78,7 +78,8 @@
       "sha256": "f7598bb1f0fd4ace20ae14d168a3a57256216b37e61f116cc8d9d56dbe8d38ff",
       "playlist_name": "Kisah Nicol Shorts",
       "owner_approved_teaser": true,
-      "caption_status": "COMING SOON — Full Kisah Nicol Eps. 7."
+      "caption_status": "Full Kisah Nicol Eps. 7 SUDAH TAYANG: https://youtu.be/25MywWY2Aio",
+      "related_video_id": "25MywWY2Aio"
     },
     {
       "episode_id": "ep06",
@@ -126,6 +127,21 @@
       "status": "public",
       "privacy": "public",
       "owner_approved": true
+    },
+    {
+      "episode_id": "ep07",
+      "video_id": "25MywWY2Aio",
+      "url": "https://youtu.be/25MywWY2Aio",
+      "title": "Ara Mau Main | Kisah Nicol Eps. 7",
+      "published_wita": "2026-12-25 06:19 (verified)",
+      "privacy": "public",
+      "status": "public",
+      "asset": "Nicol7-V11b-51485637418-Final-Review.mp4",
+      "sha256": "15546f77caf9f7390c9cf50651a3ff417fc5d2432fc4c35da7a18a08280a276c",
+      "archive_id": "1PAGrDsXe4PSml3rClVnbIFhBJJLg-NQq",
+      "playlist_name": "Kisah Nicol",
+      "owner_approved": true,
+      "notes": "Owner explicitly switched 25 Dec slot from Bayu23 to Nicol7. Studio verified copyright/community clear, exact V11b master, prior episode card and playlist/subscribe end screen."
     }
   ],
   "_note": "Sinkron dengan YouTube Studio Pararel Story. Tanggal tanpa jam untuk rilis manual. Video Udin ep02 yang ditarik tidak dihitung.",
