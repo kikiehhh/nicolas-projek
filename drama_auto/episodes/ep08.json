@@ -1,6 +1,6 @@
 {
   "id": "ep08",
-  "status": "voiced",
+  "status": "held",
   "author": "Naskah produksi",
   "title": "SATU SEPATU DI LANTAI",
   "yt_title": "Satu Sepatu Di Lantai | Kisah Nicol Eps. 8",
@@ -1187,6 +1187,6 @@
   "voice_low_asr": [],
   "thumb_layout": 1,
   "held_reasons": [
-    "sc3 action_mismatch: Action/prop direction requires characters to walk together to the right with the camera panning 600px, but the characters remain completely static across frame"
+    "sc3 action_mismatch: Action/prop direction states that the three of them walk together to the right toward the warehouse with the camera panning continuously 600px, but across the "
   ]
 }
