@@ -1,7 +1,7 @@
 {
   "_help": "Panel kontrol serial Kisah Nicol (repo nicolas-projek). Mesin = bayu-projek (pipeline sama: naskah, suara, render, gerbang satpam/produser/ekspresi/lari, Short). File ini hanya menimpa merek, jadwal, kunci dan status seri Nicol. Jangan taruh token/kunci di sini.",
   "series": "Kisah Nicol",
-  "enabled": true,
+  "enabled": false,
   "upload_enabled": false,
   "channel_id": "UCsYXONkxl1DxkmvkLUdhmnA",
   "channel_name": "Pararel Story",
@@ -168,7 +168,7 @@
   "max_backlog": 10,
   "_max_backlog_help": "Revisi Loki v0 sudah masuk main 18 Des 2026 (Bos: Gas jalanin): produce revisi jalan lagi, backlog maks 10.",
   "repo": "kikiehhh/nicolas-projek",
-  "enabled_cutover_note": "Nyalakan (true) saat cutover setelah repo terverifikasi; jadwal & satpam hanya jalan bila true.",
+  "enabled_cutover_note": "TEMPORARY 27 Dec 2026 WITA: automatic scheduled production paused because ep08 is an unaligned crossover draft and ep25 Bayu is not accepted/published. Keep ledger, manual review and monitoring intact; restore enabled=true after matching the accepted Bayu master and validating the revised Nicol8 preflight. Upload remains disabled.",
   "short_window_end_wita": "10:00",
   "short_same_day": true,
   "_schedule_help": "19.00 WITA, satu episode penuh Pararel Story per hari total, bergiliran Nicol dan Bayu sejak 21 Desember 2026. Produksi tetap paralel; rilis menunggu kualitas dan urutan.",
