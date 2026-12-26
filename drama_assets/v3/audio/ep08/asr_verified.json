@@ -630,7 +630,7 @@
     "cid": "nicol"
   },
   "line_0fef3f219e0e37c9.wav": {
-    "sha": "a356b62ccbfb204f",
+    "sha": "5fcc6167548823e3",
     "ok": true,
     "score": 1.0,
     "cid": "nicol"
@@ -762,9 +762,9 @@
     "cid": "suzuki"
   },
   "line_25926533199ac823.wav": {
-    "sha": "8b0a52aca5e5dc9d",
+    "sha": "f7f84aff47b0f244",
     "ok": true,
-    "score": 0.84,
+    "score": 0.7,
     "cid": "suzuki"
   }
 }
