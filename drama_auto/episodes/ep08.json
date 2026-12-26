@@ -1,6 +1,6 @@
 {
   "id": "ep08",
-  "status": "voiced",
+  "status": "held",
   "author": "Naskah produksi",
   "title": "SATU SEPATU DI LANTAI",
   "yt_title": "Satu Sepatu Di Lantai | Kisah Nicol Eps. 8",
@@ -1187,6 +1187,6 @@
   "voice_low_asr": [],
   "thumb_layout": 1,
   "held_reasons": [
-    "sc3 action_mismatch: Satu jalur timur. Setelah menerima instruksi Nicol, ketiganya berjalan bersama ke kanan menuju gudang, 350px di layar dan kamera bergeser menerus 600px. No mov"
+    "Episode 279.9s kurang dari 300s. Tambah bagian cerita sebelum rilis."
   ]
 }
