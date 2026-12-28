@@ -1,0 +1,153 @@
+name: Nicol ep08 private review (encrypted, continuity locked)
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: Exact held Nicol source episode (ep08 only)
+        required: true
+        type: choice
+        options: [ep08]
+      script_sha256:
+        description: SHA-256 of the exact continuity-validated Nicol ep08 source
+        required: true
+        type: string
+      bayu_master_sha256:
+        description: SHA-256 of the specific accepted Bayu ep25 master
+        required: true
+        type: string
+      recipient:
+        description: Native age public recipient (never private identity)
+        required: true
+        type: string
+permissions:
+  contents: read
+env:
+  DRAMA_QUEUE_TAG: nicol-queue
+  DRAMA_KEY_POOL: GEMINI_API_KEY_7,GEMINI_API_KEY_8,GEMINI_API_KEY_10,GEMINI_API_KEY_11
+  DRAMA_GEMINI_PRIORITY: background
+  DRAMA_TTS_EDGE_FALLBACK: "0"
+jobs:
+  review:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    concurrency:
+      group: nicol-render
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Confirm explicit aligned source and still-paused review state (no API)
+        env:
+          EPISODE: ${{ inputs.episode }}
+          SCRIPT_HASH: ${{ inputs.script_sha256 }}
+          BAYU_MASTER_HASH: ${{ inputs.bayu_master_sha256 }}
+        run: |
+          set -euo pipefail
+          python3 nicol_tools/private_review_ep08.py --episode="$EPISODE" --script-sha256="$SCRIPT_HASH" --bayu-master-sha256="$BAYU_MASTER_HASH" --preflight-only
+      - name: Checkout exact compatible Nicol engine (no moving branch)
+        uses: actions/checkout@v4
+        with:
+          repository: kikiehhh/bayu-projek
+          ref: 69c3de35b2d7cdec82041a10e61d756e109471f0
+          path: _engine
+          persist-credentials: false
+      - name: Overlay Nicol engine and preserve series state
+        run: bash nicol_tools/overlay_engine.sh _engine
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install render and encryption tools
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg age
+          python -m pip install -q -r drama_auto/requirements.txt
+      - name: Sync shared cast read-only (exact files checked by alignment contract)
+        run: bash tools/sync_shared.sh . nicol
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-v1
+      - name: Restore exact producer audio verdicts (no media)
+        uses: actions/cache/restore@v4
+        continue-on-error: true
+        with:
+          path: .nicol-producer-cache/v2
+          key: nicol-producer-verdict-v2-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            nicol-producer-verdict-v2-${{ runner.os }}-
+      - name: Actual V9 component checks, silent preflight, strict online QA and encrypted handoff
+        env:
+          EPISODE: ${{ inputs.episode }}
+          SCRIPT_HASH: ${{ inputs.script_sha256 }}
+          BAYU_MASTER_HASH: ${{ inputs.bayu_master_sha256 }}
+          AGE_RECIPIENT: ${{ inputs.recipient }}
+          OUTDIR: ${{ runner.temp }}/nicol-ep08-review-ciphertext
+          DRAMA_PRODUCER_CACHE: .nicol-producer-cache/v2
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
+          GEMINI_API_KEY_11: ${{ secrets.GEMINI_API_KEY_11 }}
+          GEMINI_API_KEY_12: ${{ secrets.GEMINI_API_KEY_12 }}
+        run: |
+          set -euo pipefail
+          umask 077
+          logfile="$(mktemp)"
+          trap 'rm -f "$logfile"' EXIT
+          if ! python nicol_tools/private_review_ep08.py --episode="$EPISODE" --script-sha256="$SCRIPT_HASH" --bayu-master-sha256="$BAYU_MASTER_HASH" --recipient="$AGE_RECIPIENT" --artifact-dir="$OUTDIR" >"$logfile" 2>&1; then
+            # Never emit the private script, paths to takes, an API response, or full log.
+            python - "$logfile" <<'PY'
+          import pathlib, re, sys
+          source = pathlib.Path(sys.argv[1]).read_text(errors="replace")
+          allow = {
+              "engine checkout not exact", "reviewed renderer/asset hash mismatch",
+              "reviewed renderer/asset missing", "canonical V9 component suite did not pass",
+              "complete actual V9 component evidence required", "exact episode silent visual preflight failed",
+              "review mutated protected config/ledger/source", "accepted Bayu and current Nicol alignment contract missing",
+          }
+          reason = "strict production/QA/encryption did not complete"
+          for match in re.finditer(r"^Private review held: (.+)$",source,re.M):
+              if match.group(1) in allow: reason = match.group(1)
+          coverage = re.findall(r"producer voice coverage: valid=(\d+) expected=(\d+) missing=(\d+) malformed=(\d+) unavailable=(\d+)",source)
+          print("Private ep08 review held:",reason)
+          if coverage:
+              print("Producer coverage (valid, expected, missing, malformed, unavailable):",", ".join(coverage[-1]))
+          PY
+            exit 1
+          fi
+          echo "Exact ep08 private review passed; plaintext output is not uploaded."
+          python - "$OUTDIR" <<'PY'
+          import pathlib, sys
+          out = pathlib.Path(sys.argv[1])
+          assert not out.is_symlink()
+          assert {p.name for p in out.iterdir()} == {"bayu-review.tar.age"}
+          data = out/"bayu-review.tar.age"
+          assert data.is_file() and not data.is_symlink() and data.stat().st_size > 512
+          with data.open("rb") as f:
+              assert f.readline() == b"age-encryption.org/v1\n"
+          PY
+      - name: Save exact producer audio verdicts (no media)
+        if: always()
+        uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: .nicol-producer-cache/v2
+          key: nicol-producer-verdict-v2-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Upload ciphertext only (one-day retention)
+        uses: actions/upload-artifact@v4
+        with:
+          name: nicol-ep08-private-review
+          path: ${{ runner.temp }}/nicol-ep08-review-ciphertext/bayu-review.tar.age
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 0
