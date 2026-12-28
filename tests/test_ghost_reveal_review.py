@@ -1,4 +1,4 @@
-import copy, json, sys, unittest
+import copy, json, os, sys, unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent.parent/'nicol_tools'))
 from ghost_reveal_review import candidates, validate
@@ -49,6 +49,16 @@ class GhostReview(unittest.TestCase):
         errors=validate(e,p)
         for needle in ('bounded','fullscreen','occlusion','sting'):
             self.assertTrue(any(needle in x for x in errors))
+    def test_gradual_nonstartling_allowed(self):
+        e=source();p=good_plan(e);e['scenes'][2]['steps'][0]['reveal_mode']='gradual'
+        self.assertEqual(validate(e,p),[])
+    @unittest.skipUnless(os.environ.get('FUTURE_GHOST_ENGINE'),"Set FUTURE_GHOST_ENGINE to exact common review directory")
+    def test_common_engine_cutoff(self):
+        sys.path.insert(0,os.environ['FUTURE_GHOST_ENGINE'])
+        import drama_ghost_reveal_policy as R
+        self.assertFalse(R.enabled('ep08','Kisah Nicol',9))
+        self.assertTrue(R.enabled('ep09','Kisah Nicol',9))
+        self.assertFalse(R.enabled('ep09','Kisah Nicol'))
     def test_real_step_contradicts_plan(self):
         e=source();p=good_plan(e);e['scenes'][0]['steps'][0]['reveal_mode']='continuous'
         self.assertTrue(any('actual ghost step' in x for x in validate(e,p)))
