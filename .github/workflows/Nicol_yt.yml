@@ -63,7 +63,8 @@ env:
 
 jobs:
   plan:
-    if: github.event_name != 'repository_dispatch' || github.event.client_payload.relay_check != true
+    # A review-branch dispatch must never check out/write the production main branch.
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'repository_dispatch' || github.event.client_payload.relay_check != true)
     name: "1 · Plan (tugas & parameter)"
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -77,14 +78,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 2
-      - uses: actions/checkout@v4
-        with:
-          repository: kikiehhh/bayu-projek
-          ref: 69c3de35b2d7cdec82041a10e61d756e109471f0
-          path: _engine
-          persist-credentials: false
-      - name: Mesin bayu-projek -> Kisah Nicol
-        run: bash nicol_tools/overlay_engine.sh _engine
+      # Planning uses only checked-in Nicol config and request files.
       - id: p
         env:
           REQUESTED_TASK: ${{ inputs.task }}
@@ -118,12 +112,22 @@ jobs:
           fi
           ON=$(python3 -c "import json;print(str(json.load(open('drama_auto/config.json')).get('enabled',True)).lower())")
           if [ "$ON" != "true" ] && [ "$EVENT" != "workflow_dispatch" ]; then TASK=none; fi
+          if [[ "$ON" != true && "$EVENT" == workflow_dispatch && ("$TASK" == produce || "$TASK" == both) && "$MODE" != selftest && "$MODE" != chaintest ]]; then
+            echo "::error::Nicol regular production is paused; use the independently verified private review-only path instead." >&2
+            exit 2
+          fi
+          # Never allow a mode alone to bypass task=none (paused) or publish-only.
+          if [ "$TASK" = "none" ]; then MODE=plan; CHAIN=false; fi
           case "$TASK" in none|produce|publish|both|replace) ;; *) echo "Invalid task." >&2; exit 2 ;; esac
           if [[ -n "$EP" && ! "$EP" =~ ^(short|((short_)?ep[0-9]+(_[a-z0-9]+)?))$ ]]; then
             echo "Invalid episode ID." >&2
             exit 2
           fi
-          case "$MODE" in full|plan|selftest|rerender|chaintest) ;; *) MODE=full ;; esac
+          case "$MODE" in full|plan|selftest|rerender|chaintest) ;; *) echo "Invalid mode." >&2; exit 2 ;; esac
+          if [ "$MODE" = "rerender" ] && { [[ "$TASK" != produce && "$TASK" != both ]] || [[ ! "$EP" =~ ^ep[0-9]+(_[a-z0-9]+)?$ ]]; }; then
+            echo "Rerender requires an explicit full episode and a production task." >&2
+            exit 2
+          fi
           case "$CHAIN" in true|false) ;; *) CHAIN=true ;; esac
           GEMINI_PRIORITY=background
           if [[ "$EVENT" == schedule && "$SCHEDULE" == "30 9 * * *" ]]; then GEMINI_PRIORITY=urgent; fi
@@ -228,7 +232,7 @@ jobs:
   render:
     name: "3 · Render & Fisika + QA produser"
     needs: [plan, voices]
-    if: always() && (needs.plan.outputs.mode == 'rerender' || (needs.voices.result == 'success' && needs.plan.outputs.mode == 'full' && (needs.voices.outputs.status == 'voiced' || needs.voices.outputs.status == 'held' || needs.voices.outputs.status == 'review_deferred' || needs.voices.outputs.status == 'backlog_full')))
+    if: always() && needs.plan.result == 'success' && (needs.plan.outputs.task == 'produce' || needs.plan.outputs.task == 'both') && (needs.plan.outputs.mode == 'rerender' || (needs.voices.result == 'success' && needs.plan.outputs.mode == 'full' && (needs.voices.outputs.status == 'voiced' || needs.voices.outputs.status == 'backlog_full')))
     runs-on: ubuntu-latest
     timeout-minutes: 330
     concurrency:
@@ -263,9 +267,18 @@ jobs:
         with:
           path: ~/.cache/huggingface
           key: whisper-small-v1
+      - name: Restore exact producer audio verdicts (no media)
+        uses: actions/cache/restore@v4
+        continue-on-error: true
+        with:
+          path: .nicol-producer-cache/v2
+          key: nicol-producer-verdict-v2-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            nicol-producer-verdict-v2-${{ runner.os }}-
       - name: Render seluruh episode sekali jalan (pra-cek audio, fisika, satpam, QA produser, peninjau)
         id: r
         env:
+          DRAMA_PRODUCER_CACHE: .nicol-producer-cache/v2
           DRAMA_GEMINI_PRIORITY: ${{ needs.plan.outputs.gemini_priority }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
@@ -295,6 +308,13 @@ jobs:
             python drama_auto_produce.py
           fi
           python tools/summary_status.py drama_out/produce_summary.json >> "$GITHUB_OUTPUT"
+      - name: Save exact producer audio verdicts (no media)
+        if: always()
+        uses: actions/cache/save@v4
+        continue-on-error: true
+        with:
+          path: .nicol-producer-cache/v2
+          key: nicol-producer-verdict-v2-${{ runner.os }}-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Save state (episode log, meta, bgm/ambient)
         if: always()
         run: bash nicol_tools/save_state.sh "nicol - produce state $(date -u +%F)"

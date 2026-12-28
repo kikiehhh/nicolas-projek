@@ -1,13 +1,15 @@
 #!/usr/bin/env bash
 # Commit ONLY Kisah Nicol's own state back to nicolas-projek main (engine files copied by overlay are never committed).
-set -uo pipefail
+set -euo pipefail
 MSG="${1:-nicol state $(date -u +%F)}"
 git config user.name "github-actions[bot]"
 git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 PATHS=(drama_auto/config.json drama_auto/episodes drama_auto/meta drama_auto/published.json drama_auto/state.json
        drama_auto/episodes_log.json drama_auto/key_cooldown.json drama_auto/world/bible.json drama_auto/bgm_state.json drama_auto/ambient_state.json
        drama_assets/v3/audio drama_assets/v3/voice_bank_manifest.json drama_assets/v3/fallback_lines.json)
-for p in "${PATHS[@]}"; do [ -e "$p" ] && git add -f -- "$p" 2>/dev/null; done
+for p in "${PATHS[@]}"; do
+  if [ -e "$p" ]; then git add -f -- "$p"; fi
+done
 git reset -q -- drama_assets/v3/audio/_shared 2>/dev/null || true   # shared bank copies stay in drama-shared
 git diff --cached --quiet && { echo "no state change"; exit 0; }
 git commit -q -m "$MSG"

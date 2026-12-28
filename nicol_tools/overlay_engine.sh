@@ -415,3 +415,6 @@ edit("drama_auto_stage.py","\nSFX_OK = {",'\nSFX_OK = {"kunti_voice_laugh","sund
 edit("drama_satpam.py",'"ghost": {"scream_f", "ghost", "laugh_f", "ghost_reveal"}','"ghost": {"kunti_voice_laugh","sundel_voice_laugh","scream_f", "ghost", "laugh_f", "ghost_reveal"}')
 edit("drama_yt.py","def make_sfx(name):",'def make_sfx(name):\n    if name in ("kunti_voice_laugh","sundel_voice_laugh"):\n        from drama_ghost_voice import render\n        return render(name,SR).copy()')
 PY_GHOSTVOICE
+
+# Exact audio-judgment cache, compatible only with the pinned producer source.
+python3 nicol_tools/patch_producer_judge_cache.py .
