@@ -65,9 +65,9 @@ def validate(episode, plan):
         mode=r.get("mode")
         candidate=expected[path]
         if candidate["form"]=="apparition":
-            required_mode={"sudden":"sudden","continuous":"continuous","non_startling":"gentle","shadow_only":"gentle"}[state]
-            if candidate["reveal_mode"]!=required_mode:
-                errors.append(f"{path}: actual ghost step reveal_mode must be {required_mode}")
+            required_modes={"sudden":("sudden",),"continuous":("continuous",),"non_startling":("gentle","gradual"),"shadow_only":("gentle","gradual")}[state]
+            if candidate["reveal_mode"] not in required_modes:
+                errors.append(f"{path}: actual ghost step reveal_mode must be one of {required_modes}")
         if state=="sudden":
             if mode not in MODES:
                 errors.append(f"{path}: choose one bounded reveal treatment")
