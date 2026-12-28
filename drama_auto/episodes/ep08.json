@@ -332,7 +332,7 @@
         {
           "who": "nicol",
           "text": "Enggak. Kamu di belakang kami aja, ya.",
-          "dir": "Suara terkendali, santai, jelas; bukan gaya membaca.",
+          "dir": "Cemas, melindungi Ara. Nada rendah; 'Enggak' pendek, jeda, tekankan 'belakang'.",
           "gesture": "explain",
           "emo": "worried",
           "sfx": "",
@@ -1183,6 +1183,9 @@
     "to_line": 5,
     "hook": "KENAPA CUMA ADA SATU SEPATU?"
   },
+  "producer_retake_ids": [
+    "s2l7"
+  ],
   "voice_missing": 0,
   "voice_low_asr": [],
   "thumb_layout": 1,
