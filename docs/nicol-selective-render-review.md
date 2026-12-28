@@ -15,13 +15,26 @@ reach this exact production pin. Do not replace that pin until the overlay
 and scene-cache candidate are tested together in a separate checkout.
 
 In a disposable Nicol review workspace (disabled upload/production configs),
-apply the actual overlay first. Install the tested shared
-`drama_scene_cache.py` and its exact matching visual-only renderer integration
-from the Bayu scene-cache review candidate. Do not blindly overwrite the
-Nicol-patched renderer with a different base renderer; forward-port only
-the opt-in hook to the already-overlaid engine if necessary. Record exact
-engine/source/patch hashes privately so this test is repeatable. Never weaken
-the overlay's native-feature guards when porting.
+apply the actual overlay first. Install the shared visual-only cache using the local installer in this
+branch. The source engine must be the verified Bayu scene-cache review
+candidate at commit `a8c6e2df41d02b28ca36bcef02d8f4c67e85f4c0` in branch
+`review/scene-cache-v1-20261229`.
+
+```sh
+python nicol_tools/install_selective_review.py \
+  --workspace /private/nicol-overlay \
+  --common-engine /private/bayu-scene-cache-review \
+  --renderer-sha256 ec4ba499eba9bf9acf09766ad565a6327c280616798603989dc1d61d039a45f0 \
+  --cache-sha256 64fbabbc4a15a45995ea6976b4e8fe80b732e2cf20d193875a6d0c82e8eedca1
+```
+
+The installer compares the pinned Nicol render() function with its exact
+known source hash, checks shared source hashes, verifies unchanged audio
+prelude and mux suffix, and replaces that function only. All other
+Nicol overlay patches remain byte-for-byte. It compiles the merged source
+before writing and refuses mismatched input. Never weaken the overlay's
+native-feature guards when porting; use a fresh disposable workspace if
+installation has already been performed.
 
 Compile the selected authored episode into
 `drama_auto_build/auto_epNN.py` via the same documented producer build_module
@@ -78,12 +91,12 @@ queue, publication, state commits, upload or dispatch.
 ## Tests
 
 ```sh
-SCENE_CACHE_MODULE=/private/shared-engine-review python -m unittest discover -s tests -p test_selective_review.py -v
+SCENE_CACHE_MODULE=/private/shared-engine-review NICOL_PINNED_RENDERER=/private/pinned/drama_yt.py python -m unittest discover -s tests -p test_selective_review.py -v
 ```
 
 Uses true x264 render/concat, a tiny synthetic A/V fixture, and exercises
 negative checks. In local tests using the shared candidate module:
 first run 2 misses; change one scene 1 hit + 1 miss; modify renderer inputs
-2 misses; final mux and full A/V decode valid. Seven tests passed.
+2 misses; final mux and full A/V decode valid. Eight tests passed, including exact pinned render() port and error-on-wrong-digest test.
 No full currently unpublished Nicol episode, ASR/vision service, live Actions
 or exact combined pin overlay has been tested here.
