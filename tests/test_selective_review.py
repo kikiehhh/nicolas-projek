@@ -90,4 +90,32 @@ class NicolReview(unittest.TestCase):
         self.assertTrue(result['full_stream_decode'])
         self.assertFalse(result['publication_allowed'])
         self.assertTrue(result['production_qa_required'])
+
+@unittest.skipUnless(os.environ.get('SCENE_CACHE_MODULE') and os.environ.get('NICOL_PINNED_RENDERER'),
+                     "Set SCENE_CACHE_MODULE and NICOL_PINNED_RENDERER for exact port fixture")
+class NicolPort(unittest.TestCase):
+    def test_port_preserves_nonvisual_overlay(self):
+        from install_selective_review import install, digest, render_text
+        with tempfile.TemporaryDirectory() as td:
+            w=Path(td); (w/'drama_auto').mkdir(); (w/'nicol_tools').mkdir()
+            (w/'nicol_tools/overlay_engine.sh').touch()
+            (w/'drama_auto/config.json').write_text('{"series":"Kisah Nicol","enabled":false,"upload_enabled":false}')
+            # Exact pinned render() section, with a representative overlay patch
+            # outside the function. Test transfer doesn't change any other code.
+            src=Path(os.environ['NICOL_PINNED_RENDERER']).read_text()
+            old=render_text(src)
+            src=src+'\ndef nicol_overlay_voice():\n    return "existing Nicol patch"\n'
+            (w/'drama_yt.py').write_text(src)
+            ce=Path(os.environ['SCENE_CACHE_MODULE'])
+            hashes=dict(renderer_sha256=digest((ce/'drama_yt.py').read_bytes()),
+                        cache_sha256=digest((ce/'drama_scene_cache.py').read_bytes()))
+            with self.assertRaises(ValueError):install(w,ce,renderer_sha256='0'*64,cache_sha256=hashes['cache_sha256'])
+            self.assertFalse((w/'drama_scene_cache.py').exists())
+            receipt=install(w,ce,**hashes)
+            installed=(w/'drama_yt.py').read_text(); new=render_text(installed)
+            self.assertEqual(installed.replace(new,old,1),src)
+            self.assertTrue('DRAMA_SCENE_CACHE_DIR' in new)
+            self.assertEqual(receipt['changed_function'],'render')
+            with self.assertRaises(ValueError):install(w,ce,**hashes)
+
 if __name__=='__main__':unittest.main()
