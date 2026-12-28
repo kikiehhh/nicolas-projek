@@ -51,8 +51,8 @@ episode with precisely one actual revelation at the described path:
 ```
 
 For authored `do:ghost` steps use the shared engine's `reveal_mode`:
-`sudden`, `continuous`, or `gentle`. The plan's classifications
-`non_startling`/ `shadow_only` correspond to `gentle` for a ghost step;
+`sudden`, `continuous`, `gentle`, or `gradual`. The plan's classifications
+`non_startling`/ `shadow_only` correspond to `gentle` or `gradual` for a ghost step;
 cast and pursuit entries may be scene continuity notes, not separate effects.
 The shared engine chooses its own effect automatically, not according to
 a plan's suggested mode. Use `auto` or note a desired `shadow`, `rgb`, or
@@ -88,10 +88,10 @@ Nicol output QA are required before any production activation.
 
 ## Test scope
 
-Seven unit tests verify the source planner: future valid plan, current
+Nine local tests verify the source planner and common engine activation: future valid plan, current
 episode rejected, missing cue rejected, repeated effect/sting rejected,
 unsafe strobe/visibility rejected, contradictory actual step rejected,
-duplicate cue rejected, source unchanged. Local read-only audit of current
+duplicate cue rejected, gradual non-startling allowed, source unchanged, and exact Nicol8/9 opt-in threshold in the shared policy module. Local read-only audit of current
 ep08 found nine scenes and existing Sundel cues in source scenes 1 and 7
 (zero-based); that source is explicitly outside the new policy. No current
 episode or production workflow was modified; no real video render was
