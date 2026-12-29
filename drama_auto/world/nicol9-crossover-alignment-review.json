@@ -1,0 +1,152 @@
+{
+  "version": "nicol9-crossover-v2-review-20261229",
+  "status": "held_review",
+  "render_ready": false,
+  "owner_review_required": true,
+  "publication_allowed": false,
+  "source": {
+    "repo": "kikiehhh/bayu-projek",
+    "commit": "1dec8092a85f10b4b33dfc945cd3069d352904df",
+    "episode": "ep26",
+    "shared_path": "drama_auto/world/rs-exit-shared-v2-review.json",
+    "shared_blob_sha": "2f743ce2bc3c7b8e5a6c5db4b61ba72cce048ecc"
+  },
+  "nicol": {
+    "episode": "ep09",
+    "base": "bf83dc95dc2b30ffecf69cd5391be944bd4824ff",
+    "legacy_revision": "rescue-crossover-v6-finale-parallel-rightward-return-left-shoe",
+    "legacy_script_unchanged": true,
+    "continuity_anchor": "Nicol 8 review; wait for owner-confirmed exact version before finalizing handoff."
+  },
+  "exclusive_pov": {
+    "beats": [
+      {
+        "source_bayu_scene": 9,
+        "card": "TIM NICOL, GUDANG KAMAR MAYAT",
+        "cast": [
+          "ara_hantu",
+          "nicol",
+          "iqbal"
+        ],
+        "action": "Gudang kamar mayat yang sama. Ara tetap di tanda bintang, Iqbal menyorot loker dari kiri; Nicol berada di dekat gagangnya. Daun loker dibuka setelah suara Bayu dan Suzuki menjauh. Ketika daun loker terayun, Udin terlihat pingsan terduduk lemas di DALAM rongga loker, kepala terkulai dan mata tertutup; kaki kanan bersepatu, kaki kiri berkaus kaki. Satu sepatu kiri masih di lantai. Tahan gambar Udin di rongga loker 1.4 detik setelah pintu terbuka. Potong ke saat Nicol dan Iqbal sudah menopang Udin di bangku tepat di samping loker, lalu membangunkannya. Boneka cokelat pita ungu masih di dekat loker; mereka menunggu sampai dua pengejar benar-benar lewat."
+      },
+      {
+        "source_bayu_scene": 10,
+        "card": "LOKER GUDANG KAMAR MAYAT TERBUKA",
+        "cast": [
+          "nicol",
+          "iqbal",
+          "udin"
+        ],
+        "action": "Gudang kamar mayat tetap gelap. Nicol menahan daun loker, Iqbal menyorot Udin yang tadi terlihat pingsan di dalam rongga loker. Cut berikutnya: Udin terduduk lemas di bangku tepat di ambang setelah ditopang bersama, kepala terkulai dan mata tertutup, baru membuka mata perlahan ketika Nicol memanggil. Sepatu kanan tetap terpakai; kaki kiri berkaus kaki, tepat satu sepatu kiri lepas di lantai. Setelah Udin sadar dan bisa menggerakkan kaki, sorot senter mengikuti sepatu kiri itu. Insert close-up: tangan Udin meraih sepatu kiri dari lantai, mengangkatnya dan memasang ke kaki kiri, lalu kedua tangan kembali dan terlihat dua sepatu terpasang. Shot lebar kembali di bangku yang sama. Bayu dan Suzuki tidak berada di lokasi penyelamatan."
+      },
+      {
+        "source_bayu_scene": 11,
+        "card": "BONEKA ARA",
+        "cast": [
+          "ara_hantu",
+          "iqbal",
+          "nicol",
+          "udin"
+        ],
+        "action": "Nicol meraih boneka cokelat pita ungu dan menyerahkannya pada Ara; baru selepas menerima, boneka ada dalam tangan Ara. Udin sudah memakai dua sepatu."
+      },
+      {
+        "source_bayu_scene": 12,
+        "card": "BALIK KE TITIK REUNI",
+        "cast": [
+          "nicol",
+          "udin",
+          "iqbal",
+          "ara_hantu"
+        ],
+        "action": "Nicol menuntun Udin, Iqbal membawa senter, Ara membawa boneka. Kembali ke kiri melalui pintu semula menuju titik reuni, bukan keluar sendiri."
+      }
+    ],
+    "notes": [
+      "Begin behind the rescue cabinet with lamps off. Udin still in locker; left shoe outside; Ara has no doll until physical retrieval.",
+      "Bait dialogue and departure match Bayu; foreground rescue group remains hidden, then travels right only after visible pursuers have moved away.",
+      "Nicol, Iqbal, Ara recover Udin and doll, support weak Udin, return left to exact door and reunite. Preserve pinset from Nicol8."
+    ]
+  },
+  "shared_mapping": [
+    {
+      "shared_scene": 0,
+      "bayu_scene": 13,
+      "beat_id": "rs-exit-v2-01",
+      "exact_match": true
+    },
+    {
+      "shared_scene": 1,
+      "bayu_scene": 14,
+      "beat_id": "rs-exit-v2-02",
+      "exact_match": true
+    },
+    {
+      "shared_scene": 2,
+      "bayu_scene": 15,
+      "beat_id": "rs-exit-v2-03",
+      "exact_match": true
+    },
+    {
+      "shared_scene": 3,
+      "bayu_scene": 16,
+      "beat_id": "rs-exit-v2-04",
+      "exact_match": true
+    },
+    {
+      "shared_scene": 4,
+      "bayu_scene": 17,
+      "beat_id": "rs-exit-v2-05",
+      "exact_match": true
+    },
+    {
+      "shared_scene": 5,
+      "bayu_scene": 18,
+      "beat_id": "rs-exit-v2-06",
+      "exact_match": true
+    },
+    {
+      "shared_scene": 6,
+      "bayu_scene": 19,
+      "beat_id": "rs-exit-v2-07",
+      "exact_match": true
+    },
+    {
+      "shared_scene": 7,
+      "bayu_scene": 20,
+      "beat_id": "rs-exit-v2-08",
+      "exact_match": true
+    },
+    {
+      "shared_scene": 8,
+      "bayu_scene": 21,
+      "beat_id": "rs-exit-v2-09",
+      "exact_match": true
+    },
+    {
+      "shared_scene": 9,
+      "bayu_scene": 22,
+      "beat_id": "rs-exit-v2-10",
+      "exact_match": true
+    }
+  ],
+  "blockers": [
+    "Pocong Merah voice profile not locked; no substitute.",
+    "Bait music must be actual approved diegetic project recording, stay audible only while intended, stop at hide; no new generated music or outside tracks.",
+    "Implement actual ghost pass and full cabinet occlusion, standing/side exit, torch state and physical movement, not merely prose action.",
+    "Shared scene Bayu 15 uses ambiguous senter menyapu staging: correct wording in canonical Bayu source first and transfer identical revised shared contract into both repos; do not locally fork the shared dialogue.",
+    "Render preflight for both cameras, actual 4–6 actor movement and fixed doors, physical doll/pinset, no technical lock-opening instruction, same timeline and voice identity.",
+    "Do not render stale ep09 or change production config, ledger, workflow, publication or schedule."
+  ],
+  "checks": {
+    "shared_scene_json_exact_match_count": 10,
+    "shared_scene_count": 10,
+    "rescue_scene_refs": [
+      9,
+      10,
+      11,
+      12
+    ]
+  }
+}
