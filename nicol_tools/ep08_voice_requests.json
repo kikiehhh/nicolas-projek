@@ -1,47 +1,36 @@
 [
   {
-    "beat": "wrong_door",
+    "beat": "knocks",
     "line": 0,
-    "character": "nicol",
-    "voice": "Algieba",
-    "model": "gemini-2.5-flash-preview-tts",
-    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
-    "text": "Ayo, Bal, cari pintu yang tadi. Jangan sampai ketemu dia lagi!",
-    "file": "line_b65a3777753a87df.wav",
-    "direction": "Tegang, buru-buru sambil lari, jelas, tidak monoton."
-  },
-  {
-    "beat": "locked",
-    "line": 0,
-    "character": "nicol",
-    "voice": "Algieba",
-    "model": "gemini-2.5-flash-preview-tts",
-    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
-    "text": "Bal, bener nggak ini tempatnya?",
-    "file": "line_c4ef01499ca20276.wav",
-    "direction": "Bingung, masih tegang, baru mengamati kamar yang gelap."
-  },
-  {
-    "beat": "locked",
-    "line": 1,
     "character": "iqbal",
     "voice": "Achird",
     "model": "gemini-2.5-flash-preview-tts",
     "style": "Kamu cowok Indonesia delapan belas tahun, anak gamer kompleks perumahan yang ceria, ramah dan pintar; suara remaja cowok yang ringan dan jernih, tempo cepat dan bersemangat seperti sedang main game, gampang kaget dan suara melonjak tinggi kalau takut, logat Jakarta santai. Bicara natural seperti orang Indonesia asli, hidup, tidak datar, tidak seperti robot.",
-    "text": "Hah?! Ini kamar mayat, Bang!",
-    "file": "line_c919c8acaf0c263f.wav",
-    "direction": "Kaget dan takut, suara sedikit meninggi secara natural."
+    "text": "Bang, ada suara dari depan!",
+    "file": "line_81c8d038f645062a.wav",
+    "direction": "Panik ringan, suara jelas, natural."
   },
   {
-    "beat": "locked",
-    "line": 3,
-    "character": "ara_hantu",
-    "voice": "Aoede",
+    "beat": "cover",
+    "line": 4,
+    "character": "sundel_voice",
+    "voice": "Sulafat",
     "model": "gemini-2.5-flash-preview-tts",
-    "style": "Kamu Rara; kamu memanggil dirimu Ara. Suara anak perempuan Indonesia yang lembut, natural dan hangat. Sedikit serak habis menangis hanya di awal, bukan melengking. Pakai nada percakapan; beri kenaikan kecil ketika ngajak main dan tenang ketika menolong. Ucapkan tiap kalimat lengkap, jangan memutus nama dan jangan ada gema atau efek hantu.",
-    "text": "Eh, kayaknya yang pintu sebelah, Kak.",
-    "file": "line_df0ade75ff5eef01.wav",
-    "direction": "Suara anak yang pelan, ragu-ragu setelah sadar salah kamar."
+    "style": "Suara perempuan Indonesia dewasa, tajam melengking, mengancam dan dramatis, seperti aktris film horor manusia, kata tetap jelas. Nuansa seram tanpa suara robot. Jangan tambah teks.",
+    "text": "Di mana kaliaaaaan?",
+    "file": "line_07ea92c5b736a147.wav",
+    "direction": "Hantu perempuan garang ekstra serak, berat, memanjang dan menyeramkan. Tarik kata kalian panjang."
+  },
+  {
+    "beat": "suster",
+    "line": 0,
+    "character": "suster_ngesot",
+    "voice": "Gacrux",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Kamu hantu suster perempuan yang menyeramkan; suara serak, dingin dan berbisik menyeret tiap kata dengan jeda panjang, kadang tiba-tiba membentak keras. Pelan, menggema, membuat merinding. Bukan lucu, bukan ramah.",
+    "text": "Daftar sekarang. Kaki nanti.",
+    "file": "line_e3c40f0a4ceaab7f.wav",
+    "direction": "Karakter lama Gacrux, suara sangat berat dan garang, ekstra serak, dingin seperti hantu; jangan suara manusia biasa. Ekspresi sesuai kata, bukan ramah."
   },
   {
     "beat": "soft_objects",
@@ -52,7 +41,7 @@
     "style": "Kamu hantu suster perempuan yang menyeramkan; suara serak, dingin dan berbisik menyeret tiap kata dengan jeda panjang, kadang tiba-tiba membentak keras. Pelan, menggema, membuat merinding. Bukan lucu, bukan ramah.",
     "text": "Aduh! Kenapa kalian lempar Suster?",
     "file": "line_8462d1c75caca7e1.wav",
-    "direction": "Seram dengan serak khas Suster, kaget karena benda meleset, belum kesakitan."
+    "direction": "Karakter lama Gacrux, suara sangat berat dan garang, ekstra serak, dingin seperti hantu; jangan suara manusia biasa. Ekspresi sesuai kata, bukan ramah."
   },
   {
     "beat": "soft_objects",
@@ -63,6 +52,127 @@
     "style": "Kamu hantu suster perempuan yang menyeramkan; suara serak, dingin dan berbisik menyeret tiap kata dengan jeda panjang, kadang tiba-tiba membentak keras. Pelan, menggema, membuat merinding. Bukan lucu, bukan ramah.",
     "text": "Eh, nggak kena! Eh, nggak kena!",
     "file": "line_27dbf1bb96f818be.wav",
-    "direction": "Mengejek lucu tapi suara serak khas hantu Suster, jangan jadi suara manusia normal."
+    "direction": "Karakter lama Gacrux, suara sangat berat dan garang, ekstra serak, dingin seperti hantu; jangan suara manusia biasa. Mengejek, bicara seram."
+  },
+  {
+    "beat": "soft_objects",
+    "line": 2,
+    "character": "suster_ngesot",
+    "voice": "Gacrux",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Kamu hantu suster perempuan yang menyeramkan; suara serak, dingin dan berbisik menyeret tiap kata dengan jeda panjang, kadang tiba-tiba membentak keras. Pelan, menggema, membuat merinding. Bukan lucu, bukan ramah.",
+    "text": "Aduh! Kepala Suster sakit!",
+    "file": "line_cf86903b07b3879d.wav",
+    "direction": "Karakter lama Gacrux, suara sangat berat dan garang, ekstra serak, dingin seperti hantu; jangan suara manusia biasa. Ekspresi sesuai kata, bukan ramah."
+  },
+  {
+    "beat": "nurse_leaves",
+    "line": 0,
+    "character": "suster_ngesot",
+    "voice": "Gacrux",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Kamu hantu suster perempuan yang menyeramkan; suara serak, dingin dan berbisik menyeret tiap kata dengan jeda panjang, kadang tiba-tiba membentak keras. Pelan, menggema, membuat merinding. Bukan lucu, bukan ramah.",
+    "text": "Kalian jahat sama Suster! Awas, Suster aduin ke Dokter!",
+    "file": "line_ab5fbe44e0b1e96c.wav",
+    "direction": "Karakter lama Gacrux, suara sangat berat dan garang, ekstra serak, dingin seperti hantu; jangan suara manusia biasa. Ekspresi sesuai kata, bukan ramah."
+  },
+  {
+    "beat": "morgue_chase",
+    "line": 2,
+    "character": "ara_hantu",
+    "voice": "Aoede",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Kamu Rara; kamu memanggil dirimu Ara. Suara anak perempuan Indonesia yang lembut, natural dan hangat. Sedikit serak habis menangis hanya di awal, bukan melengking. Pakai nada percakapan; beri kenaikan kecil ketika ngajak main dan tenang ketika menolong. Ucapkan tiap kalimat lengkap, jangan memutus nama dan jangan ada gema atau efek hantu.",
+    "text": "Kak, cepat! Susternya masih di belakang!",
+    "file": "line_ede382c1f1babf09.wav",
+    "direction": "Ketakutan, panik sambil lari."
+  },
+  {
+    "beat": "pinset",
+    "line": 0,
+    "character": "nicol",
+    "voice": "Algieba",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
+    "text": "Wah, ini ada pinset! Ah, bawa aja dulu.",
+    "file": "line_55d92bc223793795.wav",
+    "direction": "Panik, spontan mengambil benda, tidak berhenti lama."
+  },
+  {
+    "beat": "door_attempt",
+    "line": 0,
+    "character": "iqbal",
+    "voice": "Achird",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Kamu cowok Indonesia delapan belas tahun, anak gamer kompleks perumahan yang ceria, ramah dan pintar; suara remaja cowok yang ringan dan jernih, tempo cepat dan bersemangat seperti sedang main game, gampang kaget dan suara melonjak tinggi kalau takut, logat Jakarta santai. Bicara natural seperti orang Indonesia asli, hidup, tidak datar, tidak seperti robot.",
+    "text": "Bang, lihat! Itu dokter bawa suntikan!",
+    "file": "line_fcaed53b9b62b70c.wav",
+    "direction": "Sangat panik, melihat dokter jauh."
+  },
+  {
+    "beat": "door_attempt",
+    "line": 1,
+    "character": "nicol",
+    "voice": "Algieba",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
+    "text": "Waduh, Bal! Pintu ini kenapa nggak bisa dibuka? Coba tarik lagi!",
+    "file": "line_d738bd8967a51921.wav",
+    "direction": "Tegang mendesak, buru-buru."
+  },
+  {
+    "beat": "door_attempt",
+    "line": 2,
+    "character": "iqbal",
+    "voice": "Achird",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Kamu cowok Indonesia delapan belas tahun, anak gamer kompleks perumahan yang ceria, ramah dan pintar; suara remaja cowok yang ringan dan jernih, tempo cepat dan bersemangat seperti sedang main game, gampang kaget dan suara melonjak tinggi kalau takut, logat Jakarta santai. Bicara natural seperti orang Indonesia asli, hidup, tidak datar, tidak seperti robot.",
+    "text": "Masih kekunci, Bang!",
+    "file": "line_9cd529b6cfc4a4f5.wav",
+    "direction": "Panik, setelah menarik gagang."
+  },
+  {
+    "beat": "door_attempt",
+    "line": 3,
+    "character": "nicol",
+    "voice": "Algieba",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
+    "text": "Eh, pinset yang tadi! Coba gue pakai.",
+    "file": "line_32985b5ea0d7be17.wav",
+    "direction": "Panik, menemukan ide."
+  },
+  {
+    "beat": "real_door",
+    "line": 3,
+    "character": "iqbal",
+    "voice": "Achird",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Kamu cowok Indonesia delapan belas tahun, anak gamer kompleks perumahan yang ceria, ramah dan pintar; suara remaja cowok yang ringan dan jernih, tempo cepat dan bersemangat seperti sedang main game, gampang kaget dan suara melonjak tinggi kalau takut, logat Jakarta santai. Bicara natural seperti orang Indonesia asli, hidup, tidak datar, tidak seperti robot.",
+    "text": "Untung Abang bisa buka pintu tadi. Belajar dari mana, Bang?",
+    "file": "line_aeda9fed5b14fe5c.wav",
+    "direction": "Napas memburu, lega dan penasaran."
+  },
+  {
+    "beat": "real_door",
+    "line": 4,
+    "character": "nicol",
+    "voice": "Algieba",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
+    "text": "Buset, kepake juga ilmu curanmor gue zaman dulu.",
+    "file": "line_fc662d0aac4f971c.wav",
+    "direction": "Monolog dalam hati, humor kering, pelan."
+  },
+  {
+    "beat": "real_door",
+    "line": 5,
+    "character": "nicol",
+    "voice": "Algieba",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
+    "text": "Ah, kebetulan aja, Bal. Lagi hoki kita.",
+    "file": "line_7c42df0d330610ae.wav",
+    "direction": "Santai menutupi rahasia, sambil berjalan."
   }
 ]
