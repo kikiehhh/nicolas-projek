@@ -1,7 +1,7 @@
-name: Nicol 8 - morgue six dialogue retakes
+name: Nicol 8 - owner final sixteen dialogue retakes
 on:
   push:
-    branches: [review/nicol8-morgue-voice-20261230]
+    branches: [review/nicol8-owner-final-voice-20261230]
     paths:
       - 'nicol_tools/ep08_voice_requests.json'
       - 'nicol_tools/ep08_voice_review.py'
@@ -17,7 +17,7 @@ env:
   DRAMA_TTS_EDGE_FALLBACK: "0"
 jobs:
   voice_review:
-    if: github.ref == 'refs/heads/review/nicol8-morgue-voice-20261230'
+    if: github.ref == 'refs/heads/review/nicol8-owner-final-voice-20261230'
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:
@@ -61,7 +61,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: nicol8-morgue-six-verified-dialogue
+          name: nicol8-owner-final-16-verified-dialogue
           path: |
             nicol8-voice-review/line_*.wav
             nicol8-voice-review/line_*.wav.voice.json
