@@ -40,7 +40,7 @@ def add(mix,x,t,gain=1.):
         if x.ndim==1:x=np.repeat(x[:,None],2,axis=1)
         mix[a:a+k]+=x[:k]*gain
 def run(timeline,out):
-    assert len(timeline)==16 and sum(len(b['lines']) for b in timeline)==54
+    assert len(timeline)==18 and sum(len(b['lines']) for b in timeline)==54
     n=round(math.ceil(timeline[-1]['end']*24)*SR/24)
     mix=bed_loop(n); speech=np.zeros_like(mix)
     count=0
@@ -57,29 +57,33 @@ def run(timeline,out):
     doors=decode(DOOR)
     by={b['id']:b for b in timeline}
     def fx(name,t,gain=1):add(mix,Y.make_sfx(name).astype(np.float32),t,gain)
-    fx('quiet_knocks',.05,.65)
+    fx('quiet_knocks',4.95,.65)
     fx('sundel_voice_laugh',by['sundel_reveal']['ghost_laugh_at'],.70)
     fx('ghost_reveal',by['sundel_reveal']['ghost_reveal_at'],.22)
     fx('ghost_reveal',by['suster']['start']+.65,.45)
-    fx('ghost_reveal',by['doctor_arrives']['start']+.75,.45)
-    for id in ('wrong_door','doctor_arrives'):
-        add(mix,fade(doors.copy()),by[id]['end']-.66,.42)
-    for id,window in [('sundel_reveal',by['sundel_reveal']['tail']),('real_door',by['real_door']['lead']),('clear',by['clear']['lead']),('wrong_door',by['wrong_door']['lead'])]:
-        b=by[id];start=b['end']-window if id=='sundel_reveal' else b['start']
-        for t in np.arange(start+.1,start+window,.35):fx('step',float(t),.38)
-    # Existing authorized door recording, very short cues for locker door open/close.
+    for ident in ('wrong_door','real_door','door_attempt'):
+        add(mix,fade(doors.copy()),by[ident]['end']-1.,.42)
+    # Physically timed footsteps, no running in locked room entry.
+    for ident in ('knocks','sundel_reveal','wrong_door','locked','morgue_chase','return_door','real_door','handoff','doctor_cutaway'):
+        b=by[ident]
+        if ident=='knocks':start=b['start'];window=5.
+        elif ident=='sundel_reveal':window=b['tail'];start=b['end']-window
+        else:
+            a,z=b['move_window'];start=b['start']+a;window=z-a
+        fast=ident in ('sundel_reveal','wrong_door','morgue_chase','real_door','doctor_cutaway')
+        for t in np.arange(start+.12,start+window,.37 if fast else .51):fx('step',float(t),.38 if fast else .29)
     lock=by['cover']['start'];clear=by['clear']['start']
-    for when in (lock+.12,lock+2.0,lock+17.4,lock+20.1,clear+.1,clear+2.):
+    for when in (lock+.35,lock+3.0,lock+21,lock+23.6,clear+.1,clear+2.):
         add(mix,fade(doors[:round(.32*SR)].copy()),when,.24)
-    for a,z in ((.05,2.18),(lock+.10,lock+1.3),(lock+2.75,lock+4.95),(lock+8.,lock+9.2),(lock+12.75,lock+17.4)):
-        for t in np.arange(a,z,.38):fx('step',float(t),.30)
-    for t in (lock+5.36,lock+5.92,lock+9.61,lock+10.17):
+    for a,z in ((lock+3.5,lock+6.5),(lock+10,lock+11.8),(lock+15.2,lock+21)):
+        for t in np.arange(a,z,.51):fx('step',float(t),.30)
+    for t in (lock+6.9,lock+7.45,lock+12.2,lock+12.75):
         add(mix,fade(doors[:round(.12*SR)].copy()),t,.18)
     b=by['soft_objects']
-    for i in range(5):
-        t=b['start']+(i+.4)*(b['end']-b['start'])/5
+    for i,x in enumerate(b['throws']):
+        t=b['start']+x
         fx('whoosh',t,.38)
-        if i in (0,2,4):fx('tuyul_dbuk',t+.17,.18)
+        if b['hit'][i]:fx('tuyul_dbuk',t+.75,.18)
     mix+=speech
     peak=float(np.max(abs(mix)))
     if peak>.93:mix*=.93/peak
