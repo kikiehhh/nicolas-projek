@@ -100,15 +100,15 @@ def draw_actor(im,cid,x,y,t,walk=False,direction=1,expr='worried',gest='idle',pr
 # a real interior, door hinge and fixed threshold. No foreground teleport.
 LOCKERS=TL.LOCKERS
 LOCKER_OFF=-2010
-LW=285
+LW=296
 TOP=295
 BOTTOM=950
 def locker_open(ident,age,index):
     if ident=='cover':
         if index==2:
-            u=age-.12;return clamp(u/.45) if u<.45 else 1. if u<1.85 else 1-clamp((u-1.85)/.55)
+            u=age-.35;return clamp(u/.55) if u<.55 else 1. if u<2.55 else 1-clamp((u-2.55)/.55)
         if index==4:
-            u=age-17.4;return clamp(u/.85) if u<.85 else 1. if u<2.5 else 1-clamp((u-2.5)/.7)
+            u=age-21.0;return clamp(u/.85) if u<.85 else 1. if u<2.5 else 1-clamp((u-2.5)/.7)
         # Locked doors never open. A slight handle jiggle is drawn separately.
         return 0.
     if ident=='clear' and index in (2,4):
@@ -118,15 +118,15 @@ def locker_open(ident,age,index):
 def locker_depth(ident,age,index):
     # actor indices [Nicol,Iqbal,Ara], not locker indices
     if ident=='cover':
-        return clamp((age-19.2)/.65) if index==0 else clamp((age-.48-index*.08)/1.15)
+        return clamp((age-22.5)/.85) if index==0 else clamp((age-1.15-index*.38)/1.15)
     if ident=='clear':
         return 1-clamp((age-.45-(.16 if index==0 else .1*index))/.96)
     return 0.
 def locker_base(im,x):
     d=ImageDraw.Draw(im); left=x-LW/2;right=x+LW/2
     for base_x in (left+16,right-34):d.rectangle((base_x,BOTTOM-2,base_x+18,BOTTOM+13),fill='#343f3a',outline='#25312c',width=2)
-    d.rounded_rectangle((left,TOP,right,BOTTOM),9,fill='#465750',outline='#24312c',width=7)
-    d.rectangle((left+13,TOP+15,right-13,BOTTOM-13),fill='#2a3834',outline='#86948a',width=4)
+    d.rounded_rectangle((left,TOP,right,BOTTOM),9,fill='#687e81',outline='#191f27',width=7)
+    d.rectangle((left+13,TOP+15,right-13,BOTTOM-13),fill='#18222a',outline='#86948a',width=4)
     d.rectangle((left+17,BOTTOM-34,right-17,BOTTOM-13),fill='#54655e')
     d.line((left+15,TOP+125,right-15,TOP+125),fill='#34463e',width=3)
 def locker_leaf(im,x,openness,index=None):
@@ -135,11 +135,13 @@ def locker_leaf(im,x,openness,index=None):
     # A narrow projecting edge at fully open conveys depth without crossing the walkway.
     width=(LW-12)*math.cos(openness*math.pi/2)+9
     end=left+6+width
-    d.polygon([(left+6,TOP+8),(end,TOP+8+25*openness),(end,BOTTOM-8-16*openness),(left+6,BOTTOM-8)],fill='#687c72',outline='#293a32',width=5)
+    d.polygon([(left+6,TOP+8),(end,TOP+8+25*openness),(end,BOTTOM-8-16*openness),(left+6,BOTTOM-8)],fill='#5c717a',outline='#191f27',width=5)
     if width>65:
         if index is not None and width>130:d.text((left+width/2,TOP+35),str(index+1),font=SMALL,anchor='mm',fill='#c3c8b9')
-        for yy in (TOP+60,TOP+78,TOP+96):d.line((left+22,yy,end-19,yy),fill='#45574c',width=3)
+        for yy in (TOP+45,TOP+61,TOP+77):d.line((left+22,yy,end-19,yy),fill='#45574c',width=3)
         d.rounded_rectangle((end-27,TOP+310,end-12,TOP+341),3,fill='#b4ad91',outline='#44483c',width=2)
+        if openness<.005:
+            d.rounded_rectangle((x-46,TOP+172,x+46,TOP+202),4,fill='#18222a',outline='#263239',width=3)
 def draw_locker_frames(im,off,ident,age,draw_doors=True):
     for i,cx in enumerate(LOCKERS):
         x=cx-off
@@ -149,7 +151,7 @@ def draw_locker_frames(im,off,ident,age,draw_doors=True):
 def chase_ghost_x(xs):
     # Ghost starts physically behind the trio after the turn. Its world
     # progress is slower than the fleeing group; position is continuous.
-    return 5500-.32*(TL.APPROACH[0]-xs[0])
+    return 5480-.30*(TL.APPROACH[0]-xs[0])
 def beam_power(age):
     u=age/2.4
     return 0. if (.11<=u<.20 or .29<=u<.38 or .53<=u<.91) else 1.
@@ -199,14 +201,14 @@ def locker_wide(b,t,l):
         run_segment=None
         if ident=='cover':
             if i==0:
-                for aa,zz,x0,x1 in ((2.7,4.95,TL.COVER[0],LOCKERS[1]),(8.,9.2,LOCKERS[1],LOCKERS[0]),(12.7,17.4,LOCKERS[0],LOCKERS[4])):
+                for aa,zz,x0,x1 in ((3.5,6.5,TL.COVER[0],LOCKERS[1]),(10.,11.8,LOCKERS[1],LOCKERS[0]),(15.2,21.,LOCKERS[0],LOCKERS[4])):
                     if aa<=age<zz:run_segment=(aa,zz,x0,x1);break
-            walking=bool(run_segment) or (i==0 and 19.2<age<19.85) or (i!=0 and age<1.7)
-            running=run_segment is not None
+            walking=bool(run_segment) or (i==0 and 22.5<age<23.35) or (i!=0 and .5<age<3.1)
+            running=False
             if run_segment:direction=1 if run_segment[3]>run_segment[2] else -1
             elif i!=0:direction=1
-            else:direction=1 if age>=12.7 or 4.95<=age<8. or 9.2<=age<12.7 else -1
-            attempt=i==0 and (4.95<=age<7.7 or 9.2<=age<12.4 or 17.4<=age<19.2)
+            else:direction=1 if age>=15.2 or 6.5<=age<10. or 11.8<=age<15.2 else -1
+            attempt=i==0 and (6.5<=age<9.7 or 11.8<=age<14.9 or 21.<=age<22.5)
         else:
             walking=age<1.8 or moving;running=False;direction=1;attempt=False
         floor=934-18*depth
@@ -218,7 +220,7 @@ def locker_wide(b,t,l):
         gest='idle'
         target=None
         if attempt:
-            start,index_try=(4.95,1) if age<8. else (9.2,0) if age<12.7 else (17.4,4)
+            start,index_try=(6.5,1) if age<10. else (11.8,0) if age<15.2 else (21.,4)
             cx=LOCKERS[index_try]
             op=locker_open(ident,age,index_try)
             panel=(LW-12)*math.cos(op*math.pi/2)+9
@@ -227,13 +229,13 @@ def locker_wide(b,t,l):
             idle=R.GESTURES['idle'][0]
             weight=TL.smooth((age-start)/.35)
             if index_try!=4:weight*=1-TL.smooth((age-(start+1.35))/.45)
-            else:weight*=1-TL.smooth((age-18.0)/.25)
+            else:weight*=1-TL.smooth((age-21.6)/.25)
             tug=2.5*math.sin((age-start)*math.tau*2.) if index_try!=4 and weight>.85 else 0.
             want=((hx-x+tug)/k,(hy-floor)/k)
             target=tuple(idle[i]+(want[i]-idle[i])*weight for i in (0,1))
         anchor=draw_actor(layer,cid,x-off,floor,t,walking,direction,'scared' if ident=='cover' else 'worried',
-                          gest,'senter' if cid=='iqbal' and ident=='cover' and age<1.35 else None,l if l and l['cid']==cid else None,run=running,
-                          gait=t*1.05,depth_walk=1. if inside else 0.,run_elapsed=age-run_segment[0] if running else None,
+                          gest,'senter' if cid=='iqbal' else None,l if l and l['cid']==cid else None,run=running,
+                          gait=(abs(x-run_segment[2])/(40.*5.35*R.CAST[cid]['height']) if run_segment else t*1.05),depth_walk=1. if inside else 0.,run_elapsed=age-run_segment[0] if running else None,
                           run_distance=abs(x-run_segment[2]) if running else None,run_duration=run_segment[1]-run_segment[0] if running else None,hand_target=target)
         anchors[cid]=anchor
         if inside:
@@ -244,24 +246,36 @@ def locker_wide(b,t,l):
                 layer.putalpha(ImageChops.multiply(layer.getchannel('A'),mask))
             im.paste(layer,(0,0),layer)
         else:foreground.append(layer)
-        if attempt and age<12.7:
+        if attempt and age<15.2:
             # A tiny handle tremor does not open either locked door.
-            cx=(LOCKERS[1] if age<8 else LOCKERS[0])-off
+            cx=(LOCKERS[1] if age<10 else LOCKERS[0])-off
             d=ImageDraw.Draw(im);hx=cx+LW/2-38;hy=TOP+325
             d.line((hx-10,hy-9,hx-15,hy-14),fill='#c4c2b4',width=3)
             d.line((hx+13,hy+7,hx+19,hy+13),fill='#c4c2b4',width=3)
     for index,cx in enumerate(LOCKERS):
         if any(m==index and depths[i]>0 for i,m in enumerate(memberships)):
             locker_leaf(im,cx-off,locker_open(ident,age,index),index)
+    # Show only actual eyes of the hidden adult behind the closed panel.
+    # No body or feet are visible. The same aperture is fixed on every door.
+    for index,cid in ((2,'iqbal'),(4,'nicol')):
+        i=IDS.index(cid);cx=LOCKERS[index]-off
+        if depths[i]>=.999 and locker_open(ident,age,index)<=.005:
+            eyes=Image.new('RGBA',im.size)
+            draw_actor(eyes,cid,cx,934-18,t,False,1,'worried','idle')
+            from PIL import ImageChops
+            mask=Image.new('L',im.size);md=ImageDraw.Draw(mask)
+            md.rectangle((cx-43,TOP+175,cx+43,TOP+199),fill=255)
+            eyes.putalpha(ImageChops.multiply(eyes.getchannel('A'),mask))
+            im.paste(eyes,(0,0),eyes)
     for layer in foreground:im.paste(layer,(0,0),layer)
     if ident=='cover':
-        gx=chase_ghost_x(TL.COVER)-185*age
+        gx=chase_ghost_x(TL.COVER)-150*age
         if -280<gx-off<W+280:
             ghost=Image.new('RGBA',im.size)
             H.costumed_spirit(ghost,'sundel_bolong_merah',gx-off,934,5.35,age,.91,direction=-1,walking=True)
         else:ghost=None
-        beam=anchors.get('iqbal',{}).get('hand_r') if age<1.35 else None
-        out=darken(im,beam,1,power=1-clamp((age-.8)/.55),ambient=.21)
+        beam=anchors.get('iqbal',{}).get('hand_r') if age<1.5 else None
+        out=darken(im,beam,1,power=1-clamp((age-1.10)/.40),ambient=.21)
         if ghost is not None:
             g=np.asarray(ghost,dtype=np.float32);a=g[:,:,3:]/255.;v=np.asarray(out,dtype=np.float32)
             out=Image.fromarray(np.clip(v*(1.-a)+g[:,:,:3]*.35*a,0,255).astype(np.uint8))
@@ -269,28 +283,14 @@ def locker_wide(b,t,l):
     torch=anchors.get('iqbal',{}).get('hand_r') if age>=2.25 else None
     return darken(im,torch,1,ambient=.20)
 def locker_inside(b,t,l):
-    # Separate interior shot, never an open exterior door while hidden.
-    # Only the occupied locker appears. No light source; dim ambient so the
-    # audience can read faces, while the ghost is already gone.
-    cid=l['cid'] if l else next((x['cid'] for x in reversed(b['lines']) if x['start']<=t),'iqbal')
-    alone=(cid=='nicol')
-    im=Image.new('RGB',(W,HGT),'#33403c');d=ImageDraw.Draw(im)
-    d.rectangle((0,0,515,HGT),fill='#252f2c')
-    d.rectangle((1405,0,W,HGT),fill='#252f2c')
-    d.rectangle((515,90,1405,975),outline='#65736a',width=12)
-    d.line((515,850,1405,850),fill='#536059',width=5)
-    for y in (115,141,167):d.line((1310,y,1390,y),fill='#25312b',width=5)
-    if alone:
-        draw_actor(im,'nicol',960,980,t,False,1,'worried','idle',None,l if cid=='nicol' else None)
-    else:
-        draw_actor(im,'ara_hantu',1160,940,t,False,-1,'worried','idle',None,l if cid=='ara_hantu' else None)
-        draw_actor(im,'iqbal',850,980,t,False,1,'worried','idle',None,l if cid=='iqbal' else None)
-    d=ImageDraw.Draw(im);d.text((W//2,85),'LOKER '+('5' if alone else '3'),font=SMALL,anchor='mm',fill='#adb3a9')
-    im=im.crop((470,300,1450,851)).resize((W,HGT),Image.Resampling.LANCZOS)
-    return ImageEnhance.Brightness(im).enhance(.55)
+    # Owner's latest direction: dark interior, whispers AFTER the visible departure.
+    return Image.new('RGB',(W,HGT),'#050708')
 def east_frame(b,t,l):
     ident=b['id'];age=local(b,t);q=phase(b,t);xs,moving=TL.progress(b,t)
     off=TL.camera(xs)
+    if ident=='sundel_reveal':
+        run_age=age-(b['end']-b['start']-b['tail'])
+        off=round(off+(3680-TL.camera(TL.APPROACH))*max(0.,1.-max(0.,run_age)/4.0)*TL.smooth(age/.9))
     im=EAST.crop((off+PREFIX,0,off+PREFIX+W,HGT)).convert('RGB')
     direction=-1 if ident=='sundel_reveal' and moving else 1
     # The three lockers already exist behind the corridor's running track.
@@ -332,7 +332,7 @@ def east_frame(b,t,l):
         gait=distance/(40.*6.4*R.CAST[cid]['height'])
         if ident in ('cover','clear'):gait+=depth*.7
         layer=Image.new('RGBA',im.size) if inside else im
-        anch=draw_actor(layer,cid,x-off,foot,t,walking,direction,'scared' if ident in ('sundel_reveal','cover','wrong_door') else 'worried',gest,'senter' if cid=='iqbal' and not hidden else None,l if l and l['cid']==cid else None,run=running,gait=gait,back=False,depth_walk=1.0 if inside else 0.,run_elapsed=max(0.,age-(b['end']-b['start']-b['tail'])) if ident=='sundel_reveal' and running else age if running else None,run_distance=distance if running else None,run_duration=b['tail'] if ident=='sundel_reveal' and running else b['lead'] if running else None)
+        anch=draw_actor(layer,cid,x-off,foot,t,walking,direction,'scared' if ident in ('sundel_reveal','cover','wrong_door') else 'worried',gest,'senter' if cid=='iqbal' and not hidden else None,l if l and l['cid']==cid else None,run=running,gait=gait,back=False,depth_walk=1.0 if inside else 0.,run_elapsed=max(0.,age-(b['end']-b['start']-b['tail'])) if ident=='sundel_reveal' and running else age if running else None,run_distance=distance if running else None,run_duration=b['tail'] if ident=='sundel_reveal' and running else (b.get('move_window') or [0,b['lead']])[1] if running else None)
         hands[cid]=anch
         if inside:
             # At the back wall the locker aperture masks only the part already
@@ -350,8 +350,8 @@ def east_frame(b,t,l):
     if ident=='cover' and gx is not None and -280<gx-off<W+280:
         # Foreground ghost passes in front of closed locker doors, never behind them.
         H.costumed_spirit(im,'sundel_bolong_merah',gx-off,934,5.35,age,1,direction=-1,walking=True)
-    if ident=='wrong_door' and t>=b['end']-.8:
-        u=clamp((t-b['end']+.8)/.45);x=2660-off
+    if ident in ('wrong_door','real_door') and t>=b['end']-.8:
+        u=clamp((t-b['end']+.8)/.45);x=(2660 if ident=='wrong_door' else 5260)-off
         d=ImageDraw.Draw(im);d.rectangle((x,294,x+204,758),fill='#202d30',outline='#25282a',width=4)
         thick=int(198*(1-.88*u));d.polygon([(x+4,298),(x+4+thick,298+int(34*u)),(x+4+thick,754-int(28*u)),(x+4,754)],fill='#66747a',outline='#25282a',width=4)
         im=ImageEnhance.Brightness(im).enhance(1-clamp((t-b['end']+.35)/.35))
