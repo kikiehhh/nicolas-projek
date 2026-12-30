@@ -238,12 +238,12 @@
   door(im,5500-off,openness)
   d=ImageDraw.Draw(im)
   # Five soft props only in the left-hand bed area. Remove each exactly when thrown.
-@@ -91,16 +91,30 @@
+@@ -91,16 +91,32 @@
   run=ident=='morgue_chase' and moving
   hands={}
   for i,cid in enumerate(R.IDS):
 -  x=xs[i]-off;dist=abs(xs[i]-b['positions'][0][i]);gesture='idle'
-+  x=xs[i]-off;dist=abs(xs[i]-b['positions'][0][i]);gesture='idle';dir_actor=direction
++  x=xs[i]-off;dist=abs(xs[i]-b['positions'][0][i]);gesture='idle';dir_actor=direction;sidewalk=False
 +  if ident=='door_attempt' and age<6 and cid in ('iqbal','ara_hantu'):dir_actor=-1
    if ident=='soft_objects' and cid=='nicol':gesture='idle'
    if ident=='door_attempt' and cid=='nicol':gesture='point_r'
@@ -257,26 +257,28 @@
 +  if cid=='nicol' and ident in ('door_attempt','return_door') and (ident=='door_attempt' or age>26.):
 +   k=R.ADULT_PPU*Rig.CAST[cid]['height'];target=((5413-xs[i]+2*math.sin(age*5))/k,(659-R.FLOOR+3*math.sin(age*6))/k)
 +   if ident=='door_attempt' and 6.<age<9.:
-+    # Move aside so Iqbal can test the actual handle.
-+    x-=150*math.sin(math.pi*R.clamp((age-6.)/3.))
-+    target=None
++    # Real short steps right, hold while Iqbal tries, then step back.
++    u=TL.smooth((age-6.)/.8)*(1-TL.smooth((age-8.15)/.85));x+=290*u
++    sidewalk=age<6.8 or age>8.15;dir_actor=1 if age<8.15 else -1
++    target=None;gesture='idle'
 +  target_l=None
 +  if cid=='iqbal' and ident=='door_attempt' and 6.<age<9.:
-+   u=math.sin(math.pi*R.clamp((age-6.)/3.))
-+   x+=270*u;k=R.ADULT_PPU*Rig.CAST[cid]['height'];target_l=((5413-(x+off))/k,(659-R.FLOOR)/k)
++   u=TL.smooth((age-6.)/.8)*(1-TL.smooth((age-8.15)/.85))
++   x+=310*u;k=R.ADULT_PPU*Rig.CAST[cid]['height'];sidewalk=age<6.8 or age>8.15;dir_actor=1 if age<8.15 else -1
++   target_l=((5413-(x+off))/k,(659-R.FLOOR)/k) if not sidewalk else None
 +
 +  leaving=ident=='door_attempt' and age>b.get('open_at',dur)+.7
 +  u=clamp((age-b.get('open_at',dur)-.7-.16*i)/1.5) if leaving else 0.
 +  if leaving:
 +   target=None;target_l=None;x=lerp(x,5500-off,TL.smooth(u));dir_actor=1
-+  hands[cid]=R.draw_actor(im,cid,x,R.FLOOR-35*u,t,moving or leaving,dir_actor,'scared' if ident not in ('pinset','return_door') else 'worried',
++  hands[cid]=R.draw_actor(im,cid,x,R.FLOOR-35*u,t,moving or leaving or sidewalk,dir_actor,'scared' if ident not in ('pinset','return_door') else 'worried',
 +        gesture,('senter_left' if ident=='door_attempt' and age<6. else 'senter') if cid=='iqbal' else None,l if l and l['cid']==cid else None,
 +        crouch=.18 if cid=='nicol' and ident=='door_attempt' else 0.,run=run,hand_target=target,back=cid=='nicol' and ident=='door_attempt' and age>9. and not leaving,hand_target_l=target_l,
 +        gait=dist/(40.*R.ADULT_PPU*Rig.CAST[cid]['height']),run_elapsed=age if run else None,run_distance=dist if run else None,run_duration=b.get('move_window',[0,dur])[1] if run else None)
   gx=None;gd=-1;gm=False;expr='worried'
   if ident=='suster': gx=lerp(5700,b['ghost'],TL.smooth(age/2.0));gm=age<2.
   elif ident in ('morgue_chase','dead_end','nurse_leaves'):
-@@ -123,21 +137,20 @@
+@@ -123,21 +139,20 @@
      R.pillow(d,lerp(hx,tx,q),lerp(hy,ty,q)-140*math.sin(math.pi*q))
   if ident=='pinset':
    d=ImageDraw.Draw(im)
@@ -303,7 +305,7 @@
   hx,hy=a['hand_r'];d=ImageDraw.Draw(im)
   d.rounded_rectangle((hx-9,hy-65,hx+10,hy-3),4,fill='#b9d8dc',outline='#303d45',width=3);d.line((hx,hy-65,hx,hy-79),fill='#e4e9eb',width=3)
   return ImageEnhance.Brightness(im).enhance(.40)
-@@ -147,22 +160,22 @@
+@@ -147,22 +162,22 @@
   im=R.M.hospital_strip('west').crop((0,0,W,H)).convert('RGB')
   hands={}
   for cid,x in zip(R.IDS,xs):
@@ -335,7 +337,7 @@
   hands={}
   for i,cid in enumerate(R.IDS):
    x=xs[i]-off;dist=abs(xs[i]-b['positions'][0][i]);u=clamp((age-(dur-2.3)-.30*(2-i))/.95)
-@@ -170,9 +183,9 @@
+@@ -170,9 +185,9 @@
    if u>=.999:continue
    if u>0:x=lerp(x,dx,TL.smooth(u))
    layer=Image.new('RGBA',im.size)
@@ -656,6 +658,39 @@
 +assert D['doctor_cutaway']['positions'][1][0]<1920-250
 +assert D['soft_objects']['hit']==[False,False,True,True,True]
 +print('Visual components pass: 24 frame samples, physical locker timing, continuous walking, doctor exit, door and throw states.')
+--- /dev/null
++++ b/fix_grip_spacing.py
+@@ -0,0 +1,14 @@
++from pathlib import Path
++import json,subprocess,sys,math
++P=Path(__file__).resolve().parent
++sys.path.insert(0,str(P/'engine'));import nicol8_owner_morgue_render as R
++T=json.load(open(P/'owner-final.timeline.json'));D={b['id']:b for b in T}
++at=lambda t:math.ceil(t*24-1e-8)
++base=at(D['return_door']['start'])
++a=at(D['door_attempt']['start']+6.)
++z=at(D['door_attempt']['start']+9.2)
++lo=a-base;hi=z-base
++p=subprocess.Popen(['ffmpeg','-nostdin','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','1920x1080','-r','24','-i','-','-c:v','libx264','-threads','2','-preset','veryfast','-crf','18','-pix_fmt','yuv420p','-video_track_timescale','12288',str(P/'grip-patch.mp4')],stdin=subprocess.PIPE)
++for j in range(a,z):p.stdin.write(R.frame(T,j/24).tobytes())
++p.stdin.close();assert p.wait()==0
++print('Exact patch frames',lo,hi,flush=True)
+--- /dev/null
++++ b/splice_grip.py
+@@ -0,0 +1,13 @@
++from pathlib import Path
++import subprocess,json
++P=Path(__file__).resolve().parent
++a,b=1176,1253
++src=P/'owner-5.mp4';patch=P/'grip-patch.mp4';tmp=P/'owner-5-grip-spliced.mp4'
++def frames(p):
++ return int(json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=nb_frames','-of','json',str(p)]))['streams'][0]['nb_frames'])
++assert frames(src)==1488 and frames(patch)==b-a
++f=f'[0:v]trim=end_frame={a},setpts=PTS-STARTPTS[v0];[1:v]setpts=PTS-STARTPTS[v1];[0:v]trim=start_frame={b},setpts=PTS-STARTPTS[v2];[v0][v1][v2]concat=n=3:v=1:a=0[v]'
++subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',str(src),'-i',str(patch),'-filter_complex',f,'-map','[v]','-r','24','-c:v','libx264','-threads','4','-preset','veryfast','-crf','18','-pix_fmt','yuv420p','-video_track_timescale','12288',str(tmp)],check=True)
++assert frames(tmp)==1488,frames(tmp)
++src.rename(P/'owner-5-before-grip-steps.mp4');tmp.rename(src)
++print('Spliced exactly 77 revised grip frames; total 1488.')
 --- /dev/null
 +++ b/requests.json
 @@ -0,0 +1,178 @@
