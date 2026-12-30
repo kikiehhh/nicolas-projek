@@ -1,0 +1,362 @@
+{
+  "episode": 8,
+  "status": "continuity-recovery-not-final-render",
+  "source_bayu": {
+    "library_id": "libfile_303c53e68c5481918fc38b393c6659a8",
+    "sha256": "a7859c19ea63a84fe770b2d5eec748bcf3de86e0d66296fdb574336dc198766c",
+    "fps": 24,
+    "reuse_frames": [
+      [
+        4868,
+        8462
+      ],
+      [
+        9744,
+        10495
+      ]
+    ],
+    "headset_fix_frames": [
+      8462,
+      9744
+    ]
+  },
+  "prior_nicol": {
+    "repo": "kikiehhh/nicolas-projek",
+    "ref": "bf83dc95dc2b30ffecf69cd5391be944bd4824ff",
+    "source": "drama_auto/episodes/ep07.json",
+    "east_offset": 3650,
+    "positions": {
+      "nicol": 1470,
+      "iqbal": 1140,
+      "ara_hantu": 810
+    }
+  },
+  "route": {
+    "east_width": 5600,
+    "max_camera_offset": 3680,
+    "wrong_door_x": 2660,
+    "true_star_door_x": 5270,
+    "wrong_room": "old_morgue_annex_distinct_from_udin_locker",
+    "entry_exit": "same left-side door"
+  },
+  "beats": [
+    {
+      "id": "knocks",
+      "action": "Already walking right from previous scene, then natural dialogue and knock reaction.",
+      "lines": [
+        [
+          "iqbal",
+          "Ada jawaban, Bang! Dua ketuk cepat, satu agak telat."
+        ],
+        [
+          "nicol",
+          "Kayaknya dari depan. Kita cari asalnya."
+        ],
+        [
+          "ara_hantu",
+          "Pintu yang ada bintang biru itu di depan, Kak. Ara takut penjaganya."
+        ],
+        [
+          "iqbal",
+          "Jangan-jangan itu Bayu yang ngetuk, Bang."
+        ],
+        [
+          "nicol",
+          "Pelan, Bal. Ara tetap di dekat kita."
+        ]
+      ]
+    },
+    {
+      "id": "sundel_reveal",
+      "action": "Iqbal flashlight fails; Sundel laugh first, ghost emerges through restored beam, then speaks threateningly; group reacts and runs left with exact Bayu source motion.",
+      "lines": [
+        [
+          "iqbal",
+          "Bang, kok senternya kedap-kedip?"
+        ],
+        [
+          "sundel_voice",
+          "Sini kalian!"
+        ],
+        [
+          "ara_hantu",
+          "Kak, itu penjaganya!"
+        ],
+        [
+          "nicol",
+          "Bal, balik! Ke kiri!"
+        ]
+      ]
+    },
+    {
+      "id": "cover",
+      "action": "Five body-sized fixed wall lockers. Iqbal and Ara enter #3 together. Nicol physically reaches #2, grips and tugs locked handle, pauses and reacts; moves to #1 facing left, grips and tugs again, pauses, then turns right and runs to #5. Grips and opens real unlocked door, reacts with relief before physically stepping inside. Ghost trails and passes only once all closed. No backward movement or teleport.",
+      "lines": [
+        [
+          "nicol",
+          "Bal, masuk sama Ara! Matikan senternya."
+        ],
+        [
+          "iqbal",
+          "Udah, Bang. Jangan bersuara dulu, Dek."
+        ],
+        [
+          "nicol",
+          "Waduh, kekunci lagi!"
+        ],
+        [
+          "nicol",
+          "Njir, ini juga kekunci!"
+        ],
+        [
+          "nicol",
+          "Alhamdulillah, kebuka!"
+        ],
+        [
+          "nicol",
+          "Ssst. Tunggu sampai dia lewat."
+        ]
+      ]
+    },
+    {
+      "id": "locker_whisper",
+      "action": "After the ghost is visibly gone, remain inside both closed lockers about ten seconds. Alternating interior view of Iqbal with Ara in 3, Nicol in 5; whisper calmly then emerge.",
+      "lines": [
+        [
+          "ara_hantu",
+          "Udah lewat, Kak."
+        ],
+        [
+          "iqbal",
+          "Aman nggak, Bang?"
+        ],
+        [
+          "ara_hantu",
+          "Ara takut, Kak."
+        ],
+        [
+          "nicol",
+          "Kayaknya aman. Ayo, balik ke kanan."
+        ]
+      ]
+    },
+    {
+      "id": "clear",
+      "action": "Both locker doors open at their same world coordinates and the three exit. Form group, then walk to the right; do not teleport or cross body paths.",
+      "lines": []
+    },
+    {
+      "id": "wrong_door",
+      "action": "Move right naturally toward service door x2660; in panic mistake left-side door for true blue-star door farther right; Ara warns too late. Door integrated on wall, black transition and door SFX.",
+      "lines": [
+        [
+          "iqbal",
+          "Bang, itu ada pintu!"
+        ],
+        [
+          "nicol",
+          "Masuk dulu, Bal!"
+        ],
+        [
+          "ara_hantu",
+          "Kak, tunggu, bukan yang itu!"
+        ]
+      ]
+    },
+    {
+      "id": "locked",
+      "action": "Separate old morgue annex, visible left exit and left wall; pull locked door.",
+      "lines": [
+        [
+          "iqbal",
+          "Lho, ini kamar mayat, Bang."
+        ],
+        [
+          "nicol",
+          "Waduh, kita salah pintu."
+        ],
+        [
+          "ara_hantu",
+          "Yang ada bintang biru masih di depan, Kak."
+        ],
+        [
+          "iqbal",
+          "Di sini nggak ada pintu lain. Balik aja."
+        ],
+        [
+          "nicol",
+          "Kekunci! Coba bantu tarik, Bal."
+        ]
+      ]
+    },
+    {
+      "id": "suster",
+      "action": "Slow visible nurse enters from dark RIGHT; brief reveal effect, actual locked serak voice; cast retreats a little left.",
+      "lines": [
+        [
+          "suster_ngesot",
+          "Daftar sekarang. Kaki nanti."
+        ],
+        [
+          "iqbal",
+          "Itu hantu yang tadi, Bang!"
+        ],
+        [
+          "nicol",
+          "Suster ngesot, Bal! Mundur!"
+        ]
+      ]
+    },
+    {
+      "id": "dead_end",
+      "action": "Left wall visible before impact. Real supply table and soft objects within reach.",
+      "lines": [
+        [
+          "nicol",
+          "Aduh, mentok kita, Bal!"
+        ],
+        [
+          "iqbal",
+          "Susternya masih ngejar. Gimana ini?"
+        ],
+        [
+          "nicol",
+          "Itu ada bantal! Lempar aja dulu!"
+        ]
+      ]
+    },
+    {
+      "id": "soft_objects",
+      "action": "4-5 actual soft items visibly picked up and thrown, some hit and some miss. Nurse gestures and reacts slowly, no sharp or glass props.",
+      "lines": [
+        [
+          "suster_ngesot",
+          "Aduh! Kepala Suster sakit!"
+        ],
+        [
+          "iqbal",
+          "Maaf, Sus! Jangan deket-deket dulu!"
+        ],
+        [
+          "nicol",
+          "Bantalnya satu lagi, Bal!"
+        ]
+      ]
+    },
+    {
+      "id": "pinset",
+      "action": "Under final pillow, pinset/hairclip visibly revealed; Nicol picks up and keeps it. No locking technique shown.",
+      "lines": [
+        [
+          "iqbal",
+          "Bang, ini ada pinset di bawah bantal."
+        ],
+        [
+          "nicol",
+          "Wah, gue ada ide. Sini, gue bawa pinsetnya."
+        ],
+        [
+          "iqbal",
+          "Lho, susternya malah nangis, Bang."
+        ]
+      ]
+    },
+    {
+      "id": "nurse_leaves",
+      "action": "Suster cries, threatens to report, visibly ngesot RIGHT out of frame; not vanishing.",
+      "lines": [
+        [
+          "suster_ngesot",
+          "Kalian jahat sama Suster! Awas, Suster aduin ke Dokter!"
+        ],
+        [
+          "iqbal",
+          "Waduh, Bang, dia mau manggil dokter."
+        ],
+        [
+          "nicol",
+          "Ayo, kita cepat keluar sebelum mereka datang lagi."
+        ]
+      ]
+    },
+    {
+      "id": "door_attempt",
+      "action": "At same visible left door, Nicol crouches for 10–15 sec tension; prop stays in his hand, no instructional closeup. Inner thought audio separate, no character reacts.",
+      "lines": [
+        [
+          "iqbal",
+          "Kok Abang bisa buka kunci begitu?"
+        ],
+        [
+          "nicol_inner",
+          "Untung keahlian zaman nakal dulu masih kepakai."
+        ],
+        [
+          "nicol",
+          "Dulu kunci motor gue pernah hilang, Bal. Jadi pernah belajar sedikit."
+        ]
+      ]
+    },
+    {
+      "id": "doctor_arrives",
+      "action": "Doctor appears from RIGHT, raised syringe prop, no injury, panic; audible click, black transition and door SFX before he catches them.",
+      "lines": [
+        [
+          "hantu_dokter",
+          "Sini kalian! Pasien nakal harus disuntik dulu!"
+        ],
+        [
+          "iqbal",
+          "Bang, dokter datang! Cepat, cepat!"
+        ],
+        [
+          "nicol",
+          "Sabar, Bal... Nah, kebuka! Ayo!"
+        ]
+      ]
+    },
+    {
+      "id": "real_door",
+      "action": "Return to same corridor, visible travel RIGHT to true blue star and stop. All three remain present.",
+      "lines": [
+        [
+          "ara_hantu",
+          "Yang itu, Kak. Ada bintang birunya!"
+        ],
+        [
+          "nicol",
+          "Nah, ini yang benar."
+        ],
+        [
+          "iqbal",
+          "Ayo, Bang, nanti mereka ngejar lagi."
+        ]
+      ]
+    },
+    {
+      "id": "handoff",
+      "action": "Approach approved reunion position, hear Bayu/Suzuki. Continue exact shared V10 scenes, ending at two-team plan, not rescue.",
+      "lines": [
+        [
+          "iqbal",
+          "Bang, kayak ada suara orang dari depan."
+        ],
+        [
+          "nicol",
+          "Ssst, Bal. Gue kayak dengar suara Mas Suzuki."
+        ],
+        [
+          "iqbal",
+          "Bay? Bayu, lo di situ?"
+        ]
+      ]
+    }
+  ],
+  "next_episode_payoff": "Nicol carries exactly same pinset through rescue and final exit. At parking exit: Untung pinset yang tadi masih gue bawa, Bal.",
+  "qa": [
+    "Check original exact source voice for every line; new ghost voices rough and scary, no human-sounding substitute.",
+    "Use black transition and door sound, actual door plane, consistent mapped positions; camera follows group center, grounded alternating gait.",
+    "Reuse exact approved scene visuals and audio whenever matching. Scene37 future headset fixed: same size, one object, no duplicate head copy. No private media public artifact.",
+    "Quality review full final before private owner review; no publication until owner approves."
+  ]
+}
