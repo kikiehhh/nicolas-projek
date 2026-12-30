@@ -1,6 +1,7 @@
 """Owner-approved reblock: physical long morgue, door right, safe cartoon action."""
 from PIL import Image,ImageDraw,ImageEnhance,ImageFilter
 import math
+from functools import lru_cache
 import nicol8_opening_renderer as R
 import nicol8_opening_timeline as TL
 import drama_rig as Rig
@@ -45,14 +46,28 @@ def door(im,x,op):
  w=(right-left-15)*math.cos(clamp(op)*math.pi/2)
  d.polygon([(right-5,top+6),(right-5-w,top+6+35*op),(right-5-w,bot-6-28*op),(right-5,bot-6)],fill='#75828a',outline='#39434b',width=6)
  if w>55:d.rounded_rectangle((right-12-w,530,right+14-w,548),4,fill='#b7aa80',outline='#454136',width=2)
-def nurse(im,x,t,direction,moving,expr,line):
+def nurse(im,x,t,direction,moving,expr,line,recoil=0.):
  # Static low silhouette and subtle alternating arm drag, not the high-frequency walk bob.
  q=(t*.72)%1;reach=.5-.5*math.cos(2*math.pi*q) if moving else .0
  hands=((direction*(17+7*reach),-25),(direction*(11+4*(1-reach)),-26))
  st=dict(pose='stand',dirn=direction,phase=0.,turn=.60*direction,look=.5*direction,
-          expr=expr, hands=hands,hand_kind=('open','open'),mouth=R.mouth(line,t),blink=0,ara_without_doll=True)
+          expr=expr, hands=hands,hand_kind=('open','open'),mouth=R.mouth(line,t),blink=0,ara_without_doll=True,tilt=8.*recoil,head_dy=2.*recoil)
  # rig's special ngesot conversion preserves seated leg/cloth and anchors to floor.
  return Rig.draw_character(im,'suster_ngesot',5.35,x,934,st)
+def throwing_hand(age,throws):
+ idle=Rig.GESTURES['idle'][0]
+ def between(a,b,u):return tuple(lerp(x,y,TL.smooth(u)) for x,y in zip(a,b))
+ for st in throws:
+  dt=age-st
+  if -.75<=dt<-.40:return between(idle,(-16.,-29.),(dt+.75)/.35)
+  if -.40<=dt<0:return between((-16.,-29.),(23.,-57.),(dt+.40)/.40)
+  if 0<=dt<.25:return between((23.,-57.),(28.,-39.),dt/.25)
+  if .25<=dt<.65:return between((28.,-39.),idle,(dt-.25)/.40)
+ return idle
+@lru_cache(maxsize=8)
+def launch_anchor(x,off):
+ im=Image.new('RGBA',(1,1))
+ return R.draw_actor(im,'nicol',x-off,934,0.,False,1,'scared','idle',None,None,hand_target=(23.,-57.))['hand_r']
 def room_frame(b,t,l):
  age=t-b['start'];dur=b['end']-b['start'];ident=b['id'];xs,moving=TL.progress(b,t)
  off=round(max(0,min(3840,sum(xs)/len(xs)-960)))
@@ -77,9 +92,9 @@ def room_frame(b,t,l):
  hands={}
  for i,cid in enumerate(R.IDS):
   x=xs[i]-off;dist=abs(xs[i]-b['positions'][0][i]);gesture='idle'
-  if ident=='soft_objects' and cid=='nicol':gesture='wave_r'
+  if ident=='soft_objects' and cid=='nicol':gesture='idle'
   if ident=='door_attempt' and cid=='nicol':gesture='point_r'
-  target=None
+  target=throwing_hand(age,throws) if cid=='nicol' and ident=='soft_objects' else None
   if cid=='nicol' and ident=='door_attempt':
    k=5.35*Rig.CAST[cid]['height'];target=((5394-xs[i])/k,(540-934)/k)
   hands[cid]=R.draw_actor(im,cid,x,934,t,moving,direction,'scared' if ident not in ('pinset','return_door') else 'worried',
@@ -94,13 +109,14 @@ def room_frame(b,t,l):
  if gx is not None and -250<gx-off<W+250:
   hits=sum(age>=x+.75 for i,x in enumerate(throws) if b['hit'][i]) if throws else 0
   expr='sad' if hits>0 or ident in ('pinset','nurse_leaves') else 'worried'
-  nurse_anchor=nurse(im,gx-off,t,gd,gm,expr,l if l and l['cid']=='suster_ngesot' else None)
+  recoil=max([math.sin(math.pi*clamp((age-st-.75)/.4)) for i,st in enumerate(throws) if b['hit'][i] and st+.75<=age<=st+1.15] or [0.])
+  nurse_anchor=nurse(im,gx-off,t,gd,gm,expr,l if l and l['cid']=='suster_ngesot' else None,recoil)
  # Physical trajectories: first two overshoot/miss, next three reach real head.
  if ident=='soft_objects':
   d=ImageDraw.Draw(im)
   for i,st in enumerate(throws):
    if st<=age<st+.82:
-    q=clamp((age-st)/.75);hx,hy=hands['nicol']['hand_r'];tx=(gx-off+240 if not b['hit'][i] else gx-off)
+    q=clamp((age-st)/.75);hx,hy=launch_anchor(xs[0],off);tx=(gx-off+240 if not b['hit'][i] else gx-off)
     head=nurse_anchor.get('head',(gx-off,690))
     tx=(gx-off+330 if not b['hit'][i] else head[0])
     ty=(1050 if i==0 else head[1]-190 if i==1 else head[1])
