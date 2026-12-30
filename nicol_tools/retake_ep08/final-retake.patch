@@ -62,7 +62,7 @@
              u=age-.35;return clamp(u/.55) if u<.55 else 1. if u<2.55 else 1-clamp((u-2.55)/.55)
          if index==4:
 -            u=age-21.0;return clamp(u/.85) if u<.85 else 1. if u<2.5 else 1-clamp((u-2.5)/.7)
-+            u=age-21.0;return clamp(u/.75) if u<.75 else 1. if u<3.85 else 1-clamp((u-3.85)/.65)
++            u=age-21.0;return clamp(u/.75) if u<.75 else 1. if u<4.75 else 1-clamp((u-4.75)/.6)
          # Locked doors never open. A slight handle jiggle is drawn separately.
          return 0.
      if ident=='clear' and index in (2,4):
@@ -71,7 +71,7 @@
      # actor indices [Nicol,Iqbal,Ara], not locker indices
      if ident=='cover':
 -        return clamp((age-22.5)/.85) if index==0 else clamp((age-1.15-index*.38)/1.15)
-+        return clamp((age-23.75)/1.0) if index==0 else clamp((age-1.15-index*.38)/1.15)
++        return clamp((age-24.5)/1.0) if index==0 else clamp((age-1.15-index*.38)/1.15)
      if ident=='clear':
          return 1-clamp((age-.45-(.16 if index==0 else .1*index))/.96)
      return 0.
@@ -98,7 +98,7 @@
                  for aa,zz,x0,x1 in ((3.5,6.5,TL.COVER[0],LOCKERS[1]),(10.,11.8,LOCKERS[1],LOCKERS[0]),(15.2,21.,LOCKERS[0],LOCKERS[4])):
                      if aa<=age<zz:run_segment=(aa,zz,x0,x1);break
 -            walking=bool(run_segment) or (i==0 and 22.5<age<23.35) or (i!=0 and .5<age<3.1)
-+            walking=bool(run_segment) or (i==0 and 23.75<age<24.75) or (i!=0 and .5<age<3.1)
++            walking=bool(run_segment) or (i==0 and 24.5<age<25.5) or (i!=0 and .5<age<3.1)
              running=False
              if run_segment:direction=1 if run_segment[3]>run_segment[2] else -1
              elif i!=0:direction=1
@@ -229,7 +229,22 @@
  def room_frame(b,t,l):
   age=t-b['start'];dur=b['end']-b['start'];ident=b['id'];xs,moving=TL.progress(b,t)
   off=round(max(0,min(3840,sum(xs)/len(xs)-960)))
-@@ -95,12 +95,21 @@
+@@ -77,7 +77,7 @@
+  im=ROOM.crop((off,0,off+W,H)).copy()
+  openness=0.
+  if ident=='locked':openness=1-clamp(age/.9)
+- if ident=='door_attempt':openness=clamp((age-(dur-1.1))/.6)
++ if ident=='door_attempt':openness=clamp((age-b.get('open_at',dur-1.1))/.65)
+  door(im,5500-off,openness)
+  d=ImageDraw.Draw(im)
+  # Five soft props only in the left-hand bed area. Remove each exactly when thrown.
+@@ -91,16 +91,30 @@
+  run=ident=='morgue_chase' and moving
+  hands={}
+  for i,cid in enumerate(R.IDS):
+-  x=xs[i]-off;dist=abs(xs[i]-b['positions'][0][i]);gesture='idle'
++  x=xs[i]-off;dist=abs(xs[i]-b['positions'][0][i]);gesture='idle';dir_actor=direction
++  if ident=='door_attempt' and age<6 and cid in ('iqbal','ara_hantu'):dir_actor=-1
    if ident=='soft_objects' and cid=='nicol':gesture='idle'
    if ident=='door_attempt' and cid=='nicol':gesture='point_r'
    target=throwing_hand(age,throws) if cid=='nicol' and ident=='soft_objects' else None
@@ -240,7 +255,7 @@
 -        crouch=.18 if cid=='nicol' and ident=='door_attempt' else 0.,run=run,hand_target=target,
 -        gait=dist/(40.*5.35*Rig.CAST[cid]['height']),run_elapsed=age if run else None,run_distance=dist if run else None,run_duration=b.get('move_window',[0,dur])[1] if run else None)
 +  if cid=='nicol' and ident in ('door_attempt','return_door') and (ident=='door_attempt' or age>26.):
-+   k=R.ADULT_PPU*Rig.CAST[cid]['height'];target=((5413-xs[i])/k,(659-R.FLOOR)/k)
++   k=R.ADULT_PPU*Rig.CAST[cid]['height'];target=((5413-xs[i]+2*math.sin(age*5))/k,(659-R.FLOOR+3*math.sin(age*6))/k)
 +   if ident=='door_attempt' and 6.<age<9.:
 +    # Move aside so Iqbal can test the actual handle.
 +    x-=150*math.sin(math.pi*R.clamp((age-6.)/3.))
@@ -250,14 +265,18 @@
 +   u=math.sin(math.pi*R.clamp((age-6.)/3.))
 +   x+=270*u;k=R.ADULT_PPU*Rig.CAST[cid]['height'];target_l=((5413-(x+off))/k,(659-R.FLOOR)/k)
 +
-+  hands[cid]=R.draw_actor(im,cid,x,R.FLOOR,t,moving,direction,'scared' if ident not in ('pinset','return_door') else 'worried',
++  leaving=ident=='door_attempt' and age>b.get('open_at',dur)+.7
++  u=clamp((age-b.get('open_at',dur)-.7-.16*i)/1.5) if leaving else 0.
++  if leaving:
++   target=None;target_l=None;x=lerp(x,5500-off,TL.smooth(u));dir_actor=1
++  hands[cid]=R.draw_actor(im,cid,x,R.FLOOR-35*u,t,moving or leaving,dir_actor,'scared' if ident not in ('pinset','return_door') else 'worried',
 +        gesture,('senter_left' if ident=='door_attempt' and age<6. else 'senter') if cid=='iqbal' else None,l if l and l['cid']==cid else None,
-+        crouch=.18 if cid=='nicol' and ident=='door_attempt' else 0.,run=run,hand_target=target,back=cid=='nicol' and ident=='door_attempt' and age>9.,hand_target_l=target_l,
++        crouch=.18 if cid=='nicol' and ident=='door_attempt' else 0.,run=run,hand_target=target,back=cid=='nicol' and ident=='door_attempt' and age>9. and not leaving,hand_target_l=target_l,
 +        gait=dist/(40.*R.ADULT_PPU*Rig.CAST[cid]['height']),run_elapsed=age if run else None,run_distance=dist if run else None,run_duration=b.get('move_window',[0,dur])[1] if run else None)
   gx=None;gd=-1;gm=False;expr='worried'
   if ident=='suster': gx=lerp(5700,b['ghost'],TL.smooth(age/2.0));gm=age<2.
   elif ident in ('morgue_chase','dead_end','nurse_leaves'):
-@@ -123,21 +132,20 @@
+@@ -123,21 +137,20 @@
      R.pillow(d,lerp(hx,tx,q),lerp(hy,ty,q)-140*math.sin(math.pi*q))
   if ident=='pinset':
    d=ImageDraw.Draw(im)
@@ -284,7 +303,7 @@
   hx,hy=a['hand_r'];d=ImageDraw.Draw(im)
   d.rounded_rectangle((hx-9,hy-65,hx+10,hy-3),4,fill='#b9d8dc',outline='#303d45',width=3);d.line((hx,hy-65,hx,hy-79),fill='#e4e9eb',width=3)
   return ImageEnhance.Brightness(im).enhance(.40)
-@@ -147,22 +155,22 @@
+@@ -147,22 +160,22 @@
   im=R.M.hospital_strip('west').crop((0,0,W,H)).convert('RGB')
   hands={}
   for cid,x in zip(R.IDS,xs):
@@ -316,7 +335,7 @@
   hands={}
   for i,cid in enumerate(R.IDS):
    x=xs[i]-off;dist=abs(xs[i]-b['positions'][0][i]);u=clamp((age-(dur-2.3)-.30*(2-i))/.95)
-@@ -170,9 +178,9 @@
+@@ -170,9 +183,9 @@
    if u>=.999:continue
    if u>0:x=lerp(x,dx,TL.smooth(u))
    layer=Image.new('RGBA',im.size)
@@ -362,6 +381,15 @@
      doors=decode(DOOR)
      by={b['id']:b for b in timeline}
      def fx(name,t,gain=1):add(mix,Y.make_sfx(name).astype(np.float32),t,gain)
+@@ -62,7 +69,7 @@
+     fx('ghost_reveal',by['sundel_reveal']['ghost_reveal_at'],.22)
+     fx('ghost_reveal',by['suster']['start']+.65,.45)
+     for ident in ('wrong_door','real_door','door_attempt'):
+-        add(mix,fade(doors.copy()),by[ident]['end']-1.,.42)
++        add(mix,fade(doors.copy()),by[ident]['start']+by[ident]['open_at'] if ident=='door_attempt' else by[ident]['end']-1.,.42)
+     # Physically timed footsteps, no running in locked room entry.
+     for ident in ('knocks','sundel_reveal','wrong_door','locked','morgue_chase','return_door','real_door','handoff','doctor_cutaway'):
+         b=by[ident]
 @@ -70,15 +77,30 @@
          elif ident=='sundel_reveal':window=b['tail'];start=b['end']-window
          else:
@@ -371,7 +399,7 @@
          for t in np.arange(start+.12,start+window,.37 if fast else .51):fx('step',float(t),.38 if fast else .29)
      lock=by['cover']['start'];clear=by['clear']['start']
 -    for when in (lock+.35,lock+3.0,lock+21,lock+23.6,clear+.1,clear+2.):
-+    for when in (lock+.35,lock+3.0,lock+21,lock+24.85,clear+.1,clear+2.):
++    for when in (lock+.35,lock+3.0,lock+21,lock+25.75,clear+.1,clear+2.):
          add(mix,fade(doors[:round(.32*SR)].copy()),when,.24)
      for a,z in ((lock+3.5,lock+6.5),(lock+10,lock+11.8),(lock+15.2,lock+21)):
          for t in np.arange(a,z,.51):fx('step',float(t),.30)
@@ -453,7 +481,7 @@
   beat=[b for b in T if b['start']<hi/24 and b['end']>lo/24]
 --- /dev/null
 +++ b/build_final.py
-@@ -0,0 +1,58 @@
+@@ -0,0 +1,59 @@
 +from pathlib import Path
 +import copy,json,sys,math
 +P=Path(__file__).resolve().parent
@@ -501,7 +529,8 @@
 + add('nurse_leaves',[new('nurse_leaves',0),old('nurse_leaves',1)],[.2,6.5],12.5,ghost_to=3900)
 + add('return_door',[old('return_door',0),old('return_door',2)],[1.,27.],31.,move_window=[0,24.])
 + add('doctor_cutaway',[old('doctor_cutaway',0)],[.6],12.0,positions=[[4060],[1660]],move_window=[0,12.0])
-+ add('door_attempt',[new('door_attempt',i) for i in range(4)]+[old('door_attempt',3)],[.45,3.,7.5,10.2,14.0],19.0,carry_pinset=True,door_exit=True)
++ b=add('door_attempt',[new('door_attempt',i) for i in range(4)]+[old('door_attempt',3)],[.45,3.,7.5,10.2,14.0],19.0,carry_pinset=True,door_exit=True)
++ last=b['lines'][-1];b['open_at']=last['start']-b['start']+.55*(last['end']-last['start']);b['end']=max(b['end'],b['start']+b['open_at']+2.8)
 + # Conversation only after escaping room (no technical instructions).
 + add('real_door',[new('real_door',3),new('real_door',4,True),new('real_door',5)]+[old('real_door',i) for i in range(3)],[.6,4.6,8.,13.2,17.2,20.2],25.0,move_window=[0,21.9],walk_only=True)
 + b=add('handoff',[old('handoff',i) for i in range(3)],[5.,7.7,11.4],14.)
@@ -599,6 +628,34 @@
 + assert x['text_sha256']==hashlib.sha256(r['text'].encode()).hexdigest()
 + assert VI.matches(p,VI.identity(r['character'],r['voice'],r['style'],r['text'],G.delivery_class(r['direction'])))
 +print('16/16 exact locked voice receipts + WAV hashes verified.')
+--- /dev/null
++++ b/test_final_components.py
+@@ -0,0 +1,25 @@
++import sys,json,math
++from PIL import Image
++sys.path.insert(0,'engine')
++import nicol8_opening_timeline as TL,nicol8_opening_renderer as R,nicol8_owner_morgue_render as M
++T=json.load(open('preflight.timeline.json'));D={b['id']:b for b in T}
++assert len(R.LOCKERS)==5 and all(z-a==300 for a,z in zip(R.LOCKERS,R.LOCKERS[1:]))
++assert R.LW==270 and R.TOP==340 and R.FLOOR==962
++assert R.locker_open('cover',7.5,1)==R.locker_open('cover',13.4,0)==0
++assert R.locker_open('cover',22.,4)>.99 and R.locker_depth('cover',22.,0)==0
++assert R.locker_depth('cover',25.6,0)==1 and R.locker_open('cover',26.4,4)==0
++assert R.locker_depth('clear',0,1)==1 and R.locker_depth('clear',2.5,1)==0
++for name in ('clear','wrong_door'):
++ b=D[name];a=b['start'];z=b['end']
++ start=TL.progress(b,a)[0];end=TL.progress(b,z-.0001)[0]
++ assert all(y>=x for x,y in zip(start,end))
++assert D['clear']['positions'][1]==D['wrong_door']['positions'][0]
++assert abs(R.chase_ghost_x(TL.COVER)-150*(D['cover']['end']-D['cover']['start'])-R.LOCKER_OFF)>280
++# Examine all exact source positions at sub-frame boundaries, including doctor leaving.
++for name,times in [('sundel_reveal',[34,38]),('cover',[7.75,13.4,22.2,24.5,31]),('clear',[.1,1,2.5,7.2]),('wrong_door',[.1,29.9]),('morgue_chase',[2,12]),('doctor_cutaway',[1,5,11.95]),('door_attempt',[7.1,11,15]),('real_door',[1,9,23])]:
++ b=D[name]
++ for t in times:
++  assert M.frame(T,b['start']+t).size==(1920,1080)
++assert D['doctor_cutaway']['positions'][1][0]<1920-250
++assert D['soft_objects']['hit']==[False,False,True,True,True]
++print('Visual components pass: 24 frame samples, physical locker timing, continuous walking, doctor exit, door and throw states.')
 --- /dev/null
 +++ b/requests.json
 @@ -0,0 +1,178 @@
