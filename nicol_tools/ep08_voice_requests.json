@@ -1,24 +1,46 @@
 [
   {
-    "beat": "cover",
-    "line": 0,
-    "character": "nicol",
-    "voice": "Algieba",
+    "beat": "sundel_reveal",
+    "line": 1,
+    "character": "sundel_voice",
+    "voice": "Sulafat",
     "model": "gemini-2.5-flash-preview-tts",
-    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
-    "text": "Bal, masuk sama Ara! Matikan senternya.",
-    "file": "line_44dc0d9b3ebabf14.wav",
-    "direction": "Panik tetapi tetap berbisik, suara pelan dan jelas, mendesak Iqbal dan Ara agar segera bersembunyi."
+    "style": "Suara perempuan Indonesia dewasa, tajam melengking, mengancam dan dramatis, seperti aktris film horor manusia, kata tetap jelas. Nuansa seram tanpa suara robot. Jangan tambah teks.",
+    "text": "Sini kalian!",
+    "file": "line_6eb1b31eb2ccd0ee.wav",
+    "direction": "AKTING HOROR SERIUS. Suara Sundel berat, sangat serak pecah dan bergetar dari tenggorokan, mengancam, tahan kata kalian sedikit lebih panjang, artikulasi jelas. Bukan suara manusia biasa. Jangan tambah kata."
   },
   {
     "beat": "cover",
-    "line": 1,
+    "line": 2,
     "character": "nicol",
     "voice": "Algieba",
     "model": "gemini-2.5-flash-preview-tts",
     "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
-    "text": "Kekunci juga! Yang ujung aja!",
-    "file": "line_5bad70a5d4e5c461.wav",
-    "direction": "Panik tetapi berbisik, kesal pintu tidak bisa dibuka, cepat dan natural."
+    "text": "Waduh, kekunci lagi!",
+    "file": "line_6dfdd9186d83a4ec.wav",
+    "direction": "Berbisik panik, suara pelan dan jelas, waduh ditahan sedikit, kesal dan takut setelah gagang tidak bergerak."
+  },
+  {
+    "beat": "cover",
+    "line": 3,
+    "character": "nicol",
+    "voice": "Algieba",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
+    "text": "Njir, ini juga kekunci!",
+    "file": "line_62fae9caf1155f21.wav",
+    "direction": "Berbisik tegang, kesal dan panik karena pintu kedua juga terkunci, artikulasi natural, jangan berteriak."
+  },
+  {
+    "beat": "cover",
+    "line": 4,
+    "character": "nicol",
+    "voice": "Algieba",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
+    "text": "Alhamdulillah, kebuka!",
+    "file": "line_1e9fe55af9bcd5c3.wav",
+    "direction": "Berbisik dengan nada tegang tetapi lega, buru-buru menahan panik, kata jelas, bukan nada gembira berlebihan."
   }
 ]

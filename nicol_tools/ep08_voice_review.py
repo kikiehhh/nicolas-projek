@@ -18,14 +18,14 @@ import drama_voice_identity as VI
 import drama_audio_qa as QA
 
 rows=json.loads((root/'nicol_tools/ep08_voice_requests.json').read_text(encoding='utf-8'))
-assert len(rows)==2 and len({r['file'] for r in rows})==2
+assert len(rows)==4 and len({r['file'] for r in rows})==4
 groups=defaultdict(list)
 for r in rows:
     assert r['model']==VI.MODEL
     VI.check(r['character'],r['voice'],r['style'])
     assert G.line_path(r['character'],r['text']).name==r['file']
     groups[r['character']].append(r)
-print('Validated 2 locked voice requests.',flush=True)
+print('Validated 4 locked voice requests.',flush=True)
 if '--preflight' in sys.argv: sys.exit(0)
 keys=K.gemini_key_names(('GEMINI_API_KEY_7','GEMINI_API_KEY_8','GEMINI_API_KEY_10','GEMINI_API_KEY_11'))
 if not keys: raise SystemExit('No configured Gemini credentials')
@@ -52,7 +52,7 @@ for cid, rs in groups.items():
                 receipt.append({'file':p.name,'character':cid,'text_sha256':hashlib.sha256(x['text'].encode()).hexdigest(),'asr_score':round(s,3),'sha256':VI.sha256(p),'status':'verified'})
                 continue
         receipt.append({'file':x['file'],'character':cid,'status':'held'})
-    (out/'receipt.json').write_text(json.dumps({'expected':2,'verified':sum(x['status']=='verified' for x in receipt),'lines':receipt},indent=2),encoding='utf-8')
-    print(f'Verified so far: {sum(x["status"]=="verified" for x in receipt)}/2',flush=True)
+    (out/'receipt.json').write_text(json.dumps({'expected':4,'verified':sum(x['status']=='verified' for x in receipt),'lines':receipt},indent=2),encoding='utf-8')
+    print(f'Verified so far: {sum(x["status"]=="verified" for x in receipt)}/4',flush=True)
 print('Voice stage completed; final producer/visual QA still required.',flush=True)
-sys.exit(0 if len(receipt)==2 and all(x['status']=='verified' for x in receipt) else 2)
+sys.exit(0 if len(receipt)==4 and all(x['status']=='verified' for x in receipt) else 2)
