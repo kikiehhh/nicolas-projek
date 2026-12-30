@@ -1,0 +1,46 @@
+[
+  {
+    "beat": "sundel_reveal",
+    "line": 4,
+    "character": "iqbal",
+    "voice": "Achird",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Kamu cowok Indonesia delapan belas tahun, anak gamer kompleks perumahan yang ceria, ramah dan pintar; suara remaja cowok yang ringan dan jernih, tempo cepat dan bersemangat seperti sedang main game, gampang kaget dan suara melonjak tinggi kalau takut, logat Jakarta santai. Bicara natural seperti orang Indonesia asli, hidup, tidak datar, tidak seperti robot.",
+    "text": "Bang, dia masih ngejar kita!",
+    "file": "line_32a1abb366bd605f.wav",
+    "direction": "Panik ketakutan sambil berlari, napas sedikit memburu, suara jelas dan natural."
+  },
+  {
+    "beat": "sundel_reveal",
+    "line": 5,
+    "character": "nicol",
+    "voice": "Algieba",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
+    "text": "Jangan berhenti, Bal! Cari tempat sembunyi!",
+    "file": "line_8637cbfa63bf4c19.wav",
+    "direction": "Panik tapi tegas, bicara cepat sambil berlari, suara tidak berteriak berlebihan."
+  },
+  {
+    "beat": "cover",
+    "line": 0,
+    "character": "nicol",
+    "voice": "Algieba",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
+    "text": "Wah, itu ada loker! Ayo, Bal, kita sembunyi di situ!",
+    "file": "line_29e539664e80b1aa.wav",
+    "direction": "Tegang dan terburu-buru ketika melihat tempat sembunyi, artikulasi jelas."
+  },
+  {
+    "beat": "cover",
+    "line": 3,
+    "character": "nicol",
+    "voice": "Algieba",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
+    "text": "Bangke, kekunci ini loker!",
+    "file": "line_cf3eedf7d59a3958.wav",
+    "direction": "Berbisik panik dan kesal, setelah menarik gagang yang tidak bergerak. Jangan tambah kata."
+  }
+]
