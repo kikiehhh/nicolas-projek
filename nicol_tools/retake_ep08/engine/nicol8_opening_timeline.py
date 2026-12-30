@@ -12,17 +12,17 @@ PLAN=json.loads((ROOT/'Nicol8-production-continuity.json').read_text())
 IDS=('nicol','iqbal','ara_hantu')
 # positions in absolute canonical east world pixels, not camera-relative.
 # Corresponds to old Nicol7 end offset3650 + (1470,1140,810).
-START=(5120,4790,4460)
-APPROACH=(5260,4930,4600)
+START=(3940,3610,3280)
+APPROACH=(4540,4210,3880)
 COVER=(-720,-1050,-1380)
-LOCKERS=(-1770,-1410,-1050,-690,-330)
-LOCKER_END=(-330,-1050,-1120)
+LOCKERS=(-1650,-1350,-1050,-750,-450)
+LOCKER_END=(-450,-1050,-1120)
 CLEAR=(-250,-580,-910)
 WRONG=(3290,2960,2630)
 TRUE=(5270,4940,4610)
 SLOT={
- 'knocks': ('east',START,APPROACH,1.7,0.45),
- 'sundel_reveal':('east',APPROACH,COVER,1.0,19.5),
+ 'knocks': ('east',START,APPROACH,5.0,0.45),
+ 'sundel_reveal':('east',APPROACH,COVER,1.0,33.0),
  'cover':('east',COVER,LOCKER_END,0.0,3.8),
  'locker_whisper':('east',LOCKER_END,LOCKER_END,0.3,0.45),
  'clear':('east',LOCKER_END,CLEAR,4.8,0.35),
@@ -114,16 +114,18 @@ def progress(b,t):
                     u=max(0.,min(1.,(local-ta)/(tb-ta)))
                     return a+(z-a)*(u if a!=z and ta>=2.5 else smooth(u))
             return keys[-1][1]
-        x=track([(0,COVER[0]),(2.7,COVER[0]),(4.95,LOCKERS[1]),(8.0,LOCKERS[1]),(9.2,LOCKERS[0]),(12.7,LOCKERS[0]),(17.4,LOCKERS[4]),(20.0,LOCKERS[4])])
-        iq=track([(0,COVER[1]),(.9,LOCKER_END[1])])
-        ar=track([(0,COVER[2]),(1.0,LOCKER_END[2])])
-        return (x,iq,ar), local<17.4
+        x=track([(0,COVER[0]),(3.5,COVER[0]),(6.5,LOCKERS[1]),(10.0,LOCKERS[1]),(11.8,LOCKERS[0]),(15.2,LOCKERS[0]),(21.0,LOCKERS[4]),(24.0,LOCKERS[4])])
+        iq=track([(0,COVER[1]),(.55,COVER[1]),(2.0,LOCKER_END[1])])
+        ar=track([(0,COVER[2]),(.55,COVER[2]),(2.35,LOCKER_END[2])])
+        return (x,iq,ar), local<21.0
+    elif b.get('move_window') is not None:
+        a,z=b['move_window'];q=max(0.,min(1.,(local-a)/max(.001,z-a)));moving=a<=local<z
     elif ident=='clear':
         # Opening doors and stepping out occupy the first two seconds.
         span=b['lead'];q=smooth((local-2.0)/max(.001,span-2.0));moving=0<q<1
     elif ident=='knocks':
-        # Start the scene already walking; settle after the opening approach.
-        q=max(0.,min(1.,local/2.2));moving=0<=local<2.2
+        # Five real seconds of side-tracked walking precede any speech.
+        q=max(0.,min(1.,local/5.0));moving=0<=local<5.0
     elif ident in ('wrong_door','real_door'):
         span=b['lead'];q=max(0.,min(1.,local/max(.001,span)));moving=0<q<1
     elif ident in ('door_attempt','locked','suster'):
