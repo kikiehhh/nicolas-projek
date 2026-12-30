@@ -1,0 +1,788 @@
+--- a/engine/nicol8_opening_renderer.py
++++ b/engine/nicol8_opening_renderer.py
+@@ -13,6 +13,9 @@
+ from nicol8_wrong_room_preview import pillow,rect
+ import drama_sets
+ W,HGT=1920,1080;FPS=24
++FLOOR=962
++ADULT_PPU=5.15
++ARA_PPU=3.5
+ FONTS=pathlib.Path(__file__).parent/'drama_assets/fonts'
+ BOLD=ImageFont.truetype(str(FONTS/'Poppins-Bold.ttf'),36)
+ SMALL=ImageFont.truetype(str(FONTS/'Poppins-Bold.ttf'),24)
+@@ -58,12 +61,15 @@
+     if not p:return 1 if int(t*5)%2 else 0
+     env=envelope(p);idx=min(len(env)-1,max(0,int((t-l['start'])/.04)))
+     return min(5,int(env[idx]*34))
+-def draw_actor(im,cid,x,y,t,walk=False,direction=1,expr='worried',gest='idle',prop=None,line=None,crouch=0,run=False,gait=None,back=False,depth_walk=0.,run_elapsed=None,run_distance=None,short_access=False,hand_target=None,run_duration=None):
+-    ppu=5.35 if cid!='ara_hantu' else 3.65
++def draw_actor(im,cid,x,y,t,walk=False,direction=1,expr='worried',gest='idle',prop=None,line=None,crouch=0,run=False,gait=None,back=False,depth_walk=0.,run_elapsed=None,run_distance=None,short_access=False,hand_target=None,run_duration=None,hand_target_l=None):
++    ppu=ADULT_PPU if cid!='ara_hantu' else ARA_PPU
+     if walk and run and run_elapsed is not None:
+         # Direct unchanged original actor_state, source scene 25 (the approved
+         # Bayu/Suzuki access sprint). Never approximate with a new gait timer.
+-        st=BM.reference_pose(cid,direction,run_elapsed,run_distance or 0.,run_duration or 5.,25)
++        speed=(run_distance or 0.)/max(.04,run_elapsed) if run_elapsed>.15 else 182.
++        # Preserve actual original Bayu joint pattern; scale phase to planted stride at new speed.
++        rate=max(.85,min(1.35,speed/(8.4*ppu*R.CAST[cid]['height']*1.35/.38)))
++        st=BM.reference_pose(cid,direction,run_elapsed*rate,run_distance or 0.,(run_duration or 5.)*rate,25)
+         st.update(ara_without_doll=True,prop=prop,mouth=mouth(line,t),expr=expr)
+         if prop in ('senter','senter_left'):
+             st["prop"]="senter_left" if direction<0 else "senter"
+@@ -85,6 +91,8 @@
+     arm_front=(False,False)
+     if hand_target is not None:
+         hands=(hand_target,hands[1]);arm_free=(False,True);arm_front=(True,False)
++    if hand_target_l is not None:
++        hands=(hands[0],hand_target_l);arm_free=(False,False);arm_front=(True,True)
+     if prop in ('senter','senter_left'):
+         if direction<0:
+             prop='senter_left';hands=((-15.,-52.),hands[1]);arm_front=(True,False)
+@@ -94,21 +102,22 @@
+         phase=(gait if gait is not None else t*(1.05 if walk else 1.0))%1,dirn=direction,expr=expr,turn=.60*direction,
+         look=.55*direction,hands=hands,arm_free=arm_free,arm_front=arm_front,hand_kind=R.HAND_KIND.get(gest,('fist','fist')),
+         ara_without_doll=True,prop=prop,mouth=mouth(line,t),blink=1 if int(t*19)%89 in (0,1) else 0,crouch_strength=crouch,depth_walk_strength=depth_walk)
+-    if back:st['view']='back'
++    if back:
++        st['view']='back';st['turn']=.16*direction;st['look']=0.;st['arm_free']=(False,False)
+     return R.draw_character(im,cid,ppu,x,y,st)
+ # The lockers are wall-mounted at the exact chase destination; each has
+ # a real interior, door hinge and fixed threshold. No foreground teleport.
+ LOCKERS=TL.LOCKERS
+ LOCKER_OFF=-2010
+-LW=296
+-TOP=295
+-BOTTOM=950
++LW=270
++TOP=340
++BOTTOM=973
+ def locker_open(ident,age,index):
+     if ident=='cover':
+         if index==2:
+             u=age-.35;return clamp(u/.55) if u<.55 else 1. if u<2.55 else 1-clamp((u-2.55)/.55)
+         if index==4:
+-            u=age-21.0;return clamp(u/.85) if u<.85 else 1. if u<2.5 else 1-clamp((u-2.5)/.7)
++            u=age-21.0;return clamp(u/.75) if u<.75 else 1. if u<3.85 else 1-clamp((u-3.85)/.65)
+         # Locked doors never open. A slight handle jiggle is drawn separately.
+         return 0.
+     if ident=='clear' and index in (2,4):
+@@ -118,7 +127,7 @@
+ def locker_depth(ident,age,index):
+     # actor indices [Nicol,Iqbal,Ara], not locker indices
+     if ident=='cover':
+-        return clamp((age-22.5)/.85) if index==0 else clamp((age-1.15-index*.38)/1.15)
++        return clamp((age-23.75)/1.0) if index==0 else clamp((age-1.15-index*.38)/1.15)
+     if ident=='clear':
+         return 1-clamp((age-.45-(.16 if index==0 else .1*index))/.96)
+     return 0.
+@@ -141,7 +150,7 @@
+         for yy in (TOP+45,TOP+61,TOP+77):d.line((left+22,yy,end-19,yy),fill='#45574c',width=3)
+         d.rounded_rectangle((end-27,TOP+310,end-12,TOP+341),3,fill='#b4ad91',outline='#44483c',width=2)
+         if openness<.005:
+-            d.rounded_rectangle((x-46,TOP+172,x+46,TOP+202),4,fill='#18222a',outline='#263239',width=3)
++            d.rounded_rectangle((x-46,TOP+142,x+46,TOP+172),4,fill='#18222a',outline='#263239',width=3)
+ def draw_locker_frames(im,off,ident,age,draw_doors=True):
+     for i,cx in enumerate(LOCKERS):
+         x=cx-off
+@@ -183,7 +192,7 @@
+     return im
+ def locker_wide(b,t,l):
+     ident=b['id'];age=local(b,t);xs,moving=TL.progress(b,t)
+-    off=LOCKER_OFF if ident=='cover' or age<2.5 else TL.camera(xs)
++    off=LOCKER_OFF if ident=='cover' else round(LOCKER_OFF+(TL.camera(xs)-LOCKER_OFF)*TL.smooth((age-2.)/4.))
+     im=EAST.crop((off+PREFIX,0,off+PREFIX+W,HGT)).convert('RGB')
+     # Fixed, numbered lockers. Draw unused/closed doors behind actors.
+     memberships=(4,2,2)
+@@ -203,40 +212,43 @@
+             if i==0:
+                 for aa,zz,x0,x1 in ((3.5,6.5,TL.COVER[0],LOCKERS[1]),(10.,11.8,LOCKERS[1],LOCKERS[0]),(15.2,21.,LOCKERS[0],LOCKERS[4])):
+                     if aa<=age<zz:run_segment=(aa,zz,x0,x1);break
+-            walking=bool(run_segment) or (i==0 and 22.5<age<23.35) or (i!=0 and .5<age<3.1)
++            walking=bool(run_segment) or (i==0 and 23.75<age<24.75) or (i!=0 and .5<age<3.1)
+             running=False
+             if run_segment:direction=1 if run_segment[3]>run_segment[2] else -1
+             elif i!=0:direction=1
+             else:direction=1 if age>=15.2 or 6.5<=age<10. or 11.8<=age<15.2 else -1
+             attempt=i==0 and (6.5<=age<9.7 or 11.8<=age<14.9 or 21.<=age<22.5)
+         else:
+-            walking=age<1.8 or moving;running=False;direction=1;attempt=False
+-        floor=934-18*depth
++            walking=(depth>0 and age<1.8) or moving;running=False;direction=1;attempt=False
++        floor=FLOOR-18*depth
+         if i==2 and inside:floor-=10*depth
+         # The same physical threshold and aperture govern entering and exiting.
+         # Foreground actors must ALWAYS composite after all background locker
+         # doors, even when another person is hidden in a different locker.
+         layer=Image.new('RGBA',im.size)
+         gest='idle'
+-        target=None
++        target=None;target_l=None
+         if attempt:
+             start,index_try=(6.5,1) if age<10. else (11.8,0) if age<15.2 else (21.,4)
+             cx=LOCKERS[index_try]
+             op=locker_open(ident,age,index_try)
+             panel=(LW-12)*math.cos(op*math.pi/2)+9
+             hx=cx-LW/2+6+panel-20;hy=TOP+325
+-            k=5.35*R.CAST[cid]['height']
++            k=ADULT_PPU*R.CAST[cid]['height']
+             idle=R.GESTURES['idle'][0]
+             weight=TL.smooth((age-start)/.35)
+-            if index_try!=4:weight*=1-TL.smooth((age-(start+1.35))/.45)
++            if index_try!=4:weight*=1-TL.smooth((age-(start+2.1))/.45)
+             else:weight*=1-TL.smooth((age-21.6)/.25)
+             tug=2.5*math.sin((age-start)*math.tau*2.) if index_try!=4 and weight>.85 else 0.
+             want=((hx-x+tug)/k,(hy-floor)/k)
+             target=tuple(idle[i]+(want[i]-idle[i])*weight for i in (0,1))
++            if index_try!=4:
++                idle_l=R.GESTURES['idle'][1];want_l=((hx-x+tug-16)/k,(hy+8-floor)/k)
++                target_l=tuple(idle_l[i]+(want_l[i]-idle_l[i])*weight for i in (0,1))
+         anchor=draw_actor(layer,cid,x-off,floor,t,walking,direction,'scared' if ident=='cover' else 'worried',
+                           gest,'senter' if cid=='iqbal' else None,l if l and l['cid']==cid else None,run=running,
+                           gait=(abs(x-run_segment[2])/(40.*5.35*R.CAST[cid]['height']) if run_segment else t*1.05),depth_walk=1. if inside else 0.,run_elapsed=age-run_segment[0] if running else None,
+-                          run_distance=abs(x-run_segment[2]) if running else None,run_duration=run_segment[1]-run_segment[0] if running else None,hand_target=target)
++                          run_distance=abs(x-run_segment[2]) if running else None,run_duration=run_segment[1]-run_segment[0] if running else None,hand_target=target,hand_target_l=target_l)
+         anchors[cid]=anchor
+         if inside:
+             from PIL import ImageChops
+@@ -261,10 +273,10 @@
+         i=IDS.index(cid);cx=LOCKERS[index]-off
+         if depths[i]>=.999 and locker_open(ident,age,index)<=.005:
+             eyes=Image.new('RGBA',im.size)
+-            draw_actor(eyes,cid,cx,934-18,t,False,1,'worried','idle')
++            draw_actor(eyes,cid,cx,FLOOR-18,t,False,1,'worried','idle')
+             from PIL import ImageChops
+             mask=Image.new('L',im.size);md=ImageDraw.Draw(mask)
+-            md.rectangle((cx-43,TOP+175,cx+43,TOP+199),fill=255)
++            md.rectangle((cx-43,TOP+145,cx+43,TOP+169),fill=255)
+             eyes.putalpha(ImageChops.multiply(eyes.getchannel('A'),mask))
+             im.paste(eyes,(0,0),eyes)
+     for layer in foreground:im.paste(layer,(0,0),layer)
+@@ -272,7 +284,7 @@
+         gx=chase_ghost_x(TL.COVER)-150*age
+         if -280<gx-off<W+280:
+             ghost=Image.new('RGBA',im.size)
+-            H.costumed_spirit(ghost,'sundel_bolong_merah',gx-off,934,5.35,age,.91,direction=-1,walking=True)
++            H.costumed_spirit(ghost,'sundel_bolong_merah',gx-off,FLOOR,ADULT_PPU,age,.91,direction=-1,walking=True,voice_mouth=mouth(l,t) if l and l['cid']=='sundel_voice' else 0)
+         else:ghost=None
+         beam=anchors.get('iqbal',{}).get('hand_r') if age<1.5 else None
+         out=darken(im,beam,1,power=1-clamp((age-1.10)/.40),ambient=.21)
+@@ -307,7 +319,7 @@
+         if -300<gx-off<W+300:
+             ghost_layer=Image.new('RGBA',im.size)
+             fade=TL.smooth((t-reveal_at)/.68)
+-            H.costumed_spirit(ghost_layer,'sundel_bolong_merah',gx-off,934,5.35,t-reveal_at,.91*(.10+.90*fade),direction=-1,running=moving,walking=moving,shadow_mix=1.-fade,voice_mouth=mouth(l,t) if l and l['cid']=='sundel_voice' else 0)
++            H.costumed_spirit(ghost_layer,'sundel_bolong_merah',gx-off,FLOOR,ADULT_PPU,t-reveal_at,.91*(.10+.90*fade),direction=-1,running=moving,walking=moving,shadow_mix=1.-fade,voice_mouth=mouth(l,t) if l and l['cid']=='sundel_voice' else 0)
+     if ident=='cover':
+         # Same exact world coordinate at chase end; ghost crosses and leaves
+         # only after everyone has entered and closed their locker.
+@@ -323,8 +335,8 @@
+         inside=ident in ('cover','clear') and depth>0
+         hidden=ident=='cover' or (ident=='clear' and age<2.05)
+         gest='idle' if inside else ('phone_low' if cid=='iqbal' and not hidden else ('explain' if l and l['cid']==cid else 'idle'))
+-        foot=934-58*depth
+-        if ident in ('wrong_door','real_door','handoff'):foot=934
++        foot=FLOOR-58*depth
++        if ident in ('wrong_door','real_door','handoff'):foot=FLOOR
+         walking=moving or (ident in ('cover','clear') and 0<depth<1)
+         # Phase is tied to distance travelled, not an unrelated three-Hz timer.
+         # Full stride of original articulated gait is about 44 rig units.
+@@ -359,7 +371,7 @@
+         im=ImageEnhance.Brightness(im).enhance(1-clamp((q-.94)/.06))
+     torch=hands.get('iqbal',{}).get('hand_r')
+     if ident=='cover' or (ident=='clear' and age<2.05):torch=None
+-    power=beam_power(age-max(0.,reveal_age-2.184)) if ident=='sundel_reveal' else 1.
++    power=beam_power(age-max(0.,reveal_age-2.184)) if ident=='sundel_reveal' and age<reveal_age+1.2 else 1.
+     out=darken(im,torch,1 if direction>0 else -1,power=power,ambient=.19 if ident=='cover' else .12)
+     if ghost_layer is not None:
+         # Like accepted V10, only ghost pixels get a .35 visibility floor.
+--- a/engine/nicol8_owner_morgue_render.py
++++ b/engine/nicol8_owner_morgue_render.py
+@@ -41,11 +41,11 @@
+  return im
+ ROOM=make_room()
+ def door(im,x,op):
+- d=ImageDraw.Draw(im);left=x-126;right=x+126;top=216;bot=818
++ d=ImageDraw.Draw(im);left=x-102;right=x+102;top=354;bot=818
+  d.rectangle((left,top,right,bot),fill='#1e2e33',outline='#303d45',width=7)
+  w=(right-left-15)*math.cos(clamp(op)*math.pi/2)
+  d.polygon([(right-5,top+6),(right-5-w,top+6+35*op),(right-5-w,bot-6-28*op),(right-5,bot-6)],fill='#75828a',outline='#39434b',width=6)
+- if w>55:d.rounded_rectangle((right-12-w,530,right+14-w,548),4,fill='#b7aa80',outline='#454136',width=2)
++ if w>55:d.rounded_rectangle((right-12-w,650,right+14-w,668),4,fill='#b7aa80',outline='#454136',width=2)
+ def nurse(im,x,t,direction,moving,expr,line,recoil=0.):
+  # Static low silhouette and subtle alternating arm drag, not the high-frequency walk bob.
+  q=(t*.72)%1;reach=.5-.5*math.cos(2*math.pi*q) if moving else .0
+@@ -53,7 +53,7 @@
+  st=dict(pose='stand',dirn=direction,phase=0.,turn=.60*direction,look=.5*direction,
+           expr=expr, hands=hands,hand_kind=('open','open'),mouth=R.mouth(line,t),blink=0,ara_without_doll=True,tilt=8.*recoil,head_dy=2.*recoil)
+  # rig's special ngesot conversion preserves seated leg/cloth and anchors to floor.
+- return Rig.draw_character(im,'suster_ngesot',5.35,x,934,st)
++ return Rig.draw_character(im,'suster_ngesot',R.ADULT_PPU,x,R.FLOOR-10,st)
+ def throwing_hand(age,throws):
+  idle=Rig.GESTURES['idle'][0]
+  def between(a,b,u):return tuple(lerp(x,y,TL.smooth(u)) for x,y in zip(a,b))
+@@ -67,7 +67,7 @@
+ @lru_cache(maxsize=8)
+ def launch_anchor(x,off):
+  im=Image.new('RGBA',(1,1))
+- return R.draw_actor(im,'nicol',x-off,934,0.,False,1,'scared','idle',None,None,hand_target=(23.,-57.))['hand_r']
++ return R.draw_actor(im,'nicol',x-off,R.FLOOR,0.,False,1,'scared','idle',None,None,hand_target=(23.,-57.))['hand_r']
+ def room_frame(b,t,l):
+  age=t-b['start'];dur=b['end']-b['start'];ident=b['id'];xs,moving=TL.progress(b,t)
+  off=round(max(0,min(3840,sum(xs)/len(xs)-960)))
+@@ -95,12 +95,21 @@
+   if ident=='soft_objects' and cid=='nicol':gesture='idle'
+   if ident=='door_attempt' and cid=='nicol':gesture='point_r'
+   target=throwing_hand(age,throws) if cid=='nicol' and ident=='soft_objects' else None
+-  if cid=='nicol' and ident=='door_attempt':
+-   k=5.35*Rig.CAST[cid]['height'];target=((5394-xs[i])/k,(540-934)/k)
+-  hands[cid]=R.draw_actor(im,cid,x,934,t,moving,direction,'scared' if ident not in ('pinset','return_door') else 'worried',
+-        gesture,'senter' if cid=='iqbal' else None,l if l and l['cid']==cid else None,
+-        crouch=.18 if cid=='nicol' and ident=='door_attempt' else 0.,run=run,hand_target=target,
+-        gait=dist/(40.*5.35*Rig.CAST[cid]['height']),run_elapsed=age if run else None,run_distance=dist if run else None,run_duration=b.get('move_window',[0,dur])[1] if run else None)
++  if cid=='nicol' and ident in ('door_attempt','return_door') and (ident=='door_attempt' or age>26.):
++   k=R.ADULT_PPU*Rig.CAST[cid]['height'];target=((5413-xs[i])/k,(659-R.FLOOR)/k)
++   if ident=='door_attempt' and 6.<age<9.:
++    # Move aside so Iqbal can test the actual handle.
++    x-=150*math.sin(math.pi*R.clamp((age-6.)/3.))
++    target=None
++  target_l=None
++  if cid=='iqbal' and ident=='door_attempt' and 6.<age<9.:
++   u=math.sin(math.pi*R.clamp((age-6.)/3.))
++   x+=270*u;k=R.ADULT_PPU*Rig.CAST[cid]['height'];target_l=((5413-(x+off))/k,(659-R.FLOOR)/k)
++
++  hands[cid]=R.draw_actor(im,cid,x,R.FLOOR,t,moving,direction,'scared' if ident not in ('pinset','return_door') else 'worried',
++        gesture,('senter_left' if ident=='door_attempt' and age<6. else 'senter') if cid=='iqbal' else None,l if l and l['cid']==cid else None,
++        crouch=.18 if cid=='nicol' and ident=='door_attempt' else 0.,run=run,hand_target=target,back=cid=='nicol' and ident=='door_attempt' and age>9.,hand_target_l=target_l,
++        gait=dist/(40.*R.ADULT_PPU*Rig.CAST[cid]['height']),run_elapsed=age if run else None,run_distance=dist if run else None,run_duration=b.get('move_window',[0,dur])[1] if run else None)
+  gx=None;gd=-1;gm=False;expr='worried'
+  if ident=='suster': gx=lerp(5700,b['ghost'],TL.smooth(age/2.0));gm=age<2.
+  elif ident in ('morgue_chase','dead_end','nurse_leaves'):
+@@ -123,21 +132,20 @@
+     R.pillow(d,lerp(hx,tx,q),lerp(hy,ty,q)-140*math.sin(math.pi*q))
+  if ident=='pinset':
+   d=ImageDraw.Draw(im)
+-  if age<3.5:d.rounded_rectangle((620-off,780,652-off,792),2,fill='#c6cfd1',outline='#596970',width=2)
++  if age<1.4:d.rounded_rectangle((620-off,780,652-off,792),2,fill='#c6cfd1',outline='#596970',width=2)
+   else:
+    hx,hy=hands['nicol']['hand_r'];d.line((hx-10,hy+4,hx,hy-19,hx+10,hy+4),fill='#c6cfd1',width=5)
+  if b.get('carry_pinset'):
+-  hx,hy=hands['nicol']['hand_l'];ImageDraw.Draw(im).line((hx-10,hy+4,hx,hy-19,hx+10,hy+4),fill='#c6cfd1',width=5)
++  hx,hy=hands['nicol']['hand_r'] if ident=='door_attempt' and age>9 else hands['nicol'].get('hand_l',hands['nicol']['hand_r']);ImageDraw.Draw(im).line((hx-10,hy+4,hx,hy-19,hx+10,hy+4),fill='#c6cfd1',width=5)
+  out=R.darken(im,hands['iqbal']['hand_r'],direction,ambient=.22)
+  if ident=='door_attempt' and age>dur-.4:out=ImageEnhance.Brightness(out).enhance(1-clamp((age-(dur-.4))/.4))
+  return out
+ def doctor_frame(b,t,l):
+  age=t-b['start'];dur=b['end']-b['start'];x=TL.progress(b,t)[0][0]
+- # Adjacent corridor only, visually distinct from occupied room.
+- off=max(0,min(1920,int(x-900)));im=R.EAST.crop((R.PREFIX+off,0,R.PREFIX+off+W,H)).copy()
+- st=R.BM.reference_pose('hantu_dokter',-1,min(age,dur-.04),2450-x,dur,25)
++ off=1920;im=ROOM.crop((off,0,off+W,H)).copy()
++ st=R.BM.reference_pose('hantu_dokter',-1,age,4060-x,dur,25)
+  st.update(hands=Rig.GESTURES['fist_up'],arm_free=(False,True),arm_front=(True,False),expr='angry',mouth=R.mouth(l,t))
+- a=Rig.draw_character(im,'hantu_dokter',5.35,x-off,934,st)
++ a=Rig.draw_character(im,'hantu_dokter',R.ADULT_PPU,x-off,R.FLOOR,st)
+  hx,hy=a['hand_r'];d=ImageDraw.Draw(im)
+  d.rounded_rectangle((hx-9,hy-65,hx+10,hy-3),4,fill='#b9d8dc',outline='#303d45',width=3);d.line((hx,hy-65,hx,hy-79),fill='#e4e9eb',width=3)
+  return ImageEnhance.Brightness(im).enhance(.40)
+@@ -147,22 +155,22 @@
+  im=R.M.hospital_strip('west').crop((0,0,W,H)).convert('RGB')
+  hands={}
+  for cid,x in zip(R.IDS,xs):
+-  hands[cid]=R.draw_actor(im,cid,x,934,t,moving,-1,'worried','idle','senter' if cid=='iqbal' else None,l if l and l['cid']==cid else None,gait=abs(x-b['positions'][0][R.IDS.index(cid)])/(40.*5.35*Rig.CAST[cid]['height']))
++  hands[cid]=R.draw_actor(im,cid,x,R.FLOOR,t,moving,-1,'worried','idle','senter' if cid=='iqbal' else None,l if l and l['cid']==cid else None,gait=abs(x-b['positions'][0][R.IDS.index(cid)])/(40.*R.ADULT_PPU*Rig.CAST[cid]['height']))
+  return R.darken(im,hands['iqbal']['hand_r'],-1,ambient=.2)
+ def entry_corridor(b,t,l):
+  age=t-b['start'];dur=b['end']-b['start'];ident=b['id'];xs,moving=TL.progress(b,t)
+  off=TL.camera(xs);im=R.EAST.crop((off+R.PREFIX,0,off+R.PREFIX+W,H)).copy()
+  # Door is in world space, its visual panel behind the moving actors.
+- dx=(2660 if ident=='wrong_door' else 5260)-off
++ base=(2660 if ident=='wrong_door' else 5270)-off
++ dx=base+102
+  op=clamp((age-(dur-3.1))/.65)
+- door(im,dx,op)
++ # Exact canonical door replaces its own panel, not a duplicate taller panel.
++ if op>0:
++  d=ImageDraw.Draw(im);d.rectangle((base,294,base+204,758),fill='#202d30',outline='#25282a',width=4)
++  w=198*math.cos(op*math.pi/2)
++  d.polygon([(base+4,298),(base+4+w,298+34*op),(base+4+w,754-28*op),(base+4,754)],fill='#66747a',outline='#25282a',width=4)
++ R.draw_locker_frames(im,off,ident,age,False);R.draw_locker_frames(im,off,ident,age,True)
+  d=ImageDraw.Draw(im)
+- if ident=='real_door':
+-  px=dx;py=200;pts=[]
+-  for n in range(10):
+-   r=28 if n%2==0 else 12;ang=-math.pi/2+n*math.pi/5
+-   pts.append((px+r*math.cos(ang),py+r*math.sin(ang)))
+-  d.polygon(pts,fill='#76acf7',outline='#3765ac')
+  hands={}
+  for i,cid in enumerate(R.IDS):
+   x=xs[i]-off;dist=abs(xs[i]-b['positions'][0][i]);u=clamp((age-(dur-2.3)-.30*(2-i))/.95)
+@@ -170,9 +178,9 @@
+   if u>=.999:continue
+   if u>0:x=lerp(x,dx,TL.smooth(u))
+   layer=Image.new('RGBA',im.size)
+-  hand=R.draw_actor(layer,cid,x,934-45*u,t,moving or 0<u<1,1,'worried','idle',
+-    'senter' if cid=='iqbal' else None,l if l and l['cid']==cid else None,run=moving and u<=0,
+-    gait=dist/(40.*5.35*Rig.CAST[cid]['height']),run_elapsed=age if moving and u<=0 else None,run_distance=dist,
++  hand=R.draw_actor(layer,cid,x,R.FLOOR-45*u,t,moving or 0<u<1,1,'worried','idle',
++    'senter' if cid=='iqbal' else None,l if l and l['cid']==cid else None,run=moving and u<=0 and not b.get("walk_only",False),
++    gait=dist/(40.*R.ADULT_PPU*Rig.CAST[cid]['height']),run_elapsed=age if moving and u<=0 and not b.get("walk_only",False) else None,run_distance=dist,
+     run_duration=b.get('move_window',[0.,dur])[1],depth_walk=u)
+   if u>.35:layer.putalpha(layer.getchannel('A').point(lambda a:round(a*(1-clamp((u-.35)/.65)))))
+   im.paste(layer,(0,0),layer);hands[cid]=hand
+--- a/engine/nicol8_opening_audio.py
++++ b/engine/nicol8_opening_audio.py
+@@ -40,20 +40,27 @@
+         if x.ndim==1:x=np.repeat(x[:,None],2,axis=1)
+         mix[a:a+k]+=x[:k]*gain
+ def run(timeline,out):
+-    assert len(timeline)==18 and sum(len(b['lines']) for b in timeline)==54
++    assert len(timeline)==18 and sum(len(b['lines']) for b in timeline)==58
+     n=round(math.ceil(timeline[-1]['end']*24)*SR/24)
+     mix=bed_loop(n); speech=np.zeros_like(mix)
+     count=0
+     for b in timeline:
+         for l in b['lines']:
+             if not l.get('file'):raise ValueError('No placeholder voices allowed')
+-            v=decode(l['file']);vv=v[np.abs(v[:,0])>.02]
++            v=decode(l['file'])
++            if l['cid'] in ('suster_ngesot','sundel_voice') and (l['cid']=='suster_ngesot' or b['id']=='cover'):
++                # Keep same locked source voice and duration, add restrained low/raspy color.
++                f='rubberband=pitch=0.90:formant=preserved,highpass=f=80,equalizer=f=220:t=q:w=1:g=3,acompressor=threshold=0.065:ratio=2.3'
++                d=subprocess.check_output(['ffmpeg','-v','error','-i',str(l['file']),'-af',f,'-ac','2','-ar',str(SR),'-f','f32le','-'])
++                a=np.frombuffer(d,np.float32).reshape(-1,2).copy()
++                v=np.resize(a,(len(v),2)) if len(a)>=len(v) else np.pad(a,((0,len(v)-len(a)),(0,0)))
++            vv=v[np.abs(v[:,0])>.02]
+             scale=min(.112/max(.0001,rms(vv if len(vv) else v)),.76/max(.0001,float(np.max(abs(v)))))
+             v=fade(v*scale)
+             if l.get('internal'):v*=.90 # distinct inner thought, not heard by other characters
+             add(speech,v,l['start']);count+=1
+             a=max(0,int((l['start']-.08)*SR));z=min(n,int((l['end']+.08)*SR));mix[a:z]*=.67
+-    assert count==54 and git_sha(DOOR)=='eb308ae394c979dcda6c2cbda0c6c58872255abb'
++    assert count==58 and git_sha(DOOR)=='eb308ae394c979dcda6c2cbda0c6c58872255abb'
+     doors=decode(DOOR)
+     by={b['id']:b for b in timeline}
+     def fx(name,t,gain=1):add(mix,Y.make_sfx(name).astype(np.float32),t,gain)
+@@ -70,15 +77,30 @@
+         elif ident=='sundel_reveal':window=b['tail'];start=b['end']-window
+         else:
+             a,z=b['move_window'];start=b['start']+a;window=z-a
+-        fast=ident in ('sundel_reveal','wrong_door','morgue_chase','real_door','doctor_cutaway')
++        fast=ident in ('sundel_reveal','morgue_chase','doctor_cutaway')
+         for t in np.arange(start+.12,start+window,.37 if fast else .51):fx('step',float(t),.38 if fast else .29)
+     lock=by['cover']['start'];clear=by['clear']['start']
+-    for when in (lock+.35,lock+3.0,lock+21,lock+23.6,clear+.1,clear+2.):
++    for when in (lock+.35,lock+3.0,lock+21,lock+24.85,clear+.1,clear+2.):
+         add(mix,fade(doors[:round(.32*SR)].copy()),when,.24)
+     for a,z in ((lock+3.5,lock+6.5),(lock+10,lock+11.8),(lock+15.2,lock+21)):
+         for t in np.arange(a,z,.51):fx('step',float(t),.30)
+-    for t in (lock+6.9,lock+7.45,lock+12.2,lock+12.75):
+-        add(mix,fade(doors[:round(.12*SR)].copy()),t,.18)
++    # Metallic rattling only on actual two-hand grip/tug, not while hidden.
++    def metal(seed=99):
++        q=np.arange(round(SR*.24))/SR
++        rng=np.random.default_rng(seed);noise=rng.normal(0,1,len(q))
++        env=np.exp(-q*28)
++        return (.22*(np.sin(2*np.pi*720*q)+.6*np.sin(2*np.pi*1270*q)+.5*np.sin(2*np.pi*1930*q))*env+.09*noise*env).astype(np.float32)
++    for i,t in enumerate((lock+6.9,lock+7.45,lock+8.05,lock+12.2,lock+12.75,lock+13.25)):
++        add(mix,metal(i),t,.65)
++    cryfile=HERE.parent/'ghost-cry-CC0.mp3'
++    import hashlib
++    assert hashlib.sha256(cryfile.read_bytes()).hexdigest()=='fa734cd3632f788072029aff242638d53c220df1927e85931147f914aa3a702f'
++    cry=np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',str(cryfile),'-af','rubberband=pitch=1.15:formant=preserved','-ac','2','-ar',str(SR),'-f','f32le','-']),np.float32).reshape(-1,2).copy();cry=cry[:round(3.5*SR)]
++    cry*=.13/max(.001,rms(cry));add(mix,fade(cry,.2),lock+25.9,.72)
++    # Door lock sound exactly after failed attempt; normal cinematic click on success.
++    for i,t in enumerate((by['return_door']['start']+27.0,by['door_attempt']['start']+7.15,by['door_attempt']['start']+7.8)):
++        add(mix,metal(20+i),t,.65)
++    for t in np.arange(clear+2.,by['clear']['end'],.55):fx('step',float(t),.29)
+     b=by['soft_objects']
+     for i,x in enumerate(b['throws']):
+         t=b['start']+x
+--- a/engine/drama_rig.py
++++ b/engine/drama_rig.py
+@@ -1837,13 +1837,26 @@
+     def S(x, y):
+         return fx + x * k, fy + y * k
+ 
+-    hip_y = -25.0 + bob
++    hip_y = (-34.0+19.0*float(st.get("crouch_strength",0.)) if not driving and st.get("pose")=="stand" else -25.0) + bob
+     hip_x = 0.0
+     neck_y = hip_y - 34.0
+     nx, ny = hip_x, neck_y
+     # lean into turns: whole upper body tilts
+     # head
+     kk = round(k, 2)
++    # Owner repair: rear standing pose must include grounded legs, not only upper body.
++    if not driving and st.get("pose")=="stand":
++        bend=float(st.get("crouch_strength",0.))
++        cvl=Cv(-31,-45,31,7,kk)
++        for sid in (-1,1):
++            hx0=sid*5.6*ch["width"]
++            knee=(hx0+sid*5*bend,hip_y*.50)
++            foot=(hx0+sid*3*bend,-4.)
++            path=[(hx0,hip_y),knee,foot]
++            cvl.line(path,INK,10.1);cvl.line(path,ch.get("low_c",(66,68,75)),8.6)
++            cvl.ell(foot[0]+sid*1.3,-2.4,5.9,2.9,ch.get("shoe",(45,45,48)),INK,.6)
++        limb,pv=cvl.finish(outline=.55,pivot=(0.,0.))
++        _paste_rot(frame,limb,pv,0,S(0,0))
+     hx, hy = 0.0, neck_y - 14.0 + st.get("head_dy", 0.0)
+     skin = ch["skin"]
+     hair = ch.get("hair", (30, 24, 22))
+@@ -2047,7 +2060,7 @@
+ 
+     head_pt = S(hx, hy)
+     hand_pt = S(arm_pts[0][4], arm_pts[0][5]) if arm_pts else head_pt
+-    return {"head": head_pt, "hand_r": hand_pt, "mouth": S(hx, hy + 8)}
++    return {"head": head_pt, "hand_r": hand_pt, "hand_l": S(arm_pts[1][4],arm_pts[1][5]), "mouth": S(hx, hy + 8)}
+ 
+ 
+ def draw_character(frame, cid, ppu, fx, fy, st):
+--- a/render_owner_segments.py
++++ b/render_owner_segments.py
+@@ -5,10 +5,10 @@
+ sys.path.insert(0,str(P/'engine'))
+ import nicol8_owner_morgue_render as R
+ def at(x):return math.ceil(x*24-1e-8)
+-parts=[('knocks','cover'),('cover','wrong_door'),('wrong_door','morgue_chase'),('morgue_chase','soft_objects'),('soft_objects','return_door'),('return_door','real_door'),('real_door',None)]
++parts=[('knocks','cover'),('cover','wrong_door'),('wrong_door','morgue_chase'),('morgue_chase','soft_objects'),('soft_objects','return_door'),('return_door','real_door'),('real_door','handoff')]
+ def run(n):
+  # Early 2 parts require only first 4 verified voices; no placeholder in that span.
+- f=P/('morgue-preflight.timeline.json' if n in (0,1) else 'owner-final.timeline.json')
++ f=P/'owner-final.timeline.json'
+  T=json.loads(f.read_text());D={b['id']:b for b in T}
+  a,z=parts[n];lo=at(D[a]['start']);hi=at(D[z]['start']) if z else at(T[-1]['end'])
+  beat=[b for b in T if b['start']<hi/24 and b['end']>lo/24]
+--- /dev/null
++++ b/build_final.py
+@@ -0,0 +1,58 @@
++from pathlib import Path
++import copy,json,sys,math
++P=Path(__file__).resolve().parent
++sys.path.insert(0,str(P/'engine'))
++import nicol8_opening_timeline as TL
++O={x['id']:x for x in json.loads((P/'previous-owner.timeline.json').read_text())}
++rows=json.loads((P/'requests.json').read_text());req={(r['beat'],r['line']):r for r in rows}
++def build(pre=False):
++ t=[]
++ def old(b,i):return copy.deepcopy(O[b]['lines'][i])
++ def new(b,i,internal=False):
++  r=req[b,i];p=P/'voice-final'/r['file']
++  if not pre and not p.exists():raise ValueError('missing '+r['file'])
++  d=TL.wav_duration(p) if p.exists() else max(1.3,len(r['text'].split())*.36)
++  return dict(cid=r['character'],text=r['text'],start=0.,end=d,file=str(p) if p.exists() else None,internal=internal)
++ def add(b,ls,times,duration=None,**kwargs):
++  z=copy.deepcopy(O[b]);old_start=z['start'];a=t[-1]['end'] if t else 0.;duration=(z['end']-old_start if duration is None else duration)
++  z.update(start=a,end=a+duration,lines=[],**kwargs)
++  for k in ('ghost_laugh_at','ghost_reveal_at'):
++   if k in z:z[k]+=a-old_start
++  cursor=a
++  for l,s in zip(ls,times):
++   l=copy.deepcopy(l);d=l['end']-l['start'];l['start']=max(a+s,cursor);l['end']=l['start']+d;cursor=l['end']+.22;z['lines'].append(l)
++  z['end']=max(z['end'],cursor+.45)
++  t.append(z);return z
++ a=add('knocks',[new('knocks',0)]+[old('knocks',i) for i in range(1,5)],[5,8.3,11.6,17.1,19.4])
++ # 29s instead of 33 sec for the same distance. Discovery before reaching lockers.
++ b=add('sundel_reveal',[old('sundel_reveal',i) for i in range(6)]+[old('cover',0)],[1,5.5,7.6,9.3,18.5,24.5,33.3],40.48,tail=29.)
++ b['run_start']=b['end']-b['tail']
++ c=add('cover',[old('cover',1),old('cover',2),old('cover',3),new('cover',4)],[7.8,13.4,22.05,29.5],43.5)
++ # Ghost voice after entry; ghost leaves before whisper. Confirm duration coverage below.
++ assert c['lines'][2]['end']<c['start']+24.5
++ add('locker_whisper',[old('locker_whisper',i) for i in range(4)],[.3,2.5,4.8,7.])
++ add('clear',[],[],7.4,lead=7.4,positions=[TL.LOCKER_END,TL.CLEAR])
++ add('wrong_door',[old('wrong_door',i) for i in range(3)],[2,24.8,28.],32.5,move_window=[0,29.5],door='wrong',walk_only=True)
++ add('locked',[old('locked',i) for i in range(4)],[2,4.5,6.5,8.4],14.2)
++ add('suster',[new('suster',0),old('suster',1),old('suster',2)],[.8,4.9,6.7],10.6)
++ add('morgue_chase',[old('morgue_chase',0),new('morgue_chase',2),old('morgue_chase',1)],[3.0,10.,19.],21.8,move_window=[0,21.])
++ add('dead_end',[old('dead_end',0)],[.35])
++ ls=[new('soft_objects',i) for i in range(3)]
++ ds=[l['end']-l['start'] for l in ls]
++ throws=[1.,1.85+ds[0]+.7,0,0,0];throws[2]=throws[1]+.85+ds[1]+.55;throws[3]=throws[2]+1.6;throws[4]=throws[3]+1.6
++ add('soft_objects',ls,[throws[0]+.85,throws[1]+.85,throws[4]+.85],throws[4]+.85+ds[2]+1.,throws=throws)
++ add('pinset',[new('pinset',0),old('pinset',2)],[.55,4.6],8.)
++ add('nurse_leaves',[new('nurse_leaves',0),old('nurse_leaves',1)],[.2,6.5],12.5,ghost_to=3900)
++ add('return_door',[old('return_door',0),old('return_door',2)],[1.,27.],31.,move_window=[0,24.])
++ add('doctor_cutaway',[old('doctor_cutaway',0)],[.6],12.0,positions=[[4060],[1660]],move_window=[0,12.0])
++ add('door_attempt',[new('door_attempt',i) for i in range(4)]+[old('door_attempt',3)],[.45,3.,7.5,10.2,14.0],19.0,carry_pinset=True,door_exit=True)
++ # Conversation only after escaping room (no technical instructions).
++ add('real_door',[new('real_door',3),new('real_door',4,True),new('real_door',5)]+[old('real_door',i) for i in range(3)],[.6,4.6,8.,13.2,17.2,20.2],25.0,move_window=[0,21.9],walk_only=True)
++ b=add('handoff',[old('handoff',i) for i in range(3)],[5.,7.7,11.4],14.)
++ for x,y in zip(t,t[1:]):assert abs(x['end']-y['start'])<1e-6
++ assert all(l['end']<=b['end'] for b in t for l in b['lines'])
++ assert sum(l['cid']=='suster_ngesot' for b in t for l in b['lines'])==5
++ return t
++if __name__=='__main__':
++ pre='--preflight' in sys.argv; t=build(pre);(P/('preflight.timeline.json' if pre else 'owner-final.timeline.json')).write_text(json.dumps(t,ensure_ascii=False,indent=2))
++ print([(b['id'],round(b['start'],2),round(b['end'],2)) for b in t]);print('lines',sum(len(b['lines']) for b in t))
+--- /dev/null
++++ b/assemble_final.py
+@@ -0,0 +1,26 @@
++from pathlib import Path
++import subprocess,math,json,hashlib
++P=Path(__file__).resolve().parent
++T=json.loads((P/'owner-final.timeline.json').read_text());D={b['id']:b for b in T}
++at=lambda n:math.ceil(n*24-1e-8)
++num=at(D['handoff']['start'])
++old=P.parent/'owner-retake/Nicol-8-Review-Revisi-Kamar-Mayat.mp4'
++shared=P.parent/'relock-shared-reused.timescale.mp4'
++def run(args):subprocess.run(['ffmpeg','-nostdin','-v','error','-y',*args],check=True)
++def probe(f):return json.loads(subprocess.check_output(['ffprobe','-v','error','-show_entries','stream=codec_type,nb_frames,time_base,duration,width,height:format=duration,size','-of','json',str(f)]))
++def fc(f):return int(next(s for s in probe(f)['streams'] if s['codec_type']=='video')['nb_frames'])
++files=[P/f'owner-{i}.mp4' for i in range(7)]+[P/'handoff-reused.mp4',shared]
++counts=[fc(f) for f in files]
++assert sum(counts[:7])==num and counts[-2:]==[336,5627],counts
++assert all(next(s for s in probe(f)['streams'] if s['codec_type']=='video')['time_base']=='1/12288' for f in files)
++lst=P/'final-concat.txt';lst.write_text('ffconcat version 1.0\n'+''.join(f"file '{f}'\nduration {fc(f)/24:.9f}\n" for f in files))
++out=P/'Nicol-8-Review-Revisi-Akhir.mp4';tmp=P/'final.partial.mp4'
++tail=(336+5627)/24
++audio=f'[1:a]aresample=44100,apad=whole_dur={num/24:.9f},atrim=duration={num/24:.9f},asetpts=PTS-STARTPTS[a0];[2:a]atrim=start={7531/24:.9f}:duration={tail:.9f},aresample=44100,apad=whole_dur={tail:.9f},atrim=duration={tail:.9f},asetpts=PTS-STARTPTS[a1];[a0][a1]concat=n=2:v=0:a=1[a]'
++run(['-f','concat','-safe','0','-i',str(lst),'-i',str(P/'owner-opening.wav'),'-i',str(old),'-filter_complex',audio,'-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k','-movflags','+faststart',str(tmp)])
++assert fc(tmp)==sum(counts)
++p=probe(tmp);duration=sum(counts)/24
++assert abs(float(p['format']['duration'])-duration)<.08,p
++tmp.replace(out)
++report={'sha256':hashlib.sha256(out.read_bytes()).hexdigest(),'md5':hashlib.md5(out.read_bytes()).hexdigest(),'bytes':out.stat().st_size,'duration':duration,'frames':sum(counts),'opening_frames':num,'approved_handoff_frames':336,'shared_frames':5627,'dialogue_lines_opening':58,'new_voices':16,'review_only':True,'counts':counts}
++(P/'final-assembly.json').write_text(json.dumps(report,indent=2));print(report)
+--- /dev/null
++++ b/verify_final.py
+@@ -0,0 +1,40 @@
++from pathlib import Path
++import json,subprocess,math,hashlib
++from PIL import Image,ImageDraw
++from io import BytesIO
++import numpy as np
++P=Path(__file__).resolve().parent
++T=json.loads((P/'owner-final.timeline.json').read_text());D={b['id']:b for b in T};A=json.loads((P/'final-assembly.json').read_text());f=P/'Nicol-8-Review-Revisi-Akhir.mp4';old=P.parent/'owner-retake/Nicol-8-Review-Revisi-Kamar-Mayat.mp4'
++def frame(file,t,w=480,h=270):
++ data=subprocess.check_output(['ffmpeg','-v','error','-ss',f'{t:.8f}','-i',str(file),'-frames:v','1','-vf',f'scale={w}:{h}','-f','image2pipe','-vcodec','png','-'])
++ return Image.open(BytesIO(data)).convert('RGB')
++assert D['knocks']['lines'][0]['start']>=5
++assert D['sundel_reveal']['lines'][-1]['end']<D['sundel_reveal']['end']-1
++assert D['cover']['lines'][2]['start']>=D['cover']['start']+21.75
++assert D['cover']['lines'][-1]['cid']=='sundel_voice'
++assert D['locker_whisper']['start']>=D['cover']['end']
++assert all('matikan senternya' not in l['text'].lower() for b in T for l in b['lines'])
++assert D['wrong_door']['walk_only'] and D['clear']['positions'][1]==D['wrong_door']['positions'][0]
++assert not any(l['cid']=='ara_hantu' for l in D['wrong_door']['lines'])
++s=D['soft_objects'];assert s['hit']==[False,False,True,True,True]
++assert all(s['lines'][i]['start']>=s['start']+s['throws'][j]+.75-1e-5 for i,j in enumerate((0,1,4)))
++assert all(l['cid']=='hantu_dokter' for l in D['doctor_cutaway']['lines'])
++assert D['doctor_cutaway']['positions'][1][0]<1920-200
++assert all('curanmor' not in l['text'] for l in D['door_attempt']['lines'])
++assert D['real_door']['lines'][1]['internal']
++samples=[]
++for rel in (60,216,480,860,1500,2300,3400,4500,5500):
++ orig=np.asarray(frame(old,(7531+rel)/24),np.float32);cur=np.asarray(frame(f,(A['opening_frames']+rel)/24),np.float32)
++ samples.append(float(np.mean(np.abs(orig-cur))))
++assert max(samples)<3,samples
++ss=[('opening',D['knocks']['start']+3),('approach',D['sundel_reveal']['end']-6),('lock2',D['cover']['start']+7.8),('lock1',D['cover']['start']+13.4),('open5',D['cover']['start']+22.5),('enter5',D['cover']['start']+23.6),('ghost',D['cover']['start']+31),('clear',D['clear']['start']+1.3),('clear2',D['clear']['end']-.1),('hall',D['wrong_door']['start']+.1),('door',D['wrong_door']['end']-2),('morgue',D['morgue_chase']['start']+8)]
++ss += [('throw'+str(i+1),s['start']+x+.70) for i,x in enumerate(s['throws'])]
++ss += [('pinset',D['pinset']['start']+2),('doctor',D['doctor_cutaway']['start']+4),('doctor exits',D['doctor_cutaway']['end']-.1),('handle',D['door_attempt']['start']+7.3),('rear',D['door_attempt']['start']+12),('escape',D['real_door']['start']+4),('approved end',A['duration']-3)]
++o=Image.new('RGB',(1280,math.ceil(len(ss)/4)*200));d=ImageDraw.Draw(o)
++for i,(k,t) in enumerate(ss):
++ x=i%4*320;y=i//4*200;o.paste(frame(f,t,320,180),(x,y));d.text((x+3,y+182),f'{k} {t:.1f}s',fill='white')
++o.save(P/'final-QA-montage.jpg')
++r=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',str(f),'-vn','-af','volumedetect','-f','null','-'],capture_output=True,text=True,check=True)
++peak=next(float(x.split('max_volume:')[1].split('dB')[0]) for x in r.stderr.splitlines() if 'max_volume:' in x);assert peak<0
++out={'final_sha256':hashlib.sha256(f.read_bytes()).hexdigest(),'frames':A['frames'],'duration':A['duration'],'new_voice_lines':16,'old_approved_tail_frame_mae':samples,'audio_peak_db':peak,'review_only':True,'actual_montage':'final-QA-montage.jpg'}
++(P/'final-QA.json').write_text(json.dumps(out,indent=2));print(out)
+--- /dev/null
++++ b/verify_voice.py
+@@ -0,0 +1,12 @@
++from pathlib import Path
++import json,hashlib,sys
++P=Path(__file__).resolve().parent
++sys.path.insert(0,str(P/'engine'))
++import drama_voice_identity as VI,drama_v3_tts as G
++req=json.load(open(P/'requests.json'));receipt=json.load(open(P/'voice-final/receipt.json'));assert receipt['expected']==receipt['verified']==len(req)==16
++for r in req:
++ p=P/'voice-final'/r['file'];x=next(x for x in receipt['lines'] if x['file']==p.name)
++ assert x['status']=='verified' and x['sha256']==hashlib.sha256(p.read_bytes()).hexdigest()
++ assert x['text_sha256']==hashlib.sha256(r['text'].encode()).hexdigest()
++ assert VI.matches(p,VI.identity(r['character'],r['voice'],r['style'],r['text'],G.delivery_class(r['direction'])))
++print('16/16 exact locked voice receipts + WAV hashes verified.')
+--- /dev/null
++++ b/requests.json
+@@ -0,0 +1,178 @@
++[
++  {
++    "beat": "knocks",
++    "line": 0,
++    "character": "iqbal",
++    "voice": "Achird",
++    "model": "gemini-2.5-flash-preview-tts",
++    "style": "Kamu cowok Indonesia delapan belas tahun, anak gamer kompleks perumahan yang ceria, ramah dan pintar; suara remaja cowok yang ringan dan jernih, tempo cepat dan bersemangat seperti sedang main game, gampang kaget dan suara melonjak tinggi kalau takut, logat Jakarta santai. Bicara natural seperti orang Indonesia asli, hidup, tidak datar, tidak seperti robot.",
++    "text": "Bang, ada suara dari depan!",
++    "file": "line_81c8d038f645062a.wav",
++    "direction": "Panik ringan, suara jelas, natural."
++  },
++  {
++    "beat": "cover",
++    "line": 4,
++    "character": "sundel_voice",
++    "voice": "Sulafat",
++    "model": "gemini-2.5-flash-preview-tts",
++    "style": "Suara perempuan Indonesia dewasa, tajam melengking, mengancam dan dramatis, seperti aktris film horor manusia, kata tetap jelas. Nuansa seram tanpa suara robot. Jangan tambah teks.",
++    "text": "Di mana kaliaaaaan?",
++    "file": "line_07ea92c5b736a147.wav",
++    "direction": "Hantu perempuan garang ekstra serak, berat, memanjang dan menyeramkan. Tarik kata kalian panjang."
++  },
++  {
++    "beat": "suster",
++    "line": 0,
++    "character": "suster_ngesot",
++    "voice": "Gacrux",
++    "model": "gemini-2.5-flash-preview-tts",
++    "style": "Kamu hantu suster perempuan yang menyeramkan; suara serak, dingin dan berbisik menyeret tiap kata dengan jeda panjang, kadang tiba-tiba membentak keras. Pelan, menggema, membuat merinding. Bukan lucu, bukan ramah.",
++    "text": "Daftar sekarang. Kaki nanti.",
++    "file": "line_e3c40f0a4ceaab7f.wav",
++    "direction": "Karakter lama Gacrux, suara sangat berat dan garang, ekstra serak, dingin seperti hantu; jangan suara manusia biasa. Ekspresi sesuai kata, bukan ramah."
++  },
++  {
++    "beat": "soft_objects",
++    "line": 0,
++    "character": "suster_ngesot",
++    "voice": "Gacrux",
++    "model": "gemini-2.5-flash-preview-tts",
++    "style": "Kamu hantu suster perempuan yang menyeramkan; suara serak, dingin dan berbisik menyeret tiap kata dengan jeda panjang, kadang tiba-tiba membentak keras. Pelan, menggema, membuat merinding. Bukan lucu, bukan ramah.",
++    "text": "Aduh! Kenapa kalian lempar Suster?",
++    "file": "line_8462d1c75caca7e1.wav",
++    "direction": "Karakter lama Gacrux, suara sangat berat dan garang, ekstra serak, dingin seperti hantu; jangan suara manusia biasa. Ekspresi sesuai kata, bukan ramah."
++  },
++  {
++    "beat": "soft_objects",
++    "line": 1,
++    "character": "suster_ngesot",
++    "voice": "Gacrux",
++    "model": "gemini-2.5-flash-preview-tts",
++    "style": "Kamu hantu suster perempuan yang menyeramkan; suara serak, dingin dan berbisik menyeret tiap kata dengan jeda panjang, kadang tiba-tiba membentak keras. Pelan, menggema, membuat merinding. Bukan lucu, bukan ramah.",
++    "text": "Eh, nggak kena! Eh, nggak kena!",
++    "file": "line_27dbf1bb96f818be.wav",
++    "direction": "Karakter lama Gacrux, suara sangat berat dan garang, ekstra serak, dingin seperti hantu; jangan suara manusia biasa. Mengejek, bicara seram."
++  },
++  {
++    "beat": "soft_objects",
++    "line": 2,
++    "character": "suster_ngesot",
++    "voice": "Gacrux",
++    "model": "gemini-2.5-flash-preview-tts",
++    "style": "Kamu hantu suster perempuan yang menyeramkan; suara serak, dingin dan berbisik menyeret tiap kata dengan jeda panjang, kadang tiba-tiba membentak keras. Pelan, menggema, membuat merinding. Bukan lucu, bukan ramah.",
++    "text": "Aduh! Kepala Suster sakit!",
++    "file": "line_cf86903b07b3879d.wav",
++    "direction": "Karakter lama Gacrux, suara sangat berat dan garang, ekstra serak, dingin seperti hantu; jangan suara manusia biasa. Ekspresi sesuai kata, bukan ramah."
++  },
++  {
++    "beat": "nurse_leaves",
++    "line": 0,
++    "character": "suster_ngesot",
++    "voice": "Gacrux",
++    "model": "gemini-2.5-flash-preview-tts",
++    "style": "Kamu hantu suster perempuan yang menyeramkan; suara serak, dingin dan berbisik menyeret tiap kata dengan jeda panjang, kadang tiba-tiba membentak keras. Pelan, menggema, membuat merinding. Bukan lucu, bukan ramah.",
++    "text": "Kalian jahat sama Suster! Awas, Suster aduin ke Dokter!",
++    "file": "line_ab5fbe44e0b1e96c.wav",
++    "direction": "Karakter lama Gacrux, suara sangat berat dan garang, ekstra serak, dingin seperti hantu; jangan suara manusia biasa. Ekspresi sesuai kata, bukan ramah."
++  },
++  {
++    "beat": "morgue_chase",
++    "line": 2,
++    "character": "ara_hantu",
++    "voice": "Aoede",
++    "model": "gemini-2.5-flash-preview-tts",
++    "style": "Kamu Rara; kamu memanggil dirimu Ara. Suara anak perempuan Indonesia yang lembut, natural dan hangat. Sedikit serak habis menangis hanya di awal, bukan melengking. Pakai nada percakapan; beri kenaikan kecil ketika ngajak main dan tenang ketika menolong. Ucapkan tiap kalimat lengkap, jangan memutus nama dan jangan ada gema atau efek hantu.",
++    "text": "Kak, cepat! Susternya masih di belakang!",
++    "file": "line_ede382c1f1babf09.wav",
++    "direction": "Ketakutan, panik sambil lari."
++  },
++  {
++    "beat": "pinset",
++    "line": 0,
++    "character": "nicol",
++    "voice": "Algieba",
++    "model": "gemini-2.5-flash-preview-tts",
++    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
++    "text": "Wah, ini ada pinset! Ah, bawa aja dulu.",
++    "file": "line_55d92bc223793795.wav",
++    "direction": "Panik, spontan mengambil benda, tidak berhenti lama."
++  },
++  {
++    "beat": "door_attempt",
++    "line": 0,
++    "character": "iqbal",
++    "voice": "Achird",
++    "model": "gemini-2.5-flash-preview-tts",
++    "style": "Kamu cowok Indonesia delapan belas tahun, anak gamer kompleks perumahan yang ceria, ramah dan pintar; suara remaja cowok yang ringan dan jernih, tempo cepat dan bersemangat seperti sedang main game, gampang kaget dan suara melonjak tinggi kalau takut, logat Jakarta santai. Bicara natural seperti orang Indonesia asli, hidup, tidak datar, tidak seperti robot.",
++    "text": "Bang, lihat! Itu dokter bawa suntikan!",
++    "file": "line_fcaed53b9b62b70c.wav",
++    "direction": "Sangat panik, melihat dokter jauh."
++  },
++  {
++    "beat": "door_attempt",
++    "line": 1,
++    "character": "nicol",
++    "voice": "Algieba",
++    "model": "gemini-2.5-flash-preview-tts",
++    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
++    "text": "Waduh, Bal! Pintu ini kenapa nggak bisa dibuka? Coba tarik lagi!",
++    "file": "line_d738bd8967a51921.wav",
++    "direction": "Tegang mendesak, buru-buru."
++  },
++  {
++    "beat": "door_attempt",
++    "line": 2,
++    "character": "iqbal",
++    "voice": "Achird",
++    "model": "gemini-2.5-flash-preview-tts",
++    "style": "Kamu cowok Indonesia delapan belas tahun, anak gamer kompleks perumahan yang ceria, ramah dan pintar; suara remaja cowok yang ringan dan jernih, tempo cepat dan bersemangat seperti sedang main game, gampang kaget dan suara melonjak tinggi kalau takut, logat Jakarta santai. Bicara natural seperti orang Indonesia asli, hidup, tidak datar, tidak seperti robot.",
++    "text": "Masih kekunci, Bang!",
++    "file": "line_9cd529b6cfc4a4f5.wav",
++    "direction": "Panik, setelah menarik gagang."
++  },
++  {
++    "beat": "door_attempt",
++    "line": 3,
++    "character": "nicol",
++    "voice": "Algieba",
++    "model": "gemini-2.5-flash-preview-tts",
++    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
++    "text": "Eh, pinset yang tadi! Coba gue pakai.",
++    "file": "line_32985b5ea0d7be17.wav",
++    "direction": "Panik, menemukan ide."
++  },
++  {
++    "beat": "real_door",
++    "line": 3,
++    "character": "iqbal",
++    "voice": "Achird",
++    "model": "gemini-2.5-flash-preview-tts",
++    "style": "Kamu cowok Indonesia delapan belas tahun, anak gamer kompleks perumahan yang ceria, ramah dan pintar; suara remaja cowok yang ringan dan jernih, tempo cepat dan bersemangat seperti sedang main game, gampang kaget dan suara melonjak tinggi kalau takut, logat Jakarta santai. Bicara natural seperti orang Indonesia asli, hidup, tidak datar, tidak seperti robot.",
++    "text": "Untung Abang bisa buka pintu tadi. Belajar dari mana, Bang?",
++    "file": "line_aeda9fed5b14fe5c.wav",
++    "direction": "Napas memburu, lega dan penasaran."
++  },
++  {
++    "beat": "real_door",
++    "line": 4,
++    "character": "nicol",
++    "voice": "Algieba",
++    "model": "gemini-2.5-flash-preview-tts",
++    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
++    "text": "Buset, kepake juga ilmu curanmor gue zaman dulu.",
++    "file": "line_fc662d0aac4f971c.wav",
++    "direction": "Monolog dalam hati, humor kering, pelan."
++  },
++  {
++    "beat": "real_door",
++    "line": 5,
++    "character": "nicol",
++    "voice": "Algieba",
++    "model": "gemini-2.5-flash-preview-tts",
++    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
++    "text": "Ah, kebetulan aja, Bal. Lagi hoki kita.",
++    "file": "line_7c42df0d330610ae.wav",
++    "direction": "Santai menutupi rahasia, sambil berjalan."
++  }
++]--- /dev/null
++++ b/SFX-LICENSE.txt
+@@ -0,0 +1,4 @@
++Female Ghost Crying — mvVoiceActing, 23 May 2014, Creative Commons 0 (https://creativecommons.org/publicdomain/zero/1.0/).
++Source: https://freesound.org/people/mvVoiceActing/sounds/238501/
++Downloaded public HQ preview (CC0 sound effect, not music); SHA256 fa734cd3632f788072029aff242638d53c220df1927e85931147f914aa3a702f.
++Use as a short nonmusical diegetic sound, no other new music.
