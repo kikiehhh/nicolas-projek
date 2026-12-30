@@ -227,7 +227,7 @@ def locker_wide(b,t,l):
             idle=R.GESTURES['idle'][0]
             weight=TL.smooth((age-start)/.35)
             if index_try!=4:weight*=1-TL.smooth((age-(start+1.35))/.45)
-            else:weight*=1-TL.smooth((age-18.6)/.4)
+            else:weight*=1-TL.smooth((age-18.0)/.25)
             tug=2.5*math.sin((age-start)*math.tau*2.) if index_try!=4 and weight>.85 else 0.
             want=((hx-x+tug)/k,(hy-floor)/k)
             target=tuple(idle[i]+(want[i]-idle[i])*weight for i in (0,1))

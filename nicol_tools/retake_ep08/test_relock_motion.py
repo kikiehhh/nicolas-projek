@@ -1,4 +1,5 @@
 import sys,math,subprocess,ast,hashlib,json
+import numpy as np
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).parent/'engine'))
 import nicol8_opening_renderer as R
@@ -36,8 +37,25 @@ assert chase['ghost_laugh_at']+2.559796<chase['lines'][1]['start']
 # Actual layer regression: a walking actor must be drawn in front of other
 # closed locker doors; use known crossing sample where prior version clipped.
 age=4.2;t=cover['start']+age
-real=R.frame(b,t);real.save(P/'Nicol8-zorder-regression.jpg')
+orig_draw=R.draw_actor;capture={}
+def collect(im,cid,*args,**kwargs):
+ q=orig_draw(im,cid,*args,**kwargs)
+ if cid=='nicol':capture['layer']=np.asarray(im).copy();capture['anchor']=q['hand_r']
+ return q
+R.draw_actor=collect
+try:
+ real=R.frame(b,t);real.save(P/'Nicol8-zorder-regression.jpg')
+ layer=capture['layer'];mask=layer[:,:,3]>250;mask[970:]=False
+ # Closed #3 is behind Nicol; actual opaque actor body pixels must not be lost.
+ assert mask.sum()>50000 and np.abs(np.asarray(real,dtype=float)[mask]-layer[:,:,:3].astype(float)[mask]*.21).mean()<2
+ for age,index in ((5.5,1),(5.9,1),(9.8,0),(10.25,0),(17.9,4)):
+  R.frame(b,cover['start']+age)
+  op=R.locker_open('cover',age,index);panel=(R.LW-12)*math.cos(op*math.pi/2)+9
+  handle=(R.LOCKERS[index]-R.LOCKER_OFF-R.LW/2+6+panel-20,R.TOP+325)
+  assert math.dist(capture['anchor'],handle)<4, (age,capture['anchor'],handle)
+finally:R.draw_actor=orig_draw
 assert 'for layer in foreground:im.paste(layer,(0,0),layer)' in (P/'engine'/'nicol8_opening_renderer.py').read_text()
+assert 'im=speaker_cut(im,b,t,l,beats)' not in (P/'engine'/'nicol8_opening_renderer.py').read_text()
 # Actual 5-second 24fps run component, no sound or subtitles beyond current frame.
 start=chase['end']-chase['tail']+2;out=P/'Nicol8-run-exact-reference-test.mp4'
 proc=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s','960x540','-r','24','-i','-','-c:v','libx264','-preset','fast','-crf','20','-pix_fmt','yuv420p',str(out)],stdin=subprocess.PIPE)
