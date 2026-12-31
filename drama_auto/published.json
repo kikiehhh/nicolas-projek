@@ -142,6 +142,27 @@
       "playlist_name": "Kisah Nicol",
       "owner_approved": true,
       "notes": "Owner explicitly switched 25 Dec slot from Bayu23 to Nicol7. Studio verified copyright/community clear, exact V11b master, prior episode card and playlist/subscribe end screen."
+    },
+    {
+      "episode_id": "ep08",
+      "video_id": "-6a-He9FJ7Y",
+      "url": "https://youtu.be/-6a-He9FJ7Y",
+      "published_wita": "2026-12-31 07:22 (verified)",
+      "status": "public",
+      "privacy": "public",
+      "owner_approved": true,
+      "notes": "Owner-approved final 9:31 master published directly via YouTube Studio; HD verified. Do not reupload."
+    },
+    {
+      "episode_id": "short_ep08",
+      "source_episode": "ep08",
+      "video_id": "3NUFdIPZ3NE",
+      "url": "https://youtube.com/shorts/3NUFdIPZ3NE",
+      "published_wita": "2026-12-31 07:22 (verified)",
+      "status": "public",
+      "privacy": "public",
+      "owner_approved": true,
+      "notes": "Existing companion Short published directly via Studio; do not create or upload another."
     }
   ],
   "_note": "Sinkron dengan YouTube Studio Pararel Story. Tanggal tanpa jam untuk rilis manual. Video Udin ep02 yang ditarik tidak dihitung.",
