@@ -1,0 +1,76 @@
+name: Nicol 9 - inner monologues only
+on:
+  push:
+    branches: [review/nicol9-owner-pov-20270101]
+    paths:
+      - 'nicol_tools/ep09_voice_requests.json'
+      - 'nicol_tools/ep09_voice_review.py'
+      - '.github/workflows/nicol9_voice_review.yml'
+permissions:
+  contents: read
+concurrency:
+  group: nicol-voices
+  cancel-in-progress: false
+env:
+  DRAMA_GEMINI_PRIORITY: urgent
+  DRAMA_KEY_POOL: GEMINI_API_KEY_7,GEMINI_API_KEY_8,GEMINI_API_KEY_10,GEMINI_API_KEY_11
+  DRAMA_TTS_EDGE_FALLBACK: "0"
+jobs:
+  voice_review:
+    if: github.ref == 'refs/heads/review/nicol9-owner-pov-20270101'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: kikiehhh/bayu-projek
+          ref: 0352e3a3387918cb2aee357680e4278505080249
+          path: _engine
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pinned-engine dependencies
+        run: python -m pip install -q -r _engine/drama_auto/requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-small-v1
+      - name: Validate voice manifest before running
+        run: python nicol_tools/ep09_voice_review.py --preflight
+      - name: Generate and verify only missing lines
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_1: ${{ secrets.GEMINI_API_KEY_1 }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GEMINI_API_KEY_4: ${{ secrets.GEMINI_API_KEY_4 }}
+          GEMINI_API_KEY_5: ${{ secrets.GEMINI_API_KEY_5 }}
+          GEMINI_API_KEY_6: ${{ secrets.GEMINI_API_KEY_6 }}
+          GEMINI_API_KEY_7: ${{ secrets.GEMINI_API_KEY_7 }}
+          GEMINI_API_KEY_8: ${{ secrets.GEMINI_API_KEY_8 }}
+          GEMINI_API_KEY_9: ${{ secrets.GEMINI_API_KEY_9 }}
+          GEMINI_API_KEY_10: ${{ secrets.GEMINI_API_KEY_10 }}
+          GEMINI_API_KEY_11: ${{ secrets.GEMINI_API_KEY_11 }}
+          GEMINI_API_KEY_12: ${{ secrets.GEMINI_API_KEY_12 }}
+        run: python nicol_tools/ep09_voice_review.py
+      - name: Encrypt voice review only
+        if: always()
+        run: |
+          set -eu
+          umask 077
+          if [ -f nicol9-voice-review/receipt.json ]; then
+            tar -C nicol9-voice-review -czf "$RUNNER_TEMP/nicol9-voices.tar.gz" .
+            openssl cms -encrypt -binary -aes-256-gcm -in "$RUNNER_TEMP/nicol9-voices.tar.gz" -outform DER -out "$RUNNER_TEMP/nicol9-voices.p7m" nicol_tools/nicol9_recipient.pem
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nicol9-monologues-encrypted
+          path: ${{ runner.temp }}/nicol9-voices.p7m
+          if-no-files-found: error
+          retention-days: 1
+          compression-level: 0

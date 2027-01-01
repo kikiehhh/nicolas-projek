@@ -1,0 +1,35 @@
+[
+  {
+    "beat": "rescue_intro",
+    "line": 0,
+    "character": "nicol",
+    "voice": "Algieba",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
+    "text": "Semoga Bayu sama Suzuki aman. Sekarang fokus cari Udin.",
+    "file": "",
+    "direction": "Monolog dalam hati, suara Nicol asli, pelan, natural, reflektif. Jangan teriak."
+  },
+  {
+    "beat": "rescue_recovered",
+    "line": 1,
+    "character": "nicol",
+    "voice": "Algieba",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
+    "text": "Syukur, akhirnya Udin sadar juga.",
+    "file": "",
+    "direction": "Monolog dalam hati, suara Nicol asli, pelan, natural, reflektif. Jangan teriak."
+  },
+  {
+    "beat": "parking_reflection",
+    "line": 2,
+    "character": "nicol",
+    "voice": "Algieba",
+    "model": "gemini-2.5-flash-preview-tts",
+    "style": "Cowok Jakarta umur 30, suara berat agak serak, santai, humor kering.",
+    "text": "Gue kira malam ini cuma narik. Ternyata ada yang lebih penting.",
+    "file": "",
+    "direction": "Monolog dalam hati, suara Nicol asli, pelan, natural, reflektif. Jangan teriak."
+  }
+]
